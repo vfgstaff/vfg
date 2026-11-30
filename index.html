@@ -123,6 +123,8 @@ th[data-k]{cursor:pointer;user-select:none}th[data-k]:hover{color:var(--ink)}th.
 .slot select{width:100%;min-height:44px;font:16px Barlow;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .slot small{display:block;color:var(--mute);margin-top:6px;min-height:1.4em;font-size:14px}
 #bSum{position:sticky;top:84px}#bSum dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:12px 0 0}#bSum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.tbar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}.tbar input{max-width:240px}
+#bSum table{font-size:15px}#bSum td,#bSum th{padding:8px 6px}
 .cmpPick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:end;margin-bottom:18px}
 .cmpPick input{max-width:none}.cmpPick label{display:block;font-size:18px;margin-bottom:6px}.vs{font-size:28px;padding-bottom:6px}
 .cmp td b{font-weight:800}.cmp th:nth-child(2),.cmp td:nth-child(2){text-align:center;color:var(--mute)}
@@ -257,8 +259,9 @@ footer img{height:40px;mix-blend-mode:lighten}footer .fl{display:flex;align-item
 
 <!-- BUILD -->
 <section class="page band" id="p-build"><div class="wrap">
- <div class="head"><div><h2>Build a team</h2><p>Draft your all-time VFG 12 from career stats, then compare any two players side by side.</p></div>
-  <div class="cta"><button class="btn ghost" id="bClear">Clear team</button><button class="btn red" id="bCopy">Copy team for Discord</button></div></div>
+ <div class="head"><div><h2>Build a team</h2><p>Draft two all-time VFG 12s from career stats and see who wins head to head. Then compare any two players side by side.</p></div>
+  <div class="cta"><button class="btn ghost" id="bClear">Clear this team</button><button class="btn red" id="bCopy">Copy teams for Discord</button></div></div>
+ <div class="tbar"><div class="filter" id="tTabs"><button data-t="0" aria-pressed="true">Team 1</button><button data-t="1" aria-pressed="false">Team 2</button></div><div><label for="tName" class="cond" style="font-size:16px;margin-inline-end:8px">Team name</label><input id="tName" type="search" maxlength="30" autocomplete="off"></div></div>
  <div class="build">
   <div class="slots" id="slots"></div>
   <aside class="card" id="bSum"></aside>
@@ -484,20 +487,31 @@ $("#copy").addEventListener("click", async e => { try { await navigator.clipboar
 const SLOTS=[["QBs","QB"],["WRs","WR 1"],["WRs","WR 2"],["WRs","WR 3"],["TEs","TE"],["OLs","OL 1"],["OLs","OL 2"],["DEFs","DEF 1"],["DEFs","DEF 2"],["DEFs","DEF 3"],["DEFs","DEF 4"],["Kickers","K"]];
 const key=n=>String(n).toLowerCase();
 const line=(pos,r)=>({QBs:`${r[5]} yds · ${r[6]} TD · ${r[7]} INT`,WRs:`${r[3]} rec · ${r[4]} yds · ${r[5]} TD`,TEs:`${r[3]} rec · ${r[4]} yds · ${r[5]} TD`,DEFs:`${r[3]} tkl · ${r[4]} INT · ${r[7]} sacks`,OLs:`${r[5]} blocked · ${r[3]} sacks allowed`,Kickers:`${r[3]}/${r[4]} FG`})[pos];
-let team=[];try{team=JSON.parse(localStorage.getItem("vfgTeam")||"[]")}catch{}
-if(!Array.isArray(team)||team.length!==SLOTS.length) team=SLOTS.map(()=>"");
-const save=()=>{try{localStorage.setItem("vfgTeam",JSON.stringify(team))}catch{}};
+let teams=[],names=["Team 1","Team 2"],act=0;
+try{const d=JSON.parse(localStorage.getItem("vfgTeams")||"null");if(d){teams=d.teams;names=d.names||names}}catch{}
+if(!Array.isArray(teams)||teams.length!==2||teams.some(t=>!Array.isArray(t)||t.length!==SLOTS.length)) teams=[SLOTS.map(()=>""),SLOTS.map(()=>"")];
+const save=()=>{try{localStorage.setItem("vfgTeams",JSON.stringify({teams,names}))}catch{}};
 const findRow=(pos,name)=>ALLTIME[pos].find(r=>key(r[0])===key(name));
+const totals=t=>{const s={pass:0,ptd:0,rec:0,rtd:0,tkl:0,int:0,sk:0,fg:0,n:t.filter(Boolean).length};SLOTS.forEach(([pos],i)=>{const r=t[i]&&findRow(pos,t[i]);if(!r)return;if(pos==="QBs"){s.pass+=r[5];s.ptd+=r[6]}if(pos==="WRs"||pos==="TEs"){s.rec+=r[4];s.rtd+=r[5]}if(pos==="DEFs"){s.tkl+=r[3];s.int+=r[4];s.sk+=r[7]}if(pos==="Kickers")s.fg+=r[3]});return s};
 const drawBuild=()=>{
+  const team=teams[act];
+  $("#tTabs").querySelectorAll("button").forEach((b,i)=>{b.setAttribute("aria-pressed",i===act);b.textContent=names[i]||`Team ${i+1}`});
+  $("#tName").value=names[act];
   $("#slots").innerHTML=SLOTS.map(([pos,lab],i)=>{const used=new Set(team.filter((n,j)=>n&&j!==i&&SLOTS[j][0]===pos).map(key));const r=team[i]&&findRow(pos,team[i]);
    return `<div class="slot"><label for="sl${i}">${lab}<span>${COLS[pos].label}</span></label><select id="sl${i}" data-i="${i}"><option value="">Pick a player</option>${ALLTIME[pos].filter(p=>!used.has(key(p[0]))).map(p=>`<option value="${esc(p[0])}"${r&&key(p[0])===key(team[i])?" selected":""}>${esc(p[0])}</option>`).join("")}</select><small>${r?esc(line(pos,r)):""}</small></div>`}).join("");
-  const sum={pass:0,ptd:0,rec:0,rtd:0,tkl:0,int:0,sk:0,fg:0},filled=team.filter(Boolean).length;
-  SLOTS.forEach(([pos],i)=>{const r=team[i]&&findRow(pos,team[i]);if(!r)return;if(pos==="QBs"){sum.pass+=r[5];sum.ptd+=r[6]}if(pos==="WRs"||pos==="TEs"){sum.rec+=r[4];sum.rtd+=r[5]}if(pos==="DEFs"){sum.tkl+=r[3];sum.int+=r[4];sum.sk+=r[7]}if(pos==="Kickers")sum.fg+=r[3]});
-  $("#bSum").innerHTML=`<h3>Your team · ${filled}/12</h3><dl><dt>Passing yards</dt><dd>${sum.pass.toLocaleString()}</dd><dt>Passing TDs</dt><dd>${sum.ptd}</dd><dt>Receiving yards</dt><dd>${sum.rec.toLocaleString()}</dd><dt>Receiving TDs</dt><dd>${sum.rtd}</dd><dt>Tackles</dt><dd>${sum.tkl}</dd><dt>Interceptions</dt><dd>${sum.int}</dd><dt>Sacks</dt><dd>${sum.sk}</dd><dt>Field goals</dt><dd>${sum.fg}</dd></dl><p style="color:var(--mute);font-size:14px;margin:12px 0 0">All-time career totals. Your picks are saved in this browser.</p>`;
+  const A=totals(teams[0]),B=totals(teams[1]);
+  const rows=[["Players","n"],["Passing yards","pass"],["Passing TDs","ptd"],["Receiving yards","rec"],["Receiving TDs","rtd"],["Tackles","tkl"],["Interceptions","int"],["Sacks","sk"],["Field goals","fg"]];
+  let wa=0,wb=0;
+  const body=rows.map(([l,k])=>{const a=A[k],b=B[k];const aw=k!=="n"&&a>b,bw=k!=="n"&&b>a;if(aw)wa++;if(bw)wb++;const f=v=>v.toLocaleString();return `<tr><td>${l}</td><td class="n">${aw?`<b>${f(a)}</b>`:f(a)}</td><td class="n">${bw?`<b>${f(b)}</b>`:f(b)}</td></tr>`}).join("");
+  const edge=(A.n||B.n)?(wa===wb?"Dead even":`${esc(wa>wb?names[0]:names[1])} wins ${Math.max(wa,wb)} of 8 categories`):"Pick players to compare";
+  $("#bSum").innerHTML=`<h3>Head to head</h3><p style="margin:4px 0 10px;font-weight:600">${edge}</p><table class="cmp"><thead><tr><th>Stat</th><th class="n">${esc(names[0])}</th><th class="n">${esc(names[1])}</th></tr></thead><tbody>${body}</tbody></table><p style="color:var(--mute);font-size:14px;margin:12px 0 0">All-time career totals. Both teams are saved in this browser.</p>`;
 };
-$("#slots").addEventListener("change",e=>{const sel=e.target.closest("select");if(!sel)return;team[+sel.dataset.i]=sel.value;save();drawBuild();});
-$("#bClear").addEventListener("click",()=>{team=SLOTS.map(()=>"");save();drawBuild();});
-$("#bCopy").addEventListener("click",async e=>{const txt="My all-time VFG team\n"+SLOTS.map(([,l],i)=>`${l}: ${team[i]||"—"}`).join("\n");try{await navigator.clipboard.writeText(txt);e.target.textContent="Copied!"}catch{e.target.textContent="Copy failed"}setTimeout(()=>e.target.textContent="Copy team for Discord",2000);});
+$("#tTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;act=+b.dataset.t;drawBuild();});
+$("#tName").addEventListener("input",e=>{names[act]=e.target.value.slice(0,30)||`Team ${act+1}`;save();$("#tTabs").querySelectorAll("button")[act].textContent=names[act];});
+$("#tName").addEventListener("change",()=>drawBuild());
+$("#slots").addEventListener("change",e=>{const sel=e.target.closest("select");if(!sel)return;teams[act][+sel.dataset.i]=sel.value;save();drawBuild();});
+$("#bClear").addEventListener("click",()=>{teams[act]=SLOTS.map(()=>"");save();drawBuild();});
+$("#bCopy").addEventListener("click",async e=>{const txt=[0,1].map(t=>`${names[t]}\n`+SLOTS.map(([,l],i)=>`${l}: ${teams[t][i]||"—"}`).join("\n")).join("\n\n");try{await navigator.clipboard.writeText(txt);e.target.textContent="Copied!"}catch{e.target.textContent="Copy failed"}setTimeout(()=>e.target.textContent="Copy teams for Discord",2000);});
 const allNames=[...new Map(Object.values(ALLTIME).flat().map(r=>[key(r[0]),r[0]])).values()].sort((a,b)=>a.localeCompare(b));
 $("#allPl").innerHTML=allNames.map(n=>`<option value="${esc(n)}">`).join("");
 const drawCmp=()=>{
