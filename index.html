@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VFG | Victory Football Gridiron</title>
+<meta name="description" content="VFG (Victory Football Gridiron) is a 16-team Roblox Football Legends league with a 100K Robux prize. Teams, standings, schedule, all-time stats and news.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="VFG | Victory Football Gridiron">
+<meta property="og:description" content="16-team Roblox Football Legends league. Season 4 · 100K Robux prize.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: game-night broadcast — loud, confident, clean, built for a Roblox league crowd.
+   IDEA: the gridiron at night; the site behaves like a stadium program + scoreboard.
+   PICTURE: floodlit field from above with the VFG logo painted at midfield, pylons, chalk yard numbers.
+   COLOUR and TYPE: strictly logo black + white with greys, no hue; Barlow Condensed 800 like jersey numbers, Barlow body.
+   LAYOUT: black scoreboard header, full-bleed field hero, then program sections on chalk (or black at night). */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f1ea,#0b0b0b);--card:light-dark(#fff,#161616);--ink:light-dark(#0b0b0b,#f3f1ea);
+ --mute:light-dark(#5c5a54,#a19f98);--line:light-dark(#dedad0,#2a2a2a);
+ --red:light-dark(#0b0b0b,#f3f1ea);--redink:light-dark(#0b0b0b,#f3f1ea);--blk:#050505;--chalk:#f3f1ea;--focus:light-dark(#000,#fff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:22px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.scroll{overflow-x:auto}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--blk);color:var(--chalk);border-bottom:1px solid #2a2a2a}
+.hd{display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:44px;width:auto;mix-blend-mode:lighten}
+.brand span{font:600 15px/1.1 Barlow;color:#bdbbb4}
+nav{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font:800 18px/1 "Barlow Condensed",sans-serif;padding:13px 12px;border-radius:6px;color:#d8d6cf}
+nav a:hover{background:#1c1c1c;color:#fff}
+nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 #fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:8px;border:0;font:800 19px/1 "Barlow Condensed",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.red{background:var(--ink);color:var(--bg)}.btn.red:hover{opacity:.85}
+header .btn.red,.hero .btn.red,.inv .btn.red{background:#fff;color:#000}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:focus-visible,nav a:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+header :focus-visible,.hero :focus-visible,.join :focus-visible{outline-color:#fff}
+.menu{display:none;margin-inline-start:auto;background:none;color:#fff;border:2px solid #333;border-radius:8px;min-height:44px;padding:0 14px;font:800 18px "Barlow Condensed"}
+@media(max-width:900px){.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--blk);flex-direction:column;padding:8px max(5vw,16px) 16px;border-bottom:1px solid #2a2a2a}nav.open{display:flex}.hd .btn{display:none}}
+/* hero */
+.hero{background:var(--blk);color:var(--chalk);position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.kick{display:inline-flex;gap:10px;align-items:center;font:600 16px Barlow;color:#d8d6cf;margin-bottom:14px}
+.kick b{background:#fff;color:#000;font:800 16px "Barlow Condensed";padding:4px 10px;border-radius:4px}
+.hero h1{font-size:clamp(46px,7vw,84px);text-transform:uppercase;font-style:italic;letter-spacing:-.01em}
+.hero p{font-size:17px;color:#c9c7c0;max-width:52ch;margin:16px 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.clock{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.clock div{background:#141414;border:1px solid #2b2b2b;border-radius:8px;padding:8px 14px;text-align:center;min-width:76px}
+.clock b{display:block;font:800 clamp(30px,4vw,40px)/1 "Barlow Condensed";font-variant-numeric:tabular-nums}
+.clock span{font-size:13px;color:#a19f98}
+.field{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px #000,0 0 0 1px #ffffff1a}
+.field svg{position:absolute;inset:0;width:100%;height:100%}
+.field img{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%) rotate(-4deg);mix-blend-mode:lighten;opacity:.95}
+/* sections */
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head p{margin:6px 0 0;color:var(--mute)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#111;color:#fff;border-top:1px solid #2a2a2a}
+.facts div{padding:22px max(2vw,14px);border-inline-end:1px solid #ffffff26}
+.facts div:last-child{border:0}
+.facts b{display:block;font:800 clamp(34px,5vw,54px)/1 "Barlow Condensed"}
+.facts span{font-weight:600}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border:0}.facts div:nth-child(-n+2){border-bottom:1px solid #ffffff40}}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps li{list-style:none;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);font:800 34px/1 "Barlow Condensed";color:var(--redink);border:2px solid var(--line);border-radius:10px;height:52px;display:grid;place-items:center}
+.steps h3{margin-top:4px}.steps p{margin:4px 0 0;color:var(--mute)}
+ol.steps{padding:0;margin:0}
+.news{display:grid;gap:12px}
+.news article{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.news time{font:800 18px "Barlow Condensed";color:var(--redink);white-space:nowrap}
+.news p{margin:4px 0 0;color:var(--mute)}
+@media(max-width:520px){.news article{grid-template-columns:1fr;gap:2px}}
+/* teams */
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.team{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.badge{flex:none;width:52px;height:52px;border-radius:10px;display:grid;place-items:center;font:800 20px "Barlow Condensed";color:#fff}
+.team.open{border-style:dashed;background:transparent}
+.badge{background:var(--ink);color:var(--bg)}
+.roster{height:6px;border-radius:3px;background:var(--line);margin:8px 0 4px;overflow:hidden}.roster i{display:block;height:100%;background:var(--ink)}
+.team.open .badge{background:transparent;border:2px dashed var(--line);color:var(--mute)}
+.team b{display:block;font:800 20px/1.1 "Barlow Condensed"}
+.team small{color:var(--mute);font-size:14px}
+.filter{display:flex;gap:8px;flex-wrap:wrap}
+.filter button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow;cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* tables */
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{font:600 14px Barlow;color:var(--mute)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.cut td{border-bottom:2px dashed var(--redink)}
+.rk{font:800 20px "Barlow Condensed";width:48px}
+.empty{text-align:center;padding:44px 20px;border:2px dashed var(--line);border-radius:14px;color:var(--mute)}
+.empty h3{color:var(--ink);margin-bottom:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+input[type=search]{width:100%;max-width:360px;min-height:44px;font:16px Barlow;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+th[data-k]{cursor:pointer;user-select:none}th[data-k]:hover{color:var(--ink)}th.on{color:var(--ink)}
+.build{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px;align-items:start}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.slot{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.slot label{display:flex;justify-content:space-between;font:800 17px "Barlow Condensed";margin-bottom:6px}
+.slot label span{color:var(--mute);font:500 13px Barlow}
+.slot select{width:100%;min-height:44px;font:16px Barlow;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.slot small{display:block;color:var(--mute);margin-top:6px;min-height:1.4em;font-size:14px}
+#bSum{position:sticky;top:84px}#bSum dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:12px 0 0}#bSum dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.cmpPick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:end;margin-bottom:18px}
+.cmpPick input{max-width:none}.cmpPick label{display:block;font-size:18px;margin-bottom:6px}.vs{font-size:28px;padding-bottom:6px}
+.cmp td b{font-weight:800}.cmp th:nth-child(2),.cmp td:nth-child(2){text-align:center;color:var(--mute)}
+@media(max-width:820px){.build{grid-template-columns:1fr}#bSum{position:static}}
+@media(max-width:520px){.cmpPick{grid-template-columns:1fr}.vs{display:none}}
+.gband{background:var(--blk);color:var(--chalk)}.gband .btn.ghost{color:#fff}
+.arrow{padding:0;width:44px;font-size:28px}
+.gstrip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gstrip figure,.ggrid figure{margin:0;flex:none;scroll-snap-align:start;cursor:zoom-in}
+.gstrip figure{width:min(78vw,560px)}
+.gstrip img,.ggrid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#111}
+.gstrip .tall img,.ggrid .tall img{object-position:top}
+figcaption{font:600 15px Barlow;margin-top:8px}figcaption small{display:block;color:#a19f98;font-weight:500;font-size:13px}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.ggrid figcaption small{color:var(--mute)}
+.lb{position:fixed;inset:0;z-index:50;background:#000e;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:56px 10px 16px;color:#fff}
+.lb[hidden]{display:none}.lb figure{margin:0;text-align:center}.lb img{max-width:100%;max-height:80vh;border-radius:8px}.lb .btn{color:#fff}
+.lbx{position:absolute;top:10px;right:10px}
+@media(max-width:600px){.lb{grid-template-columns:1fr}.lbp,.lbn{display:none}.hero h1{font-size:44px}.facts b{font-size:34px}.clock div{min-width:64px;padding:6px 10px}.hd{gap:10px}.brand img{height:38px}.brand span{display:none}}
+.page{display:none}.page.on{display:block}
+.join{background:#050505;color:var(--chalk);border-radius:16px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:center;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),#ffffff22 calc(10% - 2px) 10%)}
+.join p{color:#c9c7c0}
+.inv{background:#141414;border:1px solid #ffffff2a;border-radius:12px;padding:18px;text-align:center}
+.inv code{display:block;font:600 17px Barlow;margin:8px 0 14px;overflow-wrap:anywhere}
+@media(max-width:760px){.hero .in,.join{grid-template-columns:1fr}.hero .in .field{order:-1}}
+footer{background:var(--blk);color:#a19f98;padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+footer img{height:40px;mix-blend-mode:lighten}footer .fl{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.founder{margin-inline-start:auto;font:800 18px "Barlow Condensed";color:#d8d6cf;white-space:nowrap}.founder b{color:#fff}
+@media(prefers-reduced-motion:no-preference){.ball{animation:fly 6s ease-in-out infinite}@keyframes fly{0%,100%{transform:translate(0,0)}50%{transform:translate(-120px,-34px)}}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:10px 8px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd">
+  <a class="brand" href="#home" aria-label="VFG home"><img id="lg1" alt="VFG Roblox Football"><span>Victory Football<br>Gridiron</span></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+   <a href="#home">Home</a><a href="#teams">Teams</a><a href="#schedule">Schedule</a><a href="#standings">Standings</a><a href="#stats">Stats</a><a href="#build">Build a Team</a><a href="#gfx">GFX</a><a href="#news">News</a><a href="#join">Join</a>
+  </nav>
+  <a class="btn red" id="dc0" target="_blank" rel="noopener">Join the Discord</a>
+ </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+ <div class="hero">
+  <div class="in">
+   <div>
+    <div class="kick"><b id="ssn">Season 4</b><span>A Football Legends league</span></div>
+    <h1>Victory Football Gridiron</h1>
+    <p>16 franchises. One title. A 100K Robux prize. VFG is a competitive Roblox Football Legends league run on Discord, and Season 4 kicks off <strong id="startTxt">December 1</strong>.</p>
+    <div class="cta"><a class="btn red" href="#join">Own a franchise</a><a class="btn ghost" href="#teams">See the teams</a></div>
+    <div class="clock" id="clock" aria-live="polite"></div>
+   </div>
+   <div class="field" aria-hidden="true">
+    <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+     <defs>
+      <radialGradient id="lt" cx="50%" cy="-10%" r="90%"><stop offset="0" stop-color="#5a5a5a"/><stop offset=".55" stop-color="#2a2a2a"/><stop offset="1" stop-color="#0e0e0e"/></radialGradient>
+      <pattern id="mow" width="160" height="500" patternUnits="userSpaceOnUse"><rect width="80" height="500" fill="#ffffff0d"/></pattern>
+     </defs>
+     <rect width="800" height="500" fill="url(#lt)"/><rect width="800" height="500" fill="url(#mow)"/>
+     <rect x="0" y="0" width="80" height="500" fill="#000"/><rect x="720" y="0" width="80" height="500" fill="#000"/>
+     <text x="40" y="250" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="56" text-anchor="middle" transform="rotate(-90 40 250)" letter-spacing="8">VICTORY</text>
+     <text x="760" y="250" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="56" text-anchor="middle" transform="rotate(90 760 250)" letter-spacing="8">GRIDIRON</text>
+     <g stroke="#fff" stroke-opacity=".85" stroke-width="3" id="yl"></g>
+     <g fill="#fff" fill-opacity=".8" font-family="Barlow Condensed" font-weight="800" font-size="34" text-anchor="middle" id="yn"></g>
+     <g fill="#fff"><rect x="74" y="0" width="12" height="18"/><rect x="74" y="482" width="12" height="18"/><rect x="714" y="0" width="12" height="18"/><rect x="714" y="482" width="12" height="18"/></g>
+     <g class="ball"><ellipse cx="560" cy="150" rx="22" ry="13" fill="#d9d9d9" transform="rotate(-25 560 150)"/><path d="M548 152l24-10" stroke="#000" stroke-width="2"/><ellipse cx="575" cy="190" rx="18" ry="5" fill="#000" opacity=".25"/></g>
+    </svg>
+    <img id="lg2" alt="">
+   </div>
+  </div>
+ </div>
+ <div class="facts"><div><b>16</b><span>Franchises</span></div><div><b>S4</b><span>Current season</span></div><div><b id="fStart">Dec 1</b><span>Kickoff</span></div><div><b>100K</b><span>Robux prize</span></div></div>
+
+ <div class="band"><div class="wrap grid3" style="align-items:start">
+  <div>
+   <div class="head"><div><h2>Become an owner</h2><p>Every VFG team is run by a franchise owner.</p></div></div>
+   <ol class="steps">
+    <li><div><h3>Join the Discord</h3><p>Everything in VFG runs through the server: sign-ups, signings, schedules and results.</p></div></li>
+    <li><div><h3>Claim a franchise</h3><p>Apply for one of the 16 franchises before the season starts.</p></div></li>
+    <li><div><h3>Build your roster</h3><p>Sign players, set your lineup and get ready for Week 1.</p></div></li>
+   </ol>
+  </div>
+  <div class="card" style="grid-column:span 2" id="homeStand"></div>
+ </div></div>
+
+ <div class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><h2>Latest from VFG</h2></div><a class="btn ghost" href="#news">All news</a></div>
+  <div class="news" id="homeNews"></div>
+ </div></div>
+ <div class="band gband"><div class="wrap">
+  <div class="head"><div><h2>GFX</h2></div><div class="cta"><button class="btn ghost arrow" id="gPrev" aria-label="Previous graphic">‹</button><button class="btn ghost arrow" id="gNext" aria-label="Next graphic">›</button><a class="btn ghost" href="#gfx">All GFX</a></div></div>
+  <div class="gstrip" id="gStrip"></div>
+ </div></div>
+</section>
+
+<!-- TEAMS -->
+<section class="page band" id="p-teams"><div class="wrap">
+ <div class="head"><div><h2>The 16 franchises</h2><p id="teamSub"></p></div>
+  <div class="filter" id="tf"><button data-f="all" aria-pressed="true">All</button><button data-f="taken" aria-pressed="false">Owned</button><button data-f="open" aria-pressed="false">Open</button></div></div>
+ <div class="teams" id="teamGrid"></div>
+</div></section>
+
+<!-- SCHEDULE -->
+<section class="page band" id="p-schedule"><div class="wrap">
+ <div class="head"><div><h2>Season 4 schedule</h2><p>Games are listed by week once the schedule is released.</p></div></div>
+ <div id="sched"></div>
+</div></section>
+
+<!-- STANDINGS -->
+<section class="page band" id="p-standings"><div class="wrap">
+ <div class="head"><div><h2>Standings</h2><p>Season 4 · ranked by wins, then fewest losses. Updated from ATLAS in the Discord.</p></div></div>
+ <div class="scroll" id="standFull"></div>
+ <div class="grid3" style="margin-top:28px">
+  <div class="card"><h3>1. Report the score</h3><p style="color:var(--mute);margin:6px 0 0">After the game, the FO, GM or Head Coach of either team runs <code>/submitgame</code> with the game number from the schedule and the final score. Up to 3 screenshots can be added as proof.</p></div>
+  <div class="card"><h3>2. The other team approves</h3><p style="color:var(--mute);margin:6px 0 0">The other team's FO, GM and Head Coach get pinged to approve or reject it. Nothing counts until they approve, so no team can hand itself a win. A rejected game goes back on the schedule.</p></div>
+  <div class="card"><h3>3. ATLAS records it</h3><p style="color:var(--mute);margin:6px 0 0">The higher score gets the win and the other team gets the loss. There are no ties: the score is reported after overtime. League Admins can correct scores and records for forfeits.</p></div>
+ </div>
+</div></section>
+
+<!-- STATS -->
+<section class="page band" id="p-stats"><div class="wrap">
+ <div class="head"><div><h2>Stat leaders</h2><p id="statSub"></p></div>
+  <div class="filter" id="scope"><button data-s="s4" aria-pressed="false">Season 4</button><button data-s="all" aria-pressed="true">All-time</button></div></div>
+ <div class="tabs filter" id="statTabs"></div>
+ <div style="margin-bottom:14px"><label for="q" class="cond" style="font-size:18px;display:block;margin-bottom:6px">Find a player</label><input id="q" type="search" placeholder="Search by name" autocomplete="off"></div>
+ <div id="statBody"></div>
+</div></section>
+
+<!-- BUILD -->
+<section class="page band" id="p-build"><div class="wrap">
+ <div class="head"><div><h2>Build a team</h2><p>Draft your all-time VFG 12 from career stats, then compare any two players side by side.</p></div>
+  <div class="cta"><button class="btn ghost" id="bClear">Clear team</button><button class="btn red" id="bCopy">Copy team for Discord</button></div></div>
+ <div class="build">
+  <div class="slots" id="slots"></div>
+  <aside class="card" id="bSum"></aside>
+ </div>
+ <div class="head" style="margin-top:44px"><div><h2>Compare players</h2><p>Every career stat at every position, with the better number in bold.</p></div></div>
+ <div class="cmpPick"><div><label class="cond" for="c1">Player 1</label><input id="c1" list="allPl" type="search" placeholder="Type a name" autocomplete="off"></div><span class="cond vs">VS</span><div><label class="cond" for="c2">Player 2</label><input id="c2" list="allPl" type="search" placeholder="Type a name" autocomplete="off"></div></div>
+ <div id="cmp"></div>
+ <datalist id="allPl"></datalist>
+</div></section>
+
+<!-- GFX -->
+<section class="page band" id="p-gfx"><div class="wrap">
+ <div class="head"><div><h2>GFX</h2><p>League graphics. Tap one to view it full size.</p></div></div>
+ <div class="ggrid" id="gGrid"></div>
+</div></section>
+<div class="lb" id="lb" hidden><button class="btn ghost lbx" id="lbX" aria-label="Close">Close</button><button class="btn ghost arrow lbp" id="lbP" aria-label="Previous">‹</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="btn ghost arrow lbn" id="lbN" aria-label="Next">›</button></div>
+
+<!-- NEWS -->
+<section class="page band" id="p-news"><div class="wrap">
+ <div class="head"><div><h2>News &amp; moves</h2><p>Signings, trades and league announcements.</p></div></div>
+ <div class="news" id="allNews"></div>
+</div></section>
+
+<!-- JOIN -->
+<section class="page band" id="p-join"><div class="wrap">
+ <div class="join">
+  <div>
+   <h2>Run a VFG franchise</h2>
+   <p>Want to own one of the 16 teams in Season 4? Franchise owners sign up through the VFG Discord. Join the server, head to the owner sign-up and claim your spot before kickoff on <span id="jStart">December 1</span>.</p>
+   <p>Players looking for a team join the same server to get signed.</p>
+  </div>
+  <div class="inv">
+   <div class="cond" style="font-size:24px">VFG Discord</div>
+   <code id="dcTxt"></code>
+   <a class="btn red" id="dc1" target="_blank" rel="noopener" style="width:100%">Join the server</a>
+   <button class="btn ghost" id="copy" style="width:100%;margin-top:10px">Copy invite link</button>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="fl"><img id="lg3" alt="VFG"><span>© 2026 Victory Football Gridiron™ · A Roblox Football Legends league</span></div><span class="founder">Founder · <b>Alam</b></span></div></footer>
+
+<script>
+{
+/* ============ EDIT YOUR LEAGUE HERE ============
+   teams: add a line per owned franchise. color = team colour (hex).
+   roster = signed players. w/l = wins, losses (ATLAS ranks by wins, then fewest losses).
+   games: {week, home, away, hs, as, date}  (leave hs/as empty until played)
+   leaders: per category, list of {player, team, value}
+   news: newest first. */
+/* LIVE DATA: when the site is hosted on GitHub Pages it reads these Google Sheets on every visit.
+   leagueSheet = the ID of your VFG League Sheet (Franchises, Transactions, Schedule tabs).
+   statsSheet  = the ID of your VFG Season 4 stat sheet (QBs, WRs, TEs, DEFs, OLs, Kickers tabs).
+   The ID is the long code in the sheet link: docs.google.com/spreadsheets/d/THIS_PART/edit
+   Both sheets must be shared as "Anyone with the link · Viewer". If a sheet can't be read, the data below is used. */
+const LIVE = {
+  leagueSheet: "",
+  statsSheet: "1G8n5w9VHS6IdISyaywqFMbwpdVF8sini"
+};
+const VFG = {
+  season: 4,
+  totalTeams: 16,
+  rosterMax: 12,
+  start: "2026-12-01T00:00:00-06:00",
+  discord: "https://discord.gg/yQdrahGafh",
+  playoffSpots: 0,          // set e.g. 12 to draw a playoff cut line in standings
+  teams: [
+    // {name:"Team Name", abbr:"ABC", color:"#hex", owner:"Discord name", user:"username", roster:0, w:0, l:0},
+    {name:"Arizona Cardinals",     abbr:"ARI", color:"#97233F", owner:"Luda",               user:"ludazlye",     roster:4, w:0, l:0},
+    {name:"Cincinnati Bengals",    abbr:"CIN", color:"#FB4F14", owner:"sealio",             user:"2io8",         roster:5, w:0, l:0},
+    {name:"Green Bay Packers",     abbr:"GB",  color:"#203731", owner:"you jackin me rn?",  user:"thefatalcena1",roster:1, w:0, l:0},
+    {name:"Kansas City Chiefs",    abbr:"KC",  color:"#E31837", owner:"ali",                user:"zupmuk",       roster:9, w:0, l:0},
+    {name:"Los Angeles Rams",      abbr:"LAR", color:"#003594", owner:"Benmose",            user:"benmose",      roster:2, w:0, l:0},
+    {name:"New England Patriots",  abbr:"NE",  color:"#002244", owner:"Thizzyboi",          user:"thizzinfu",    roster:7, w:0, l:0},
+    {name:"New Orleans Saints",    abbr:"NO",  color:"#D3BC8D", owner:"barney",             user:".yenrab",      roster:4, w:0, l:0},
+    {name:"Philadelphia Eagles",   abbr:"PHI", color:"#004C54", owner:"mxy",                user:"yomxy",        roster:5, w:0, l:0},
+    {name:"Pittsburgh Steelers",   abbr:"PIT", color:"#FFB612", owner:"Mike",               user:"m1k30324",     roster:2, w:0, l:0},
+    {name:"Tampa Bay Buccaneers",  abbr:"TB",  color:"#D50A0A", owner:"Tryempathy",         user:"zouhz_",       roster:6, w:0, l:0},
+    {name:"Washington Commanders", abbr:"WAS", color:"#5A1414", owner:"Tappz",              user:"tappzzzzzzzz", roster:7, w:0, l:0},
+  ],
+  games: [
+    // {id:1, week:1, date:"Dec 2", away:"ABC", home:"XYZ", as:"", hs:""},
+  ],
+  leaders: {QBs:[], WRs:[], TEs:[], DEFs:[], OLs:[], Kickers:[]},  // same row format as ALLTIME below
+  // GFX: put image files in the gfx folder and add a line here (newest first).
+  gfx: [
+    {src:"gfx-05.jpg", title:"VFG Bowl 15"},
+    {src:"gfx-04.jpg", title:"Quarterback of the Year · Noka", tall:true},
+    {src:"gfx-01.jpg", title:"Front office", credit:"artsumee"},
+    {src:"gfx-03.jpg", title:"Jacksonville vs New Orleans"},
+    {src:"gfx-02.jpg", title:"New Orleans"},
+    {src:"gfx-07.jpg", title:"City nights", credit:"bkiiz"},
+    {src:"gfx-06.jpg", title:"Beach day", credit:"bkiiz"}
+  ],
+  news: [
+    {date:"Nov 30", title:"11 franchises have owners", body:"Five Season 4 franchises are still open. Join the Discord to claim one before kickoff."},
+        {date:"Nov 30", title:"Season 4 kicks off December 1", body:"Victory Football Gridiron returns for its fourth season with 16 teams and a 100K Robux prize."}
+  ]
+};
+/* =============================================== */
+
+const LOGO = "data:image/webp;base64,UklGRjpEAABXRUJQVlA4IC5EAABwBwGdASowAkgBPj0cjEQiIaGSKWYUIAPEtLdsgA7S5/mVXIDuAch/TH9o/FX3yfHP0r+x/3T+9f5j+yf/LzRfQ/3D+7/tB/bv/F9iX6LnL7Y9S/419ofyP99/Zv+3f+3/w/en+p/4Pg/8Ov8n/D/uT8Av4l/Iv7H/Xf8J/v/8P+1X1qP2OXn0P+//z/sC+5f0D/Jf27/Ff8f/OfKt8t/gf776pf1f+W/zH2x/YB+ov9w/uv7af2v////H8o/5/+n8d/7t/1f9R9tf2BfyP+f/5L+2/339kPi+/0f8r/rv3E97v57/iP+X/j/8x+3n2Kfyv+tf7L+9/6T/1/5/////z7vf//7p/3e///uw/sn//zSpYtvHhDhQNhZ3BHEw5BYqHFJzKLexnPtnr0qpS1prghRtyoZidHnKkUVc/t+vRCJ8IBRy9Ffn26uUNiUqEzdHsAiFu14ZogMK4I4mHILC+1lXh7K4HKPBqo/6fspzN4LBq+r49SnTFe4/iWjib2Ne85m4V67N6Pei9VcJfaRP6faK0iZcYWTUCB/BsJ1JWF+OI5cf5HHCwEMLdzOgxeuqtHfVfBRp0Z3/M+fTCa+fbjf/N0rU4x4wWkuJfZ4ZZM3lOyQqlTaNtrCX2dlJ8n+f1ZQm9dHm0hKqMHzLT+mrG6lDqEjmhcWhr8yjyPfkDGpcyXww5EU/iXl0ItuflSewtCbg3BpHrR2/W00k6yOm5V+NtSMfciFk/L2j85RI1idluoCk0rL0/cUdJ6onGUFRKuuKNgSoXhHgsDoT9/xJ1fSpJgkthN3fEk3SX+7yZMdn2uEkjxYUXxYzv1vuggSlgBtnnWj2sDuLkDHZRdRMG6JfLyP9Vfo/toomsBx2oac4clerspRriupuHSLbefEFyFYFc4v6uEfnvB58cJ90A05JVHx5UIC4tt0UjMNc44tuVVdYPuN8ZZeH9uGNlyjBgjcdREauzroMInzLm3KPkUjLBubcuUSQkaoxsmydt1wpkw60YtRds/io/j62JDvq7n36mynfCOkReBe9e53/zXDCzs/Sxm6POvs5wg3WX5Tg0eevyKL5OqVvHr3EELlZ+f8zIIr+ltWFY9EYLNnuS5x8NWAkbiwgoFPttelI07sNbxl7NnmYnxylm2Omq64okcuhtCMv+LiKDRGsZGwxyL+Emu8mX1iOZJnaIDDfBGYjZUIy8/7ep9+iIKtcLfW5F02blWAqjjzu8jf3et52R06DPp72+fMU/eZ/6fdTXPj/lvPxxptmuEHtHVi5vMDO9lg2Ij4ga2F9WR5DsEQjglaMSZI7lMXd5GmQTAuCz0KzSiot222tybTuuuWEm5Kyu9WqW1fIJT0+x94StUbvdx+AAH/o0N4QmOun1bHA6agNYcYTwbDyYg4hjaDX5i/1DH22pDO6rTcrV9u9mmjvzCqJg0WiSJA0tEJS8obYpzPv0uG7aD9ih2g0wjnCnv7TW3Ci9RQ9CdCXdpXV7LeeKt2oVPfGts+WJ101TFNjJRdu32sTDWPubOsx4UK4fhKzy8Rf5FtzmSGh8+FM/dNS5C7b4DjGl7AQgf+oGDwGEeIS/wxwOq8VHnug6NHJJhoHueVpbfm06HJEparYjRG/QgBorTfaFBEAodb52/mEaY7oiEr/c3JaWIUMcR4otZ+qPwyUfb5xxgI/TvkyGz7fqS5viEH3yx7QZHxxZByqRVer5W5HcXg36ez6b7QafyUHpYrYnxwT72IftUyUaEijhTFNQNZIGqXbW0SpeWqOGdlO0Rnvr6OJsKxMVsAMx2/OpRsZlCWmClMWccoiMmhY9Y18ITC+1mV1pvGjP5O1rDdS7wWjq4LSekIeHU7geX2iwOZa9SBgQaST9LSs5c3hwuNM7vN7vSrXh2Xy0d/Uy92NePiOyGUxfaIa4kwKlKBd9dY7otNhfp7AJfvSg9nVn75EAq8eUj6eXbvTOTjAyQp43Oxn59hVOeD/AuUFMrY67/rwN8Gr9isfRTNaUyEJhr/uwxQKhiDUxVa9PKvPpw434X5F533vu61YrY/f0mzZbHX0ey/oHrOa0mB1RC86tjRPGoyLGLVS87MovPB8JeI5AqXoOwSZnBKu6JDI5nOsiuuMg+KBidHOYWsv7jTZewvMQEHLjPWf2+uyI5rZnWmAGjKP18xr/QXZbisTWBFoCjVmD92k3w+s8si2iqS7vrRKCJvgQcpHvqiLL65QkKBJSUvcwj3HOSx45nY5iWKJZ10c2Ak7Qc6N4MB5lDpq7v9rDlBdQZ3GqXM7/8/AaxSKwD7Z057mGt3AHSLZ+7aOp/dIMcyJ0u/nYyuxkMjEJnHwe2bRiQ+gjVaZf4MvKqNyFw+SDhi4JSXSr/Yz59jv2VMWXOXHVmVWP9QOtWBdh8ehmLeyotoDsIvy1xwZ5xuMvy2TfNGu6EpdHtzEJcUXPlFsIVLjYhpS2aPwmySltMqWcpwNKMLS/0B23b2fVllZ+uyccne2Ty4dnhrHmPK9gm82Jzv0TiuMssCi98V2hU+KeoE7zLooDlnfjxqT4NBwGSfaL8XHMF7dxNbJSl4VdSTIlfSWOUVf///Fo3/zh9aQdm5Ov97GF4Cv/7iN3ThhayZ57vppxAcBWMCJBA6FdVSsRrvhNWRVObM9WwiZW/Cbhg7zCqkb+BKN5C46VQDUxg9G3Xs+PETfPbZwn/81d+157v0C//1eg3M1nmrfonv/d2uE7UsrYgmYKsQs+7BtB/WniEcOwnqa8J9Ciocg6yXnMune2K5f/07cukKf0P+6cVRgSgmji6gfzaVHGfbSIOSySZuRoT+aQjh2pBQRj7iAAP7v74gDytOxmzRsIK9zg8VqvsHBwhBPWo851/zOURezAflqamj5zMweW4vGBXXoPCQuuGrw++KOVbX/VSc1mCzeR7oca9XStHzfR7ujUYb5wX/Bb5jMVLN6Vhz+W21Lfm3M92YM8tGE7XdlY+n2C2VN1/evhLEmRBhsHFkLU+rlRPLh8uyK9J0CS+cgN73KTn5tkwme0M6wTHlBnym+zJmlAOZT6Y0h+KuYSxHRJAZUGA7pGyUpofrVM3IsP+WTTaUf9L9V9M0TQwr0DBkCv00eUMbkPjll+6rMNSj9Xhl0Y3tomwfRx/X1EKZppg8IA7EtQlEOROwnaIyuVPOaEdS1OkkW8dTp1Cix35oeCx6BdNIihjAP5REpsnFOoBw8DuX6eBHO+1eQYEdc47lMRDAvvGU1DrjNfCP9F1SJR8traEEU6TJ2Wofk3htCECJ61pEBcaEYH5SbpPK1ikaM6tOhCony+rg5Gk/Cx11CLNJcmA+XC2eX2GALPi3trPRz1L0jZ3/+hLXsLMySJBwg1yQjKcUOAPED5WzZ8agWqPgwXD+Xz2QefhwOtvvZUOLbdl0nYZ1uA17txyvnJZrfwtl5EFPwq01bzu1CKXlK/6WRgJd+/rB/gtvyZFjSVKCeRwIIkBxilZpknW59tad5Y8tm7MLRCqGcJPk5NetkHbn84IAlA4xDxdEZ8DuVax2m5EL2HOVSi8A9VLaxbJyfeYp0g443RXSrzAP5Q94tzY2DuN4mk3cSTfvA46vcRiQjswJqjZ+P2xKAWNdg9qQFf4hG9qshR0LhYf5NWoIAv4U8WYwtRsGGFyLG4n6iNWal9Cm4hLpa5Ycoahj1uJ2TY0vIrKwgTjhBPTH1NjDK/YPJky4486cO+SDmPgLcaCVJ4jWl+SO0BDbm+2k0iGLMWpdcO2+M8e1tBcJbPnYP1oA+L//IcCF+iwn38q/tTm2YaPKYscC70CwEJ+HjlOM1GcV2nvs7NOis4br/WaRTgF+XipeDGH9Rw7L55Ey+7TaqSoQmGrSqYq1OQOjaGIuY4XJ/B04bK6bV0gFFSQkiSBrDYAsn5bRduxEmFk4+mq33xcsPO3WCblUGbrd4b+OttLBulDUHskzhKTcFgNv5PYFlqZVvhEysZBe+wmyKDhKA9G9Vs9FGaNwtRIXgYSbh2wUDF85NhHnBwU0gi5UMghnzpb4iYu4Wvjs+VdVbQTnPaWw9bNDECE0slIuIuV1ENo7vqXGSRnSnAyTKTznI8hEwEseqkSCKPZwHpNBqisZ7xpAabdb07UzKoE4QIyC19dOnUFXIHNP9ER1AZF1ZVdvFnIllPlkjcDwuwgIiKH6OVtNjvjLzEdslDe8YdJylNT+tDkaL5GiY8nmvzArvSv+iHHM9rzspzEpiGeQafR4gzr71dn9rAcaPRw4dKs1lWuE+sONDApATcc5bKqww2Nl/y6GCoZVs8J+aX+yscp1rF9e5XtTWY2hzU4zh8r74A5swaUvnHIZIAmCSQaDeGrJxm6uaYBo+QkQCEwnRf6CY01AYZOrMs6s1UxipkbFrVvHg0pBmGVEsKOZrL1dh7qtwrjttzpblFhqIl3shjYgokEaAqVOZx6QHnFBNfLqgGSiWbdsGRBDBk6pwxePkZeCV2bnXzWMpYFVhDvdToXS7K3O5kfAfZt6LfIvKBz/GTNhPCaXtY8OTRfGADVQBmieiWmGO6F2pyw9LptjLpVpm29feIiKQDFkh533CND+hCZXVPEDb+Ah23rHXiYMGs7oZpPKc6Q1poOEWB2sq289yKA3LOuCiq88YKryC7zFwdKBT4bcDJ6zVAe1/eC780IPP0a31hawKIliIt0PsOMSJYz/RVsPmRi92ONt7w7qiy7wEEhRh65V9+ee7scIB210ZT4rHJBd7RtQlMWytctcmIFrP7SINwbulxuXFozv5a8VO003am1rRVyvwGuAXVtE/hjrTg6aKs/N0/smS18xKt0QAmg5PP1ZhPa1qIVbpiAhvkSDTfYZUT4yArKO8MY+H5ZXIH1c9hlriiZb1W5jtWwfOumQzPBpMr+lAQ2QDr5qu8lV6HMFx4JfMxPmEbS3im+AoGZj4he3tPRHXf0vCxh+4Wqdi7Hiyar7Z/+oyL96jvph73OAbzrXJ0nf6kGLXs4hcEu9tz9VM6Rd+7U2gYDAi8ZLP/DD/hq6/y+sG+hrhNah3S3tObt2sFB4xk+GKGdfBVEQpRmlck21DY/ouzNwXb6CHG9OP4viWGO9Av5M5tss6cHXrCPSZHVWcANAJe0YhObBDcRBefCR8CxGi+J5ePutvqj75KDxJk7jE5AFTBekMSph/WXa1ZYAGmJFqL8x3wAQVW1lZrkubJC1whL94bzisANWUu/UzyR/bW1KqpBDc/IyAnhr14p5YCMNFcPwILQeR4mBaIwTRfLT5BCnY2N2kloPq/k+mUMhpU75/JXGIF+PaBIHNMNmi7XAy7N9g2PbYv0Abp1sbLTVRsdSkrRcqifa6zSKDV6fyzlALIk0AUoyVfW5K2hmr9VfW9JV+BrUC35fayH14ExcZZaBjx6H3Apxew96UV06mfuEH/bXK0V2DLikM45rkhbrLwb7GZpiHRfEZXA9kw9cou/QAYVLYqhU9LegS1oTx6FESifYpYtroA/OWuY45RLxOdkMOTxR/1BGqDmF71ur580oTpvXjXuvfFjcVWfFhnOT+NrbVe14nFu07HJ/R8qgTaHBoBDsyvkv0PiAZOCbl6yrzt6/qiNtruObTqdssrVbi1Tq0AFxOdZaThzJQK5pyRmFPk+Zgga+VpzWQT5CKDCerz/KjOcCeMyNrY1thsL06Rbh0WbZ8C6Tklhv4npovQbyTfH7va6ebAg/MJYw4DPbN7QeJqPRxT9RdT6+s5W38p8dTklejW58xvMjawtcJZYTLA5qeGYnSzAA3wpb1ZhxbVmmTDjAYfahSqzJXZ+qGnOqh4XCV8Kghk9yBiToeOwKDf0Yjt0Tqf3NMPzOVJ6fSqneSugUqIsbti91KKrRlxOG9Qy5PXIZ5OSWbwgASx1bGUU6fKdbDp+VZ+lVN1EA4mUHblAPEtKbcgq18PHac9Tib38NmK558mduEtuXc8tQq7412X82hbaRV6bzRFiW3Y6BwjzRIo5+RjoSeJb+ifpG/IFGjNbtqAGZIytFk8quLrmEy6SlhqLsXLfeMLOu7rcO5TAEfb4QbQbwCzcubyR2Xb9XdTi5dHHE53Zmw6m8NHMvMJ9I+4DUbMcGbZvdtRtfX+iM11m6OOaRNQ4cmwYIcQbG3M+qsxClHjwg8KYNKiGsBjQAEp9vrCDBPet8X6juD3cj29BcW3xcBvP92VAKU8CRdvxKkLD9gOrjy8abLA5BiqNVq2/ky/Nvj7b3d2+XQg/rgQkVvMrHufA8CwCUhq3Ug1D0Pk+1D4FQrfuBBdE7RqMPaMY78XC61K7cZ13b9FeTg7BVwJ9sCzZPnN4ek7Fx+eS+NHDVlj7/sF6MPIIR6BLjTWuaQiNPWjXGVfBIGR03E9JbQMRLiYTar/h6cR/w0m5nmnXlf+fGsdBsi+1ZjAe4uu4I/ok4G8BfgAiBPmFxPtoRhfYRZdynS85EYY24BFkdjHMlYW2g4Ev6ns9t60aDpIhyGi4lS8sTqK5jNm/Yx0S6txA90pUb7hULY4e4GNoDmenodYwRjsbLYf09ND/W0SuAW1JyfQE4qcTTSp9jpR2yCpn43OHqehFr+dEeMzHpjduDU0FkKufF3m1VlT7mrARMNMFavpD6d0VzOzdDxGjQ6k3fEZg+v7LnbLQDXCwTy4ijiABheRVkECiHkNF6QPJUKLvAsHBd4YhFd5Tnfq5GqwIHi125Q3T3DuLR9xj7zybJwckB8V/to0UvySwr8gHX8p8nlH1+wBnCcSEeAyXJjBk5mkP7BdwqzIsaQqvaWXvAsvZr/2Pn8p4n0D7yMFv7aDS0wqW5Lp0jlAx2U85suLfxl+DyA6lgKMJoNmMhPLsPPbl/sFtIThOL/pfadGJOzIC2Mr6uvuDWWXjSc4QxFVG5lS5ZbBG/TOuF+LlNQPut0Ta6WWB8U3a3O8XmSzAFe+l2d4tQviGZcXSxzBa5kV9vV7TPZDvdgvKYgnAWIJG7MqhcrOtdBiEUSvlLMN6n3KdcBMSxJvaGmwvZEh0ormBGy4lKNTF/tJCuV5tHhPtgYixvmXbA0X+oIo8VKQCPqGhffkpvZ+nPY/9/N+jdiq2xRw5/wYcaQyaZI16OYTKehhPiextgBGFHFYNN+HOpFchYyna+7X+YuaiUywaWLBK2+NZiieC9UJJ96UX4dnEzeRMlCoDiV9bBkLLeWv2zgSfL3328s3q8k82/SuFAsUAsUF9DH+uw2ZvNbsGJd64aSYPQuZN548PeH/wQH4xtgZAZuIuHxQ0EUGNlqyCDXoHxxFIKaYmTb5buhBtnpitunviyFcZAoR45QRyLSjyDHqJGm9vvu3aP9t7U2uKoXcbcki8OXQacpP9xlTygL1EBYxKdrW65zNpfornFaKLlBJwK1Yin1XMTAuhJgsYeb5WtXGP36ip4nuKBsX2Oo4R7oalG7AkQgC7hdppL4KNGnj+tcfvj0WnhMr169bhtH3wnvQ01bVYa8br9Idk58owqHv+tscDYVlKMG1GKJqdLsH6I6jyFxKUOMZ9qj+CUR18tHDng66Dw99Bp7Yzh2qVw9MfhCcRcWDmEFLdJh7vP0QXrml4lZjZoTDYDYN1+cesvkDBUeFUr35DxMCuJarb2B0w1kPehed7tiwTW1+wMMALzraR5veCzhPVnvL1wqG+opC/Tvyn0Y/uX5yLk5wsRjVZj24OV3Hl4TLYsU5yBtPn9IyoJdUuu5JH/J3r/mvKcxvGDfEqKeDbejC8aQ/za+JbqJWfswsFViG9G2D9B07bSuxCW358s2Om8xOijWs2es/gS4oaZyI1r59mPC1Va7dyub1ercK35HKk0nPeDWVPCxOzHbzoo40vD2CujdyF5pbfviKn+D4n5vDoSnVhlw+DbfDqxqe0yzx6VEuyyqkZbXlq39XEM76H8LrnoX0Yfga1Y3+rdjo/O6Iel/WLAcfHUMj1rAbja8NMEq3Tx/YL+aPnPtHINA5I1HgIeK9Wh8j8iZGJP0ktXg57XcNO8kLe8XOJg+S403wWMcyoorezS9WXG6za4h6U6DTJx65HU4FwKphTFaSUBrYx4B9nuhJ0Ebjh1VDs8CxLDu1nTHVEVexiMG3RUi4kPHyeWwfiHGSI3i1fD/CAiHjQa/MPXfSfPtz6ZWJDKToew1yWRdYKydHH4Rle8rGw0JXn1oUOXkBMNKJ7WOXp5QHabOqp5KEmvfOGkCzGiBvWqZ8DDBQ8A3NAZuzZRtautsZ2Tntpkc5qVqZpFn+nWH7FdT4fk2MlrDEJreT4Iz//MSbuXVm9fvqgSJXT3V0JlBHRnmFv4w4aNQ9+ix5QIz6DTuSpNYGhdX656UIVLLPR36ABMzF2EoPeHawzLqPzNECHxHYqVbcQX0j9rgfQpdVJ8K04qExZTDXrOd0HseOhWWGMFtEhth0oG9xo0/uPYGM+AaP1KxCeMF/OH4S39GRkZ8bqZwhJnF9La/zYHpRHCJrc3R9JcjIpqPeU5YvQ2Zsgrs8Q1L7rqQaQFLRA9Suq4eOUqi5WVtzEroaB0bSdAme/B692XqArlVunaVfm7LcRnUyx1ve0IPfdS+U4lC5st1jYthjUIKuePBI6eHzPQs0+/9yIP7nzGaAh+bQpjf6scDakQVoM6layzjGo78Ezw4KT/GIRfvvIDZ+x6p1PsXa3+Wt6NjvIs8W7JFRG8K9np61dOFiIHxQaNCh6fVOfVyp9PWSoTu/J1TEFO3RVXoylgkqHeoYPwACIwmT8T+4XV4rObkJ+AlDb4MZccHAyHkFawvKISFS+JerWRHUfHYgwPWKiPlopJJOr/mE3F8+nmLiTqpcStXruYhRDwKUJNJ9MUCVdZ7L0E4aJXmO9uTsOcu2qchzP83vJptG0C9GjNBET9YVmrA6IW2FRMW118XUp/fM/vIatiglH0NSFZcSg1m/k5tfvj8AkwR37dv1bB8RsKRYA7k09eTfOmZM0ZbPWo9J4VLHM0vjYkaLirkQXHXANHDHRSkSs9XXIzJ+6IkT6kqkF+7J+Mm3SqcyAGLOgRm9VVm5Argfy6UBNjeDCgLuyncU0S2rcwi/m7BWMyrIwjnrP5BLj5Y8TpHu2wHdIUlB6QSocljgzZfWbm50EJZz5p3/WLWJjteB314dh/tAn1I1PcA/H3HEyKwyxqsO2DXEshcGJMfGZ4yTElMKiKxocdpDsHL14jLMxiTfhRZ6wZeXCI72LQwSpI/FrnFHHncjDyX3ANnvbLxxXXoLju/9++tjtC8Cpx4c1bnDpzUP2SHV7gLVpDSkKoq2297B9FMvj7njTGnUKGdUMOKZ+1MPKMbejOfDtfKVzpDYo5FgjAUZdwpgUx1cXlE5BCZ2uHz1XXr8BEAkDHA0kigdPNJ2xMS91AeMcPPwRxYTIpx8k/9kB/xi5RZtzOkfM/l/XAIzuhYozVmkUApRuvlpDqWiU1nF4s9ak3V9AX0xqlj0id/aWP2ozzbtA3aRTsoxyhbMG9PbOV2y6mei0VS/6WPbKDjxM2pjk9er0JqaaXCFSAn2M3DEJwhs4WduO/aVMgwDFqPdY72P6ny7M6NBDCG1nFy6HHbpg4RL0Ki/TbvPmsfgQNJ5haG85NaHMVP6Hgr+Z+UP6d8a3jOKUXu+2xQ2x1hH2huJAu0iOk5Fla+SOLxVWumeRzS687gATbD2HBIhPqc+lGMcpSV7tLnzkykwL9Qo3UiOwdl1dVPmcKn5mQI2CcK9GEZ57gdfTftgPGFUQedNbrADxZ6n79iVoD+fTNMiPSRIItXJRTItM2mFpit9njhrddydDW4Wro8yyzPE5P+d7FPmzOvgcqq+x+jmkfBmXPonOW05f9pQeLHBMORXbsuXySyLlzhCDqnscI/BfrqbFx9dbMByrtBTzPxrx/6e3rOAiZq3vsDdSv52DrxZBdtruYJ/FFa8CdskZBuJPfYivWZ+OhXriHk2x8++3WKSRQDNEdXovT9jtctDBVa2Qcningb9IO0G7WPc3vHZgS2c2SSHTgeBIaqynMugi6fwdz/QYZ+1QW+UYzR1LhqkA8dUPfHfEfgupsWkMAd5U3bkl6HTxL8FZPNCi0oWdpRV3O5P6d2G38vhCu7pF7uxaBgP7XRWD7uNVUr8agmrvZAx/RrcdaFXXtIdkpOL3Yo8HBH6Jj5dXC/jH1ylxHntcKXZXBUIYkrAW4/2LBDG+dCq0YGEoVXztQciaLrJBBEbgEHr00sO/Zl5pIPCxzCgg/s0tIdOEAoaePX7/QTQR5SqKf/34Z65AbYhXyERYSbHB5ZOhcSraTGQn3Nghskv7jrKI9sabzTbgh9136GmlitQKarsh2tp8T1W3CqaZMolVWOYvdlUtua7ckgmDqKj4CQg0WI5aU/xqggjR+pWXj0yaQgZ3EPK6JX38Im9bFV6r+Jtnxk8lQToaCpMZAJYSbHqnoYjyFLnLtrCixj2ZBtrYWNBwC+VJFm6dqe9OEUlt02ZZkcb6EWnFoMuCiInddipzROW5wR3n46OanGYWkM9whPLTFNnWpxyUfd6kPvPxhfd+M+HDwtmwuy/7ROxRDjeGhGjjh/JhBxbuaaNuLrZWQeT4kjYj+QkvJpzhyLGKwJxYo6WZZBErTje1b1k6PDZhSpHoOALvX8sJMR3Pv3G7/CpI6Nmohg4pQ5nl7DTRMDNqvyR431Z++BH3Qk2NZzFoMYsI/joEXgcjBgchqgdYuKvwOxlCbgZt6vjaMCxV4GOHuAwTreoiiHSJAlQfrl6I3ux/u/8ATFliJUdf0xN11kIFnZCcV69c/+yVJ1EKFABj46swxuUutkUJU9LBlHWxWeuc1kRs6EXGlWpUbgdvY4QtJfHYBY4q3EhWi0v/2hezFNXl4nYeYKxtukO06tjctPl18/Hi3XItq1xqm2uuLfc0vsSolIoMdwPp6+Kxwpf5Pv6MG0J7Jvxrz2sn33VTmUNvmMokklm/b4AYV6cMAetf+VL1AUMwqYvlubHihAmGAXXdBBNT6+XltadNkDaeGCavcpTpEr2UIyqlkV+NHevGcZpogv1Dlu1KkD7GgVm6gzWulNb3nvHvlfgAEjWXnrVMbQSW6WnjT200ZPo8hBOlo0r0xlK9U2FZO41h6PHfMf6kAdFyKTGUYC1JUsz70UFQ61Y2fmIjJJZHRtZGowM+qRZtUNPjQVeBR+AdtbCBQbYkv8x7WvwJ8BLeGrr1eKXRN3f3QQkvVIb5rYvG3dCo9Nh1ip+oGAWSmkhHeSrm+jlPXuQmpjKlZa9/e+M0pFNljIyp4TxEVtq65XiyC+E4qbARWWQK9euHy4fcztqU7dUb600/EKb7N6saZL19LU1OzxwlzP6ZKALqMpUzk8AjoYw+oJWOBEoDjMIwazDPTS4Clm7XZwTbqTKguatZfYH3O2ToniYb5GM1fy8AuZxSvg2GoZnG6kHSc5WfkROOOW8u5/AjYnDnz7YCyONV9myXACgVIUQJeh3IOWWezfqglaqBCOVA3pP9W0YoGJFRTf3Do38takCxd9C3W8ReyJ/xDBx/cTraHY9hq9VkSgnfk31Iz04yRItF5VS+4PvPojsbHTdVL9aK63STbBbjy4zaOmrHzyIRHX/SSeQWdW4fQBOHeKPWH7hFTKcACfB6rNEios/uwX2GsKYoV+GVhs5FLgHaw3DbKkC2ZmPymk/+M/jz4zi9ZQmZBC3csptAm47zjEUMhqmzCMTOOlUKYYTil+FaINjqy2Nv74YmTFtdCYSf0MImFuqa5RNu3BhWkVnydf8k9/9Zg9dwl7iJ7fOlBs0YXtFHzJ+OCpvD4Uzzd8iJCE67vdaQjb03nNUzDZqItK4+nqwslK+7g3XtNDDJm0w1oYRTz7aaD93zKa+u2BkEfPpV/KTS/FTIMAbpvXy9o0GVGt8xjebP+t0Gk38Q1MbED4ErJxMIA/gevGcF6hKG6TJs0F/21TdEPiZU/YXYqsj29b7Y3wRX5awosCtULVS2jPd4x1OSMP3npTPxgD+mXdV8lcNUwLXjucMJWiWVIAkx8zrTOmuVASavkzjIbar52BZmp44e9YLdZOebS/9oVbfv7kbxrxFBtteqaroTAZuimPiyWYdgVgeJSv+5G6SsASTZc0srAYOUBcNcUfsjY+UneLcK9Nj1zyaxnWfAOiDs+78e1RUgEskO5ICyikigfIoYwjpA/QRvcX3EgBjALPl7BDfojBtPdP5CSKefYprq2Fr11u/0Mp8L5wgSJ/ed44YfWE+yvNYOZsDKbgiYxGgEEAQVGb2OS92PX1/LFdi3zXRhyHAngK4/j2UhYjpqR6zaT1g703Kw7ewrz91ZMRiA7Sm+cJZG1gVoDGOO38eU1tl+JktHeDwVmDcYNknCEh5mruwgtQAayfA0hi4ow5tZ5+b0y/oyHlB4E2Jz9VHNnGJy/v1Tsi1XmNWpgvM0MNHsnFKMttgURtIDBVtvilOhT78hK44iAFBwEQD7zuyXeKmqErKehNztlnsQ1/0JLghXRy05gRkF2ikqwNZft+lIVkk0nNKE2KbyL9fp2EK+Vid2d9eJ/KsJEne6RcrcxtOOBH/HcMpd5j2qfmfXeBgy7xEUC6MAF8QQYC/tTOl4LxI/kX/UIBVlgESK01ioTYuKEFAQXJr/PJV3waZzQjdVP/+CM32v5IBxtTi5PzQKiuFQDbv8LPLMoFbMlwafJB9szhfyotWqS1RswxnCJj16DGSXkKeOkbfa/5fK0+ZQp2UYVVOM2YoFw7SpyfFQCvhNggot+3ZPdYou+qpHMTaemC+JnE8wQNqIBUJhVVAM4YIgFxEQfbC2aJAILug9PXvUTRgKrlQRnp4YRg2RFQrFELpBm1Oec3k1vIvkgafJKeYkOGVgdb0W4+5xBc+UlarS80qftDZw1AxI45M00gs1PyGit9fNz2H2bNCJVCyS+TKAF8pzRnhDIWC8Ufij7vsAbBHUUAgO4OxpQGFppYa5Vb35yQJQJSAF3wUf/I7L6Lz5IaXBsauJqJf7EmEtS/Hf8dJo2VxBqNSAhV/uOQHVRlg+mq0sdWfpC8LcuGA2VJ+hHS9nXRUa3CcsWPJ/dYdT4ni0WFpQcKeMxS6kcTZAUd9V6MsLL3XnzC9uxEeneVNSNdPBGkbas9PFvKszOxWAYT7g3qYiwvNwpP2k0qTlMmHAtGQjViAGa+c/czUXg5cdp4A2qUQjTHtMfWqfOaHgjg+zCmsWljQJgcoYtCnjYtye7WkXhAEc/Ksk6mjPEOEkHDS995SXXX0LKEATRa+YKH3DPvgNUNHub5+zPJ7/Ep7CCM890vQ6FO/z8YGatRGN4FF18ms2TtrYbbSrEuZ/FDWkgOFF/fx8JPKsx6HeH0OYBW4Gp4fAmDGqIxTNxQ3lHCT5uHIze1n0c9B74eVLbuG2dfKpkX/mrz3VS2LmygCW0WJBS2j8GHdABO77zdFgqzA63lkl96xSXkMrRd8+TlttY5N479G3uj8HUk7ZsrWqS0Asku0PXM6U6y70N61JlL/4Mlm617CUDsRQiAE9vAr23k6MouKiGI9wmjWol9F6mDnvMrwJDbJVUDLqVYUNXurxnVLWueTlwZtjDF8Y3n/4kGmvDaXQ+6KZo5II9hW6S/Rmak6AqwJgHwcrbJbM3PUe4/bCJSzy/rLuOHNNZdtIH3JfN8d71YE3E332SAaW39KmJ/6R8Kmg+ty8uS59CJwXlyvcrb57zlR8WTjKoZJ+woB1l5e6MlioZz6VSUwhPYelUf+nKQPefBl/T7M/sotTbnVoF0V4UirQeNMZp6b1rvQYnQssGrmjPocTbfEdW0ewkSf3+EYymSe48D3+nZRbhOxy6aoGzJxYJpuk8GpqA8N5lytc3TC/G5qPwcy5oSv5L6wiGh8K/Q7StmS3Vsr45jzB2W1IN1Yo6LWACaNIsqzkxiy9y12QZEP6hbylhSahzMbPy8B7UrwTgWZ8YBRAcrvGqX5tf8NAGxEfqGJSb7BrLApQ4BLELu7yKdfObJJiQBvgaDIZYvbZa0NvbnTBJIT+4eXxUqYpWk05AcfOXyXE/6IzkiMnhcMxa8urD10WcdHIyAYpmMsOuhz+aGKnqG2NlpQHrIv74I59ZsCB+pdQ2nNZJu8lIlT5F98rmlkwr4CHHZqi07dZcgCAyXJbYuqOH6h24zsfR39iKhVOC/u1xHjPEKXNVN9lHx7L+g1xCry7xgWIpBfbQ7bq0mpOYcF53sWt9Ay70c9Dfiy+XXVe3bYV0ADUXB2OaCAIoJCy+K9hyOy7W5ykKLYvaT42hzb0G9l8mFapVGaJ59reXWHThCDaZMIcOGlyNhIMyIkO7/l8tqh6BgzVXOfn2Tvdbjig4Ph58TwCFUIhJM8K5PlcYd2b7D0GXVcG2y3/eQw6OMYICwk5EVCmOMuucL//MN5I4XCmAvBGa6FSGPhHjvlmn5eB10PyltiFFHoCIYawcKTt4c5SZOwUJCk709blm07Ym2AaVNTJy9hOBOYKBF+VZOnBk9oauhweaaNvcpEhoWCctmmxWWvEkce2Jy3ze5o+lcqRg91KEiczhE8/gkMw753dg1o3FrT0nYjE4tPMBrY+r3D3hX0a3N6uyfycKWyWFqLgtEk3qhuTmsaturnxUt+k5UJBjndWSP6MhQrzT3iPD3/CrP4pxeccC/LoXY4AK+WBebZcT+4av8LsWldo7dyd1KWWSPUALXl/LLTd68Rb+OUwNC1Ue1ByjQKRrnLx7VFqDF/LyFg1Uag5E+Lgc+IyKdgls3HQaTEi0eJQ0bSKMKxxghl74/vFMbYPpOdxk9JA25BCmNYS6CLjeD7J8whHe5JNy1ndrYyfvAWoH4RSizQgM6Mu4t0X0+jf6G5AJfU0BRdEbz5TqIz/sh7fznEJ4amZFzPpeWYl5PI0eDdcQGTSzNiWbHv3wTUvSn5dAA8pFoBApOxme5KCuTdjjvgW343LaGILNyz5fQo6cKo2OGrt2V/6U99M7gyP259zMevJ6reVgSMyQ8o8C/znl6hQnhZM+mJoI7TLw43HOuVCisSf2gbv6FTsfgzJsyzY6kGOd/haeQiBuqHDL3+/GWq7PYmwXtQEVUOVH9iGb1SAyOuEmly4XqbtyHoFhXbxIDOduMTg4pans9HBsAc8CozBDJzdWh8Q/X8WDfs/tbspMTEXScWKAM97SW3GykRcWTtZT+/lcSU/lYUiE/N4dGK7Dxxg82xNm3BC4dph7uYng9rQHc2fRtzG9VlHbrwNMXh855LctB+Bbnj5MPPhPje7U3xc58cCMaTY0Mv3EWbucuMfh/+A+vqlePJ6v5ccCoXUnz+BcEPrEb58IRcvPvF88Q0wJfkJv+gzKdRFPMR5UdmDi4OCHPdHoNnh0Fq2dPwbVHTN3K0iLEI57bgoTYwjVzNbknyP2hqBK6etaOV+TBPC5Zhc4DK9mNTS+a3vrTqRVTbu9Mmzq/VfeTJjflZlIRdOZOtSAkk10q3CIScnNEwVNl54BeHLU59sZj3PwlMQ/H2h7nks8V0dW45Rvom2D2IMMag00LM6BCGo6FvMeRQyGxcv1IKCn/9/N+sPP5x304Ip/mXUx/wA9Wtk47+GW41IwzREnRHdkqCUEjfi+xaASi9IHLeIo8VyftsXEPjRKQ3m1s2au4ChXNuE4/9qEYfTfE13dbX+N4aN6eN4FSf6kwPsgswFfYoDRhfhYg/Ub8xKdgA/gc+f8xhVUiqJweSkNbGwYzbqwqP8HG/swwOOUQettSVgwGtk32lZGIS0Y2pZ7sEceYq8A+1JS5bghQ3jUWe7LqPyYLiwO/CdL+iKG83TwmNhagpHUulQpkHyX4gbXLrClez9gyLjugBjfZx27x5AX8aohFTIz/xGHqR1a4k3G+vIBymmd5xHOLTW5oYPaWKJYUZtGcpZ+oXXB01JY+PltlLdth7Aa9WLq6V2Cvt6T/l1Otca4RNfpgpkR5eYXGHeXfJuvL1ByG4nTqkbBRQTazohh/7yR4850j6tGpBm7aGls/z9RNtdLO6MszKlGFS5D1rn2JMZN7K0xZSVqww2bbX+zh2oyCbOm1l1F4dGa2Rc0oI+O2nm2JN3eXVr8KWGLIaBHNpkcxZYewNAY83aTgFQaBLmUL+QVJZmXo7WFceEw7KHsNVAJCDzz5purHcJU5sYAgpnAgWn39rggIhR+p6cqNd7K2k3Irx/bCyoMGoHKJSmhB42Du3FZmNtooyBNVl5bmUUo5W9Er9gSeHZq5K2d7yGIH59+RwEl6jGXuX4Fs4Sn7ZN7eoeX06Tx5+9N7GHiUprVf0OSLL9Rhjp7/YT6KEfm2m8l2lXtrEnOpDHXYrfhdp6hQcwafFVDnOYaMwv1nQFus2XLRUxXGIi0N665XK84xcngY65KTdkNU0nIeD7E91ejIHWhco9P7VTf/aw73QUk/lQ08OffbY0Mi69lTzlt1EljPrTIPhpGxIqbx32UL3Jla4RDV8qH0tVV6z9DwtCSjz0eLkBCh9K7+/8qlIyUdGUXm414QxvZ+eSNNhwpvOrknbjYPpxx9EEuGYFjI3bj6FwSRzLDlnCPnKnQDD7TtXb9Y52Kwkfw9eW32Tb/LMaA4ijW3FYpzS3jQ5ITj6jg1V4Kul6/b/i2roYQxUtYH+A8xeGnlK7bRfZO34LeTEAe5RgADFGIf9jPvPCkYsijRXZNcjxzyqCSTLUS+qjEe14Xd2E04pWLZNOzC08dVu3zncEOC9bCxm5z5TPQRQ14WD9hhKybgj3fISRgpqudCxe3FTAKgTxnzgxXu2CCFdRblMKNjsj51fbROMEnDYH5bd+htI19Ghux02bZDOLxDGNxLHtl7FK2nSRyOJiKAMLZmkkjbAhZBNCqxKbr6K2/H+pmj5ERU9X53NufzQDxOcMzQW4RJuwOhuMLMxcco8kgC74KZT2fhHTY2kNW6DCwtsed1VonCn7CGpJgDSAaEQ0bIqU45PH1T2DSYMr55byEuTJIJ9lxFVvAd7a8OtYJbfa6ezWmVbty6hchKyXuqdfuoPv0NZ8ludXO99AMi6Db/xLndgG1X57OLCdNgU4a6+1l0HZJ43xpnZyyhaDNvVsfpGdsbtA9kkBn9VZcHR6c8/dmZLeyvKRQVX0lmS5qbCKDLu8mOMh6Ysp+y5yo3kwNKWeG8klhU/ftp/JvWbokh+J5lEM1X9Zm3LmarQKvnLAXYa869oO32zllOVZ4edSyvSh2rZgKgTdyABppuOHAqvDF9rHpVgerBc4YbMAEVXMGzWTurYNSkcKO+N5vtwXxCpt3ypDjXhjOjzxNMWTFkeEZmide55vSOYzj5DiciC7vzQSRzjotItKva3tcXi39eFZcg5SzIZqR927bxwwotfiSPYIFcqNAzgY9dh1HMSnd5NUUkBX5nZgMrpO2R+Ry/R1d1lKA6yCggKO681kQr6qwyslsHA1vz4e4r0iKnLkuQmoDLPajiVVnQoHNKk1Edum65pLfiejXF7C3nd4PB4O3LhzUnaJ9wFyyLjtjdsJ6EzHeXzkD8Ka7gNX+8jtXupHDm02De1PyC+ENRrVdx/bELbO+Cz8mFjGfuglNB4XZcsU5epr4fx3MdIktNlClkLFajsA9ZBboF0K+QZxDTaCj9Hp8GiE29keCV12oi77F1pHnyImyZCwLP8lM+5JfnLZFHscO6fhwARuy2nFGd+Ig6auja6pC+CKkM/2Vkj9ABhJrTCgWx4Rdx771wMe7qVf1lZ77Kn5CCNPVgj8iwDUPLf0TnezHUEPLH+SvnAO37ZRtnWf8CzlmmVhN1Mn5efS7NWxhzAAFepz0DZHGM6zRzOZR6nlQ/QXgxxjgg4CvdkeXkhiKggymzicPfMHT6WvEziZEy/NYycHYWBH4cw6EQhZRnQGMQS+kLysZhPslrTOyzHP3lP0IcXF7KH73XDgERY9CSsq6vEv4Zjs+nk0XumC0A7cMOONGPTjak3eo1gElaOE34uKauVv59as5Aec04ZTpfxwvwIycBww0tuXT14wbBIMdtIctQsK/aVZZUENat0wRjIMmgnj/POzjSP9QQjf6z95PoSeqvVy0lDnR+QaQ24/1nWYcjWz/ApZymY2oibij3Zcu+ivRxtcWf65n/KNK6U/+oeQISLi+wsFJa4wW6RQBu2pfH5GHn2YtaIT9zfY+MbplZV3YBVfjUQZQWgbNnIPuOfiqhQABGgudJm676g8q+VyWBMr94T40rssGBKfkXaUMXQ6mU8NSo3f/qeGvw/cQ9quZc1FY/A1iXk57XSK4c+MDOUfvTaPZeizcMc7rmeL1rhx3M8dhkB9aKdtm2aIjxX3SHZbyKK+BQtqdAwjhp0Z0AmUPdNeVl8gPQ0hM2IHimUi42d3w6jVbNpaNpRhMjIjtadroXNMC7Jb+bU+6ucITNd/Ov/RckPvY9/mDLriye+HdwikwtWstPhPLe3OyEJLK6XdBZd7qLQ5g5Jgv2Nw5WPuZ44uL67fnWUChIsLfVAv4QBf6aTuOejGlYTm1yRZrPhBEOiqCYyNsaelwSrj/8jk/tFwOFs3g77SNq342GGiVEqArUv/FuPFrDJEemTeDXaiMFO40VZL1s/aH412fSuPaR/qur8azuFN/ycoBFsyQSPLeFCJk17r/anUkd/Vb3xYpaczhngsRxVIufskB4Iy/rCvmIu4DxfxUiQjAyRO8BOLL7G64LXSk4mabSWKX6oL4YCpJlKFH9EzkbLvvxRgAilCmOMAjHecv5B1r3q0m47G8dQ+faoE0/n2uCsPCuIpVueqN/0W3bAxASBJ6qwOoDwCs1UVPrUh00tsgd6qJ9NVHNmoCmpHEI9XHEDddUF+2nmxLg2ir/U53eu9KsadTazhXcv/9LCguv6YihaQFP4a9WYZlFoRAeKqiPhRCM9pfHN1rqr8sqkUMANNHcZNPGbViGxGXsbZ5M94S/iOxPQzYZTn1ghlfVzAzpW2u80ZCBKYcDKDySd9/xhlVdNwlsL3IT+dAtlsbyBWwacDSPHXUrAbBJKnosqZMDB19OyNsFITws4jLS0Q73Gk7Vk+CHWn7L9Gf1ljx+EJEPcjNRXcMPGzVdUDFe+D9t0x++2Le18jWb0WySTcRn+AAp0SRBfQDMiEDAq203W2Drla6iAnUcsOUca58CtFy5IwzBZE9sVt3qzljm6HaYe73UVx+qYsNEAS3AxC9Tr6JHWUJQ25UDTktbf4XZHasi/z6PzwAaQ71iWcZL1s8tjwRgLBBZ7K+j2/zxWjTIoOQuRHwGHCNtxNiE5oCWpk1zfXi9BnrMVHaNRNs1n8aRno6R0uM+aZM7LOqJet7zCoNo4Re7p2ttGxcU6mMge2M7ScwXAEdFbrw8I8tgOiTXDRjykDexF/JbM33O+sBbKHKUzYoMzLy9VISePIJ1YMEvtO8bvQRvFqo/iv7dWxVPMGZ9qMWNr97QZNeSQwMWAax9JikGXT8f8zYHSPdTjT0ZSKyZ05sTKTQ1XBMv+woZSwHHnJeUJnCyw/Ch/HYa6t9jR5fsSR/lLtO00Ko2wTo9Js0WhHxX0vNTwbFXVedCU7zQ++3ICb2Ca9J6Sl5RIu7PsLT8GBAzu1QjMmYLmUwEHNKwyEYZ4qeEH1r603f0Q09IfBLQX3lI2rhsldfAHPYTyHYYkrg/6UoLq6eQkuxMVQwq2dqk5vMs3oGX3S/FmAg09mDHcYrvpOCuaQ9hYD0fGDoZupcz1cGPn7pG9pRb0aMAjUNFNBJYNIHAGCUFnI/DCOnUEEbsXt48pQVNkeL8IjZ3KZ/YVAtZZrRpuwtgkUNZiKOABCwkAshxYHMjNpB9SEF9CZCob7NjHlYyT0ljs8wGO9e5J6q3MrEAET9KWb9UfFRfAQZLrMlYqyq+1moRsRnRCRIy9ckQTm++7ivPGDpSKMKBf74+t2OPFH7yKsbO32wbgCGVzJ/YYx4zJHoZr7YZv3UrQ5623vjLK0oHa873VTdyzjO/fKz1XqNRxZLeA7lseCf1TrVqyDtvq5Kze1cg8bXgz+rKTleG3PDFF6lmHi77HzwQdxbqNhtqHZyPy4IdTNeLpqskrBOH5UZMAAksr2lVAs13qNOAKR8YSz+MYNauaUPmaNGHKM7SNvhcW0YHSBB53lh+vmSrMRJI0M03S+MIKtxlQ9TNQYtbMBAGWMtg3UqrqpCRU3HD94GpQaVu3TghogIV0D/6iJVCzF+X+yCCDXny2Hh5TVunkyE/S8HBvm4jrqoY+gnBig/LfxNlrkxhwWMfjOtrf/mgkBexzpb3gTTnfZGhcgwQO79VKiYZMyy9RQXbaIcz97PiQi7lvI3ESCYWexWqCXy+oyoW6ITgF2UHPuJCgOPUafiU2zq12pCDQRN1Uagv8+GaVhz3WxzG9OksYNs4JUIEcrFJNxVZd/KPeyuehY9mW+v5T4KZ6II3m4vt9A2XFyr04ThWps5/iahNx2VLd7SyMlVYZsXU8ULBi95S53giBATz34Gosyo8vBun4iqUlSKvITwQ0LRFJOixGFwmNFFBXq9Fxkgqa1CmN+djRzwKb00BemhFHtIz0XamJak9oGyGpTlpR1l9P3igt1ZtPoInI8ZPQ/pLCiq4eO+jyRUPbgU0kv7TIiXhQvBt3bG/7TpF0RZzX7HORfdf1xB52QmR11OfjPbLG5RBvlkChFnsZcrncv6ngcF1So3oTVu5KhsFPcF4LYLjR34hpRDNwzMrubVp2+DHry0SPJ50MuVHTpH21zBLN7JP3gjX59FfxQMZj7L78gqyySVDTFuJcFGFAXb/7uQaBsaG/ekDq5Li+/Kv7RAwRDfUAeBsC1pmSzVUtceP/jHGwi1eRBn7eK/hBqtBwyS3CnWmnCux1A1F0GMmKu/e0Y52oNxCPbOOD6PtJsVwhajrzmZty0tI/KHLAvXc0wl2UBuqwbjs8p6DEvxwz+PsZuyumjE48ZydL4IfRDFYtTgfFjHP2OV5knyn0LRKcLRJUMya7YwMqn3IyfcGgNfpsKF88pvjqAqIJXTOGhZNLsPs+BNe6EZeBIF1//RnCwIaliMjNGSd2mbhyIviH3W7ck94YOt3qQtYv5wc7xCbtMQ4+qSEYCgKujlstovLI+7WOOhvDMTyHzOh+agbWDrYis+ehq33S3Xa2wQD0KXpfKu7YTvFcvQbbpoLikDL6/UNs7n7YFUcvuDDEEirbVeFtVmqlICQSlDr0NALou/zszA2bo26G7F+ElD1norm6xRC79ub5TMP6fMSSK78RWDR0H9yeMYO/Fl5XpLUBf79wt9bnC1RwUQ/9KyjOINLhEFg3gpTj947n0klEU2C0hpjJ9FkV2ccRPl+csEwwpHK3XJle/lIIYtSwkL3V/a4fnFbVXB2E/3lGjZqr6x6MNjTuy9ekH01mE13QPin+xFLp+g/EZwnDnYsyuPt53JY86GUoK/Rf9DH/u4aDACo+LCIK1mEAB+yZ/jWedoPn3Ut8ESNFJG4/havW1ujfjlshkdGdRdqVrQwdwLERURHqOC5uFUaHkYmXEab9u2goxt2/yOfXRLbBxS8o+d3H7kNutkOaAvF4Fk2BxrZ37LWunoYrlGvDbiASMtSM1pUyu6uiDnQywnZ/fAS8xVz6n62KtFEcefSfHRHi2fZms/V1u+09gNB+VNBc0bHDVNTFX1ggHeJhcpO15WCHISAzdZhCJrN6R33aMpv8HAGryz7Sa5V7l0xI4UskHIHp7mP9GFfQoKFi5nyV9cHOvHwCi8a9ctc1doE9NQieLNNIw13BYlUgrYi+Fh077HCfriQ71AJZZMVdGiFx0DSwwRjV2wmeEq5pFJhr0t/Guq2tjuh6D9wW3t6v3ONo7L+yGV9WqnuR+LZkFlZ8f2FYYjl9snPa4E6OLStZHQO9d0JN0RuVYU1Ks+wIuIhbH5/T6UZ9z/YjSg1tp5a4CF0Aq7SK3s/fO1HAliKBqs3+L2OBjAgbHn6lQ3Cp9Qy0z3XkNJpPV2T3/F+u+sCzWNFpCHeXa4UbDUJ0jUH8IfeFP/SVSRCpMrRhxqB62wJm65J+e9Gt4S149kSKH+ZJX7To/jH21bb8JJjJjzEigQviiD2SGFmsID+cXtPQticIahRVgCIQMSBIuHlSDXsMzh1ejFE9cd70g3NSxj5UFx9ncfztLMWNMnA4bF6SwnOvZKfGes/7lxMm8hqB60EpueQdTLwK0PwIdcn2zBS3U+eXD8v4i6mqNo3Gfif5cPtSV7qI+KS1A98hrZY136bVi4L14aUxUGK8lQND+vNdkUylPxqEFL9KFpWyoBaOKaZPAMnB9GP1KThOwTNRSiVc3A/Uxn7CmlxcQdMe5SCPFpdf8YtyS3EZFI9TRgx5Ekm7neso9jiynY2alUDHojELQxoIHlduk/5/7nGQlE8L0LWhXiZK5A9S9QMZf5zxoeF4MUAUbFdtdx6FI3NBQ4KgpPUKcNmLUxsjnAaV8OzzbhQHiZ0h2f4sdrqCAANB+7uPiUrJifSNBFux3YyWPaCDTmrkOZebkpUjuwsVBTiO+4/YDhNu34YcLAbh3aaG9wrU/bLsdZpu7dBs57hJjc2pHuosLdC4IjDEl/ShrvXdVGPitWEEsjj50P+sI+q4olsFmrM5YCHJtZo/fOa/2kofFdLPbGhw5Xw7oJ/bCZYo9VAV/j/IpnECE95Iw2Z6T2SlmBQPHbqsQ1JfA60e43icSsKiW+Pj9kvzuFkdLYCOwuYTTq6Gia3h7HDVuxyDni57GNJMhtZNsXqx2cUEGOcMYvSObc37f28Tts1+me8DiICW6vhDhC4I10IX0/XjZxQ85EMhbsM0pNb2lTtN4lWCA3Qa3i0tXFUXie9ofeIGCxVQhsEydFh1lAzwrDBVfa0dxraX1HlGgh022W7218sxv3h7YhEdHWwMjppNz/PE34yuiFg6DaA1AejUkcO6TOg/ytiVof5LlxcsBO0xZTaUSi1qWfjnIqjedWWUGodJzKgDtNWWTEOqCR7EiOC8RipuDh5ftbXj+pO7ChsRWeACdYBff8DJmGEGLpcLeJgDdWSZWbps09PbYBYpEQlXN7jU1eJEYRceB7NoMaqpZsakR3v9KlRCjmZPYPVLMFTwEtN4ASeeeHgSwq07yT/djQ50JCABrXKq6y5g+sMbTln8B/pzY+HRt3RuUYo5T6ekysU7iLPX1cxSSRJPNrOLzHWJyUoAxz5sUNJ/tpoTyMkbbTZe5eM9JjWhECqNOA/DnSU/ovvrO986WqIZcC/wUVFfqctDitiN8F4u9ofsHmCJ1rhR1MXgvGchT/DUQNhKocnNDYY67lGyQoQFYpLHPOHyfI9mc/pQumv+uQIcAA=";
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okColor = c => /^#[0-9a-f]{6}$/i.test(c||"") ? c : null;
+const badgeStyle = t => { const c=okColor(t.color); if(!c) return ""; const n=parseInt(c.slice(1),16), L=(0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255; return `background:${c};color:${L>0.6?"#000":"#fff"};`; };
+
+["#lg1","#lg2","#lg3"].forEach(id => $(id).src = LOGO);
+["#dc0","#dc1"].forEach(id => $(id).href = VFG.discord);
+$("#dcTxt").textContent = VFG.discord.replace(/^https?:\/\//,"");
+const startD = new Date(VFG.start);
+const startTxt = startD.toLocaleDateString("en-US",{month:"long",day:"numeric",timeZone:"America/Chicago"});
+$("#startTxt").textContent = startTxt; $("#jStart").textContent = startTxt;
+$("#fStart").textContent = startD.toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"America/Chicago"});
+$("#ssn").textContent = "Season " + VFG.season;
+
+/* field lines */
+let yl="", yn="", nums=[10,20,30,40,50,40,30,20,10];
+for(let i=1;i<10;i++){const x=80+i*64; yl+=`<line x1="${x}" y1="0" x2="${x}" y2="500"/>`; yn+=`<text x="${x}" y="70">${nums[i-1]}</text><text x="${x}" y="456" transform="rotate(180 ${x} 444)">${nums[i-1]}</text>`;}
+for(let x=80;x<720;x+=12.8){yl+=`<line x1="${x}" y1="180" x2="${x}" y2="190" stroke-width="2"/><line x1="${x}" y1="310" x2="${x}" y2="320" stroke-width="2"/>`;}
+yl+=`<line x1="80" y1="0" x2="80" y2="500" stroke-width="5"/><line x1="720" y1="0" x2="720" y2="500" stroke-width="5"/>`;
+$("#yl").innerHTML = yl; $("#yn").innerHTML = yn;
+
+/* countdown */
+const tick = () => {
+  const ms = startD - Date.now(), c = $("#clock");
+  if (ms <= 0) { c.innerHTML = `<div><b>LIVE</b><span>Season ${VFG.season} is underway</span></div>`; return; }
+  const d=Math.floor(ms/864e5), h=Math.floor(ms/36e5)%24, m=Math.floor(ms/6e4)%60, s=Math.floor(ms/1e3)%60;
+  c.innerHTML = [[d,"days"],[h,"hours"],[m,"min"],[s,"sec"]].map(([v,l])=>`<div><b>${String(v).padStart(2,"0")}</b><span>${l}</span></div>`).join("");
+};
+tick(); const timer = setInterval(tick, 1000);
+
+/* teams */
+const sorted = () => [...VFG.teams].sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name));
+const teamCard = t => { const r=Math.min(+t.roster||0,VFG.rosterMax); return `<div class="team" data-k="taken"><div class="badge" style="${badgeStyle(t)}">${esc(t.abbr)}</div><div style="flex:1"><b>${esc(t.name)}</b><small>FO: @${esc(t.owner||"TBA")}${t.user?` (${esc(t.user)})`:""}</small><div class="roster"><i style="width:${r/VFG.rosterMax*100}%"></i></div><small>Roster ${r}/${VFG.rosterMax} · ${+t.w||0}-${+t.l||0}</small></div></div>`; };
+let tFilter = "all";
+const drawTeams = () => {
+  const cards = VFG.teams.map(teamCard);
+  const open = Math.max(0, VFG.totalTeams - VFG.teams.length);
+  for (let i = VFG.teams.length; i < VFG.totalTeams; i++) cards.push(`<div class="team open" data-k="open"><div class="badge">${i+1}</div><div><b>Open franchise</b><small>Claim it on Discord</small></div></div>`);
+  $("#teamGrid").innerHTML = cards.filter(c => tFilter==="all" || c.includes(`data-k="${tFilter}"`)).join("") || `<div class="empty" style="grid-column:1/-1"><h3>No owned teams yet</h3>Owners will show up here as franchises are claimed.</div>`;
+  $("#teamSub").textContent = `${VFG.teams.length} owned · ${open} open for Season ${VFG.season}`;
+};
+$("#tf").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; tFilter=b.dataset.f; $("#tf").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); drawTeams(); });
+
+const standTable = (limit) => {
+  if (!VFG.teams.length) return `<div class="empty"><h3>Standings go live after Week 1</h3>Franchises are still being claimed. <a href="#join">Grab one</a> before kickoff.</div>`;
+  const rows = sorted().slice(0, limit || 999).map((t,i)=>`<tr${VFG.playoffSpots && i===VFG.playoffSpots-1?' class="cut"':''}><td class="rk">${i+1}</td><td><span class="badge" style="display:inline-grid;width:34px;height:30px;font-size:14px;vertical-align:middle;margin-inline-end:8px;${badgeStyle(t)}">${esc(t.abbr)}</span>${esc(t.name)}</td><td class="n">${+t.w||0}</td><td class="n">${+t.l||0}</td><td class="n">${(+t.w||0)+(+t.l||0)}</td></tr>`).join("");
+  return `<table><thead><tr><th>#</th><th>Team</th><th class="n">W</th><th class="n">L</th><th class="n">GP</th></tr></thead><tbody>${rows}</tbody></table>`;
+};
+const drawStand = () => {
+  $("#standFull").innerHTML = standTable();
+  $("#homeStand").innerHTML = `<div class="head" style="margin-bottom:14px"><div><h2 style="font-size:32px">Standings</h2></div><a class="btn ghost" href="#standings">Full table</a></div><div class="scroll">${standTable(8)}</div>`;
+};
+
+const drawSched = () => {
+  if (!VFG.games.length) { $("#sched").innerHTML = `<div class="empty"><h3>Week 1 matchups are coming</h3>The Season ${VFG.season} schedule will be posted here and in the Discord once all 16 franchises are set. Each game has a game number, which teams use when they report the final score.</div>`; return; }
+  const weeks = [...new Set(VFG.games.map(g=>g.week))].sort((a,b)=>a-b);
+  $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${esc(g.away)}</td><td class="n">${g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${esc(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
+};
+
+/* All-time totals from the VFG S1, S2 and S3 stat sheets (S4 adds on as it fills in).
+   Row: [player, seasons played, ...stats in the order of COLS]. Top 50 per position for WR and DEF.
+   Alt names merged (e.g. alam/Ali → zupmuk, astro1goat → Miles, mega → kindfaze, Thissboy9/Thizz → Thizzboy). Voided rows left out. */
+const ALLTIME = {"QBs":[["Nicky","23",14,453,727,9116,110,33,97],["Noka","12",14,448,550,7998,101,39,84],["sh6ca","1",9,289,403,5509,64,25,83],["zupmuk","23",7,268,393,4556,51,19,87],["RobloxianSigmaSavesU","2",7,168,212,4329,44,17,75],["BusterNelson","1",8,274,382,4102,43,24,64],["Thizzboy","123",7,234,310,3601,47,13,71],["Leafy","1",5,187,327,3326,30,14,70],["Quinn","23",4,110,167,2460,26,9,91],["lock","3",5,169,261,2440,31,26,69],["konjure","1",5,149,203,2238,25,11,77],["Slime","1",5,78,141,2019,24,32,66],["Sealio","3",3,100,158,2004,24,14,75],["Benmose","12",5,86,87,1705,20,3,75],["Xcalliuss","2",3,100,144,1580,16,20,65],["LordsVengeance","1",2,66,121,1343,19,5,64],["Twizzy","2",2,77,121,1093,12,6,56],["A1","2",2,72,112,821,9,3,75],["deathsnake","3",2,38,62,815,9,2,72],["tylitz","1",1,27,47,778,8,5,96],["will","1",1,36,55,726,8,4,63],["LeLukeJames","1",1,33,54,649,10,4,70],["tornedreality","1",1,39,55,589,5,5,48],["eightballer","1",1,23,37,558,7,3,85],["Vemir","2",1,37,59,486,2,7,53],["Warstar","1",1,17,33,456,4,3,75],["18squares","2",1,28,49,449,6,2,50],["silver","1",2,13,35,374,5,3,75],["NicholasIsBack","1",2,11,21,213,1,5,41],["Tinu","2",1,9,14,146,1,2,52],["NervousHeartt","2",1,2,2,58,1,0,30],["septemberslasheleven","1",1,1,1,4,0,0,0]],"WRs":[["Static","12",16,110,2802,36,66],["Naugy","12",15,103,2330,28,75],["drogus","2",9,98,2017,21,53],["warywase","123",12,70,1891,28,83],["rahbizzy","1",8,82,1881,30,75],["slaphur","1",10,74,1878,21,85],["Jaymerle","123",11,67,1856,18,75],["william720","23",11,81,1837,24,74],["Warstar","123",19,100,1787,14,75],["jeaty","123",13,82,1749,30,56],["Zazbug","12",11,53,1303,11,47],["1gk3","1",6,52,1153,12,69],["ToxicJuice","23",10,90,1133,12,33],["zupmuk","23",8,59,1113,12,59],["hammu7","1",8,39,1061,24,51],["Red123true","1",6,47,1048,11,75],["lurkht","2",4,49,1045,14,69],["fakez","2",6,42,1024,14,68],["Waterslide","2",7,52,1021,13,72],["Deadgoofys9","1",7,34,902,7,75],["silver","1",4,31,896,9,64],["kenneth","123",6,46,896,10,65],["CDX4","1",6,40,893,9,58],["Tay","23",8,45,823,8,31],["sticky","12",7,18,810,12,75],["19circlez","3",4,34,799,9,0],["HarmfulAnxiety","1",10,33,784,5,39],["AKi5a_sad","23",4,31,775,6,72],["a2ways","1",4,27,637,9,59],["9447231","23",6,34,612,11,64],["ThebigNM","2",5,38,528,7,32],["septemberslasheleven","1",5,27,512,3,49],["TrxeFacts","1",4,23,503,8,48],["Nova","2",4,32,500,4,17],["V90i2","1",7,17,478,5,43],["Prez","3",2,15,453,6,0],["D4m3dd","1",4,26,443,7,73],["hiiii074","3",2,18,441,5,44],["qjvw","2",4,22,427,5,56],["Tr1ckyNoVa","1",5,18,426,2,59],["DK","1",3,20,417,3,55],["Thizzboy","12",7,26,416,3,38],["diztancedd","3",3,18,401,2,56],["5Star_ZAH","1",3,18,386,3,75],["Tinu","23",4,30,379,6,36],["bleedlust","1",3,16,368,2,59],["wife","3",3,16,366,5,71],["josephbx2","1",2,16,335,2,33],["lock","23",3,7,332,3,50],["kindfaze","3",3,13,325,2,47]],"TEs":[["zupmuk","1",9,94,1281,9,75],["swagboyatms7","1",8,86,895,10,65],["Kame","2",5,56,689,9,29],["Ace","2",5,40,512,6,14],["Tinu","23",4,31,382,2,28],["esdee","2",3,25,356,4,37],["fakez","3",4,24,319,5,63],["vzsonder","1",5,20,254,2,40],["Jaybird","2",3,26,251,0,25],["NervousHeartt","2",2,20,192,4,32],["xcalisusss/mxy","2",1,10,192,1,42],["Prettifun","1",1,5,140,2,85],["snaples","1",1,6,138,2,47],["trelly","1",3,13,128,0,30],["rekid","2",1,9,128,1,0],["silver","2",1,14,120,2,29],["desty","12",4,10,114,2,36],["The_webslingerparker","2",2,17,112,0,15],["oko","1",4,16,105,2,15],["H_h071","2",1,7,78,0,19],["NicholasIsBack","1",1,7,75,0,19],["jagger","3",1,5,70,1,0],["gftedhtrde5","2",1,3,23,0,11],["AbSouls","3",1,3,14,0,7]],"DEFs":[["Warstar","123",20,90,18,0,0,0],["zupmuk","123",18,63,17,1,1,4],["fakez","23",9,63,14,0,1,4],["slaphur","1",10,61,10,0,0,2],["rahbizzy","1",8,61,11,0,0,1],["Naugy","12",12,61,6,0,0,0],["Noka","12",11,56,9,0,0,0],["9447231","23",5,54,2,0,1,0],["hammu7","1",8,54,7,1,0,0],["warywase","123",11,50,8,0,0,0],["sh6ca","1",9,49,5,0,1,3],["Tay","23",7,42,5,0,0,0],["CDX4","1",7,40,12,0,0,0],["Red123true","12",11,40,12,1,0,0],["william720","23",10,38,7,0,0,0],["Jaymerle","1",8,37,6,0,0,0],["Static","13",10,37,8,0,0,0],["Nova","2",4,35,0,0,0,0],["josephbx2","1",4,34,6,0,0,0],["drogus","2",8,33,8,0,0,2],["Zazbug","12",10,32,4,0,0,0],["D4m3dd","1",5,31,7,1,0,0],["Deadgoofys9","1",8,31,0,0,0,1],["Tinu","23",5,31,7,0,0,0],["Vemir","123",12,29,6,1,0,2],["Thizzboy","123",9,27,4,0,0,2],["qjvw","2",4,27,4,0,0,0],["1gk3","1",6,26,6,0,0,0],["jeaty","13",8,26,14,0,0,0],["autokatch","2",3,26,5,0,0,0],["kindfaze","23",8,26,9,0,1,1],["foidsfoidsfoids","1",2,25,2,0,0,0],["Anx","1",8,24,9,1,0,0],["DrD5P000","2",6,24,0,0,3,9],["ToxicJuice","23",4,23,5,0,0,0],["lock","23",5,23,4,0,0,0],["Quinn","2",4,22,11,0,0,0],["Twizzy","2",2,21,1,0,0,0],["RobloxianSigmaSavesU","23",4,21,2,0,0,0],["maryjain","3",3,21,3,0,0,0],["esdee","2",3,20,5,0,0,0],["V90i2","1",7,19,2,0,0,0],["yayayayayaOG","2",2,19,0,0,0,0],["septemberslasheleven","1",6,17,5,0,0,0],["sticky","1",6,17,9,1,0,0],["swagboyatms7","1",7,16,1,0,0,1],["vzsonder","1",5,16,0,0,0,0],["trelly","12",3,16,4,0,0,0],["Benmose","12",6,16,2,0,0,1],["Prez","3",2,16,4,0,0,0]],"OLs":[["Miles","123",9,6,592,589],["Tappz","23",9,6,491,436],["kindfaze","23",9,0,411,411],["Starboycreed","2",6,2,401,399],["Sans13","1",5,2,282,284],["Koda","1",9,4,262,259],["Epicly","23",6,3,228,228],["Marsh","1",8,9,184,193],["Barney","3",2,0,156,156],["Crally","1",4,1,148,149],["Vemir","1",9,19,103,106],["Thizzboy","1",3,2,108,104],["Trollage","3",2,4,103,103],["Agmemnon","2",1,0,69,69],["Gooditfy","1",1,3,67,64],["l","2",1,0,64,64],["L0ser34","1",1,1,62,61],["DrD5P000","2",2,1,60,60],["Sig","3",1,1,57,57],["plazamint","1",3,5,57,56],["lock","2",1,3,56,53],["lagswitch","2",1,0,50,50],["spartanv43","1",1,2,38,36],["Hazard","1",1,2,7,5]],"Kickers":[["zupmuk","12",14,35,44,32],["AlejandroTheKicker","1",9,32,37,32],["Noka","12",10,29,34,32],["sh6ca","1",5,17,27,32],["BusterNelson","1",8,15,22,32],["silver","12",4,13,21,32],["cinnabun","2",1,6,9,32],["kindfaze","23",4,6,14,96],["fakez","3",2,6,8,46],["Thizzboy","123",3,5,12,32],["NF_GRIM7","1",1,5,5,32],["william720","2",3,5,7,32],["Benmose","2",2,5,7,32],["Vemir","13",3,4,10,32],["rahbizzy","1",1,4,7,32],["RobloxianSigmaSavesU","2",3,4,6,47],["DrD5P000","2",3,4,8,32],["wife","3",2,4,6,64],["49932740","3",1,3,5,32],["LordsVengeance","1",1,3,3,32],["Quinn","2",1,3,5,32],["warywase","1",2,2,5,32],["Twizzy","2",2,2,6,32],["Jaybird","2",2,2,3,32],["mxy","3",1,2,4,32],["Trollage","3",1,2,6,32],["swagboyatms7","1",1,1,1,32],["josephbx2","1",2,1,3,32],["Zonex","1",1,1,1,32],["Starboycreed","2",1,1,1,32],["Miles","2",1,1,1,32],["Tappz","3",1,1,1,32],["fruitytiffany","3",1,1,4,32],["freedomisfaraway","3",1,1,1,32],["travishunter","3",1,1,1,32]]};
+/* Manual fixes where the season sheets are missing games. Replaces the player's whole all-time line for that position. */
+const CORRECTIONS = {
+  TEs: {zupmuk: ["zupmuk","1",10,108,1481,17,75]}
+};
+for (const [pos,fix] of Object.entries(CORRECTIONS)) for (const [name,row] of Object.entries(fix)) { const list=ALLTIME[pos]; const i=list.findIndex(x=>x[0].toLowerCase()===name); if(i>=0) list[i]=row; else list.push(row); }
+const pct=(a,b)=>b?(a/b*100).toFixed(1)+"%":"—";
+const COLS = {
+ QBs:{label:"Quarterbacks",h:["GP","Cmp","Att","Cmp %","Yds","TD","INT","Long"],row:r=>[r[2],r[3],r[4],pct(r[3],r[4]),r[5],r[6],r[7],r[8]||"—"],sort:4},
+ WRs:{label:"Receivers",h:["GP","Rec","Yds","TD","Long","Yds/G"],row:r=>[r[2],r[3],r[4],r[5],r[6]||"—",r[2]?(r[4]/r[2]).toFixed(1):"—"],sort:2},
+ TEs:{label:"Tight ends",h:["GP","Rec","Yds","TD","Long","Yds/G"],row:r=>[r[2],r[3],r[4],r[5],r[6]||"—",r[2]?(r[4]/r[2]).toFixed(1):"—"],sort:2},
+ DEFs:{label:"Defense",h:["GP","Tkl","INT","Def TD","Sfty","Sacks"],row:r=>[r[2],r[3],r[4],r[5],r[6],r[7]],sort:1},
+ OLs:{label:"O-line",h:["GP","Sacks allowed","Plays","Blocked","Block %"],row:r=>[r[2],r[3],r[4],r[5],pct(Math.min(r[5],r[4]),r[4])],sort:3},
+ Kickers:{label:"Kickers",h:["GP","FG","Att","FG %","Long"],row:r=>[r[2],r[3],r[4],pct(r[3],r[4]),r[5]||"—"],sort:1}
+};
+let scope="all", cat="QBs", sortK=null, sortDir=-1, q="";
+const sval=v=>typeof v==="number"?v:parseFloat(String(v))||0;
+const drawStats = () => {
+  $("#scope").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.s===scope));
+  $("#statSub").textContent = scope==="all" ? "Career totals across Seasons 1, 2 and 3 of VFG. Season 4 adds on as games are played." : `Season ${VFG.season} leaders, submitted with /addstats.`;
+  $("#statTabs").innerHTML = Object.entries(COLS).map(([k,c])=>`<button data-c="${k}" aria-pressed="${k===cat}">${c.label}</button>`).join("");
+  const c = COLS[cat], src = (scope==="all" ? ALLTIME : VFG.leaders)[cat] || [];
+  if (!src.length) { $("#statBody").innerHTML = `<div class="empty"><h3>No ${c.label.toLowerCase()} stats yet</h3>Season ${VFG.season} leaders appear here once stats are submitted with /addstats.</div>`; return; }
+  const k = sortK ?? c.sort;
+  let rows = src.map(r=>({r, cells:c.row(r)})).filter(x=>!q || x.r[0].toLowerCase().includes(q));
+  rows.sort((a,b)=>(sval(b.cells[k])-sval(a.cells[k])) || a.r[0].localeCompare(b.r[0]));
+  if (sortDir===1) rows.reverse();
+  const seas = scope==="all" ? `<th>Seasons</th>` : "";
+  $("#statBody").innerHTML = rows.length ? `<div class="scroll"><table><thead><tr><th>#</th><th>Player</th>${seas}${c.h.map((h,i)=>`<th class="n${i===k?" on":""}" data-k="${i}">${h}${i===k?(sortDir<0?" ▼":" ▲"):""}</th>`).join("")}</tr></thead><tbody>${rows.map((x,i)=>`<tr><td class="rk">${i+1}</td><td style="white-space:nowrap">${esc(x.r[0])}</td>${scope==="all"?`<td>${esc(String(x.r[1]).split("").map(n=>"S"+n).join(", "))}</td>`:""}${x.cells.map(v=>`<td class="n">${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p style="color:var(--mute);font-size:14px;margin-top:10px">Tap a column to sort. Alt and old names are combined under one player.</p>`
+    : `<div class="empty"><h3>No player called “${esc(q)}”</h3>Check the spelling, or try part of the name.</div>`;
+};
+$("#statTabs").addEventListener("click", e => { const b=e.target.closest("button"); if(!b) return; cat=b.dataset.c; sortK=null; sortDir=-1; drawStats(); });
+$("#scope").addEventListener("click", e => { const b=e.target.closest("button"); if(!b) return; scope=b.dataset.s; drawStats(); });
+$("#statBody").addEventListener("click", e => { const th=e.target.closest("th[data-k]"); if(!th) return; const k=+th.dataset.k; if(k===(sortK ?? COLS[cat].sort)) sortDir*=-1; else { sortK=k; sortDir=-1; } drawStats(); });
+$("#q").addEventListener("input", e => { q=e.target.value.trim().toLowerCase(); drawStats(); });
+
+const newsHTML = n => n.map(x=>`<article><time>${esc(x.date)}</time><div><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p></div></article>`).join("");
+const drawNews = () => { $("#homeNews").innerHTML = newsHTML(VFG.news.slice(0,3)); $("#allNews").innerHTML = newsHTML(VFG.news); };
+drawNews();
+
+/* GFX */
+const figHTML = (g,i) => `<figure data-i="${i}" class="${g.tall?"tall":""}"><img src="${esc(g.src)}" alt="${esc(g.title||"VFG graphic")}" loading="lazy"><figcaption>${esc(g.title||"")}${g.credit?`<small>GFX by ${esc(g.credit)}</small>`:""}</figcaption></figure>`;
+$("#gStrip").innerHTML = VFG.gfx.map(figHTML).join("");
+$("#gGrid").innerHTML = VFG.gfx.map(figHTML).join("");
+const step = d => { const st=$("#gStrip"), w=st.querySelector("figure")?.offsetWidth||400; st.scrollBy({left:d*(w+14),behavior:"smooth"}); };
+$("#gPrev").addEventListener("click",()=>step(-1)); $("#gNext").addEventListener("click",()=>step(1));
+let lbI=0; const lb=$("#lb");
+const lbShow = i => { lbI=(i+VFG.gfx.length)%VFG.gfx.length; const g=VFG.gfx[lbI]; $("#lbImg").src=g.src; $("#lbImg").alt=g.title||""; $("#lbCap").textContent=(g.title||"")+(g.credit?" · GFX by "+g.credit:""); lb.hidden=false; };
+const lbOpen = e => { const f=e.target.closest("figure[data-i]"); if(f) lbShow(+f.dataset.i); };
+$("#gStrip").addEventListener("click",lbOpen); $("#gGrid").addEventListener("click",lbOpen);
+$("#lbX").addEventListener("click",()=>lb.hidden=true); $("#lbP").addEventListener("click",()=>lbShow(lbI-1)); $("#lbN").addEventListener("click",()=>lbShow(lbI+1));
+lb.addEventListener("click",e=>{ if(e.target===lb) lb.hidden=true; });
+document.addEventListener("keydown",e=>{ if(lb.hidden) return; if(e.key==="Escape") lb.hidden=true; if(e.key==="ArrowLeft") lbShow(lbI-1); if(e.key==="ArrowRight") lbShow(lbI+1); });
+
+$("#copy").addEventListener("click", async e => { try { await navigator.clipboard.writeText(VFG.discord); e.target.textContent="Copied!"; } catch { e.target.textContent="Copy failed: select the link above"; } setTimeout(()=>e.target.textContent="Copy invite link",2000); });
+
+/* build a team + compare */
+const SLOTS=[["QBs","QB"],["WRs","WR 1"],["WRs","WR 2"],["WRs","WR 3"],["TEs","TE"],["OLs","OL 1"],["OLs","OL 2"],["DEFs","DEF 1"],["DEFs","DEF 2"],["DEFs","DEF 3"],["DEFs","DEF 4"],["Kickers","K"]];
+const key=n=>String(n).toLowerCase();
+const line=(pos,r)=>({QBs:`${r[5]} yds · ${r[6]} TD · ${r[7]} INT`,WRs:`${r[3]} rec · ${r[4]} yds · ${r[5]} TD`,TEs:`${r[3]} rec · ${r[4]} yds · ${r[5]} TD`,DEFs:`${r[3]} tkl · ${r[4]} INT · ${r[7]} sacks`,OLs:`${r[5]} blocked · ${r[3]} sacks allowed`,Kickers:`${r[3]}/${r[4]} FG`})[pos];
+let team=[];try{team=JSON.parse(localStorage.getItem("vfgTeam")||"[]")}catch{}
+if(!Array.isArray(team)||team.length!==SLOTS.length) team=SLOTS.map(()=>"");
+const save=()=>{try{localStorage.setItem("vfgTeam",JSON.stringify(team))}catch{}};
+const findRow=(pos,name)=>ALLTIME[pos].find(r=>key(r[0])===key(name));
+const drawBuild=()=>{
+  $("#slots").innerHTML=SLOTS.map(([pos,lab],i)=>{const used=new Set(team.filter((n,j)=>n&&j!==i&&SLOTS[j][0]===pos).map(key));const r=team[i]&&findRow(pos,team[i]);
+   return `<div class="slot"><label for="sl${i}">${lab}<span>${COLS[pos].label}</span></label><select id="sl${i}" data-i="${i}"><option value="">Pick a player</option>${ALLTIME[pos].filter(p=>!used.has(key(p[0]))).map(p=>`<option value="${esc(p[0])}"${r&&key(p[0])===key(team[i])?" selected":""}>${esc(p[0])}</option>`).join("")}</select><small>${r?esc(line(pos,r)):""}</small></div>`}).join("");
+  const sum={pass:0,ptd:0,rec:0,rtd:0,tkl:0,int:0,sk:0,fg:0},filled=team.filter(Boolean).length;
+  SLOTS.forEach(([pos],i)=>{const r=team[i]&&findRow(pos,team[i]);if(!r)return;if(pos==="QBs"){sum.pass+=r[5];sum.ptd+=r[6]}if(pos==="WRs"||pos==="TEs"){sum.rec+=r[4];sum.rtd+=r[5]}if(pos==="DEFs"){sum.tkl+=r[3];sum.int+=r[4];sum.sk+=r[7]}if(pos==="Kickers")sum.fg+=r[3]});
+  $("#bSum").innerHTML=`<h3>Your team · ${filled}/12</h3><dl><dt>Passing yards</dt><dd>${sum.pass.toLocaleString()}</dd><dt>Passing TDs</dt><dd>${sum.ptd}</dd><dt>Receiving yards</dt><dd>${sum.rec.toLocaleString()}</dd><dt>Receiving TDs</dt><dd>${sum.rtd}</dd><dt>Tackles</dt><dd>${sum.tkl}</dd><dt>Interceptions</dt><dd>${sum.int}</dd><dt>Sacks</dt><dd>${sum.sk}</dd><dt>Field goals</dt><dd>${sum.fg}</dd></dl><p style="color:var(--mute);font-size:14px;margin:12px 0 0">All-time career totals. Your picks are saved in this browser.</p>`;
+};
+$("#slots").addEventListener("change",e=>{const sel=e.target.closest("select");if(!sel)return;team[+sel.dataset.i]=sel.value;save();drawBuild();});
+$("#bClear").addEventListener("click",()=>{team=SLOTS.map(()=>"");save();drawBuild();});
+$("#bCopy").addEventListener("click",async e=>{const txt="My all-time VFG team\n"+SLOTS.map(([,l],i)=>`${l}: ${team[i]||"—"}`).join("\n");try{await navigator.clipboard.writeText(txt);e.target.textContent="Copied!"}catch{e.target.textContent="Copy failed"}setTimeout(()=>e.target.textContent="Copy team for Discord",2000);});
+const allNames=[...new Map(Object.values(ALLTIME).flat().map(r=>[key(r[0]),r[0]])).values()].sort((a,b)=>a.localeCompare(b));
+$("#allPl").innerHTML=allNames.map(n=>`<option value="${esc(n)}">`).join("");
+const drawCmp=()=>{
+  const a=$("#c1").value.trim(),b=$("#c2").value.trim();
+  if(!a||!b){$("#cmp").innerHTML=`<div class="empty"><h3>Pick two players</h3>Start typing a name in each box, or pick from your team above.</div>`;return}
+  const low=new Set(["INT","Sacks allowed"]);let html="";
+  for(const [pos,c] of Object.entries(COLS)){const ra=findRow(pos,a),rb=findRow(pos,b);if(!ra&&!rb)continue;
+    const ca=ra?c.row(ra):c.h.map(()=>"—"),cb=rb?c.row(rb):c.h.map(()=>"—");
+    const lowPos=pos==="QBs"?new Set(["INT"]):pos==="OLs"?new Set(["Sacks allowed"]):new Set();
+    html+=`<h3 style="margin:22px 0 10px">${c.label}</h3><div class="scroll"><table class="cmp"><thead><tr><th class="n">${esc(ra?ra[0]:a)}</th><th>Stat</th><th>${esc(rb?rb[0]:b)}</th></tr></thead><tbody>${c.h.map((h,i)=>{const x=sval(ca[i]),y=sval(cb[i]),both=ra&&rb&&x!==y&&h!=="GP";const aw=both&&(lowPos.has(h)?x<y:x>y),bw=both&&!aw;return `<tr><td class="n">${aw?`<b>${esc(ca[i])}</b>`:esc(ca[i])}</td><td>${h}</td><td>${bw?`<b>${esc(cb[i])}</b>`:esc(cb[i])}</td></tr>`}).join("")}</tbody></table></div>`}
+  $("#cmp").innerHTML=html||`<div class="empty"><h3>No stats found</h3>Check the spelling. Names must match the list.</div>`;
+};
+["#c1","#c2"].forEach(id=>$(id).addEventListener("input",drawCmp));
+
+/* live data from Google Sheets */
+const ALIAS={zupmuk:"alam ali zupmuk",Miles:"miles astro1goat astro3goat",kindfaze:"mega megaballz kindfaze",Thizzboy:"thissboy thissboy9 thissboy9alt thizz thizzboy thizzboy9alt itzthizzman thizzyboi",Warstar:"warstar ayywarstar",Tappz:"tapps tappz tappzs tapzzz",Naugy:"naugy/mrz nuagy mrz1221 naugy",warywase:"wary warywase424 warywase896 warywase",Jaymerle:"jaymerle subto_jaymerle",jeaty:"jeaty fyjeaty",kenneth:"kenneth kennethyoidel kennethyondial",Kame:"kame ybkame ybxkame",Benmose:"ben benmoose benmooseblocker benmose benmosetablet",Tay:"tay tayy tayyy0009 tayyyy tayisecreltkoda tayisscretlykoda",Zazbug:"zazbug zazbug59",ToxicJuice:"toxicjucie toxicjuice toxicjuice576",Sealio:"sealio sealiomuncher",RobloxianSigmaSavesU:"robloxiansig robloxiansigmasavesu",Red123true:"red red123true",swagboyatms7:"swag swagboyatms7",william720:"william william720",sticky:"sticky stickyrobertbanks",desty:"desty flisverygood/desty flisverygood",DrD5P000:"drd5p000 drd5p0000",AKi5a_sad:"aki5_sad aki5a_sad",esdee:"alteriormotive/esdee alteriormotivve/esdee",Xcalliuss:"xcallius xcalliuss",V90i2:"v90i2 v9012",vzsonder:"vzsonder vzsonderr",Trollage:"trollage trollageboy",lock:"lock loc_kk",MrColor:"mrcolor mrcolor33 color",Koda:"koda kodaderp21",trelly:"trelly phantomtrelly",NF_GRIM7:"nf_grim7 nfgrim",NicholasIsBack:"nicholas_isback nicholasisback",wife:"wife wifebeater wifebxater"};
+const AL={};for(const [c,l] of Object.entries(ALIAS)) for(const n of l.split(" ")) AL[n]=c;
+const canon=n=>AL[String(n).trim().toLowerCase()]||String(n).trim();
+const parseCSV=t=>t.split(/\r?\n/).filter(Boolean).map(l=>{const o=[];let c="",q=false;for(let i=0;i<l.length;i++){const ch=l[i];if(ch=='"'){if(q&&l[i+1]=='"'){c+='"';i++}else q=!q}else if(ch==','&&!q){o.push(c);c=""}else c+=ch}o.push(c);return o.map(v=>v.trim())});
+const gviz=async(id,tab)=>{const r=await fetch(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(tab)}`);if(!r.ok) throw new Error(tab);return parseCSV(await r.text())};
+const objs=rows=>{const h=rows[0].map(x=>x.toLowerCase());return rows.slice(1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]??""])))};
+const n0=v=>{const x=parseFloat(String(v||"").replace(/[,%]/g,""));return isFinite(x)?x:0};
+const STATCOLS={QBs:["GP","COMP","ATT","YDS","TDS","INT","LONG"],WRs:["GP","CATCHES","YDS","TDS","LONG"],TEs:["GP","CATCHES","YDS","TDS","LONG"],DEFs:["GP","TACKLES","INT","DEF TD","SAFETIES","SACKS"],OLs:["GP","SKS/ALL","Plays","Plays Blocked"],Kickers:["GP","GOOD","ATT","LONG"]};
+const loadLive=async()=>{
+  let changed=false;
+  if(LIVE.leagueSheet){
+    try{const t=objs(await gviz(LIVE.leagueSheet,"Franchises")).filter(o=>o.team);if(t.length){VFG.teams=t.map(o=>({name:o.team,abbr:o.code||o.team.slice(0,3).toUpperCase(),color:o.color,owner:o.owner,user:o.username,roster:n0(o.roster),w:n0(o.w),l:n0(o.l)}));changed=true}}catch(e){}
+    try{const t=objs(await gviz(LIVE.leagueSheet,"Transactions")).filter(o=>o.type||o.details);if(t.length){VFG.news=t.map(o=>({date:o.date,title:o.player?`${o.type}: ${o.player}${o.team?" · "+o.team:""}`:(o.type||"Update"),body:o.details}));changed=true}}catch(e){}
+    try{const t=objs(await gviz(LIVE.leagueSheet,"Schedule")).filter(o=>o.away&&o.home);if(t.length){VFG.games=t.map(o=>({id:o.game,week:n0(o.week),date:o.date,away:o.away,home:o.home,as:o["away score"],hs:o["home score"]}));changed=true}}catch(e){}
+  }
+  if(LIVE.statsSheet){
+    for(const [pos,cols] of Object.entries(STATCOLS)){
+      try{const rows=await gviz(LIVE.statsSheet,pos);const h=rows.find(r=>r.includes("NAME"));if(!h) continue;const ni=h.indexOf("NAME"),idx=cols.map(c=>h.indexOf(c));
+        const list=[];for(const r of rows){const nm=(r[ni]||"").trim();if(!nm||nm==="NAME")continue;const v=idx.map(i=>i<0?0:n0(r[i]));if(!v[0]&&!v.slice(1).some(Boolean))continue;list.push([canon(nm),"4",...v])}
+        if(!list.length) continue; changed=true;
+        VFG.leaders[pos]=list.sort((a,b)=>b[COLS[pos].sort+2]-a[COLS[pos].sort+2]);
+        for(const row of list){const ex=ALLTIME[pos].find(x=>key(x[0])===key(row[0]));if(!ex){ALLTIME[pos].push(row);continue}if(!ex[1].includes("4"))ex[1]+="4";cols.forEach((c,j)=>{ex[j+2]=c==="LONG"?Math.max(ex[j+2],row[j+2]):ex[j+2]+row[j+2]})}
+      }catch(e){}
+    }
+  }
+  if(changed){drawTeams();drawStand();drawSched();drawStats();drawBuild();drawNews();allNamesRefresh();}
+};
+const allNamesRefresh=()=>{$("#allPl").innerHTML=[...new Map(Object.values(ALLTIME).flat().map(r=>[key(r[0]),r[0]])).values()].sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}">`).join("")};
+loadLive();
+
+/* routing */
+const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join"];
+const nav = $("#nav"), menu = $("#menu");
+const route = () => {
+  const h = location.hash.slice(1); const p = pages.includes(h) ? h : "home";
+  pages.forEach(x => $("#p-"+x).classList.toggle("on", x===p));
+  nav.querySelectorAll("a").forEach(a => a.getAttribute("href")==="#"+p ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
+  nav.classList.remove("open"); menu.setAttribute("aria-expanded","false");
+  if (h) window.scrollTo(0,0);
+};
+menu.addEventListener("click", () => { const o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", o); });
+window.addEventListener("hashchange", route);
+
+drawTeams(); drawStand(); drawSched(); drawStats(); drawBuild(); drawCmp(); route();
+}
+</script>
+</body>
+</html>
