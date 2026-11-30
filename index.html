@@ -518,7 +518,7 @@ $("#allPl").innerHTML=allNames.map(n=>`<option value="${esc(n)}">`).join("");
 const drawCmp=()=>{
   const a=$("#c1").value.trim(),b=$("#c2").value.trim();
   const known=n=>Object.values(ALLTIME).some(l=>l.some(r=>key(r[0])===key(n)));
-  const miss=[a,b].filter(n=>n&&!known(n));
+  const miss=a&&b?[a,b].filter(n=>!known(n)):[];
   if(miss.length){$("#cmp").innerHTML=`<div class="empty"><h3>No player called “${esc(miss[0])}”</h3>Pick a name from the list as you type.</div>`;return}
   if(!a||!b){$("#cmp").innerHTML=`<div class="empty"><h3>Pick two players</h3>Start typing a name in each box, or pick from your team above.</div>`;return}
   const low=new Set(["INT","Sacks allowed"]);let html="";
