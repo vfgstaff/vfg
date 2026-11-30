@@ -507,7 +507,7 @@ const drawBuild=()=>{
   const rows=[["Players","n"],["Passing yards","pass"],["Passing TDs","ptd"],["Receiving yards","rec"],["Receiving TDs","rtd"],["Tackles","tkl"],["Interceptions","int"],["Sacks","sk"],["Field goals","fg"]];
   let wa=0,wb=0;
   const body=rows.map(([l,k])=>{const a=A[k],b=B[k];const aw=k!=="n"&&a>b,bw=k!=="n"&&b>a;if(aw)wa++;if(bw)wb++;const f=v=>v.toLocaleString();return `<tr><td>${l}</td><td class="n">${aw?`<b>${f(a)}</b>`:f(a)}</td><td class="n">${bw?`<b>${f(b)}</b>`:f(b)}</td></tr>`}).join("");
-  const edge=(A.n||B.n)?(wa===wb?"Dead even":`${esc(wa>wb?names[0]:names[1])} wins ${Math.max(wa,wb)} of 8 categories`):"Pick players to compare";
+  const edge=!A.n&&!B.n?"Pick players for both teams":!A.n||!B.n?`Fill out ${esc(!A.n?names[0]:names[1])} to compare`:(wa===wb?"Dead even":`${esc(wa>wb?names[0]:names[1])} wins ${Math.max(wa,wb)} of 8 categories`);
   $("#bSum").innerHTML=`<h3>Head to head</h3><p style="margin:4px 0 10px;font-weight:600">${edge}</p><table class="cmp"><thead><tr><th>Stat</th><th class="n">${esc(names[0])}</th><th class="n">${esc(names[1])}</th></tr></thead><tbody>${body}</tbody></table><p style="color:var(--mute);font-size:14px;margin:12px 0 0">All-time career totals. Both teams are saved in this browser.</p>`;
 };
 $("#tTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;act=+b.dataset.t;drawBuild();});
