@@ -219,6 +219,9 @@ footer img{height:40px;mix-blend-mode:lighten}footer .fl{display:flex;align-item
 .pgrid span{display:block;font-size:12px;color:var(--mute)}.pgrid b{font:800 22px "Barlow Condensed"}
 .pgrid div.on{border-color:var(--ink)}
 .pnote{color:var(--mute);font-size:13px;margin:18px 0 0}
+#profAv{float:right;width:150px;height:150px;margin:44px 0 6px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);object-fit:contain}
+#prof .rbx{color:var(--ink);font-weight:600}
+@media (max-width:520px){#profAv{width:104px;height:104px;margin-top:48px}}
 </style>
 </head>
 <body>
@@ -633,9 +636,28 @@ const openProfile = name => {
   }
   if (!parts) return;
   const s4 = Object.entries(VFG.leaders||{}).filter(([,l])=>l.some(x=>key(x[0])===k)).map(([p])=>COLS[p].label);
-  $("#profBody").innerHTML = `<div class="phead">${nameBtn(name).replace('<button class="pn" type="button"','<div class="pn big"').replace(/<\/button>$/,"</div>")}<p>${[...seasons].sort().map(s=>"Season "+s).join(" · ")}${s4.length?` · Season ${VFG.season} (${s4.join(", ")})`:""}</p></div>${parts}<p class="pnote">Career totals from the VFG season stat sheets. Alt and old names are combined.</p>`;
+  $("#profBody").innerHTML = `<div class="phead"><img id="profAv" alt="" hidden>${nameBtn(name).replace('<button class="pn" type="button"','<div class="pn big"').replace(/<\/button>$/,"</div>")}<p>${[...seasons].sort().map(s=>"Season "+s).join(" · ")}${s4.length?` · Season ${VFG.season} (${s4.join(", ")})`:""}</p></div>${parts}<p class="pnote">Career totals from the VFG season stat sheets. Alt and old names are combined.</p>`;
   if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open","");
-  loadPfps();
+  loadPfps(); profAvatar(name);
+};
+/* the full Roblox avatar on a profile (names are Roblox usernames; PFP_ID covers ones that aren't) */
+const profAvatar = async name => {
+  const img = $("#profAv"); if (!img) return;
+  try {
+    const lc = Object.fromEntries(Object.entries(PFP_ID).map(([n,id]) => [n.toLowerCase(), id]));
+    let id = lc[String(name).toLowerCase()];
+    if (!id && /^[A-Za-z0-9_]{3,20}$/.test(name)) {
+      const r = await fetch("https://users.roproxy.com/v1/usernames/users", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ usernames: [name], excludeBannedUsers: false }) });
+      if (r.ok) id = ((await r.json()).data[0] || {}).id;
+    }
+    if (!id) return;
+    const t = await fetch(`https://thumbnails.roproxy.com/v1/users/avatar?userIds=${id}&size=420x420&format=Png&isCircular=false`);
+    const u = t.ok ? (await t.json()).data[0] : null;
+    if (!u || u.state !== "Completed" || $("#profAv") !== img) return;
+    img.src = u.imageUrl; img.alt = `${name}'s Roblox avatar`; img.hidden = false;
+    const a = document.createElement("a"); a.href = `https://www.roblox.com/users/${id}/profile`; a.target = "_blank"; a.rel = "noopener"; a.className = "rbx"; a.textContent = "Roblox profile ↗";
+    const p = $("#profBody .phead p"); if (p) p.append(" · ", a);
+  } catch (e) {}
 };
 $("#statTabs").addEventListener("click", e => { const b=e.target.closest("button"); if(!b) return; cat=b.dataset.c; sortK=null; sortDir=-1; drawStats(); });
 $("#scope").addEventListener("click", e => { const b=e.target.closest("button"); if(!b) return; scope=b.dataset.s; drawStats(); });
