@@ -312,7 +312,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -358,11 +358,6 @@
     },
     {
      "name": "BrokenFaucet812",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     },
@@ -766,6 +761,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796153782,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat was released by the Las Vegas Raiders."
+  },
   {
    "ts": 1796150904,
    "date": "Dec 1",
@@ -1178,14 +1180,7 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
    "body": "Mr_noobtotw signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091528,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 15leeks · Cincinnati Bengals",
-   "body": "15leeks signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T18:49:14+00:00"
+ "updated": "2026-12-01T19:37:00+00:00"
 }
