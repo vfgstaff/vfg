@@ -69,11 +69,27 @@
    ]
   },
   {
+   "name": "Baltimore Ravens",
+   "color": "#241773",
+   "owner": "nerfkurothree3",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "nerfkurothree3",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Cincinnati Bengals",
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -125,11 +141,6 @@
     {
      "name": "Demon grabs the milk",
      "user": "corruptdemon_",
-     "role": ""
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
      "role": ""
     }
    ]
@@ -675,6 +686,20 @@
  ],
  "news": [
   {
+   "ts": 1796092828,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: urcasualplayer0 · Cincinnati Bengals",
+   "body": "urcasualplayer0 demanded out of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796092748,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "nerfkurothree3 is the new Franchise Owner of the Baltimore Ravens."
+  },
+  {
    "ts": 1796092232,
    "date": "Nov 30",
    "type": "Signing",
@@ -1079,21 +1104,7 @@
    "type": "Signing",
    "title": "Signing: BrokenFaucet812 · New England Patriots",
    "body": "BrokenFaucet812 signed with the New England Patriots."
-  },
-  {
-   "ts": 1796085555,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: loc_kk · Las Vegas Raiders",
-   "body": "loc_kk signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796085488,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: loc_kk · Washington Commanders",
-   "body": "loc_kk demanded out of the Washington Commanders."
   }
  ],
- "updated": "2026-12-01T02:30:41+00:00"
+ "updated": "2026-12-01T02:40:41+00:00"
 }
