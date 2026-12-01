@@ -73,7 +73,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -120,6 +120,11 @@
     {
      "name": "123Dontmindme12",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "Demon grabs the milk",
+     "user": "corruptdemon_",
      "role": ""
     }
    ]
@@ -670,6 +675,13 @@
  ],
  "news": [
   {
+   "ts": 1796092054,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Demon grabs the milk · Cincinnati Bengals",
+   "body": "Demon grabs the milk (corruptdemon_) signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796091998,
    "date": "Nov 30",
    "type": "Release",
@@ -1081,14 +1093,7 @@
    "type": "Demand",
    "title": "Demand: Red123true · Cincinnati Bengals",
    "body": "Red123true demanded out of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796085107,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: MundoAlex08 · Las Vegas Raiders",
-   "body": "MundoAlex08 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T02:26:41+00:00"
+ "updated": "2026-12-01T02:28:41+00:00"
 }
