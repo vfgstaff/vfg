@@ -216,7 +216,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -262,6 +262,11 @@
     },
     {
      "name": "BrokenFaucet812",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -512,7 +517,7 @@
    "color": "#5A1414",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -538,11 +543,6 @@
     },
     {
      "name": "anti_warp",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -660,6 +660,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796090939,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796090915,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Astro3goat · Washington Commanders",
+   "body": "Astro3goat was released by the Washington Commanders."
+  },
   {
    "ts": 1796090802,
    "date": "Nov 30",
@@ -1065,21 +1079,7 @@
    "type": "Signing",
    "title": "Signing: DrD5p000 · Las Vegas Raiders",
    "body": "DrD5p000 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796080270,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: breakxu · Kansas City Chiefs",
-   "body": "breakxu signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796079300,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: DrD5p000 · New Orleans Saints",
-   "body": "DrD5p000 demanded out of the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:07:15+00:00"
+ "updated": "2026-12-01T02:09:15+00:00"
 }
