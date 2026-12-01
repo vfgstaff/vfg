@@ -210,11 +210,6 @@
      "role": ""
     },
     {
-     "name": "StickyRobertBanks",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "15leeks",
      "user": "",
      "role": ""
@@ -243,6 +238,11 @@
      "name": "Tandon02",
      "user": "",
      "role": ""
+    },
+    {
+     "name": "Deadgoofys9",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -251,7 +251,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -297,11 +297,6 @@
     },
     {
      "name": "veMir",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Deadgoofys9",
      "user": "",
      "role": ""
     },
@@ -767,6 +762,27 @@
  ],
  "news": [
   {
+   "ts": 1796143926,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: StickyRobertBanks · Jacksonville Jaguars",
+   "body": "StickyRobertBanks was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796143910,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Deadgoofys9 · Jacksonville Jaguars",
+   "body": "Deadgoofys9 signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796143879,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: Deadgoofys9 · Kansas City Chiefs",
+   "body": "Deadgoofys9 demanded out of the Kansas City Chiefs."
+  },
+  {
    "ts": 1796143219,
    "date": "Dec 1",
    "type": "Release",
@@ -1164,28 +1180,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · Las Vegas Raiders",
    "body": "Astro3goat signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796090915,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Astro3goat · Washington Commanders",
-   "body": "Astro3goat was released by the Washington Commanders."
-  },
-  {
-   "ts": 1796090802,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: flooduh · Cincinnati Bengals",
-   "body": "flooduh signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796090713,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: 850hitem · Washington Commanders",
-   "body": "850hitem demanded out of the Washington Commanders."
   }
  ],
- "updated": "2026-12-01T16:40:38+00:00"
+ "updated": "2026-12-01T16:52:38+00:00"
 }
