@@ -508,7 +508,7 @@
    "color": "#5A1414",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -516,11 +516,6 @@
      "name": "Tappzzzzzzz",
      "user": "",
      "role": "FO"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "GM"
     },
     {
      "name": "850hitem",
@@ -666,6 +661,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796085488,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: loc_kk · Washington Commanders",
+   "body": "loc_kk demanded out of the Washington Commanders."
+  },
   {
    "ts": 1796085339,
    "date": "Nov 30",
@@ -1078,14 +1080,7 @@
    "type": "Signing",
    "title": "Signing: woo · Arizona Cardinals",
    "body": "woo (milltickt) signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796062793,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Megami_Sunyto · Kansas City Chiefs",
-   "body": "Megami_Sunyto signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-01T00:36:02+00:00"
+ "updated": "2026-12-01T00:39:01+00:00"
 }
