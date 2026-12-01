@@ -175,7 +175,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -227,6 +227,11 @@
     {
      "name": "Mr_noobtotw",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "oxy",
+     "user": "qzroy",
      "role": ""
     }
    ]
@@ -737,6 +742,13 @@
  ],
  "news": [
   {
+   "ts": 1796096224,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: oxy · Jacksonville Jaguars",
+   "body": "oxy (qzroy) signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796095018,
    "date": "Nov 30",
    "type": "Signing",
@@ -1148,14 +1160,7 @@
    "type": "Demand",
    "title": "Demand: BrokenFaucet812 · New England Patriots",
    "body": "BrokenFaucet812 demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796088179,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Las Vegas Raiders",
-   "body": "Wifebxater signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T03:18:41+00:00"
+ "updated": "2026-12-01T03:38:41+00:00"
 }
