@@ -73,7 +73,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -119,6 +119,11 @@
     },
     {
      "name": "15leeks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "sup27237",
      "user": "",
      "role": ""
     },
@@ -675,6 +680,41 @@
  ],
  "news": [
   {
+   "ts": 1796091880,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Almighty · Cincinnati Bengals",
+   "body": "Almighty was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091800,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Almighty · Cincinnati Bengals",
+   "body": "Almighty signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091793,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091793,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: sup27237 · Cincinnati Bengals",
+   "body": "sup27237 signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091771,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
+  },
+  {
    "ts": 1796091552,
    "date": "Nov 30",
    "type": "Signing",
@@ -1058,42 +1098,7 @@
    "type": "Signing",
    "title": "Signing: anti_warp · Washington Commanders",
    "body": "anti_warp signed with the Washington Commanders."
-  },
-  {
-   "ts": 1796083275,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: fwly · Philadelphia Eagles",
-   "body": "fwly signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796083206,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: AGB_tfue · Las Vegas Raiders",
-   "body": "AGB_tfue signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796083194,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: cja_u · New England Patriots",
-   "body": "cja_u was named Head Coach of the New England Patriots."
-  },
-  {
-   "ts": 1796083180,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: Wifebxater · New Orleans Saints",
-   "body": "Wifebxater was named General Manager of the New Orleans Saints."
-  },
-  {
-   "ts": 1796083154,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: snaples · New England Patriots",
-   "body": "snaples was named General Manager of the New England Patriots."
   }
  ],
- "updated": "2026-12-01T02:20:41+00:00"
+ "updated": "2026-12-01T02:24:41+00:00"
 }
