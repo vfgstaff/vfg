@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -236,11 +236,6 @@
     },
     {
      "name": "Deadgoofys9",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tandon02",
      "user": "",
      "role": ""
     }
@@ -767,6 +762,13 @@
  ],
  "news": [
   {
+   "ts": 1796154276,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Tandon02 · Jacksonville Jaguars",
+   "body": "Tandon02 was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796153861,
    "date": "Dec 1",
    "type": "Signing",
@@ -1178,14 +1180,7 @@
    "type": "Release",
    "title": "Release: Mr_noobtotw · Cincinnati Bengals",
    "body": "Mr_noobtotw was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091552,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Arizona Cardinals",
-   "body": "xXGamingwitAustinXx signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T19:39:00+00:00"
+ "updated": "2026-12-01T19:45:00+00:00"
 }
