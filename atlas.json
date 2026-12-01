@@ -68,7 +68,7 @@
    "color": "#241773",
    "owner": "nerfkurothree3",
    "user": "",
-   "roster": 4,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -85,10 +85,20 @@
     {
      "name": "sup27237",
      "user": "",
-     "role": ""
+     "role": "AC"
     },
     {
      "name": "AmyIsCool475",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "MrBeastBoy58383",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "3kFlyShrimp",
      "user": "",
      "role": ""
     }
@@ -722,6 +732,27 @@
  ],
  "news": [
   {
+   "ts": 1796094462,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 3kFlyShrimp · Baltimore Ravens",
+   "body": "3kFlyShrimp signed with the Baltimore Ravens."
+  },
+  {
+   "ts": 1796094429,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: sup27237 · Baltimore Ravens",
+   "body": "sup27237 was named Assistant Coach of the Baltimore Ravens."
+  },
+  {
+   "ts": 1796094404,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: MrBeastBoy58383 · Baltimore Ravens",
+   "body": "MrBeastBoy58383 signed with the Baltimore Ravens."
+  },
+  {
    "ts": 1796093649,
    "date": "Nov 30",
    "type": "Signing",
@@ -1119,28 +1150,7 @@
    "type": "Promotion",
    "title": "Promotion: AyyWarstar · Philadelphia Eagles",
    "body": "AyyWarstar was named Head Coach of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796087657,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Las Vegas Raiders",
-   "body": "Eli6is signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796087293,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Las Vegas Raiders",
-   "body": "XenLorex signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796086893,
-   "date": "Nov 30",
-   "type": "Suspension",
-   "title": "Suspension: Eli6is",
-   "body": "Eli6is was suspended indefinitely."
   }
  ],
- "updated": "2026-12-01T02:54:41+00:00"
+ "updated": "2026-12-01T03:08:41+00:00"
 }
