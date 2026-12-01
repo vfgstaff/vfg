@@ -73,7 +73,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -103,16 +103,6 @@
      "role": ""
     },
     {
-     "name": "Tandon02",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "EpiclyBaconHair1",
      "user": "",
      "role": ""
@@ -128,7 +118,7 @@
      "role": ""
     },
     {
-     "name": "Mr_noobtotw",
+     "name": "123Dontmindme12",
      "user": "",
      "role": ""
     }
@@ -680,6 +670,48 @@
  ],
  "news": [
   {
+   "ts": 1796091998,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Tandon02 · Cincinnati Bengals",
+   "body": "Tandon02 was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091949,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Almighty · Cincinnati Bengals",
+   "body": "Almighty was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091936,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Almighty · Cincinnati Bengals",
+   "body": "Almighty signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091932,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091931,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 123Dontmindme12 · Cincinnati Bengals",
+   "body": "123Dontmindme12 signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091901,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: flooduh · Cincinnati Bengals",
+   "body": "flooduh was released by the Cincinnati Bengals."
+  },
+  {
    "ts": 1796091880,
    "date": "Nov 30",
    "type": "Release",
@@ -1056,49 +1088,7 @@
    "type": "Signing",
    "title": "Signing: MundoAlex08 · Las Vegas Raiders",
    "body": "MundoAlex08 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796085004,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Kingkrusher06 · Philadelphia Eagles",
-   "body": "Kingkrusher06 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796084336,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Boogiedownjayy · New England Patriots",
-   "body": "Boogiedownjayy signed with the New England Patriots."
-  },
-  {
-   "ts": 1796084117,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Boogiedownjayy · Washington Commanders",
-   "body": "Boogiedownjayy was released by the Washington Commanders."
-  },
-  {
-   "ts": 1796083927,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Washington Commanders",
-   "body": "Astro3goat signed with the Washington Commanders."
-  },
-  {
-   "ts": 1796083727,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: Astro3goat · New England Patriots",
-   "body": "Astro3goat demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796083586,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: anti_warp · Washington Commanders",
-   "body": "anti_warp signed with the Washington Commanders."
   }
  ],
- "updated": "2026-12-01T02:24:41+00:00"
+ "updated": "2026-12-01T02:26:41+00:00"
 }
