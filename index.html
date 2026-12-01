@@ -97,6 +97,7 @@ ol.steps{padding:0;margin:0}
 .badge{flex:none;width:52px;height:52px;border-radius:10px;display:grid;place-items:center;font:800 20px "Barlow Condensed";color:#fff}
 .team.open{border-style:dashed;background:transparent}
 .badge{background:var(--ink);color:var(--bg)}
+.st{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:color-mix(in oklab,var(--tc) 55%,var(--ink))}.st .badge{width:34px;height:28px;font-size:14px;border-radius:6px}
 .roster{height:6px;border-radius:3px;background:var(--line);margin:8px 0 4px;overflow:hidden}.roster i{display:block;height:100%;background:var(--ink)}
 .team.open .badge{background:transparent;border:2px dashed var(--line);color:var(--mute)}
 .team b{display:block;font:800 20px/1.1 "Barlow Condensed"}
@@ -407,6 +408,7 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okColor = c => /^#[0-9a-f]{6}$/i.test(c||"") ? c : null;
 const badgeStyle = t => { const c=okColor(t.color); if(!c) return ""; const n=parseInt(c.slice(1),16), L=(0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255; return `background:${c};color:${L>0.6?"#000":"#fff"};`; };
+const schedTeam = n => { const t=VFG.teams.find(x=>x.name===n||x.abbr===n); const c=t&&okColor(t.color); if(!c) return esc(n); return `<span class="st" style="--tc:${c}"><span class="badge" style="${badgeStyle(t)}">${esc(t.abbr)}</span>${esc(t.name)}</span>`; };
 
 ["#lg1","#lg2","#lg3"].forEach(id => $(id).src = LOGO);
 ["#dc0","#dc1"].forEach(id => $(id).href = VFG.discord);
@@ -459,7 +461,7 @@ const drawStand = () => {
 const drawSched = () => {
   if (!VFG.games.length) { $("#sched").innerHTML = `<div class="empty"><h3>Week 1 matchups are coming</h3>The Season ${VFG.season} schedule will be posted here and in the Discord once all 16 franchises are set. Each game has a game number, which teams use when they report the final score.</div>`; return; }
   const weeks = [...new Set(VFG.games.map(g=>g.week))].sort((a,b)=>a-b);
-  $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${esc(g.away)}</td><td class="n">${g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${esc(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
+  $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${schedTeam(g.away)}</td><td class="n">${g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${schedTeam(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
 };
 
 /* All-time totals from the VFG S1, S2 and S3 stat sheets (S4 adds on as it fills in).
