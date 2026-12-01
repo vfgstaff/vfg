@@ -542,14 +542,14 @@
      "role": "FO"
     },
     {
-     "name": "AGB_tfue",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "Tankyfrfrf",
      "user": "",
-     "role": ""
+     "role": "GM"
+    },
+    {
+     "name": "AGB_tfue",
+     "user": "",
+     "role": "HC"
     }
    ]
   },
@@ -731,6 +731,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796094977,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: AGB_tfue · San Francisco 49ers",
+   "body": "AGB_tfue was named Head Coach of the San Francisco 49ers."
+  },
+  {
+   "ts": 1796094969,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: Tankyfrfrf · San Francisco 49ers",
+   "body": "Tankyfrfrf was named General Manager of the San Francisco 49ers."
+  },
   {
    "ts": 1796094462,
    "date": "Nov 30",
@@ -1136,21 +1150,7 @@
    "type": "Signing",
    "title": "Signing: zerofearzzz7 · Philadelphia Eagles",
    "body": "zerofearzzz7 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796087911,
-   "date": "Nov 30",
-   "type": "Suspension",
-   "title": "Suspension: cte",
-   "body": "cte was suspended indefinitely."
-  },
-  {
-   "ts": 1796087889,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: AyyWarstar · Philadelphia Eagles",
-   "body": "AyyWarstar was named Head Coach of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-01T03:08:41+00:00"
+ "updated": "2026-12-01T03:16:41+00:00"
 }
