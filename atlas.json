@@ -191,7 +191,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -206,22 +206,12 @@
      "role": "HC"
     },
     {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "Txulps",
      "user": "",
      "role": ""
     },
     {
      "name": "Ryryon98fps",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "AGB_tfue",
      "user": "",
      "role": ""
     },
@@ -247,6 +237,11 @@
     },
     {
      "name": "Wifebxater",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "BrokenFaucet812",
      "user": "",
      "role": ""
     }
@@ -640,6 +635,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796088384,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: urcasualplayer0 · Las Vegas Raiders",
+   "body": "urcasualplayer0 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796088368,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: AGB_tfue · Las Vegas Raiders",
+   "body": "AGB_tfue was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796088309,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: BrokenFaucet812 · Las Vegas Raiders",
+   "body": "BrokenFaucet812 signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796088279,
    "date": "Nov 30",
@@ -1038,28 +1054,7 @@
    "type": "Signing",
    "title": "Signing: Mewli777 · Tampa Bay Buccaneers",
    "body": "Mewli777 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796072631,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: blanna · Houston Texans",
-   "body": "blanna signed with the Houston Texans."
-  },
-  {
-   "ts": 1796072608,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 2222222222222222223s · Houston Texans",
-   "body": "2222222222222222223s signed with the Houston Texans."
-  },
-  {
-   "ts": 1796072556,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: NervousHeartt · Houston Texans",
-   "body": "NervousHeartt signed with the Houston Texans."
   }
  ],
- "updated": "2026-12-01T01:25:04+00:00"
+ "updated": "2026-12-01T01:27:04+00:00"
 }
