@@ -460,7 +460,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -476,11 +476,6 @@
     },
     {
      "name": "yoboicurry1",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "bIassic",
      "user": "",
      "role": ""
     },
@@ -766,6 +761,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796158039,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: bIassic · Philadelphia Eagles",
+   "body": "bIassic demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796155516,
    "date": "Dec 1",
@@ -1178,14 +1180,7 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
    "body": "Mr_noobtotw signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091793,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: sup27237 · Cincinnati Bengals",
-   "body": "sup27237 signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T20:07:00+00:00"
+ "updated": "2026-12-01T20:48:08+00:00"
 }
