@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -64,6 +64,11 @@
     },
     {
      "name": "StickyRobertBanks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Gumutic",
      "user": "",
      "role": ""
     }
@@ -646,6 +651,13 @@
  ],
  "news": [
   {
+   "ts": 1796088942,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Gumutic · Cincinnati Bengals",
+   "body": "Gumutic signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796088615,
    "date": "Nov 30",
    "type": "Signing",
@@ -1057,14 +1069,7 @@
    "type": "Demand",
    "title": "Demand: Ybxkame · Cincinnati Bengals",
    "body": "Ybxkame demanded out of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796073889,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: FreezeMud · Tampa Bay Buccaneers",
-   "body": "FreezeMud was named Head Coach of the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T01:31:04+00:00"
+ "updated": "2026-12-01T01:37:04+00:00"
 }
