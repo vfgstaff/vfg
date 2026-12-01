@@ -580,6 +580,19 @@ const n0=v=>{const x=parseFloat(String(v||"").replace(/[,%]/g,""));return isFini
 const STATCOLS={QBs:["GP","COMP","ATT","YDS","TDS","INT","LONG"],WRs:["GP","CATCHES","YDS","TDS","LONG"],TEs:["GP","CATCHES","YDS","TDS","LONG"],DEFs:["GP","TACKLES","INT","DEF TD","SAFETIES","SACKS"],OLs:["GP","SKS/ALL","Plays","Plays Blocked"],Kickers:["GP","GOOD","ATT","LONG"]};
 const loadLive=async()=>{
   let changed=false;
+  /* ATLAS: the league bot saves atlas.json here every couple of minutes (franchises, W-L, schedule, scores, news). */
+  try{const r=await fetch("atlas.json?t="+Date.now(),{cache:"no-store"});
+    if(r.ok){const A=await r.json();
+      if(Array.isArray(A.teams)&&A.teams.length){const ab=Object.fromEntries(VFG.teams.map(t=>[t.name,t.abbr]));
+        VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
+      if(Array.isArray(A.games)){VFG.games=A.games;changed=true}
+      if(A.series_note){const p=document.querySelector("#p-schedule .head p");if(p)p.textContent=A.series_note}
+      if(Array.isArray(A.news)&&A.news.length){
+        const auto=/^(Signing|Release|Demand|Promotion|Trade|Suspension|Gametime|Final)\b|claimed$|disbanded$/i;
+        const yr=new Date().getFullYear(), stamp=d=>{const t=Date.parse(`${d} ${yr} 12:00`);return isFinite(t)?t/1000:0};
+        const manual=VFG.news.filter(n=>!auto.test(n.title||"")).map(n=>({...n,ts:n.ts||stamp(n.date)}));
+        VFG.news=[...A.news,...manual].sort((a,b)=>(b.ts||0)-(a.ts||0));changed=true}
+    }}catch(e){}
   if(LIVE.leagueSheet){
     try{const t=objs(await gviz(LIVE.leagueSheet,"Franchises")).filter(o=>o.team);if(t.length){VFG.teams=t.map(o=>({name:o.team,abbr:o.code||o.team.slice(0,3).toUpperCase(),color:o.color,owner:o.owner,user:o.username,roster:n0(o.roster),w:n0(o.w),l:n0(o.l)}));changed=true}}catch(e){}
     try{const t=objs(await gviz(LIVE.leagueSheet,"Transactions")).filter(o=>o.type||o.details);if(t.length){VFG.news=t.map(o=>({date:o.date,title:o.player?`${o.type}: ${o.player}${o.team?" · "+o.team:""}`:(o.type||"Update"),body:o.details}));changed=true}}catch(e){}
