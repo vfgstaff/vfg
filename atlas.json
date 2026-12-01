@@ -312,7 +312,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -363,6 +363,11 @@
     },
     {
      "name": "AyyWarstar",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -761,6 +766,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796153861,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796153782,
    "date": "Dec 1",
@@ -1173,14 +1185,7 @@
    "type": "Signing",
    "title": "Signing: xXGamingwitAustinXx · Arizona Cardinals",
    "body": "xXGamingwitAustinXx signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796091540,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T19:37:00+00:00"
+ "updated": "2026-12-01T19:39:00+00:00"
 }
