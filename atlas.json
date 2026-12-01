@@ -68,7 +68,7 @@
    "color": "#241773",
    "owner": "nerfkurothree3",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -79,6 +79,11 @@
     },
     {
      "name": "anti_warp",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "sup27237",
      "user": "",
      "role": ""
     }
@@ -702,6 +707,13 @@
  ],
  "news": [
   {
+   "ts": 1796093162,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: sup27237 · Baltimore Ravens",
+   "body": "sup27237 signed with the Baltimore Ravens."
+  },
+  {
    "ts": 1796093077,
    "date": "Nov 30",
    "type": "Demand",
@@ -1113,14 +1125,7 @@
    "type": "Release",
    "title": "Release: Wifebxater · New Orleans Saints",
    "body": "Wifebxater was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796086756,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: XenLorex · New Orleans Saints",
-   "body": "XenLorex was released by the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:44:41+00:00"
+ "updated": "2026-12-01T02:46:41+00:00"
 }
