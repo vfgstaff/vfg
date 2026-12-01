@@ -68,7 +68,7 @@
    "color": "#241773",
    "owner": "nerfkurothree3",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -99,6 +99,11 @@
     },
     {
      "name": "3kFlyShrimp",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "DrewbieDrew14",
      "user": "",
      "role": ""
     }
@@ -732,6 +737,13 @@
  ],
  "news": [
   {
+   "ts": 1796095018,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: DrewbieDrew14 · Baltimore Ravens",
+   "body": "DrewbieDrew14 signed with the Baltimore Ravens."
+  },
+  {
    "ts": 1796094977,
    "date": "Nov 30",
    "type": "Promotion",
@@ -1143,14 +1155,7 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Las Vegas Raiders",
    "body": "Wifebxater signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796087990,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: zerofearzzz7 · Philadelphia Eagles",
-   "body": "zerofearzzz7 signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-01T03:16:41+00:00"
+ "updated": "2026-12-01T03:18:41+00:00"
 }
