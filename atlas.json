@@ -195,6 +195,11 @@
      "role": "FO"
     },
     {
+     "name": "EpiclyBaconHair1",
+     "user": "",
+     "role": "GM"
+    },
+    {
      "name": "tinu",
      "user": "",
      "role": ""
@@ -211,11 +216,6 @@
     },
     {
      "name": "Marsh1180",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "EpiclyBaconHair1",
      "user": "",
      "role": ""
     },
@@ -772,6 +772,13 @@
  ],
  "news": [
   {
+   "ts": 1796142197,
+   "date": "Dec 1",
+   "type": "Promotion",
+   "title": "Promotion: EpiclyBaconHair1 · Jacksonville Jaguars",
+   "body": "EpiclyBaconHair1 was named General Manager of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796140483,
    "date": "Dec 1",
    "type": "Signing",
@@ -1183,14 +1190,7 @@
    "type": "Signing",
    "title": "Signing: kennethyodiel · Philadelphia Eagles",
    "body": "kennethyodiel signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796089900,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Gumutic · Arizona Cardinals",
-   "body": "Gumutic signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T15:56:38+00:00"
+ "updated": "2026-12-01T16:24:38+00:00"
 }
