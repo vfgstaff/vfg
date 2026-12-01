@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -211,11 +211,6 @@
     },
     {
      "name": "StickyRobertBanks",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Marsh1180",
      "user": "",
      "role": ""
     },
@@ -772,6 +767,13 @@
  ],
  "news": [
   {
+   "ts": 1796143219,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Marsh1180 · Jacksonville Jaguars",
+   "body": "Marsh1180 was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796142431,
    "date": "Dec 1",
    "type": "Signing",
@@ -1183,14 +1185,7 @@
    "type": "Demand",
    "title": "Demand: 850hitem · Washington Commanders",
    "body": "850hitem demanded out of the Washington Commanders."
-  },
-  {
-   "ts": 1796090447,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Tandon02 · Cincinnati Bengals",
-   "body": "Tandon02 signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T16:28:38+00:00"
+ "updated": "2026-12-01T16:40:38+00:00"
 }
