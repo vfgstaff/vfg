@@ -398,6 +398,10 @@ const VFG = {
   start: "2026-12-01T00:00:00-06:00",
   discord: "https://discord.gg/yQdrahGafh",
   xmas: true,              // Christmas theme (snow + lights). Set false to turn off.
+  forfeits: [               // free wins: game number + winner (Saints disbanded)
+    {id:5, winner:"Philadelphia Eagles"},
+    {id:9, winner:"Pittsburgh Steelers"},
+  ],
   playoffSpots: 0,          // set e.g. 12 to draw a playoff cut line in standings
   teams: [
     // {name:"Team Name", abbr:"ABC", color:"#hex", owner:"Discord name", user:"username", roster:0, w:0, l:0},
@@ -408,8 +412,8 @@ const VFG = {
     {name:"Las Vegas Raiders",     abbr:"LV",  color:"#A5ACAF", owner:"Lefupajames",        user:"bossupjr",     roster:6, w:0, l:0},
     {name:"Los Angeles Rams",      abbr:"LAR", color:"#003594", owner:"Benmose",            user:"benmose",      roster:2, w:0, l:0},
     {name:"New England Patriots",  abbr:"NE",  color:"#002244", owner:"Thizzyboi",          user:"thizzinfu",    roster:8, w:0, l:0},
-    {name:"Philadelphia Eagles",   abbr:"PHI", color:"#004C54", owner:"mxy",                user:"yomxy",        roster:5, w:0, l:0},
-    {name:"Pittsburgh Steelers",   abbr:"PIT", color:"#FFB612", owner:"Mike",               user:"m1k30324",     roster:5, w:0, l:0},
+    {name:"Philadelphia Eagles",   abbr:"PHI", color:"#004C54", owner:"mxy",                user:"yomxy",        roster:5, w:1, l:0},
+    {name:"Pittsburgh Steelers",   abbr:"PIT", color:"#FFB612", owner:"Mike",               user:"m1k30324",     roster:5, w:1, l:0},
     {name:"Tampa Bay Buccaneers",  abbr:"TB",  color:"#D50A0A", owner:"Tryempathy",         user:"zouhz_",       roster:9, w:0, l:0},
   ],
   games: [
@@ -526,7 +530,7 @@ const drawStand = () => {
 const drawSched = () => {
   if (!VFG.games.length) { $("#sched").innerHTML = `<div class="empty"><h3>Week 1 matchups are coming</h3>The Season ${VFG.season} schedule will be posted here and in the Discord once all 16 franchises are set. Each game has a game number, which teams use when they report the final score.</div>`; return; }
   const weeks = [...new Set(VFG.games.map(g=>g.week))].sort((a,b)=>a-b);
-  $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${schedTeam(g.away)}</td><td class="n">${g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${schedTeam(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
+  $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${schedTeam(g.away)}</td><td class="n">${g.ff?`<b title="${esc(g.ff)} win by forfeit">FF</b>`:g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${schedTeam(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
 };
 
 /* All-time totals for VFG Seasons 1, 2 and 3, from the combined season stat sheets (S4 adds on as it fills in).
@@ -758,7 +762,10 @@ const loadLive=async()=>{
     if(r.ok){const A=await r.json();
       if(Array.isArray(A.teams)&&A.teams.length){const ab=Object.fromEntries(VFG.teams.map(t=>[t.name,t.abbr]));
         VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
-      if(Array.isArray(A.games)){const live=new Set(VFG.teams.map(t=>t.name));VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null));changed=true}
+      if(Array.isArray(A.games)){const live=new Set(VFG.teams.map(t=>t.name));
+        /* forfeits: unplayed games a team wins because the opponent folded */
+        (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
+        VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
       if(A.series_note){const p=document.querySelector("#p-schedule .head p");if(p)p.textContent=A.series_note}
       if(Array.isArray(A.news)&&A.news.length){
         const auto=/^(Signing|Release|Demand|Promotion|Trade|Suspension|Gametime|Final)\b|claimed$|disbanded$/i;
