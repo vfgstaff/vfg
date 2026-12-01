@@ -344,7 +344,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -385,6 +385,11 @@
     },
     {
      "name": "zerofearzzz7",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "kennethyodiel",
      "user": "",
      "role": ""
     }
@@ -650,6 +655,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796090058,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: kennethyodiel · Philadelphia Eagles",
+   "body": "kennethyodiel signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796089900,
    "date": "Nov 30",
@@ -1062,14 +1074,7 @@
    "type": "Signing",
    "title": "Signing: Txulps · Las Vegas Raiders",
    "body": "Txulps signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796076905,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Las Vegas Raiders",
-   "body": "urcasualplayer0 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T01:53:00+00:00"
+ "updated": "2026-12-01T01:55:15+00:00"
 }
