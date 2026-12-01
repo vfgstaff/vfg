@@ -73,7 +73,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -125,6 +125,11 @@
     {
      "name": "Demon grabs the milk",
      "user": "corruptdemon_",
+     "role": ""
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
      "role": ""
     }
    ]
@@ -404,7 +409,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -429,11 +434,6 @@
      "role": ""
     },
     {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "bIassic",
      "user": "",
      "role": ""
@@ -454,8 +454,8 @@
      "role": ""
     },
     {
-     "name": "Wraburger",
-     "user": "wraithzzz._.",
+     "name": "Lolprinceandking",
+     "user": "",
      "role": ""
     }
    ]
@@ -675,6 +675,13 @@
  ],
  "news": [
   {
+   "ts": 1796092232,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Cincinnati Bengals",
+   "body": "urcasualplayer0 signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796092054,
    "date": "Nov 30",
    "type": "Signing",
@@ -797,8 +804,8 @@
    "ts": 1796091142,
    "date": "Nov 30",
    "type": "Signing",
-   "title": "Signing: Wraburger · Philadelphia Eagles",
-   "body": "Wraburger (wraithzzz._.) signed with the Philadelphia Eagles."
+   "title": "Signing: Lolprinceandking · Philadelphia Eagles",
+   "body": "Lolprinceandking signed with the Philadelphia Eagles."
   },
   {
    "ts": 1796091110,
@@ -1086,14 +1093,7 @@
    "type": "Demand",
    "title": "Demand: loc_kk · Washington Commanders",
    "body": "loc_kk demanded out of the Washington Commanders."
-  },
-  {
-   "ts": 1796085339,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: Red123true · Cincinnati Bengals",
-   "body": "Red123true demanded out of the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T02:28:41+00:00"
+ "updated": "2026-12-01T02:30:41+00:00"
 }
