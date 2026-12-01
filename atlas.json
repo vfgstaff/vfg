@@ -191,7 +191,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -227,6 +227,11 @@
     },
     {
      "name": "MundoAlex08",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "loc_kk",
      "user": "",
      "role": ""
     }
@@ -662,6 +667,13 @@
  ],
  "news": [
   {
+   "ts": 1796085555,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: loc_kk · Las Vegas Raiders",
+   "body": "loc_kk signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796085488,
    "date": "Nov 30",
    "type": "Demand",
@@ -1073,14 +1085,7 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · New Orleans Saints",
    "body": "Shinybacon07907 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796063722,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: woo · Arizona Cardinals",
-   "body": "woo (milltickt) signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T00:39:01+00:00"
+ "updated": "2026-12-01T00:41:01+00:00"
 }
