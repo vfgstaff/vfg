@@ -278,7 +278,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -324,11 +324,6 @@
     },
     {
      "name": "Boogiedownjayy",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "BrokenFaucet812",
      "user": "",
      "role": ""
     }
@@ -645,6 +640,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796088279,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: BrokenFaucet812 · New England Patriots",
+   "body": "BrokenFaucet812 demanded out of the New England Patriots."
+  },
   {
    "ts": 1796088179,
    "date": "Nov 30",
@@ -1057,14 +1059,7 @@
    "type": "Signing",
    "title": "Signing: NervousHeartt · Houston Texans",
    "body": "NervousHeartt signed with the Houston Texans."
-  },
-  {
-   "ts": 1796072048,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · New Orleans Saints",
-   "body": "Wifebxater signed with the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T01:23:04+00:00"
+ "updated": "2026-12-01T01:25:04+00:00"
 }
