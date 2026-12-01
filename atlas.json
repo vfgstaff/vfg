@@ -389,7 +389,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -435,6 +435,11 @@
     },
     {
      "name": "Txulps",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Boogiedownjayy",
      "user": "",
      "role": ""
     }
@@ -741,6 +746,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796098263,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Boogiedownjayy · New England Patriots",
+   "body": "Boogiedownjayy signed with the New England Patriots."
+  },
   {
    "ts": 1796097547,
    "date": "Nov 30",
@@ -1153,14 +1165,7 @@
    "type": "Release",
    "title": "Release: urcasualplayer0 · Las Vegas Raiders",
    "body": "urcasualplayer0 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796088368,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: AGB_tfue · Las Vegas Raiders",
-   "body": "AGB_tfue was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T04:05:05+00:00"
+ "updated": "2026-12-01T04:11:05+00:00"
 }
