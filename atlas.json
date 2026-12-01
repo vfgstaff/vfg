@@ -9,7 +9,34 @@
    "user": "ludazlye",
    "roster": 5,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Ddlc larper",
+     "user": "ludazlye",
+     "role": "FO"
+    },
+    {
+     "name": "LettuceDealer12",
+     "user": "lettucedealer13",
+     "role": ""
+    },
+    {
+     "name": "miah",
+     "user": "miahhzl",
+     "role": ""
+    },
+    {
+     "name": "woo",
+     "user": "milltickt",
+     "role": ""
+    },
+    {
+     "name": "𝐌𝐞𝐠𝐚𝐭𝐫𝐨𝐧",
+     "user": "dr3wx",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Cincinnati Bengals",
@@ -18,7 +45,19 @@
    "user": "2io8",
    "roster": 2,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "sealio",
+     "user": "2io8",
+     "role": "FO"
+    },
+    {
+     "name": "Tinu",
+     "user": "qtinu",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Houston Texans",
@@ -27,7 +66,59 @@
    "user": "tezslar",
    "roster": 10,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "tezslar",
+     "user": "tezslar",
+     "role": "FO"
+    },
+    {
+     "name": "𝒶𝓂𝒷𝑒𝓇",
+     "user": "amberamberr.",
+     "role": "AC"
+    },
+    {
+     "name": "⃟",
+     "user": "sinsessiion",
+     "role": ""
+    },
+    {
+     "name": "Cheerios",
+     "user": "taji1214._49582",
+     "role": ""
+    },
+    {
+     "name": "baaltune",
+     "user": "baaltune",
+     "role": ""
+    },
+    {
+     "name": "⃟c",
+     "user": "protectjon",
+     "role": ""
+    },
+    {
+     "name": "yafioso",
+     "user": "02131029846874219",
+     "role": ""
+    },
+    {
+     "name": "wya",
+     "user": "drkwya",
+     "role": ""
+    },
+    {
+     "name": "BOXBOX",
+     "user": "boxbox5728",
+     "role": ""
+    },
+    {
+     "name": "blanna217",
+     "user": "blanna217",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Kansas City Chiefs",
@@ -36,7 +127,64 @@
    "user": "zupmuk",
    "roster": 11,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "ali",
+     "user": "zupmuk",
+     "role": "FO"
+    },
+    {
+     "name": "rahbizzy",
+     "user": "rahbizzy__",
+     "role": ""
+    },
+    {
+     "name": "rahbizzy’s mami 😇🩷",
+     "user": "tiffany_._.c",
+     "role": ""
+    },
+    {
+     "name": "fakez",
+     "user": "fakez_2x",
+     "role": ""
+    },
+    {
+     "name": "wasef",
+     "user": "wasefs",
+     "role": ""
+    },
+    {
+     "name": "desty",
+     "user": "dest7342",
+     "role": ""
+    },
+    {
+     "name": "raskal",
+     "user": "ynif",
+     "role": ""
+    },
+    {
+     "name": "quinn",
+     "user": "quinnacc",
+     "role": ""
+    },
+    {
+     "name": "vemirrrr",
+     "user": "vemirrrr",
+     "role": ""
+    },
+    {
+     "name": "chucky",
+     "user": "ihatepeonss",
+     "role": ""
+    },
+    {
+     "name": "vaivah",
+     "user": "breakxu",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Las Vegas Raiders",
@@ -45,7 +193,39 @@
    "user": "bossupjr",
    "roster": 6,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Lefupajames",
+     "user": "bossupjr",
+     "role": "FO"
+    },
+    {
+     "name": "DrD5p000",
+     "user": ".drd5.",
+     "role": "HC"
+    },
+    {
+     "name": "c4in",
+     "user": "3ml6",
+     "role": ""
+    },
+    {
+     "name": "zonexGB",
+     "user": "nettspen",
+     "role": ""
+    },
+    {
+     "name": "Ryy",
+     "user": "xo_ryyy",
+     "role": ""
+    },
+    {
+     "name": "🇨🇱ャ",
+     "user": "r3ej",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Los Angeles Rams",
@@ -54,7 +234,19 @@
    "user": "benmose",
    "roster": 2,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Benmose",
+     "user": "benmose",
+     "role": "FO"
+    },
+    {
+     "name": "DK",
+     "user": "whatuheardd",
+     "role": "GM"
+    }
+   ]
   },
   {
    "name": "New England Patriots",
@@ -63,7 +255,49 @@
    "user": "thizzinfu",
    "roster": 8,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Thizzyboi",
+     "user": "thizzinfu",
+     "role": "FO"
+    },
+    {
+     "name": "vajy",
+     "user": "vajy",
+     "role": "GM"
+    },
+    {
+     "name": "cja_u",
+     "user": "cja_u",
+     "role": "HC"
+    },
+    {
+     "name": "Pepper",
+     "user": "fault_pql",
+     "role": ""
+    },
+    {
+     "name": "barney from bedwars",
+     "user": "ihatewjnter",
+     "role": ""
+    },
+    {
+     "name": "megaballz",
+     "user": "disabled0340",
+     "role": ""
+    },
+    {
+     "name": "Tay",
+     "user": "tayyy009",
+     "role": ""
+    },
+    {
+     "name": "Bestwillwillpebblerwebblerbubuh",
+     "user": "willpebblerwebbler",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "New Orleans Saints",
@@ -72,7 +306,49 @@
    "user": ".yenrab",
    "roster": 8,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "not barney",
+     "user": ".yenrab",
+     "role": "FO"
+    },
+    {
+     "name": "zxch",
+     "user": "zxchxttxck.",
+     "role": "GM"
+    },
+    {
+     "name": "two9",
+     "user": "sentenxi",
+     "role": ""
+    },
+    {
+     "name": "Looping",
+     "user": "_.looping",
+     "role": ""
+    },
+    {
+     "name": "xen",
+     "user": ".rp63",
+     "role": ""
+    },
+    {
+     "name": "Shiny 🥓",
+     "user": "shinybacon0709",
+     "role": ""
+    },
+    {
+     "name": "is barney",
+     "user": "wwwwworm",
+     "role": ""
+    },
+    {
+     "name": "Void",
+     "user": "hofvoid55",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Philadelphia Eagles",
@@ -81,7 +357,39 @@
    "user": "yomxy",
    "roster": 6,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "mxy",
+     "user": "yomxy",
+     "role": "FO"
+    },
+    {
+     "name": "gtr_matt",
+     "user": "gtr_matt",
+     "role": ""
+    },
+    {
+     "name": "warstar",
+     "user": "c_c29",
+     "role": ""
+    },
+    {
+     "name": "TheTrollage",
+     "user": "trolelero",
+     "role": ""
+    },
+    {
+     "name": "bossupppp",
+     "user": "bossupppp",
+     "role": ""
+    },
+    {
+     "name": "zenko",
+     "user": "naugy__",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Pittsburgh Steelers",
@@ -90,7 +398,34 @@
    "user": "m1k30324",
    "roster": 5,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Mike",
+     "user": "m1k30324",
+     "role": "FO"
+    },
+    {
+     "name": "rhory dingleberry",
+     "user": "rlv_raxy",
+     "role": ""
+    },
+    {
+     "name": "Chainlux_splashy",
+     "user": "luxeicy.",
+     "role": ""
+    },
+    {
+     "name": "N00B_",
+     "user": "yourrealfriend21",
+     "role": ""
+    },
+    {
+     "name": "Janix",
+     "user": "janixtheone",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Tampa Bay Buccaneers",
@@ -99,7 +434,59 @@
    "user": "zouhz_",
    "roster": 10,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Tryempathy",
+     "user": "zouhz_",
+     "role": "FO"
+    },
+    {
+     "name": "tee",
+     "user": "theyluv_tee3.",
+     "role": "HC"
+    },
+    {
+     "name": "GTR_Spook",
+     "user": "bgvr9999_79115",
+     "role": ""
+    },
+    {
+     "name": "Zxy",
+     "user": "yadadaaaa",
+     "role": ""
+    },
+    {
+     "name": "bombird18",
+     "user": "bombird18",
+     "role": ""
+    },
+    {
+     "name": "ISOTAY",
+     "user": "slide4yb_15258",
+     "role": ""
+    },
+    {
+     "name": "Desire 🎸",
+     "user": "desire05_",
+     "role": ""
+    },
+    {
+     "name": "Duke",
+     "user": "z_x9000",
+     "role": ""
+    },
+    {
+     "name": "dory",
+     "user": "dpt_dory_92754",
+     "role": ""
+    },
+    {
+     "name": "KXNJI",
+     "user": "anknank_74608",
+     "role": ""
+    }
+   ]
   },
   {
    "name": "Washington Commanders",
@@ -108,7 +495,49 @@
    "user": "tappzzzzzzzz",
    "roster": 8,
    "w": 0,
-   "l": 0
+   "l": 0,
+   "players": [
+    {
+     "name": "Tappz",
+     "user": "tappzzzzzzzz",
+     "role": "FO"
+    },
+    {
+     "name": "LФCҜ ✞",
+     "user": "lo_ckkk",
+     "role": "GM"
+    },
+    {
+     "name": "Darnell",
+     "user": "exoticlife3",
+     "role": "HC"
+    },
+    {
+     "name": "Big NM",
+     "user": "holden_deez_nuts",
+     "role": ""
+    },
+    {
+     "name": "said",
+     "user": "esaidog",
+     "role": ""
+    },
+    {
+     "name": "veryproandyes",
+     "user": "veryproandyes",
+     "role": ""
+    },
+    {
+     "name": "rahbizzy 2.0",
+     "user": "mrsnerfwoman",
+     "role": ""
+    },
+    {
+     "name": "Skooby jew",
+     "user": "miles_tomura",
+     "role": ""
+    }
+   ]
   }
  ],
  "games": [
@@ -643,5 +1072,5 @@
    "body": "Ddlc larper is the new Franchise Owner of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T00:16:21+00:00"
+ "updated": "2026-12-01T00:18:07+00:00"
 }
