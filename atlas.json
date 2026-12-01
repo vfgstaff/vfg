@@ -1,0 +1,647 @@
+{
+ "season": 1,
+ "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
+ "teams": [
+  {
+   "name": "Arizona Cardinals",
+   "color": "#97233F",
+   "owner": "Ddlc larper",
+   "user": "ludazlye",
+   "roster": 5,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Cincinnati Bengals",
+   "color": "#FB4F14",
+   "owner": "sealio",
+   "user": "2io8",
+   "roster": 2,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Houston Texans",
+   "color": "#03202F",
+   "owner": "tezslar",
+   "user": "tezslar",
+   "roster": 10,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Kansas City Chiefs",
+   "color": "#E31837",
+   "owner": "ali",
+   "user": "zupmuk",
+   "roster": 11,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "color": "#A5ACAF",
+   "owner": "Lefupajames",
+   "user": "bossupjr",
+   "roster": 6,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Los Angeles Rams",
+   "color": "#003594",
+   "owner": "Benmose",
+   "user": "benmose",
+   "roster": 2,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "New England Patriots",
+   "color": "#002244",
+   "owner": "Thizzyboi",
+   "user": "thizzinfu",
+   "roster": 8,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "New Orleans Saints",
+   "color": "#D3BC8D",
+   "owner": "not barney",
+   "user": ".yenrab",
+   "roster": 8,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Philadelphia Eagles",
+   "color": "#004C54",
+   "owner": "mxy",
+   "user": "yomxy",
+   "roster": 6,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "Mike",
+   "user": "m1k30324",
+   "roster": 5,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "color": "#D50A0A",
+   "owner": "Tryempathy",
+   "user": "zouhz_",
+   "roster": 10,
+   "w": 0,
+   "l": 0
+  },
+  {
+   "name": "Washington Commanders",
+   "color": "#5A1414",
+   "owner": "Tappz",
+   "user": "tappzzzzzzzz",
+   "roster": 9,
+   "w": 0,
+   "l": 0
+  }
+ ],
+ "games": [
+  {
+   "id": 1,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Los Angeles Rams",
+   "home": "Arizona Cardinals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 2,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Houston Texans",
+   "home": "Cincinnati Bengals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 3,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Washington Commanders",
+   "home": "Kansas City Chiefs",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 4,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "New England Patriots",
+   "home": "Las Vegas Raiders",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 5,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Philadelphia Eagles",
+   "home": "New Orleans Saints",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 6,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Pittsburgh Steelers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 7,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Arizona Cardinals",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 8,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Kansas City Chiefs",
+   "home": "Cincinnati Bengals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 9,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Pittsburgh Steelers",
+   "home": "New Orleans Saints",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 10,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Los Angeles Rams",
+   "home": "Houston Texans",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 11,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Las Vegas Raiders",
+   "home": "Washington Commanders",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 12,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Philadelphia Eagles",
+   "as": "",
+   "hs": ""
+  }
+ ],
+ "news": [
+  {
+   "ts": 1796083927,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Skooby jew · Washington Commanders",
+   "body": "Skooby jew (miles_tomura) signed with the Washington Commanders."
+  },
+  {
+   "ts": 1796083727,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: Skooby jew · New England Patriots",
+   "body": "Skooby jew (miles_tomura) demanded out of the New England Patriots."
+  },
+  {
+   "ts": 1796083586,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: rahbizzy 2.0 · Washington Commanders",
+   "body": "rahbizzy 2.0 (mrsnerfwoman) signed with the Washington Commanders."
+  },
+  {
+   "ts": 1796083275,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: zenko · Philadelphia Eagles",
+   "body": "zenko (naugy__) signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796083206,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 🇨🇱ャ · Las Vegas Raiders",
+   "body": "🇨🇱ャ (r3ej) signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796083194,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: cja_u · New England Patriots",
+   "body": "cja_u was named Head Coach of the New England Patriots."
+  },
+  {
+   "ts": 1796083180,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: zxch · New Orleans Saints",
+   "body": "zxch was named General Manager of the New Orleans Saints."
+  },
+  {
+   "ts": 1796083154,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: vajy · New England Patriots",
+   "body": "vajy was named General Manager of the New England Patriots."
+  },
+  {
+   "ts": 1796082798,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: cja_u · New England Patriots",
+   "body": "cja_u signed with the New England Patriots."
+  },
+  {
+   "ts": 1796082722,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: cja_u · Cincinnati Bengals",
+   "body": "cja_u demanded out of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796082649,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: KXNJI · Tampa Bay Buccaneers",
+   "body": "KXNJI (anknank_74608) signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796082130,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: dory · Tampa Bay Buccaneers",
+   "body": "dory (dpt_dory_92754) signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796080349,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 was named Head Coach of the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796080335,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 (.drd5.) signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796080270,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: vaivah · Kansas City Chiefs",
+   "body": "vaivah (breakxu) signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796079300,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: DrD5p000 · New Orleans Saints",
+   "body": "DrD5p000 (.drd5.) demanded out of the New Orleans Saints."
+  },
+  {
+   "ts": 1796078364,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: chucky · Kansas City Chiefs",
+   "body": "chucky (ihatepeonss) signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796077601,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Ryy · Las Vegas Raiders",
+   "body": "Ryy (xo_ryyy) signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796077372,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Green Bay Packers disbanded",
+   "body": "The Green Bay Packers franchise was disbanded."
+  },
+  {
+   "ts": 1796077229,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: zonexGB · Las Vegas Raiders",
+   "body": "zonexGB (nettspen) signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796076905,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: c4in · Las Vegas Raiders",
+   "body": "c4in (3ml6) signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796076882,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Void · New Orleans Saints",
+   "body": "Void (hofvoid55) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796076849,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: bryce the fallen · Las Vegas Raiders",
+   "body": "bryce the fallen was named General Manager of the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796076780,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders claimed",
+   "body": "Lefupajames is the new Franchise Owner of the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796076158,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 𝐌𝐞𝐠𝐚𝐭𝐫𝐨𝐧 · Arizona Cardinals",
+   "body": "𝐌𝐞𝐠𝐚𝐭𝐫𝐨𝐧 (dr3wx) signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1796074874,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: chucky · Cincinnati Bengals",
+   "body": "chucky (ihatepeonss) demanded out of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796074671,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: A former member · Cincinnati Bengals",
+   "body": "A former member demanded out of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796073889,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: tee · Tampa Bay Buccaneers",
+   "body": "tee was named Head Coach of the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796073852,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: 𝒶𝓂𝒷𝑒𝓇 · Houston Texans",
+   "body": "𝒶𝓂𝒷𝑒𝓇 was named Assistant Coach of the Houston Texans."
+  },
+  {
+   "ts": 1796073551,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · New Orleans Saints",
+   "body": "DrD5p000 (.drd5.) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796073294,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Duke · Tampa Bay Buccaneers",
+   "body": "Duke (z_x9000) signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796072631,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: blanna217 · Houston Texans",
+   "body": "blanna217 signed with the Houston Texans."
+  },
+  {
+   "ts": 1796072608,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: BOXBOX · Houston Texans",
+   "body": "BOXBOX (boxbox5728) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796072556,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 𝒶𝓂𝒷𝑒𝓇 · Houston Texans",
+   "body": "𝒶𝓂𝒷𝑒𝓇 (amberamberr.) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796072048,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: zxch · New Orleans Saints",
+   "body": "zxch (zxchxttxck.) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796071709,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Janix · Pittsburgh Steelers",
+   "body": "Janix (janixtheone) signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796070889,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: wya · Houston Texans",
+   "body": "wya (drkwya) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796069816,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: N00B_ · Pittsburgh Steelers",
+   "body": "N00B_ (yourrealfriend21) signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796069807,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Chainlux_splashy · Pittsburgh Steelers",
+   "body": "Chainlux_splashy (luxeicy.) signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796069291,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Bestwillwillpebblerwebblerbubuh · New England Patriots",
+   "body": "Bestwillwillpebblerwebblerbubuh (willpebblerwebbler) signed with the New England Patriots."
+  },
+  {
+   "ts": 1796069002,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: yafioso · Houston Texans",
+   "body": "yafioso (02131029846874219) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796068992,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: tee · Tampa Bay Buccaneers",
+   "body": "tee (theyluv_tee3.) signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796068924,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: is barney · New Orleans Saints",
+   "body": "is barney (wwwwworm) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796068897,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: is barney · New Orleans Saints",
+   "body": "is barney (wwwwworm) was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796068861,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: ⃟c · Houston Texans",
+   "body": "⃟c (protectjon) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796068819,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: is barney · New Orleans Saints",
+   "body": "is barney (wwwwworm) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796068521,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: baaltune · Houston Texans",
+   "body": "baaltune signed with the Houston Texans."
+  },
+  {
+   "ts": 1796067966,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Cheerios · Houston Texans",
+   "body": "Cheerios (taji1214._49582) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796067911,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: ⃟ · Houston Texans",
+   "body": "⃟ (sinsessiion) signed with the Houston Texans."
+  },
+  {
+   "ts": 1796067289,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Houston Texans claimed",
+   "body": "tezslar is the new Franchise Owner of the Houston Texans."
+  },
+  {
+   "ts": 1796066123,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: bossupppp · Philadelphia Eagles",
+   "body": "bossupppp signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796066043,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: vemirrrr · Kansas City Chiefs",
+   "body": "vemirrrr signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796064996,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Shiny 🥓 · New Orleans Saints",
+   "body": "Shiny 🥓 (shinybacon0709) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1796063722,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: woo · Arizona Cardinals",
+   "body": "woo (milltickt) signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1796062793,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: quinn · Kansas City Chiefs",
+   "body": "quinn (quinnacc) signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796061992,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: rhory dingleberry · Pittsburgh Steelers",
+   "body": "rhory dingleberry (rlv_raxy) signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796060809,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "aro is the new Franchise Owner of the Baltimore Ravens."
+  },
+  {
+   "ts": 1796060722,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: miah · Arizona Cardinals",
+   "body": "miah (miahhzl) signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1796060526,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Arizona Cardinals claimed",
+   "body": "Ddlc larper is the new Franchise Owner of the Arizona Cardinals."
+  },
+  {
+   "ts": 1796059424,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers claimed",
+   "body": "Mike is the new Franchise Owner of the Pittsburgh Steelers."
+  }
+ ],
+ "updated": "2026-12-01T00:12:23+00:00"
+}
