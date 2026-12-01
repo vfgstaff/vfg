@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -198,11 +198,6 @@
      "name": "EpiclyBaconHair1",
      "user": "",
      "role": "GM"
-    },
-    {
-     "name": "Red123true",
-     "user": "",
-     "role": "HC"
     },
     {
      "name": "tinu",
@@ -1192,5 +1187,5 @@
    "body": "Tappzzzzzzz was named General Manager of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T18:45:18+00:00"
+ "updated": "2026-12-01T18:47:15+00:00"
 }
