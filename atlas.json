@@ -334,7 +334,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -370,6 +370,11 @@
     },
     {
      "name": "Kingkrusher06",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "zerofearzzz7",
      "user": "",
      "role": ""
     }
@@ -635,6 +640,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796087990,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · Philadelphia Eagles",
+   "body": "zerofearzzz7 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796087911,
    "date": "Nov 30",
@@ -1047,14 +1059,7 @@
    "type": "Signing",
    "title": "Signing: Janix · Pittsburgh Steelers",
    "body": "Janix (janixtheone) signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796070889,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: roblox_user_445792929 · Houston Texans",
-   "body": "roblox_user_445792929 signed with the Houston Texans."
   }
  ],
- "updated": "2026-12-01T01:19:04+00:00"
+ "updated": "2026-12-01T01:21:04+00:00"
 }
