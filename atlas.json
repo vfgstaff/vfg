@@ -317,7 +317,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -368,6 +368,11 @@
     },
     {
      "name": "AyyWarstar",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "flooduh",
      "user": "",
      "role": ""
     }
@@ -777,6 +782,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796167595,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: flooduh · Las Vegas Raiders",
+   "body": "flooduh signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796165523,
    "date": "Dec 1",
@@ -1189,14 +1201,7 @@
    "type": "Demand",
    "title": "Demand: anti_warp · Arizona Cardinals",
    "body": "anti_warp demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1796092828,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: urcasualplayer0 · Cincinnati Bengals",
-   "body": "urcasualplayer0 demanded out of the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:52:03+00:00"
+ "updated": "2026-12-01T23:28:03+00:00"
 }
