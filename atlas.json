@@ -557,7 +557,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -575,6 +575,11 @@
      "name": "AGB_tfue",
      "user": "",
      "role": "HC"
+    },
+    {
+     "name": "Dudes_DaGoat72",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -761,6 +766,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796140473,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Dudes_DaGoat72 · San Francisco 49ers",
+   "body": "Dudes_DaGoat72 signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796138115,
    "date": "Dec 1",
@@ -1173,14 +1185,7 @@
    "type": "Demand",
    "title": "Demand: Gumutic · Cincinnati Bengals",
    "body": "Gumutic demanded out of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796089754,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Marsh1180 · Cincinnati Bengals",
-   "body": "Marsh1180 signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T15:16:38+00:00"
+ "updated": "2026-12-01T15:54:38+00:00"
 }
