@@ -114,7 +114,7 @@
    "color": "#03202F",
    "owner": "tezslar",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -165,6 +165,11 @@
     },
     {
      "name": "blanna",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "iinexistence",
      "user": "",
      "role": ""
     }
@@ -742,6 +747,13 @@
  ],
  "news": [
   {
+   "ts": 1796104676,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: iinexistence · Houston Texans",
+   "body": "iinexistence signed with the Houston Texans."
+  },
+  {
    "ts": 1796103912,
    "date": "Nov 30",
    "type": "Demand",
@@ -1153,14 +1165,7 @@
    "type": "Demand",
    "title": "Demand: Txulps · Las Vegas Raiders",
    "body": "Txulps demanded out of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796088942,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Gumutic · Cincinnati Bengals",
-   "body": "Gumutic signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T05:46:15+00:00"
+ "updated": "2026-12-01T05:58:15+00:00"
 }
