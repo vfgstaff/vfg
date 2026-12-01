@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -241,6 +241,11 @@
     },
     {
      "name": "Red123true",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "bIassic",
      "user": "",
      "role": ""
     }
@@ -773,6 +778,13 @@
  ],
  "news": [
   {
+   "ts": 1796165217,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: bIassic · Jacksonville Jaguars",
+   "body": "bIassic signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796165050,
    "date": "Dec 1",
    "type": "Release",
@@ -1184,14 +1196,7 @@
    "type": "Franchise",
    "title": "Baltimore Ravens claimed",
    "body": "nerfkurothree3 is the new Franchise Owner of the Baltimore Ravens."
-  },
-  {
-   "ts": 1796092232,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Cincinnati Bengals",
-   "body": "urcasualplayer0 signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:46:03+00:00"
+ "updated": "2026-12-01T22:48:03+00:00"
 }
