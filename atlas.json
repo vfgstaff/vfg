@@ -491,6 +491,11 @@
      "role": "GM"
     },
     {
+     "name": "850hitem",
+     "user": "",
+     "role": "HC"
+    },
+    {
      "name": "yoboicurry1",
      "user": "",
      "role": ""
@@ -507,11 +512,6 @@
     },
     {
      "name": "Lolprinceandking",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "850hitem",
      "user": "",
      "role": ""
     },
@@ -777,6 +777,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796164681,
+   "date": "Dec 1",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Philadelphia Eagles",
+   "body": "850hitem was named Head Coach of the Philadelphia Eagles."
+  },
   {
    "ts": 1796164435,
    "date": "Dec 1",
@@ -1189,14 +1196,7 @@
    "type": "Signing",
    "title": "Signing: Demon grabs the milk · Cincinnati Bengals",
    "body": "Demon grabs the milk (corruptdemon_) signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091998,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Tandon02 · Cincinnati Bengals",
-   "body": "Tandon02 was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:34:03+00:00"
+ "updated": "2026-12-01T22:38:03+00:00"
 }
