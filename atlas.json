@@ -80,7 +80,7 @@
     {
      "name": "anti_warp",
      "user": "",
-     "role": ""
+     "role": "HC"
     },
     {
      "name": "sup27237",
@@ -712,6 +712,13 @@
  ],
  "news": [
   {
+   "ts": 1796093408,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: anti_warp · Baltimore Ravens",
+   "body": "anti_warp was named Head Coach of the Baltimore Ravens."
+  },
+  {
    "ts": 1796093245,
    "date": "Nov 30",
    "type": "Signing",
@@ -1123,14 +1130,7 @@
    "type": "Release",
    "title": "Release: Zazbug59 · New Orleans Saints",
    "body": "Zazbug59 was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796086759,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: zerofearzzz7 · New Orleans Saints",
-   "body": "zerofearzzz7 was released by the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:48:41+00:00"
+ "updated": "2026-12-01T02:50:41+00:00"
 }
