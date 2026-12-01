@@ -191,7 +191,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -242,6 +242,11 @@
     },
     {
      "name": "Eli6is",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Wifebxater",
      "user": "",
      "role": ""
     }
@@ -640,6 +645,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796088179,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Las Vegas Raiders",
+   "body": "Wifebxater signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796087990,
    "date": "Nov 30",
@@ -1052,14 +1064,7 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · New Orleans Saints",
    "body": "Wifebxater signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796071709,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Janix · Pittsburgh Steelers",
-   "body": "Janix (janixtheone) signed with the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-01T01:21:04+00:00"
+ "updated": "2026-12-01T01:23:04+00:00"
 }
