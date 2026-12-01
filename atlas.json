@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "sealio",
    "user": "2io8",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -55,6 +55,11 @@
     {
      "name": "Tinu",
      "user": "qtinu",
+     "role": ""
+    },
+    {
+     "name": "buzzball",
+     "user": "lickityshhhplit",
      "role": ""
     }
    ]
@@ -1077,5 +1082,5 @@
    "body": "miah (miahhzl) signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T00:20:05+00:00"
+ "updated": "2026-12-01T00:22:05+00:00"
 }
