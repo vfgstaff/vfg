@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -236,6 +236,11 @@
     },
     {
      "name": "Deadgoofys9",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "noka",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
  ],
  "news": [
   {
+   "ts": 1796155516,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: noka · Jacksonville Jaguars",
+   "body": "noka signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796154276,
    "date": "Dec 1",
    "type": "Release",
@@ -1173,14 +1185,7 @@
    "type": "Signing",
    "title": "Signing: sup27237 · Cincinnati Bengals",
    "body": "sup27237 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091771,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T19:45:00+00:00"
+ "updated": "2026-12-01T20:07:00+00:00"
 }
