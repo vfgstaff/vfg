@@ -156,7 +156,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -529,7 +529,7 @@
    "user": "",
    "roster": 5,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Tappzzzzzzz",
@@ -584,8 +584,8 @@
    "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
    "home": "Kansas City Chiefs",
-   "as": "",
-   "hs": ""
+   "as": 12,
+   "hs": 52
   },
   {
    "id": 4,
@@ -670,6 +670,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796091315,
+   "date": "Nov 30",
+   "type": "Final",
+   "title": "Final: Washington Commanders 12-52 Kansas City Chiefs",
+   "body": "Week 1. The Kansas City Chiefs win."
+  },
   {
    "ts": 1796091142,
    "date": "Nov 30",
@@ -944,13 +951,6 @@
    "body": "stopsuspendingme67 signed with the Tampa Bay Buccaneers."
   },
   {
-   "ts": 1796086624,
-   "date": "Nov 30",
-   "type": "Gametime",
-   "title": "Gametime: Washington Commanders vs Kansas City Chiefs",
-   "body": "Week 1 kicks off Nov 30 · 8:30 PM CT."
-  },
-  {
    "ts": 1796085901,
    "date": "Nov 30",
    "type": "Signing",
@@ -1091,5 +1091,5 @@
    "body": "Dafishydory signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T02:13:15+00:00"
+ "updated": "2026-12-01T02:15:15+00:00"
 }
