@@ -106,7 +106,7 @@
    "color": "#5A1414",
    "owner": "Tappz",
    "user": "tappzzzzzzzz",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0
   }
@@ -222,6 +222,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796084117,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Lynx · Washington Commanders",
+   "body": "Lynx (jaydenthegoatfr) was released by the Washington Commanders."
+  },
   {
    "ts": 1796083927,
    "date": "Nov 30",
@@ -634,14 +641,7 @@
    "type": "Franchise",
    "title": "Arizona Cardinals claimed",
    "body": "Ddlc larper is the new Franchise Owner of the Arizona Cardinals."
-  },
-  {
-   "ts": 1796059424,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Pittsburgh Steelers claimed",
-   "body": "Mike is the new Franchise Owner of the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-01T00:12:23+00:00"
+ "updated": "2026-12-01T00:16:21+00:00"
 }
