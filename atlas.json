@@ -461,6 +461,22 @@
    ]
   },
   {
+   "name": "New York Giants",
+   "color": "#0B2265",
+   "owner": "mec43216",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "mec43216",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Philadelphia Eagles",
    "color": "#004C54",
    "owner": "xcalliussss",
@@ -766,6 +782,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796160813,
+   "date": "Dec 1",
+   "type": "Franchise",
+   "title": "New York Giants claimed",
+   "body": "mec43216 is the new Franchise Owner of the New York Giants."
+  },
   {
    "ts": 1796158306,
    "date": "Dec 1",
@@ -1178,14 +1201,7 @@
    "type": "Release",
    "title": "Release: Almighty · Cincinnati Bengals",
    "body": "Almighty was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091800,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Almighty · Cincinnati Bengals",
-   "body": "Almighty signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T20:52:08+00:00"
+ "updated": "2026-12-01T21:34:03+00:00"
 }
