@@ -344,12 +344,12 @@
      "role": "FO"
     },
     {
-     "name": "yoboicurry1",
+     "name": "AyyWarstar",
      "user": "",
-     "role": ""
+     "role": "HC"
     },
     {
-     "name": "AyyWarstar",
+     "name": "yoboicurry1",
      "user": "",
      "role": ""
     },
@@ -635,6 +635,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796087911,
+   "date": "Nov 30",
+   "type": "Suspension",
+   "title": "Suspension: cte",
+   "body": "cte was suspended indefinitely."
+  },
+  {
+   "ts": 1796087889,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: AyyWarstar · Philadelphia Eagles",
+   "body": "AyyWarstar was named Head Coach of the Philadelphia Eagles."
+  },
   {
    "ts": 1796087657,
    "date": "Nov 30",
@@ -1040,21 +1054,7 @@
    "type": "Signing",
    "title": "Signing: roblox_user_445792929 · Houston Texans",
    "body": "roblox_user_445792929 signed with the Houston Texans."
-  },
-  {
-   "ts": 1796069816,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: OOsamudiamen3 · Pittsburgh Steelers",
-   "body": "OOsamudiamen3 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796069807,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: EthanwitIce · Pittsburgh Steelers",
-   "body": "EthanwitIce signed with the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-01T01:15:04+00:00"
+ "updated": "2026-12-01T01:19:04+00:00"
 }
