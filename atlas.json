@@ -747,6 +747,13 @@
  ],
  "news": [
   {
+   "ts": 1796102359,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs claimed",
+   "body": "zupmuk is the new Franchise Owner of the Kansas City Chiefs."
+  },
+  {
    "ts": 1796101437,
    "date": "Nov 30",
    "type": "Signing",
@@ -1158,14 +1165,7 @@
    "type": "Signing",
    "title": "Signing: StickyRobertBanks · Cincinnati Bengals",
    "body": "StickyRobertBanks signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796088528,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: Eli6is · Las Vegas Raiders",
-   "body": "Eli6is was named General Manager of the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T05:04:15+00:00"
+ "updated": "2026-12-01T05:20:15+00:00"
 }
