@@ -191,7 +191,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -237,6 +237,11 @@
     },
     {
      "name": "XenLorex",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -630,6 +635,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796087657,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Las Vegas Raiders",
+   "body": "Eli6is signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796087293,
    "date": "Nov 30",
@@ -1042,14 +1054,7 @@
    "type": "Signing",
    "title": "Signing: EthanwitIce · Pittsburgh Steelers",
    "body": "EthanwitIce signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796069291,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: vBestwill · New England Patriots",
-   "body": "vBestwill signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-01T01:09:04+00:00"
+ "updated": "2026-12-01T01:15:04+00:00"
 }
