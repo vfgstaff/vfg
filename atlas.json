@@ -383,7 +383,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -396,6 +396,11 @@
      "name": "hiiiii074",
      "user": "",
      "role": "GM"
+    },
+    {
+     "name": "0nistic",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -782,6 +787,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796168168,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: 0nistic · Los Angeles Rams",
+   "body": "0nistic signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796167595,
    "date": "Dec 1",
@@ -1194,14 +1206,7 @@
    "type": "Franchise",
    "title": "San Francisco 49ers claimed",
    "body": "urcasualplayer0 is the new Franchise Owner of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796092866,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: anti_warp · Arizona Cardinals",
-   "body": "anti_warp demanded out of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T23:28:03+00:00"
+ "updated": "2026-12-01T23:38:03+00:00"
 }
