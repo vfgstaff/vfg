@@ -191,7 +191,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -232,6 +232,11 @@
     },
     {
      "name": "loc_kk",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "XenLorex",
      "user": "",
      "role": ""
     }
@@ -625,6 +630,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796087293,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: XenLorex · Las Vegas Raiders",
+   "body": "XenLorex signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796086893,
    "date": "Nov 30",
@@ -1037,14 +1049,7 @@
    "type": "Signing",
    "title": "Signing: vBestwill · New England Patriots",
    "body": "vBestwill signed with the New England Patriots."
-  },
-  {
-   "ts": 1796069002,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: outfullys · Houston Texans",
-   "body": "outfullys signed with the Houston Texans."
   }
  ],
- "updated": "2026-12-01T01:03:04+00:00"
+ "updated": "2026-12-01T01:09:04+00:00"
 }
