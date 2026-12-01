@@ -230,11 +230,6 @@
      "role": ""
     },
     {
-     "name": "Demon grabs the milk",
-     "user": "corruptdemon_",
-     "role": ""
-    },
-    {
      "name": "Mr_noobtotw",
      "user": "",
      "role": ""
@@ -246,6 +241,11 @@
     },
     {
      "name": "zerofearzzz7",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tandon02",
      "user": "",
      "role": ""
     }
@@ -772,6 +772,20 @@
  ],
  "news": [
   {
+   "ts": 1796142431,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Tandon02 · Jacksonville Jaguars",
+   "body": "Tandon02 signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796142412,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Demon grabs the milk · Jacksonville Jaguars",
+   "body": "Demon grabs the milk (corruptdemon_) was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796142197,
    "date": "Dec 1",
    "type": "Promotion",
@@ -1176,21 +1190,7 @@
    "type": "Signing",
    "title": "Signing: Tandon02 · Cincinnati Bengals",
    "body": "Tandon02 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796090429,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: kennethyodiel · Philadelphia Eagles",
-   "body": "kennethyodiel was named General Manager of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796090058,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: kennethyodiel · Philadelphia Eagles",
-   "body": "kennethyodiel signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-01T16:24:38+00:00"
+ "updated": "2026-12-01T16:28:38+00:00"
 }
