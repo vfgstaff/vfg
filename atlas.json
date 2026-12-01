@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -198,6 +198,11 @@
      "name": "EpiclyBaconHair1",
      "user": "",
      "role": "GM"
+    },
+    {
+     "name": "Red123true",
+     "user": "",
+     "role": "HC"
     },
     {
      "name": "tinu",
@@ -236,6 +241,11 @@
     },
     {
      "name": "Deadgoofys9",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tandon02",
      "user": "",
      "role": ""
     }
@@ -762,6 +772,13 @@
  ],
  "news": [
   {
+   "ts": 1796150619,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Red123true · Jacksonville Jaguars",
+   "body": "Red123true signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796150449,
    "date": "Dec 1",
    "type": "Promotion",
@@ -1173,14 +1190,7 @@
    "type": "Promotion",
    "title": "Promotion: Tappzzzzzzz · Arizona Cardinals",
    "body": "Tappzzzzzzz was named General Manager of the Arizona Cardinals."
-  },
-  {
-   "ts": 1796091315,
-   "date": "Nov 30",
-   "type": "Final",
-   "title": "Final: Washington Commanders 12-52 Kansas City Chiefs",
-   "body": "Week 1. The Kansas City Chiefs win."
   }
  ],
- "updated": "2026-12-01T18:41:27+00:00"
+ "updated": "2026-12-01T18:45:18+00:00"
 }
