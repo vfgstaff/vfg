@@ -365,7 +365,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -396,6 +396,11 @@
     },
     {
      "name": "fwly",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Kingkrusher06",
      "user": "",
      "role": ""
     }
@@ -661,6 +666,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796085004,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Kingkrusher06 · Philadelphia Eagles",
+   "body": "Kingkrusher06 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796084336,
    "date": "Nov 30",
@@ -1073,14 +1085,7 @@
    "type": "Franchise",
    "title": "Baltimore Ravens claimed",
    "body": "aro_real3 is the new Franchise Owner of the Baltimore Ravens."
-  },
-  {
-   "ts": 1796060722,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: yearnmiah · Arizona Cardinals",
-   "body": "yearnmiah signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T00:25:26+00:00"
+ "updated": "2026-12-01T00:31:26+00:00"
 }
