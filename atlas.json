@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -54,11 +54,6 @@
     },
     {
      "name": "tinu",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Red123true",
      "user": "",
      "role": ""
     }
@@ -672,6 +667,13 @@
  ],
  "news": [
   {
+   "ts": 1796085339,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: Red123true · Cincinnati Bengals",
+   "body": "Red123true demanded out of the Cincinnati Bengals."
+  },
+  {
    "ts": 1796085107,
    "date": "Nov 30",
    "type": "Signing",
@@ -1083,14 +1085,7 @@
    "type": "Signing",
    "title": "Signing: Megami_Sunyto · Kansas City Chiefs",
    "body": "Megami_Sunyto signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796061992,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: YT_Raxy · Pittsburgh Steelers",
-   "body": "YT_Raxy signed with the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-01T00:33:16+00:00"
+ "updated": "2026-12-01T00:36:02+00:00"
 }
