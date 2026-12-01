@@ -320,57 +320,6 @@
    ]
   },
   {
-   "name": "New Orleans Saints",
-   "color": "#D3BC8D",
-   "owner": "Eli6is",
-   "user": "",
-   "roster": 8,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "GM"
-    },
-    {
-     "name": "zerofearzzz7",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "0nistic",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Philadelphia Eagles",
    "color": "#004C54",
    "owner": "xcalliussss",
@@ -676,6 +625,62 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796086863,
+   "date": "Nov 30",
+   "type": "Franchise",
+   "title": "New Orleans Saints disbanded",
+   "body": "The New Orleans Saints franchise was disbanded."
+  },
+  {
+   "ts": 1796086762,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Zazbug59 · New Orleans Saints",
+   "body": "Zazbug59 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086759,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: zerofearzzz7 · New Orleans Saints",
+   "body": "zerofearzzz7 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086758,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Wifebxater · New Orleans Saints",
+   "body": "Wifebxater was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086756,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: XenLorex · New Orleans Saints",
+   "body": "XenLorex was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086755,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Shinybacon07907 · New Orleans Saints",
+   "body": "Shinybacon07907 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086754,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: 123Dontmindme12 · New Orleans Saints",
+   "body": "123Dontmindme12 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1796086754,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: 0nistic · New Orleans Saints",
+   "body": "0nistic was released by the New Orleans Saints."
+  },
   {
    "ts": 1796086637,
    "date": "Nov 30",
@@ -1039,63 +1044,7 @@
    "type": "Signing",
    "title": "Signing: FreezeMud · Tampa Bay Buccaneers",
    "body": "FreezeMud signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796068924,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 0nistic · New Orleans Saints",
-   "body": "0nistic signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796068897,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: 0nistic · New Orleans Saints",
-   "body": "0nistic was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796068861,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: lightyagemi · Houston Texans",
-   "body": "lightyagemi signed with the Houston Texans."
-  },
-  {
-   "ts": 1796068819,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 0nistic · New Orleans Saints",
-   "body": "0nistic signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796068521,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Houston Texans",
-   "body": "Pledgia signed with the Houston Texans."
-  },
-  {
-   "ts": 1796067966,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: gorilla9quanquan · Houston Texans",
-   "body": "gorilla9quanquan signed with the Houston Texans."
-  },
-  {
-   "ts": 1796067911,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: sinsession · Houston Texans",
-   "body": "sinsession signed with the Houston Texans."
-  },
-  {
-   "ts": 1796067289,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Houston Texans claimed",
-   "body": "tezslar is the new Franchise Owner of the Houston Texans."
   }
  ],
- "updated": "2026-12-01T00:59:04+00:00"
+ "updated": "2026-12-01T01:01:04+00:00"
 }
