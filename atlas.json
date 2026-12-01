@@ -762,6 +762,13 @@
  ],
  "news": [
   {
+   "ts": 1796150449,
+   "date": "Dec 1",
+   "type": "Promotion",
+   "title": "Promotion: Red123true · Jacksonville Jaguars",
+   "body": "Red123true was named Head Coach of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796150268,
    "date": "Dec 1",
    "type": "Release",
@@ -1173,14 +1180,7 @@
    "type": "Final",
    "title": "Final: Washington Commanders 12-52 Kansas City Chiefs",
    "body": "Week 1. The Kansas City Chiefs win."
-  },
-  {
-   "ts": 1796091142,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Lolprinceandking · Philadelphia Eagles",
-   "body": "Lolprinceandking signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-01T18:39:27+00:00"
+ "updated": "2026-12-01T18:41:27+00:00"
 }
