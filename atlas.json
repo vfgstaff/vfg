@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -74,6 +74,11 @@
     },
     {
      "name": "Tandon02",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "flooduh",
      "user": "",
      "role": ""
     }
@@ -656,6 +661,13 @@
  ],
  "news": [
   {
+   "ts": 1796090802,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: flooduh · Cincinnati Bengals",
+   "body": "flooduh signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796090713,
    "date": "Nov 30",
    "type": "Demand",
@@ -1067,14 +1079,7 @@
    "type": "Demand",
    "title": "Demand: DrD5p000 · New Orleans Saints",
    "body": "DrD5p000 demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1796078364,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Kansas City Chiefs",
-   "body": "Deadgoofys9 signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-01T02:05:15+00:00"
+ "updated": "2026-12-01T02:07:15+00:00"
 }
