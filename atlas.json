@@ -85,67 +85,6 @@
    ]
   },
   {
-   "name": "Cincinnati Bengals",
-   "color": "#FB4F14",
-   "owner": "Awesome635635",
-   "user": "",
-   "roster": 10,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "Awesome635635",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "StickyRobertBanks",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Marsh1180",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "EpiclyBaconHair1",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "15leeks",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "sup27237",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Demon grabs the milk",
-     "user": "corruptdemon_",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Houston Texans",
    "color": "#03202F",
    "owner": "tezslar",
@@ -202,6 +141,62 @@
     {
      "name": "blanna",
      "user": "",
+     "role": ""
+    }
+   ]
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "color": "#006778",
+   "owner": "Awesome635635",
+   "user": "",
+   "roster": 9,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "FO"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "StickyRobertBanks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Marsh1180",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "EpiclyBaconHair1",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "15leeks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Demon grabs the milk",
+     "user": "corruptdemon_",
      "role": ""
     }
    ]
@@ -512,7 +507,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -520,6 +515,11 @@
      "name": "urcasualplayer0",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "AGB_tfue",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -701,6 +701,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796093077,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: sup27237 · Jacksonville Jaguars",
+   "body": "sup27237 demanded out of the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796093066,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: AGB_tfue · San Francisco 49ers",
+   "body": "AGB_tfue signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796092888,
    "date": "Nov 30",
@@ -1106,21 +1120,7 @@
    "type": "Release",
    "title": "Release: XenLorex · New Orleans Saints",
    "body": "XenLorex was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796086755,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Shinybacon07907 · New Orleans Saints",
-   "body": "Shinybacon07907 was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796086754,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: 123Dontmindme12 · New Orleans Saints",
-   "body": "123Dontmindme12 was released by the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:42:41+00:00"
+ "updated": "2026-12-01T02:44:41+00:00"
 }
