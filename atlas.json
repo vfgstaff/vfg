@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -59,6 +59,11 @@
     },
     {
      "name": "Zazbug59",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "StickyRobertBanks",
      "user": "",
      "role": ""
     }
@@ -641,6 +646,13 @@
  ],
  "news": [
   {
+   "ts": 1796088615,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: StickyRobertBanks · Cincinnati Bengals",
+   "body": "StickyRobertBanks signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796088528,
    "date": "Nov 30",
    "type": "Promotion",
@@ -1052,14 +1064,7 @@
    "type": "Promotion",
    "title": "Promotion: FreezeMud · Tampa Bay Buccaneers",
    "body": "FreezeMud was named Head Coach of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796073852,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: NervousHeartt · Houston Texans",
-   "body": "NervousHeartt was named Assistant Coach of the Houston Texans."
   }
  ],
- "updated": "2026-12-01T01:29:04+00:00"
+ "updated": "2026-12-01T01:31:04+00:00"
 }
