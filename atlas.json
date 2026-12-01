@@ -465,7 +465,7 @@
    "color": "#0B2265",
    "owner": "mec43216",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -473,6 +473,11 @@
      "name": "mec43216",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "exuqtr",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -782,6 +787,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796161034,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: exuqtr · New York Giants",
+   "body": "exuqtr signed with the New York Giants."
+  },
   {
    "ts": 1796160813,
    "date": "Dec 1",
@@ -1194,14 +1206,7 @@
    "type": "Release",
    "title": "Release: flooduh · Cincinnati Bengals",
    "body": "flooduh was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091880,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Almighty · Cincinnati Bengals",
-   "body": "Almighty was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T21:34:03+00:00"
+ "updated": "2026-12-01T21:38:03+00:00"
 }
