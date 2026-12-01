@@ -196,7 +196,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -227,6 +227,11 @@
     },
     {
      "name": "AGB_tfue",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "MundoAlex08",
      "user": "",
      "role": ""
     }
@@ -667,6 +672,13 @@
  ],
  "news": [
   {
+   "ts": 1796085107,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796085004,
    "date": "Nov 30",
    "type": "Signing",
@@ -1078,14 +1090,7 @@
    "type": "Signing",
    "title": "Signing: YT_Raxy · Pittsburgh Steelers",
    "body": "YT_Raxy signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796060809,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Baltimore Ravens claimed",
-   "body": "aro_real3 is the new Franchise Owner of the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-01T00:31:26+00:00"
+ "updated": "2026-12-01T00:33:16+00:00"
 }
