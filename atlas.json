@@ -626,6 +626,13 @@
  ],
  "news": [
   {
+   "ts": 1796086893,
+   "date": "Nov 30",
+   "type": "Suspension",
+   "title": "Suspension: Eli6is",
+   "body": "Eli6is was suspended indefinitely."
+  },
+  {
    "ts": 1796086863,
    "date": "Nov 30",
    "type": "Franchise",
@@ -1037,14 +1044,7 @@
    "type": "Signing",
    "title": "Signing: outfullys · Houston Texans",
    "body": "outfullys signed with the Houston Texans."
-  },
-  {
-   "ts": 1796068992,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: FreezeMud · Tampa Bay Buccaneers",
-   "body": "FreezeMud signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T01:01:04+00:00"
+ "updated": "2026-12-01T01:03:04+00:00"
 }
