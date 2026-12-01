@@ -465,7 +465,7 @@
    "color": "#0B2265",
    "owner": "mec43216",
    "user": "",
-   "roster": 2,
+   "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
@@ -473,11 +473,6 @@
      "name": "mec43216",
      "user": "",
      "role": "FO"
-    },
-    {
-     "name": "exuqtr",
-     "user": "",
-     "role": ""
     }
    ]
   },
@@ -1208,5 +1203,5 @@
    "body": "flooduh was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T21:38:03+00:00"
+ "updated": "2026-12-01T22:04:03+00:00"
 }
