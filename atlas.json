@@ -389,7 +389,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -430,11 +430,6 @@
     },
     {
      "name": "vBestwill",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Boogiedownjayy",
      "user": "",
      "role": ""
     },
@@ -746,6 +741,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796097547,
+   "date": "Nov 30",
+   "type": "Release",
+   "title": "Release: Boogiedownjayy · New England Patriots",
+   "body": "Boogiedownjayy was released by the New England Patriots."
+  },
   {
    "ts": 1796097121,
    "date": "Nov 30",
@@ -1158,14 +1160,7 @@
    "type": "Release",
    "title": "Release: AGB_tfue · Las Vegas Raiders",
    "body": "AGB_tfue was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796088309,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: BrokenFaucet812 · Las Vegas Raiders",
-   "body": "BrokenFaucet812 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T03:52:41+00:00"
+ "updated": "2026-12-01T04:00:41+00:00"
 }
