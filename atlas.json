@@ -68,7 +68,7 @@
    "color": "#241773",
    "owner": "nerfkurothree3",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -84,6 +84,11 @@
     },
     {
      "name": "sup27237",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AmyIsCool475",
      "user": "",
      "role": ""
     }
@@ -517,7 +522,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -528,6 +533,11 @@
     },
     {
      "name": "AGB_tfue",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tankyfrfrf",
      "user": "",
      "role": ""
     }
@@ -711,6 +721,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796093649,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Tankyfrfrf · San Francisco 49ers",
+   "body": "Tankyfrfrf signed with the San Francisco 49ers."
+  },
+  {
+   "ts": 1796093591,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: AmyIsCool475 · Baltimore Ravens",
+   "body": "AmyIsCool475 signed with the Baltimore Ravens."
+  },
   {
    "ts": 1796093408,
    "date": "Nov 30",
@@ -1116,21 +1140,7 @@
    "type": "Suspension",
    "title": "Suspension: Eli6is",
    "body": "Eli6is was suspended indefinitely."
-  },
-  {
-   "ts": 1796086863,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "New Orleans Saints disbanded",
-   "body": "The New Orleans Saints franchise was disbanded."
-  },
-  {
-   "ts": 1796086762,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Zazbug59 · New Orleans Saints",
-   "body": "Zazbug59 was released by the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:50:41+00:00"
+ "updated": "2026-12-01T02:54:41+00:00"
 }
