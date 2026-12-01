@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -215,7 +215,7 @@
      "role": ""
     },
     {
-     "name": "15leeks",
+     "name": "kenami",
      "user": "",
      "role": ""
     },
@@ -241,6 +241,11 @@
     },
     {
      "name": "noka",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Ybxkame",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
  ],
  "news": [
   {
+   "ts": 1796158306,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Ybxkame · Jacksonville Jaguars",
+   "body": "Ybxkame signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796158039,
    "date": "Dec 1",
    "type": "Demand",
@@ -1173,14 +1185,7 @@
    "type": "Signing",
    "title": "Signing: Almighty · Cincinnati Bengals",
    "body": "Almighty signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091793,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T20:48:08+00:00"
+ "updated": "2026-12-01T20:52:08+00:00"
 }
