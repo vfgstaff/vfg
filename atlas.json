@@ -307,7 +307,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -358,6 +358,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AyyWarstar",
      "user": "",
      "role": ""
     }
@@ -450,7 +455,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -463,11 +468,6 @@
      "name": "kennethyodiel",
      "user": "",
      "role": "GM"
-    },
-    {
-     "name": "AyyWarstar",
-     "user": "",
-     "role": "HC"
     },
     {
      "name": "yoboicurry1",
@@ -746,6 +746,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796101437,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: AyyWarstar · Las Vegas Raiders",
+   "body": "AyyWarstar signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796101371,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: AyyWarstar · Philadelphia Eagles",
+   "body": "AyyWarstar demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796098263,
    "date": "Nov 30",
@@ -1151,21 +1165,7 @@
    "type": "Promotion",
    "title": "Promotion: Eli6is · Las Vegas Raiders",
    "body": "Eli6is was named General Manager of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796088431,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Cincinnati Bengals",
-   "body": "Zazbug59 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796088384,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: urcasualplayer0 · Las Vegas Raiders",
-   "body": "urcasualplayer0 was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T04:11:05+00:00"
+ "updated": "2026-12-01T05:04:15+00:00"
 }
