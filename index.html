@@ -160,6 +160,7 @@ footer img{height:40px;mix-blend-mode:lighten}footer .fl{display:flex;align-item
 
 /* CHRISTMAS: turn off by setting xmas:false in the VFG config */
 .xmas header{overflow:visible}
+.xmas header{border-bottom:0;box-shadow:inset 0 -4px 0 0 transparent}.xmas header::before{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:repeating-linear-gradient(-45deg,#c8202f 0 10px,#f3f1ea 10px 20px)}
 .lights{position:absolute;left:0;right:0;top:100%;height:34px;pointer-events:none;overflow:hidden;z-index:1}
 .lights svg{display:block;width:100%;height:100%}
 .lights .bulb{transform-box:fill-box;transform-origin:50% 0;animation:tw 2.4s ease-in-out infinite}
@@ -168,9 +169,9 @@ footer img{height:40px;mix-blend-mode:lighten}footer .fl{display:flex;align-item
 .xmas .hero{background:radial-gradient(120% 80% at 50% -20%,#16261d 0,#050505 60%)}
 .xmas .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 30' preserveAspectRatio='none'%3E%3Cpath d='M0 30V18c30-10 50 4 80-2s50-14 90-6 60 10 100 2 70-12 130-2V30z' fill='%23f3f1ea'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;pointer-events:none}
 .xmas .facts{background:#f3f1ea;color:#0b0b0b;border-top:0}.xmas .facts div{border-color:#0b0b0b22}
-.xchip{display:none}.xmas .xchip{display:inline-flex;align-items:center;gap:6px;background:#1f5c3a;color:#fff;font:800 16px "Barlow Condensed";padding:4px 10px;border-radius:4px}
-.xmas .kick b{box-shadow:0 0 0 2px #e8c35a}
-.xfoot{display:none}.xmas .xfoot{display:block;width:100%;text-align:center;font:800 20px "Barlow Condensed";color:#e8c35a;letter-spacing:.04em;order:-1}
+.xchip{display:none}.xmas .xchip{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(90deg,#c8202f,#1f5c3a);color:#fff;font:800 16px "Barlow Condensed";padding:4px 10px;border-radius:4px}
+.xmas .kick b{box-shadow:0 0 0 2px #c8202f}
+.xfoot{display:none}.xmas .xfoot{display:block;width:100%;text-align:center;font:800 20px "Barlow Condensed";color:#e8c35a;text-shadow:0 0 12px #c8202f88;letter-spacing:.04em;order:-1}
 .xmas h2::after{content:" \2744";font-size:.55em;vertical-align:.35em;color:#9cc9e8}
 @media (prefers-reduced-motion:reduce){#snow{display:none}.lights .bulb{animation:none}}
 </style>
@@ -649,7 +650,7 @@ drawTeams(); drawStand(); drawSched(); drawStats(); drawBuild(); drawCmp(); rout
 if (VFG.xmas) {
   document.documentElement.classList.add("xmas");
   const hdr=document.querySelector("header"), L=document.createElement("div"); L.className="lights"; L.setAttribute("aria-hidden","true"); hdr.appendChild(L);
-  const cols=["#f6d36b","#3fbf6f","#9fd8ff","#fff6dc","#e8c35a","#2e9c5a"];
+  const cols=["#e23b3b","#3fbf6f","#f6d36b","#9fd8ff","#e23b3b","#2e9c5a","#fff6dc"];
   const lights=()=>{const w=hdr.clientWidth, gap=56, n=Math.ceil(w/gap)+1; let d="M0 2", b="";
     for(let i=0;i<n;i++){const x0=i*gap,x1=x0+gap,xm=x0+gap/2; d+=` Q${xm} 16 ${x1} 2`; const c=cols[i%cols.length];
       b+=`<g class="bulb" style="color:${c};animation-delay:${(i*0.37)%2.4}s"><rect x="${xm-3}" y="8" width="6" height="5" rx="1" fill="#333"/><ellipse cx="${xm}" cy="19" rx="5" ry="7.5" fill="${c}"/></g>`;}
