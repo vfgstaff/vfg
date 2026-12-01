@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -58,6 +58,11 @@
     },
     {
      "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "ToxicJuice576",
      "user": "",
      "role": ""
     }
@@ -757,6 +762,13 @@
  ],
  "news": [
   {
+   "ts": 1796138115,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: ToxicJuice576 · Arizona Cardinals",
+   "body": "ToxicJuice576 signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1796133580,
    "date": "Dec 1",
    "type": "Signing",
@@ -1168,14 +1180,7 @@
    "type": "Signing",
    "title": "Signing: Marsh1180 · Cincinnati Bengals",
    "body": "Marsh1180 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796089559,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: DrewbieDrew14 · Arizona Cardinals",
-   "body": "DrewbieDrew14 demanded out of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T14:00:15+00:00"
+ "updated": "2026-12-01T15:16:38+00:00"
 }
