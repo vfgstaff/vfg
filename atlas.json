@@ -733,7 +733,7 @@
   {
    "id": 8,
    "week": 2,
-   "date": "By Dec 4",
+   "date": "Dec 1 · 8:30 PM CT",
    "away": "Kansas City Chiefs",
    "home": "Cincinnati Bengals",
    "as": "",
@@ -777,6 +777,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796165523,
+   "date": "Dec 1",
+   "type": "Gametime",
+   "title": "Gametime: Kansas City Chiefs vs Cincinnati Bengals",
+   "body": "Week 2 kicks off Dec 1 · 8:30 PM CT."
+  },
   {
    "ts": 1796165217,
    "date": "Dec 1",
@@ -1189,14 +1196,7 @@
    "type": "Demand",
    "title": "Demand: urcasualplayer0 · Cincinnati Bengals",
    "body": "urcasualplayer0 demanded out of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796092748,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Baltimore Ravens claimed",
-   "body": "nerfkurothree3 is the new Franchise Owner of the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-01T22:48:03+00:00"
+ "updated": "2026-12-01T22:52:03+00:00"
 }
