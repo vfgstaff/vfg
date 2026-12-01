@@ -618,7 +618,7 @@ const drawStats = () => {
   const shown = rows.filter(x=>!q || x.r[0].toLowerCase().includes(q));
   const seas = scope==="all" ? `<th>Seasons</th>` : "";
   $("#statBody").innerHTML = (q ? "" : leadsHTML(src)) + (shown.length ? `<div class="scroll"><table class="stbl"><thead><tr><th>#</th><th>Player</th>${seas}${c.h.map((h,i)=>`<th class="n${i===k?" on":""}" data-k="${i}">${h}${i===k?(sortDir<0?" ▼":" ▲"):""}</th>`).join("")}</tr></thead><tbody>${shown.map(x=>`<tr${sortDir<0&&x.rank<=3?` class="g${x.rank}"`:""}><td class="rk">${x.rank}</td><td style="white-space:nowrap">${nameBtn(x.r[0])}</td>${scope==="all"?`<td>${esc(String(x.r[1]).split("").map(n=>"S"+n).join(", "))}</td>`:""}${x.cells.map((v,i)=>`<td class="n${i===k?" on":""}">${esc(typeof v==="number"?v.toLocaleString():v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p style="color:var(--mute);font-size:14px;margin-top:10px">${shown.length} of ${rows.length} ${c.label}s. Tap a column to sort. Alt and old names are combined under one player.</p>`
-    : `<div class="empty"><h3>No ${c.label.toLowerCase()} called “${esc(q)}”</h3>${hits.length?"They show up at other positions above.":"Check the spelling, or try part of the name."}</div>`);
+    : `<div class="empty"><h3>No ${c.label} called “${esc(q)}”</h3>${hits.length?"They show up at other positions above.":"Check the spelling, or try part of the name."}</div>`);
   loadPfps();
 };
 const POS_SHORT = {QBs:"QB",WRs:"WR",TEs:"TE",DEFs:"DEF",OLs:"OL",Kickers:"K"};
