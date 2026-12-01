@@ -225,11 +225,6 @@
      "role": ""
     },
     {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "zerofearzzz7",
      "user": "",
      "role": ""
@@ -246,6 +241,11 @@
     },
     {
      "name": "Ybxkame",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Red123true",
      "user": "",
      "role": ""
     }
@@ -783,6 +783,20 @@
  ],
  "news": [
   {
+   "ts": 1796163865,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Red123true · Jacksonville Jaguars",
+   "body": "Red123true signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796163846,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
+   "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796161034,
    "date": "Dec 1",
    "type": "Signing",
@@ -1187,21 +1201,7 @@
    "type": "Release",
    "title": "Release: Mr_noobtotw · Cincinnati Bengals",
    "body": "Mr_noobtotw was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091931,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 123Dontmindme12 · Cincinnati Bengals",
-   "body": "123Dontmindme12 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091901,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: flooduh · Cincinnati Bengals",
-   "body": "flooduh was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:04:03+00:00"
+ "updated": "2026-12-01T22:26:03+00:00"
 }
