@@ -155,7 +155,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -202,6 +202,11 @@
     {
      "name": "Demon grabs the milk",
      "user": "corruptdemon_",
+     "role": ""
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
      "role": ""
     }
    ]
@@ -707,6 +712,13 @@
  ],
  "news": [
   {
+   "ts": 1796093245,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Jacksonville Jaguars",
+   "body": "Mr_noobtotw signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796093162,
    "date": "Nov 30",
    "type": "Signing",
@@ -1118,14 +1130,7 @@
    "type": "Release",
    "title": "Release: zerofearzzz7 · New Orleans Saints",
    "body": "zerofearzzz7 was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1796086758,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Wifebxater · New Orleans Saints",
-   "body": "Wifebxater was released by the New Orleans Saints."
   }
  ],
- "updated": "2026-12-01T02:46:41+00:00"
+ "updated": "2026-12-01T02:48:41+00:00"
 }
