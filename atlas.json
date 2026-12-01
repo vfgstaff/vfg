@@ -455,7 +455,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -486,11 +486,6 @@
     },
     {
      "name": "Kingkrusher06",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "zerofearzzz7",
      "user": "",
      "role": ""
     },
@@ -746,6 +741,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796103912,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: zerofearzzz7 · Philadelphia Eagles",
+   "body": "zerofearzzz7 demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796102359,
    "date": "Nov 30",
@@ -1158,14 +1160,7 @@
    "type": "Signing",
    "title": "Signing: Gumutic · Cincinnati Bengals",
    "body": "Gumutic signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796088615,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: StickyRobertBanks · Cincinnati Bengals",
-   "body": "StickyRobertBanks signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T05:20:15+00:00"
+ "updated": "2026-12-01T05:46:15+00:00"
 }
