@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -29,11 +29,6 @@
     {
      "name": "woo",
      "user": "milltickt",
-     "role": ""
-    },
-    {
-     "name": "DrewbieDrew14",
-     "user": "",
      "role": ""
     }
    ]
@@ -283,7 +278,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -329,6 +324,11 @@
     },
     {
      "name": "Boogiedownjayy",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Txulps",
      "user": "",
      "role": ""
     }
@@ -645,6 +645,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796089559,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: DrewbieDrew14 · Arizona Cardinals",
+   "body": "DrewbieDrew14 demanded out of the Arizona Cardinals."
+  },
+  {
+   "ts": 1796089514,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Txulps · New England Patriots",
+   "body": "Txulps signed with the New England Patriots."
+  },
   {
    "ts": 1796089432,
    "date": "Nov 30",
@@ -1050,21 +1064,7 @@
    "type": "Franchise",
    "title": "Las Vegas Raiders claimed",
    "body": "Nicholas_isback is the new Franchise Owner of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796076158,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: DrewbieDrew14 · Arizona Cardinals",
-   "body": "DrewbieDrew14 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796074874,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: Deadgoofys9 · Cincinnati Bengals",
-   "body": "Deadgoofys9 demanded out of the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T01:45:04+00:00"
+ "updated": "2026-12-01T01:47:04+00:00"
 }
