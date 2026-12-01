@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 5,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -15,6 +15,21 @@
      "name": "Qxusa4",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "evinbreak666",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": ""
     },
     {
      "name": "LettuceDealer13",
@@ -32,7 +47,17 @@
      "role": ""
     },
     {
+     "name": "anti_warp",
+     "user": "",
+     "role": ""
+    },
+    {
      "name": "Gumutic",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tappzzzzzzz",
      "user": "",
      "role": ""
     }
@@ -517,42 +542,6 @@
     },
     {
      "name": "stopsuspendingme67",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
-   "name": "Washington Commanders",
-   "color": "#5A1414",
-   "owner": "Tappzzzzzzz",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "evinbreak666",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "anti_warp",
      "user": "",
      "role": ""
     }
@@ -1091,5 +1080,5 @@
    "body": "Dafishydory signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T02:15:15+00:00"
+ "updated": "2026-12-01T02:17:15+00:00"
 }
