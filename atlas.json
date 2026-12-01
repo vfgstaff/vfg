@@ -17,6 +17,11 @@
      "role": "FO"
     },
     {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "GM"
+    },
+    {
      "name": "BibiYahu271thousand",
      "user": "",
      "role": ""
@@ -53,11 +58,6 @@
     },
     {
      "name": "Gumutic",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tappzzzzzzz",
      "user": "",
      "role": ""
     }
@@ -660,6 +660,13 @@
  ],
  "news": [
   {
+   "ts": 1796091506,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: Tappzzzzzzz · Arizona Cardinals",
+   "body": "Tappzzzzzzz was named General Manager of the Arizona Cardinals."
+  },
+  {
    "ts": 1796091315,
    "date": "Nov 30",
    "type": "Final",
@@ -1071,14 +1078,7 @@
    "type": "Signing",
    "title": "Signing: kenvibin · Tampa Bay Buccaneers",
    "body": "kenvibin signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796082130,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Dafishydory · Tampa Bay Buccaneers",
-   "body": "Dafishydory signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T02:17:15+00:00"
+ "updated": "2026-12-01T02:18:41+00:00"
 }
