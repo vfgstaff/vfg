@@ -253,7 +253,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -295,6 +295,11 @@
     {
      "name": "Bestwillwillpebblerwebblerbubuh",
      "user": "willpebblerwebbler",
+     "role": ""
+    },
+    {
+     "name": "Lynx",
+     "user": "jaydenthegoatfr",
      "role": ""
     }
    ]
@@ -651,6 +656,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796084336,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Lynx · New England Patriots",
+   "body": "Lynx (jaydenthegoatfr) signed with the New England Patriots."
+  },
   {
    "ts": 1796084117,
    "date": "Nov 30",
@@ -1063,14 +1075,7 @@
    "type": "Signing",
    "title": "Signing: miah · Arizona Cardinals",
    "body": "miah (miahhzl) signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796060526,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Arizona Cardinals claimed",
-   "body": "Ddlc larper is the new Franchise Owner of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-01T00:18:07+00:00"
+ "updated": "2026-12-01T00:20:05+00:00"
 }
