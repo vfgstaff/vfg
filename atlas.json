@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -231,11 +231,6 @@
     },
     {
      "name": "zerofearzzz7",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tandon02",
      "user": "",
      "role": ""
     },
@@ -767,6 +762,13 @@
  ],
  "news": [
   {
+   "ts": 1796150268,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Tandon02 · Jacksonville Jaguars",
+   "body": "Tandon02 was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796146185,
    "date": "Dec 1",
    "type": "Signing",
@@ -1178,14 +1180,7 @@
    "type": "Signing",
    "title": "Signing: Lolprinceandking · Philadelphia Eagles",
    "body": "Lolprinceandking signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796091110,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: EpiclyBaconHair1 · Cincinnati Bengals",
-   "body": "EpiclyBaconHair1 signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T17:30:38+00:00"
+ "updated": "2026-12-01T18:39:27+00:00"
 }
