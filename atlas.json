@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -30,6 +30,11 @@
      "name": "woo",
      "user": "milltickt",
      "role": ""
+    },
+    {
+     "name": "Gumutic",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -38,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -59,11 +64,6 @@
     },
     {
      "name": "StickyRobertBanks",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Gumutic",
      "user": "",
      "role": ""
     },
@@ -651,6 +651,20 @@
  ],
  "news": [
   {
+   "ts": 1796089900,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Gumutic · Arizona Cardinals",
+   "body": "Gumutic signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1796089866,
+   "date": "Nov 30",
+   "type": "Demand",
+   "title": "Demand: Gumutic · Cincinnati Bengals",
+   "body": "Gumutic demanded out of the Cincinnati Bengals."
+  },
+  {
    "ts": 1796089754,
    "date": "Nov 30",
    "type": "Signing",
@@ -1055,21 +1069,7 @@
    "type": "Signing",
    "title": "Signing: urcasualplayer0 · Las Vegas Raiders",
    "body": "urcasualplayer0 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796076882,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · New Orleans Saints",
-   "body": "Zazbug59 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796076849,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: Tankyfrfrf · Las Vegas Raiders",
-   "body": "Tankyfrfrf was named General Manager of the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T01:51:00+00:00"
+ "updated": "2026-12-01T01:53:00+00:00"
 }
