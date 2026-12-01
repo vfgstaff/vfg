@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -79,6 +79,11 @@
     },
     {
      "name": "flooduh",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "EpiclyBaconHair1",
      "user": "",
      "role": ""
     }
@@ -359,7 +364,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -406,6 +411,11 @@
     {
      "name": "zerofearzzz7",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "Wraburger",
+     "user": "wraithzzz._.",
      "role": ""
     }
    ]
@@ -660,6 +670,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796091142,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Wraburger · Philadelphia Eagles",
+   "body": "Wraburger (wraithzzz._.) signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796091110,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: EpiclyBaconHair1 · Cincinnati Bengals",
+   "body": "EpiclyBaconHair1 signed with the Cincinnati Bengals."
+  },
   {
    "ts": 1796090939,
    "date": "Nov 30",
@@ -1065,21 +1089,7 @@
    "type": "Signing",
    "title": "Signing: Dafishydory · Tampa Bay Buccaneers",
    "body": "Dafishydory signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796080349,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 was named Head Coach of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796080335,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-01T02:09:15+00:00"
+ "updated": "2026-12-01T02:13:15+00:00"
 }
