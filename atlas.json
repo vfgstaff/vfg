@@ -582,7 +582,7 @@
   {
    "id": 3,
    "week": 1,
-   "date": "By Dec 4",
+   "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
    "home": "Kansas City Chiefs",
    "as": "",
@@ -671,6 +671,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796086624,
+   "date": "Nov 30",
+   "type": "Gametime",
+   "title": "Gametime: Washington Commanders vs Kansas City Chiefs",
+   "body": "Week 1 kicks off Nov 30 · 8:30 PM CT."
+  },
   {
    "ts": 1796085901,
    "date": "Nov 30",
@@ -1083,14 +1090,7 @@
    "type": "Signing",
    "title": "Signing: bIassic · Philadelphia Eagles",
    "body": "bIassic signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796066043,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: veMir · Kansas City Chiefs",
-   "body": "veMir signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-01T00:45:03+00:00"
+ "updated": "2026-12-01T00:57:04+00:00"
 }
