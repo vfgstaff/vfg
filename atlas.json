@@ -457,7 +457,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -508,6 +508,11 @@
     },
     {
      "name": "kenvibin",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "stopsuspendingme67",
      "user": "",
      "role": ""
     }
@@ -671,6 +676,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796086637,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: stopsuspendingme67 · Tampa Bay Buccaneers",
+   "body": "stopsuspendingme67 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796086624,
    "date": "Nov 30",
@@ -1083,14 +1095,7 @@
    "type": "Franchise",
    "title": "Houston Texans claimed",
    "body": "tezslar is the new Franchise Owner of the Houston Texans."
-  },
-  {
-   "ts": 1796066123,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: bIassic · Philadelphia Eagles",
-   "body": "bIassic signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-01T00:57:04+00:00"
+ "updated": "2026-12-01T00:59:04+00:00"
 }
