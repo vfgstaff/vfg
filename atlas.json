@@ -362,12 +362,12 @@
      "role": ""
     },
     {
-     "name": "AyyWarstar",
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     },
     {
-     "name": "Astro3goat",
+     "name": "AyyWarstar",
      "user": "",
      "role": ""
     }
@@ -778,6 +778,20 @@
  ],
  "news": [
   {
+   "ts": 1796164435,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: AyyWarstar · Las Vegas Raiders",
+   "body": "AyyWarstar signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796164369,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: AyyWarstar · Las Vegas Raiders",
+   "body": "AyyWarstar demanded out of the Las Vegas Raiders."
+  },
+  {
    "ts": 1796164037,
    "date": "Dec 1",
    "type": "Release",
@@ -1182,21 +1196,7 @@
    "type": "Release",
    "title": "Release: Tandon02 · Cincinnati Bengals",
    "body": "Tandon02 was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091949,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Almighty · Cincinnati Bengals",
-   "body": "Almighty was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091936,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Almighty · Cincinnati Bengals",
-   "body": "Almighty signed with the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:28:03+00:00"
+ "updated": "2026-12-01T22:34:03+00:00"
 }
