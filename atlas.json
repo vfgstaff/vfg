@@ -317,7 +317,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -358,11 +358,6 @@
     },
     {
      "name": "Wifebxater",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "BrokenFaucet812",
      "user": "",
      "role": ""
     },
@@ -783,6 +778,13 @@
  ],
  "news": [
   {
+   "ts": 1796164037,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: BrokenFaucet812 · Las Vegas Raiders",
+   "body": "BrokenFaucet812 was released by the Las Vegas Raiders."
+  },
+  {
    "ts": 1796163865,
    "date": "Dec 1",
    "type": "Signing",
@@ -1194,14 +1196,7 @@
    "type": "Signing",
    "title": "Signing: Almighty · Cincinnati Bengals",
    "body": "Almighty signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796091932,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T22:26:03+00:00"
+ "updated": "2026-12-01T22:28:03+00:00"
 }
