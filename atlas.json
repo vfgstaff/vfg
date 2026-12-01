@@ -43,7 +43,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -54,6 +54,11 @@
     },
     {
      "name": "tinu",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Zazbug59",
      "user": "",
      "role": ""
     }
@@ -201,6 +206,11 @@
      "role": "FO"
     },
     {
+     "name": "Eli6is",
+     "user": "",
+     "role": "GM"
+    },
+    {
      "name": "DrD5p000",
      "user": "",
      "role": "HC"
@@ -227,11 +237,6 @@
     },
     {
      "name": "XenLorex",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Eli6is",
      "user": "",
      "role": ""
     },
@@ -635,6 +640,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796088528,
+   "date": "Nov 30",
+   "type": "Promotion",
+   "title": "Promotion: Eli6is · Las Vegas Raiders",
+   "body": "Eli6is was named General Manager of the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796088431,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Cincinnati Bengals",
+   "body": "Zazbug59 signed with the Cincinnati Bengals."
+  },
   {
    "ts": 1796088384,
    "date": "Nov 30",
@@ -1040,21 +1059,7 @@
    "type": "Promotion",
    "title": "Promotion: NervousHeartt · Houston Texans",
    "body": "NervousHeartt was named Assistant Coach of the Houston Texans."
-  },
-  {
-   "ts": 1796073551,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · New Orleans Saints",
-   "body": "DrD5p000 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1796073294,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Mewli777 · Tampa Bay Buccaneers",
-   "body": "Mewli777 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T01:27:04+00:00"
+ "updated": "2026-12-01T01:29:04+00:00"
 }
