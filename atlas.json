@@ -185,7 +185,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -242,6 +242,11 @@
     {
      "name": "oxy",
      "user": "qzroy",
+     "role": ""
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
      "role": ""
     }
    ]
@@ -767,6 +772,13 @@
  ],
  "news": [
   {
+   "ts": 1796140483,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · Jacksonville Jaguars",
+   "body": "zerofearzzz7 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796140473,
    "date": "Dec 1",
    "type": "Signing",
@@ -1178,14 +1190,7 @@
    "type": "Signing",
    "title": "Signing: Gumutic · Arizona Cardinals",
    "body": "Gumutic signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796089866,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: Gumutic · Cincinnati Bengals",
-   "body": "Gumutic demanded out of the Cincinnati Bengals."
   }
  ],
- "updated": "2026-12-01T15:54:38+00:00"
+ "updated": "2026-12-01T15:56:38+00:00"
 }
