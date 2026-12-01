@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -60,6 +60,11 @@
      "name": "Gumutic",
      "user": "",
      "role": ""
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -68,7 +73,7 @@
    "color": "#FB4F14",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 8,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -109,6 +114,16 @@
     },
     {
      "name": "EpiclyBaconHair1",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "15leeks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Mr_noobtotw",
      "user": "",
      "role": ""
     }
@@ -660,6 +675,27 @@
  ],
  "news": [
   {
+   "ts": 1796091552,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Arizona Cardinals",
+   "body": "xXGamingwitAustinXx signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1796091540,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1796091528,
+   "date": "Nov 30",
+   "type": "Signing",
+   "title": "Signing: 15leeks · Cincinnati Bengals",
+   "body": "15leeks signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1796091506,
    "date": "Nov 30",
    "type": "Promotion",
@@ -1057,28 +1093,7 @@
    "type": "Promotion",
    "title": "Promotion: snaples · New England Patriots",
    "body": "snaples was named General Manager of the New England Patriots."
-  },
-  {
-   "ts": 1796082798,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: cja_u · New England Patriots",
-   "body": "cja_u signed with the New England Patriots."
-  },
-  {
-   "ts": 1796082722,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: cja_u · Cincinnati Bengals",
-   "body": "cja_u demanded out of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1796082649,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: kenvibin · Tampa Bay Buccaneers",
-   "body": "kenvibin signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-01T02:18:41+00:00"
+ "updated": "2026-12-01T02:20:41+00:00"
 }
