@@ -379,7 +379,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -425,16 +425,6 @@
     },
     {
      "name": "loc_kk",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -548,7 +538,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -569,11 +559,6 @@
     },
     {
      "name": "Dudes_DaGoat72",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Shinybacon07907",
      "user": "",
      "role": ""
     },
@@ -762,6 +747,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796255079,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: Eli6is · New England Patriots",
+   "body": "Eli6is demanded out of the New England Patriots."
+  },
+  {
+   "ts": 1796255056,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: Shinybacon07907 · San Francisco 49ers",
+   "body": "Shinybacon07907 demanded out of the San Francisco 49ers."
+  },
+  {
+   "ts": 1796255051,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: XenLorex · New England Patriots",
+   "body": "XenLorex demanded out of the New England Patriots."
+  },
   {
    "ts": 1796254235,
    "date": "Dec 2",
@@ -1160,28 +1166,7 @@
    "type": "Signing",
    "title": "Signing: flooduh · Las Vegas Raiders",
    "body": "flooduh signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796165217,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: bIassic · Jacksonville Jaguars",
-   "body": "bIassic signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796165050,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: kenami · Jacksonville Jaguars",
-   "body": "kenami was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796164681,
-   "date": "Dec 1",
-   "type": "Promotion",
-   "title": "Promotion: 850hitem · Philadelphia Eagles",
-   "body": "850hitem was named Head Coach of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T23:30:49+00:00"
+ "updated": "2026-12-02T23:44:49+00:00"
 }
