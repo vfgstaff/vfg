@@ -317,7 +317,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -335,11 +335,6 @@
      "name": "DrD5p000",
      "user": "",
      "role": "HC"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": ""
     },
     {
      "name": "loc_kk",
@@ -783,6 +778,13 @@
  ],
  "news": [
   {
+   "ts": 1796171964,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 was released by the Las Vegas Raiders."
+  },
+  {
    "ts": 1796171403,
    "date": "Dec 1",
    "type": "Gametime",
@@ -1194,14 +1196,7 @@
    "type": "Signing",
    "title": "Signing: AGB_tfue · San Francisco 49ers",
    "body": "AGB_tfue signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796092888,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: anti_warp · Baltimore Ravens",
-   "body": "anti_warp signed with the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-02T00:30:03+00:00"
+ "updated": "2026-12-02T00:40:03+00:00"
 }
