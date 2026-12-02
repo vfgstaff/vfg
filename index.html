@@ -422,7 +422,7 @@ footer img{height:46px}
 .lseas .kk{color:var(--gold)}.lseas .filter button{min-height:32px;padding:0 12px;font:800 12px Barlow}
 .lseas .filter button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#0b0b0b;box-shadow:none}
 .lsh{font:700 18px Barlow;margin:18px 0 10px}
-.big4{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .bigc{background:radial-gradient(120% 90% at 50% 0,#2a2418,#0b0b0b 70%);color:#fff;border:1px solid #c9a24a55;border-radius:14px;padding:18px 12px 20px;text-align:center}
 .bigc small{display:block;font:800 10px Barlow;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
 .ini{display:grid;place-items:center;width:58px;height:58px;margin:14px auto 10px;border-radius:50%;border:2px solid var(--gold);background:#1a160e;font:800 22px "Barlow Condensed";color:#f3e2b5}
@@ -461,6 +461,79 @@ footer img{height:46px}
 #meInfo{font-size:14px;color:var(--mute)}#meInfo p{margin:4px 0}
 @media(max-width:700px){.sig{grid-template-columns:1fr}}
 
+
+/* legacy 2 */
+.alst li.more2{display:none}.open2 .alst li.more2{display:flex}
+.alst li{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}.alst li .pn{flex:1;font-weight:600}.alst li b{font:800 18px "Barlow Condensed"}.alst li.top b{font-size:22px}
+.shw{margin-top:8px;cursor:pointer;background:none}
+.dec h3{display:flex;align-items:center;gap:6px;font:800 26px "Barlow Condensed"}
+.drow{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line);margin-top:8px}.drow .ps{font:800 14px "Barlow Condensed";color:var(--mute);padding-top:4px}
+.dch{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 4px;margin:0 6px 6px 0;font:600 13px Barlow}.dch i{font:800 10px Barlow;font-style:normal;background:var(--soft);border-radius:999px;padding:2px 6px;color:var(--mute)}.dch.one{border-color:var(--gold)}.dch.one i{background:var(--gold);color:#0b0b0b}
+.legs.three{grid-template-columns:repeat(3,1fr)}.lh{margin:0;font:800 22px "Barlow Condensed"}
+.plays{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plays li{display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pn2{font:800 34px/1 "Barlow Condensed";color:var(--mute)}.plays li:nth-child(-n+3) .pn2{color:var(--gold)}
+.plays b{font:700 15px Barlow;display:block}.plays p{margin:4px 0 0;font-size:13px;color:var(--mute)}
+.sbadge{display:inline-block;margin-top:4px;font:800 10px Barlow;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:var(--mute)}
+@media(max-width:860px){.legs.three,.plays{grid-template-columns:1fr}}
+.ptoast{position:fixed;left:16px;bottom:16px;z-index:45;width:min(360px,calc(100vw - 32px));background:#0b0b0b;color:#f2f2ee;border:1px solid #2a2a2a;border-radius:16px;padding:16px 18px;box-shadow:0 24px 60px -20px #000c,inset 0 -3px 0 var(--xr);transform:translateY(20px);opacity:0;transition:.3s}
+.ptoast.on{transform:none;opacity:1}.ptoast .kk{color:#ff8a94;margin-bottom:6px}.ptoast b{display:block;font:800 18px/1.15 "Barlow Condensed";padding-right:20px}.ptoast p{margin:6px 0 10px;font-size:13px;color:#c9c9c2}.ptoast a{font:700 13px Barlow;color:#fff}
+.px{position:absolute;top:8px;right:10px;background:none;border:0;color:#9d9d97;font-size:22px;cursor:pointer;line-height:1}
+/* draft game */
+.dban{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-decoration:none;margin-bottom:22px}
+.tagr{font:800 11px Barlow;letter-spacing:.06em;background:var(--ink);color:var(--bg);border-radius:6px;padding:4px 8px;box-shadow:inset 0 -2px 0 var(--xr)}.dban b{font:700 15px Barlow}
+.gw{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.gh{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.gt{font:700 22px Barlow!important;letter-spacing:-.01em}.gt::after{display:none}
+.gspin{background:var(--ink)!important;color:var(--bg)!important;border-radius:10px!important;min-height:38px!important;font:700 15px Barlow!important}
+.reel{display:grid;grid-template-columns:1fr 1fr;background:radial-gradient(120% 120% at 50% 0,#262626,#0b0b0b);border:1px solid #2a2a2a;border-radius:16px;padding:18px;color:#fff;box-shadow:inset 0 -3px 0 var(--xr)}
+.reel div{text-align:center;padding:10px}.reel div+div{border-left:1px solid #ffffff1f}
+.reel small{font:800 11px Barlow;letter-spacing:.14em;color:var(--gold)}.reel b{display:block;font:800 30px/1.1 "Barlow Condensed";margin:10px 0 6px;min-height:34px}.reel span{font-size:12px;color:#9d9d97}
+.gskip{display:flex;justify-content:space-between;align-items:center;margin:10px 0 14px}.gskip button:disabled{opacity:.45;cursor:not-allowed}
+.gpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.gpl{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink)}
+.gpl:hover{border-color:var(--ink)}.gpl.on{border-color:var(--xr);box-shadow:0 0 0 2px var(--xr)}.gpl:disabled{opacity:.4;cursor:not-allowed}
+.gr{grid-row:1/3;font:800 26px/1 "Barlow Condensed";min-width:34px}.gn{font:700 14px Barlow;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gpl small{font-size:11px;color:var(--mute)}
+.gfield{position:relative;aspect-ratio:1/1.05;border-radius:16px;overflow:hidden;background:repeating-linear-gradient(0deg,#1a1a1a 0 12.5%,#141414 12.5% 25%);border:1px solid #2a2a2a}
+.gfield::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff26,#ffffff26) 0 37%/100% 1px no-repeat,linear-gradient(#ffffff14,#ffffff14) 0 62%/100% 1px no-repeat,radial-gradient(circle at 15% 20%,#fff3 0 1.5px,transparent 2px) 0 0/60px 60px}
+.gside{position:absolute;top:50%;font:800 22px "Barlow Condensed";letter-spacing:.2em;color:#ffffff30}.gside.l{left:8px;transform:translateY(-50%) rotate(-90deg)}.gside.r{right:8px;transform:translateY(-50%) rotate(90deg)}
+#gField{position:absolute;inset:0}
+.gs{position:absolute;transform:translate(-50%,-50%);width:27%;min-height:68px;background:#f2f2ee;color:#0b0b0b;border:0;border-radius:10px;padding:8px 6px;text-align:center;cursor:default;box-shadow:0 8px 20px -8px #000}
+.gs small{display:block;font:800 10px Barlow;letter-spacing:.08em;color:#6b6b66}.gs b{display:block;font:700 13px Barlow;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gs em{display:block;font-style:normal;font-size:10px;color:#6b6b66;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gs.can{cursor:pointer;outline:2px dashed var(--xr);outline-offset:3px;animation:bob 1.2s ease-in-out infinite}.gs.full{background:#fff;box-shadow:0 0 0 2px var(--gold),0 8px 20px -8px #000}
+@keyframes bob{50%{transform:translate(-50%,-56%)}}
+.gs-DE{left:27%;top:17%}.gs-DB{left:73%;top:17%}.gs-WR1{left:17%;top:50%}.gs-OL{left:50%;top:46%}.gs-TE{left:83%;top:50%}.gs-WR2{left:20%;top:82%}.gs-QB{left:56%;top:82%}
+.grecb{margin-top:12px;text-align:center;border-color:var(--xr)!important}
+.grec{font:800 64px/1 "Barlow Condensed";margin:6px 0}.grec.perfect{color:var(--gold);text-shadow:0 0 30px #c9a24a66}
+.gmsg{font:700 15px Barlow;margin:0 0 4px}
+.ggames{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:12px}.ggames span{border:1px solid var(--line);border-radius:8px;padding:6px 2px;font-size:11px;color:var(--mute)}.ggames b{display:block;font:800 16px "Barlow Condensed"}.ggames .w b{color:var(--xg)}:root.dk .ggames .w b{color:#5fd391}.ggames .l b{color:var(--xr)}.ggames small{display:block;font-size:10px}
+@media(max-width:860px){.gw{grid-template-columns:1fr}}
+
+
+.ltab{margin:-6px 0 18px}.ltab button{font:700 14px Barlow}
+.lintro{color:var(--mute);margin:0 0 16px;font-size:14px}
+.chmp{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.chc{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:700 14px Barlow}.chc>span:not(.tb){flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chc b{font:800 26px/1 "Barlow Condensed"}.chc small{font-size:11px;color:var(--mute)}
+.chc.top{background:radial-gradient(120% 120% at 50% 0,#2a2418,#0b0b0b 70%);color:#fff;border-color:#c9a24a77}.chc.top b{color:var(--gold)}
+.sbg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.sbc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.sbc small{display:block;font:800 10px Barlow;letter-spacing:.1em;color:var(--gold);margin-bottom:6px}
+.sbc.np{opacity:.55}.sbt{display:flex;align-items:center;gap:8px;padding:3px 0;font:700 14px Barlow}.sbt>span:not(.tb){flex:1}.sbt b{font:800 18px "Barlow Condensed";font-variant-numeric:tabular-nums}.sbt.lose{color:var(--mute);font-weight:500}.sbt.r{flex-direction:row}
+.sbt .tb.sm{margin:0}
+.ftr td.rk{width:40px}
+.rings{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.rcol h4{margin:0 0 8px;font:700 14px Barlow;color:var(--mute)}.rcol h4 b{font:800 30px "Barlow Condensed";color:var(--ink);margin-right:4px}
+.rch{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:0 6px 6px 0;font:600 13px Barlow}
+.mvp{font:800 9px Barlow;font-style:normal;letter-spacing:.06em;background:var(--gold);color:#0b0b0b;border-radius:999px;padding:2px 6px}
+
+.ovsearch input{max-width:300px;margin-bottom:12px}
+.ovrs{columns:5 170px;column-gap:10px}
+.ov{break-inside:avoid;display:flex;align-items:center;gap:10px;padding:6px 10px;margin-bottom:6px;background:var(--card);border:1px solid var(--line);border-radius:10px;font:600 13px Barlow}
+.ov b{display:inline-grid;place-items:center;min-width:34px;height:26px;border-radius:6px;background:var(--soft);font:800 16px "Barlow Condensed"}
+.ov.hi b{background:var(--gold);color:#0b0b0b}
+.gpl .gr.ovr{color:var(--gold)}
+header .btn.red::before{display:none}
+.jl{height:22px;width:auto;margin:0 2px 0 -6px;mix-blend-mode:lighten}
+html.dk .jl{filter:invert(1);mix-blend-mode:multiply}
 </style>
 </head>
 <body>
@@ -474,14 +547,14 @@ footer img{height:46px}
     <div class="ddp" id="ddp">
      <div><p>Season 4</p><a href="#stats" data-sc="s4" data-ct="QBs">Passing</a><a href="#stats" data-sc="s4" data-ct="WRs">Receiving</a><a href="#stats" data-sc="s4" data-ct="TEs">Tight ends</a><a href="#stats" data-sc="s4" data-ct="OLs">Offensive line</a><a href="#stats" data-sc="s4" data-ct="DEFs">Defense</a><a href="#stats" data-sc="s4" data-ct="Kickers">Kicking</a></div>
      <div><p>Awards</p><a href="#stats" data-sc="awards">Award races</a><a href="#stats" data-sc="awards" data-go="allpro">All-Pro watch</a><p>Record book</p><a href="#stats" data-sc="all">All-time stats</a><a href="#legacy">Records &amp; legacy</a></div>
-     <div><p>Tools</p><a href="#build">Build a team</a><a href="#build" data-go="cmpBox">Compare players</a></div>
+     <div><p>Tools</p><a href="#draft">Can you go 10–0?</a><a href="#build">Build a team</a><a href="#build" data-go="cmpBox">Compare players</a></div>
     </div></div>
    <a href="#legacy">legacy</a><a href="#gfx">gfx</a><a href="#news">news</a><a class="mj" href="#join">join</a>
   </nav>
   <div class="hr">
    <button class="pill" id="signBtn" type="button"><span class="t">sign in</span></button>
    <button class="iconb" id="themeT" type="button" aria-label="Switch theme"></button>
-   <a class="btn red" id="dc0" target="_blank" rel="noopener">join now</a>
+   <a class="btn red" id="dc0" target="_blank" rel="noopener"><img id="dcL" class="jl" alt="">join now</a>
    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">menu</button>
   </div>
  </div>
@@ -593,8 +666,10 @@ footer img{height:46px}
 </div></section>
 <!-- LEGACY -->
 <section class="page band" id="p-legacy"><div class="wrap">
- <div class="head"><div><h2>Legacy</h2><p>Single-season records, past award winners and All-Pro teams.</p></div></div>
- <div id="legBody"></div>
+ <div class="head"><div><h2>Legacy</h2><p>Football Legends history and VFG history, kept separate.</p></div></div>
+ <div class="filter ltab" id="legTab"><button data-t="fl" aria-pressed="true">Football Legends history</button><button data-t="vfg" aria-pressed="false">VFG history</button></div>
+ <div id="legFL"><div id="flSeasons"></div><p class="lintro" style="margin-top:30px">Football Legends history, every FL season: Super Bowls, team records, rings, awards, records and the greatest plays. VFG is kept separate in the VFG history tab.</p><div id="fl3"></div><div id="leg2"></div><div id="legRec"></div></div>
+ <div id="legVFG" hidden><p class="lintro">VFG's own history: award winners from every VFG season and VFG career leaders.</p><div id="vfgSeasons"></div><div id="vfgHist" style="margin-top:30px"></div><div id="legBody" style="margin-top:28px"></div></div>
  <a class="rbk" href="#stats" data-sc="all"><div><b>Looking for the record book?</b><span>Browse every all-time VFG leaderboard, by position.</span></div><em>View leaderboards &rarr;</em></a>
 </div></section>
 <!-- SIGN IN (demo: saved in this browser only, no passwords) -->
@@ -620,6 +695,25 @@ footer img{height:46px}
    <div class="row" style="justify-content:flex-start;flex-wrap:wrap"><button type="button" class="pill" id="meStats">my career stats</button><a class="pill" href="#stats" data-sc="awards">award races</a><button type="button" class="btn red" id="signOut">sign out</button></div></div>
  </div>
 </div></section>
+<!-- CAN YOU GO 10-0? -->
+<section class="page band" id="p-draft"><div class="wrap">
+ <a class="dban" href="#legacy" data-go="topplays"><span class="tagr">NEW · ERAS</span><b>Draft across eras</b><span class="sm">FL Saints of Seasons I–X, FL Raiders of XI–XX, FL award winners and today's VFG franchises.</span></a>
+ <div class="gw">
+  <div>
+   <div class="gh"><div><p class="kk" id="gStep">PICK 1 OF 7</p><h2 class="gt" id="gHint">spin for a team and era</h2></div><button class="btn red gspin" id="gSpin" type="button">Spin &#8635;</button></div>
+   <div class="reel"><div><small>TEAM</small><b id="gTeam">—</b><span>ready</span></div><div><small>ERA</small><b id="gEra">—</b><span>ready</span></div></div>
+   <div class="gskip"><span class="sm">Can't work with this roll?</span><button class="ghostb" id="gRe" type="button" disabled>Reroll (1 left)</button></div>
+   <div class="gpls" id="gPlayers"></div>
+   <details class="ahow" style="margin-top:16px"><summary>How it works</summary><ul><li>Spin for a team and an era, then draft one player from that roll into an open spot. Seven picks: QB, two WRs, TE, OL, DB and DE.</li><li>Players use their OVR rating when they have one. Anyone without an OVR is rated from VFG career stats, or from FL awards, playoff wins, 1K-yard streaks, triple crowns and All-Decade spots.</li><li>Players are rated lower out of position. The number on each player is their best rating for a spot you still have open.</li><li>Once all seven are in, your team plays a 10-game season. Can you go 10–0?</li></ul></details>
+  </div>
+  <div>
+   <div class="gh"><div><p class="kk">YOUR STARTING SEVEN</p><h2 class="gt">the field</h2></div><button class="ghostb" id="gClear" type="button">Clear roster</button></div>
+   <div class="gfield"><span class="gside l">VFG</span><span class="gside r">10–0?</span><div id="gField"></div></div>
+   <div class="box grecb" id="gRec"></div>
+   <button class="btn red wide" id="gNew" type="button" style="margin-top:10px;border-radius:12px">Build another</button>
+  </div>
+ </div>
+</div></section>
 </main>
 
 <div class="jb"><div class="jbi"><h2>come join in on the fun.</h2><a id="dc2" target="_blank" rel="noopener">get started</a></div></div>
@@ -627,7 +721,7 @@ footer img{height:46px}
  <div><div class="soc"><a id="dc3" target="_blank" rel="noopener" aria-label="VFG Discord"><svg class="dci" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a><a href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener" aria-label="VFG on Twitch" style="color:#9146ff"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg></a></div><img id="lg3" alt="VFG"></div>
  <div><h4>League</h4><a href="#home">home</a><a href="#teams">teams</a><a href="#schedule">schedule</a><a href="#standings">standings</a></div>
  <div><h4>Stats</h4><a href="#stats" data-sc="s4" data-ct="QBs">season 4</a><a href="#stats" data-sc="awards">award races</a><a href="#stats" data-sc="all">all-time</a><a href="#legacy">legacy</a></div>
- <div><h4>More</h4><a href="#build">build a team</a><a href="#gfx">gfx</a><a href="#news">news</a><a href="#join">join</a></div>
+ <div><h4>More</h4><a href="#draft">can you go 10–0?</a><a href="#build">build a team</a><a href="#gfx">gfx</a><a href="#news">news</a><a href="#join">join</a></div>
 </div>
 <div class="fb"><span class="xfoot">&#10052; Merry Christmas &amp; Happy Holidays from VFG &#10052;</span><span>&copy; 2026 Victory Football Gridiron&trade; &middot; A Roblox Football Legends league &middot; Founders <b style="color:#fff">Alam</b> &amp; <b style="color:#fff">Koda</b></span></div></footer>
 
@@ -660,6 +754,9 @@ const VFG = {
     {id:5, winner:"Philadelphia Eagles"},
     {id:9, winner:"Pittsburgh Steelers"},
   ],
+  renames: {                // a franchise that moved: old name -> new name. Its games and results count for the new team.
+    "Cincinnati Bengals": "Jacksonville Jaguars",
+  },
   playoffSpots: 0,
   events: [                 // home page "this week" panel: name, first day, last day (YYYY-MM-DD)
     {name:"Series 1 · Weeks 1 and 2", start:"2026-12-01", end:"2026-12-04"},
@@ -1026,8 +1123,8 @@ const loadLive=async()=>{
   try{const r=await fetch("atlas.json?t="+Date.now(),{cache:"no-store"});
     if(r.ok){const A=await r.json();
       if(Array.isArray(A.teams)&&A.teams.length){const ab=Object.fromEntries(VFG.teams.map(t=>[t.name,t.abbr]));
-        VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
-      if(Array.isArray(A.games)){const live=new Set(VFG.teams.map(t=>t.name));
+        VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||({"Arizona Cardinals":"ARI","Atlanta Falcons":"ATL","Baltimore Ravens":"BAL","Buffalo Bills":"BUF","Carolina Panthers":"CAR","Chicago Bears":"CHI","Cincinnati Bengals":"CIN","Cleveland Browns":"CLE","Dallas Cowboys":"DAL","Denver Broncos":"DEN","Detroit Lions":"DET","Green Bay Packers":"GB","Houston Texans":"HOU","Indianapolis Colts":"IND","Jacksonville Jaguars":"JAX","Kansas City Chiefs":"KC","Las Vegas Raiders":"LV","Los Angeles Chargers":"LAC","Los Angeles Rams":"LAR","Miami Dolphins":"MIA","Minnesota Vikings":"MIN","New England Patriots":"NE","New Orleans Saints":"NO","New York Giants":"NYG","New York Jets":"NYJ","Philadelphia Eagles":"PHI","Pittsburgh Steelers":"PIT","San Francisco 49ers":"SF","Seattle Seahawks":"SEA","Tampa Bay Buccaneers":"TB","Tennessee Titans":"TEN","Washington Commanders":"WAS"})[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
+      if(Array.isArray(A.games)){const RN=VFG.renames||{},have=new Set(VFG.teams.map(t=>t.name));A.games.forEach(g=>["away","home"].forEach(sd=>{const o=g[sd];if(!RN[o]||have.has(o))return;g[sd]=RN[o];if(g.hs===""||g.hs==null||g.as===""||g.as==null)return;const t=VFG.teams.find(x=>x.name===RN[o]);if(!t)return;const me=sd==="away"?+g.as:+g.hs,op=sd==="away"?+g.hs:+g.as;if(me>op)t.w=(+t.w||0)+1;else t.l=(+t.l||0)+1;}));const live=new Set(VFG.teams.map(t=>t.name));
         /* forfeits: unplayed games a team wins because the opponent folded */
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
         VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
@@ -1053,7 +1150,7 @@ const loadLive=async()=>{
       }catch(e){}
     }
   }
-  if(changed){drawTeams();drawStand();drawSched();drawStats();drawBuild();drawNews();allNamesRefresh();drawHome();drawSign();}
+  if(changed){drawTeams();drawStand();drawSched();drawStats();drawBuild();drawNews();allNamesRefresh();drawHome();drawSign();drawVFGHist();}
 };
 const allNamesRefresh=()=>{$("#allPl").innerHTML=[...new Map(Object.values(ALLTIME).flat().map(r=>[key(r[0]),r[0]])).values()].sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}">`).join("")};
 loadLive();
@@ -1073,6 +1170,7 @@ const AWP = {
   DE:{p:"DEFs",f:r=>r[3]+r[7]*5+r[6]*4+r[5]*6, s:r=>[["Sacks",r[7]],["Tkl",r[3]],["Sfty",r[6]]], ok:r=>AWP.DE.f(r)>AWP.DB.f(r)}
 };
 /* [short name, full name, note, positions that count (null = head coach, by team record)] */
+AWP.K = {p:"Kickers",f:r=>r[3]*3-Math.max(0,r[4]-r[3]), s:r=>[["FG",r[3]],["FG %",pct(r[3],r[4])],["Long",dash(r[5])]]};
 const AWARDS = [
   ["MVP","Most Valuable Player","every position",["QB","WR","TE","DEF","OL"]],
   ["OPOY","Offensive Player of the Year","QB, WR and TE",["QB","WR","TE"]],
@@ -1083,6 +1181,7 @@ const AWARDS = [
   ["OLOTY","Offensive Lineman of the Year","",["OL"]],
   ["DBOTY","Defensive Back of the Year","",["DB"]],
   ["DEOTY","Defensive End of the Year","",["DE"]],
+  ["KOTY","Kicker of the Year","",["K"]],
   ["HCOTY","Head Coach of the Year","best record",null]
 ];
 function awardRace(keys,n,L){
@@ -1104,7 +1203,7 @@ function teamTag(n){ return tb(teamOf(n)," sm"); }
 function ptsOf(pos,r){ const k={QBs:"QB",WRs:"WR",TEs:"TE",OLs:"OL",DEFs:"DEF"}[pos]; const v=k?AWP[k].f(r):(r[3]*3-Math.max(0,r[4]-r[3])); return Math.round(v*10)/10; }
 const TABN = {QBs:"Passing",WRs:"Receiving",TEs:"Tight ends",OLs:"Offensive line",DEFs:"Defense",Kickers:"Kicking"};
 const numF = v => typeof v==="number" ? v.toLocaleString() : v;
-const HOW = `<details class="ahow"><summary>How the races are scored</summary><ul><li>QB: passing yards ÷ 20 + TD × 4 − INT × 3</li><li>WR and TE: catches × 0.5 + yards ÷ 10 + TD × 6</li><li>Defense (DPOY): tackles + INT × 5 + defensive TD × 6 + safeties × 4 + sacks × 4</li><li>DB: tackles × 0.5 + INT × 8 + defensive TD × 6 + safeties × 2</li><li>DE: tackles + sacks × 5 + safeties × 4 + defensive TD × 6. Each defender counts as a DB or a DE, whichever score is higher.</li><li>OL: plays blocked ÷ 10 − sacks allowed × 3 − safeties allowed × 4</li><li>MVP adds up a player's points at every position. OPOY adds QB, WR and TE. The stats shown are from the player's best position.</li><li>HCOTY: the head coach of the team with the best record (most wins, then fewest losses).</li><li>All-Pro watch: the top players at each spot by the same points.</li></ul></details>`;
+const HOW = `<details class="ahow"><summary>How the races are scored</summary><ul><li>QB: passing yards ÷ 20 + TD × 4 − INT × 3</li><li>WR and TE: catches × 0.5 + yards ÷ 10 + TD × 6</li><li>Defense (DPOY): tackles + INT × 5 + defensive TD × 6 + safeties × 4 + sacks × 4</li><li>DB: tackles × 0.5 + INT × 8 + defensive TD × 6 + safeties × 2</li><li>DE: tackles + sacks × 5 + safeties × 4 + defensive TD × 6. Each defender counts as a DB or a DE, whichever score is higher.</li><li>OL: plays blocked ÷ 10 − sacks allowed × 3 − safeties allowed × 4</li><li>MVP adds up a player's points at every position. OPOY adds QB, WR and TE. The stats shown are from the player's best position.</li><li>Kicker: field goals × 3 − missed field goals</li><li>HCOTY: the head coach of the team with the best record (most wins, then fewest losses).</li><li>All-Pro watch: the top players at each spot by the same points.</li></ul></details>`;
 function drawAwards(){
   const any = hasS4();
   const card = ([ab,t,sub,keys]) => {
@@ -1150,7 +1249,7 @@ const NFLC = {NO:"#D3BC8D",MIA:"#008E97",CIN:"#FB4F14",ATL:"#A71930",CAR:"#0085C
 function tbA(a){ return `<span class="tb sm" style="${badgeStyle({color:NFLC[a]||"#555555"})}">${esc(a)}</span>`; }
 let legI = 0;
 function drawLegacy(){
-  const H = LEGACY.honors[legI]; const full = Object.fromEntries(AWARDS.map(a=>[a[0],a[1]]));
+  const H = null; const full = Object.fromEntries(AWARDS.map(a=>[a[0],a[1]]));
   const ini = n => esc(String(n).charAt(0).toUpperCase());
   let h = "";
   if (H) {
@@ -1160,8 +1259,8 @@ function drawLegacy(){
     <div class="lsub">Position of the year</div><div class="poy">${pos.map(([a,n,t])=>`<div><span>${esc(full[a]||a)}</span><b><i class="ini s">${ini(n)}</i>${esc(n)}${tbA(t)}</b></div>`).join("")}</div>
     <div class="lsub">All-Pros</div><div class="apt">${[["First team",H.first],["Second team",H.second]].map(([t,l])=>`<div class="box"><h4>${t}</h4>${l.map(([p,n,tm])=>`<div class="rec2"><span class="ps">${p}</span>${tbA(tm)}${esc(n)}</div>`).join("")}</div>`).join("")}</div>`;
   }
-  h += `<div class="lsub" style="margin-top:34px">Single-season records</div><div class="legs">${LEGACY.records.map(E=>`<div class="box leg"><h3>${esc(E.era)}</h3>${E.groups.map(([g,rs])=>`<h4>${esc(g)}</h4>${rs.map(([w,v,n,t])=>`<div class="rec"><span class="w">${esc(w)}</span><span class="who">${tbA(t)}${esc(n)}</span><b>${esc(v)}</b></div>`).join("")}`).join("")}</div>`).join("")}</div>`;
-  $("#legBody").innerHTML = h;
+  const recH = `<div class="lsub" style="margin-top:34px">Single-season records</div><div class="legs">${LEGACY.records.map(E=>`<div class="box leg"><h3>${esc(E.era)}</h3>${E.groups.map(([g,rs])=>`<h4>${esc(g)}</h4>${rs.map(([w,v,n,t])=>`<div class="rec"><span class="w">${esc(w)}</span><span class="who">${tbA(t)}${esc(n)}</span><b>${esc(v)}</b></div>`).join("")}`).join("")}</div>`).join("")}</div>`;
+  $("#legBody").innerHTML = h; $("#legRec").innerHTML = recH;
 }
 $("#legBody").addEventListener("click", e => { const b=e.target.closest("#legSeas button"); if(b){ legI=+b.dataset.i; drawLegacy(); } });
 
@@ -1185,7 +1284,7 @@ function drawHome(){
   const show = evs.filter(e=>e.st!=="Done").sort((x,y)=>x.a-y.a);
   $("#wkEv").innerHTML = show.length ? show.map(e=>`<div class="ev"><span class="st2${e.st==="Ongoing"?" on":""}">${e.st}</span><b>${esc(e.name)}</b><small>${fmtD(e.start)}${e.end&&e.end!==e.start?" – "+fmtD(e.end):""}, ${e.start.slice(0,4)}</small></div>`).join("") : `<p class="sm">Nothing scheduled yet. Watch the Discord for the next series.</p>`;
   const g2 = VFG.gfx.filter(g=>!g.tall);
-  $("#tiles").innerHTML = [{img:(g2[0]||{}).src,k:"THE ALL-TIME CHALLENGE",b:"Build your all-time 12",s:"Draft two VFG 12s from career stats and see who wins head to head.",e:"Take the challenge",h:"#build"},{img:(g2[4]||g2[1]||{}).src,k:"VFG GFX",b:"Made by the community",s:"Game-day graphics, edits and awards art from VFG designers.",e:"See all GFX",h:"#gfx"}].map(t=>`<a class="tile" href="${t.h}">${t.img?`<img src="${esc(t.img)}" alt="" loading="lazy">`:""}<small>${t.k}</small><b>${t.b}</b><span>${t.s}</span><em>${t.e} &rarr;</em></a>`).join("");
+  $("#tiles").innerHTML = [{img:(g2[0]||{}).src,k:"THE ERA CHALLENGE",b:"Can you go 10–0?",s:"Spin a team and an era, draft seven legends, play a 10-game season.",e:"Take the challenge",h:"#draft"},{img:(g2[4]||g2[1]||{}).src,k:"VFG GFX",b:"Made by the community",s:"Game-day graphics, edits and awards art from VFG designers.",e:"See all GFX",h:"#gfx"}].map(t=>`<a class="tile" href="${t.h}">${t.img?`<img src="${esc(t.img)}" alt="" loading="lazy">`:""}<small>${t.k}</small><b>${t.b}</b><span>${t.s}</span><em>${t.e} &rarr;</em></a>`).join("");
   /* spotlight */
   const live = hasS4(), L = live ? VFG.leaders : ALLTIME;
   $("#spNote").textContent = live ? `season ${VFG.season} race` : `all-time leaders until season ${VFG.season} stats come in`;
@@ -1271,11 +1370,265 @@ $("#signForm").addEventListener("submit", e => { e.preventDefault(); const v = $
   $("#signName").value = ""; drawSign(); location.hash = "#home"; });
 $("#signOut").addEventListener("click", () => { try { localStorage.removeItem("vfgUser"); } catch(e) {} drawSign(); });
 $("#meStats").addEventListener("click", () => { const u = vfgUser(); if (u) openProfile(allRows().find(p=>key(p.n)===key(u.name))?.n || u.name); });
+{ const l=$("#dcL"); if (l) l.src = LOGO; }
 ["#dc2","#dc3","#dc4"].forEach(id => { const a=$(id); if (a) a.href = VFG.discord; });
 
 
+
+
+/* ===================== LEGACY DATA 2: award leaders, all-decade teams, playoff wins, WR streaks, top plays =====================
+   Edit freely. [player, count, team] — team = NFL abbreviation for the badge colour. */
+/* ===================== SEASON-BY-SEASON AWARDS =====================
+   One line per season, oldest first: "AWARD Player TEAM;AWARD Player TEAM;..."  (team = NFL abbreviation)
+   lg "VFG" seasons show in VFG history; every other league is Football Legends history. */
+const SEASONS_RAW = [
+ ["XFL",1,"SBMVP WX PIT;AFCMVP BallinLobsta PIT;NFCMVP Erstiyo NE;MVP Uzi PIT;OPOY BallinLobsta PIT;DPOY WX PIT;QBOTY Uzi PIT;RBOTY Zipperable NE;WROTY BallinLobsta PIT;DBOTY Slime ARI;DEOTY Ynif TB;KOTY WX PIT;COTY Uzi PIT;CBPOTY Steve ATL;ROTY Slime ARI"],
+ ["XFL",2,"SBMVP WX ATL;MVP WX ATL;OPOY Jalen MIA;DPOY WX ATL;QBOTY Jalen MIA;RBOTY Tex BUF;WROTY WX ATL;TEOTY Oko ARI;DBOTY WX ATL;DEOTY Ynif TEN;KOTY WX ATL;COTY WX ATL;CBPOTY WX ATL;ROTY Goodutify ATL"],
+ ["UFL",1,"SBMVP WX PHI;AFCMVP Oko ARI;NFCMVP Emanuel PHI;MVP Slime KC;OPOY WX PHI;DPOY Jaybird PHI;QBOTY Jalen DAL;RBOTY Driss DAL;WROTY WX PHI;TEOTY 75_x4 DAL;DBOTY Slime KC;DEOTY Jaybird PHI;KOTY Epicly PHI;COTY Jalen DAL;CBPOTY Andre KC;ROTY Saalim KC"],
+ ["UFL",2,"SBMVP Symetrici NO;AFCMVP Asenath LAC;NFCMVP Manyouwell NO;MVP Jalen NO;OPOY Manyouwell NO;DPOY WX LAR;QBOTY Jalen NO;RBOTY Ben BAL;WROTY Manyouwell NO;TEOTY Steve NO;DBOTY WX LAR;DEOTY Ynif HOU;KOTY Not_uzi KC;COTY Jalen NO;CBPOTY Symetrici NO;ROTY Gxmq HOU"],
+ ["UFL",3,"SBMVP Jalen MIA;AFCMVP Jalen MIA;NFCMVP Scalp LAR;MVP WX CIN;OPOY Scalp LAR;DPOY WX CIN;QBOTY Jalen MIA;RBOTY Marsh MIA;WROTY WX CIN;TEOTY Oko KC;DBOTY WX CIN;DEOTY Ynif HOU;KOTY WX CIN;COTY Jognse MIN;CBPOTY Tee CIN;ROTY Marsh MIA"],
+ ["USFL",1,"MVP WX CHI;OPOY Jalen MIA;DPOY WX CHI;QBOTY Jalen MIA;RBOTY Zenroidz TB;WROTY Facts CHI;TEOTY Viper MIA;DBOTY WX CHI;DEOTY Squax CHI;KOTY WX CHI;COTY WX CHI;CBPOTY Static CHI;ROTY Cinlets CIN"],
+ ["UBFL",1,"MVP Lord CAR;OPOY Lord CAR;DPOY WX WAS;QBOTY Lord CAR;RBOTY Derp DAL;WROTY WX WAS;TEOTY Lockdown CAR;DBOTY WX WAS;DEOTY Rider ATL;KOTY Rider ATL;COTY Lord CAR;CBPOTY Derp DAL;ROTY Lord CAR"],
+ ["PFA",1,"SBMVP Woke NO;AFCMVP Ben HOU;NFCMVP Woke NO;MVP Lord ARI;OPOY Savior PHI;DPOY Silver HOU;QBOTY Ben HOU;RBOTY Dollz PHI;WROTY Silver HOU;TEOTY Gerald ARI;OLOTY Jaybird TB;DBOTY Silver HOU;DEOTY Jeaty HOU;KOTY Silver HOU;COTY Cloudy PHI;CBPOTY Ben HOU;ROTY Tae CHI"],
+ ["PFA",2,"SBMVP Woke NO;AFCMVP Jalen CIN;NFCMVP Woke NO;MVP Scalp NO;OPOY Scalp NO;DPOY Rohun CIN;QBOTY Scalp NO;RBOTY Viper NO;WROTY Silver HOU;TEOTY Belluh PHI;OLOTY Mirmir NO;DBOTY Spray NO;DEOTY Rohun CIN;KOTY Silver HOU;COTY Cloudy PHI;CBPOTY Jalen CIN;ROTY Davon2 CIN"],
+ ["PFA",3,"SBMVP Spray ATL;AFCMVP Spray ATL;NFCMVP Conner LAR;MVP Shazam LAR;OPOY Scalp NO;DPOY Shazam LAR;QBOTY Scalp NO;RBOTY 007854_ PIT;WROTY Mek LAR;TEOTY Oko CAR;OLOTY Rohun PIT;DBOTY Breezy ATL;DEOTY Shazam LAR;KOTY Mirmir ATL;COTY Spray ATL;CBPOTY Kaylee ATL;ROTY Shazam LAR"],
+ ["UFL",4,"SBMVP Truzz SF;AFCMVP Swag DET;NFCMVP DK SF;MVP Silver NO;OPOY Static ARI;DPOY Truzz SF;QBOTY Leafy CLE;RBOTY Thuginator SF;WROTY WX CLE;TEOTY Oko ARI;OLOTY Mirmir NO;DBOTY Shoota CLE;DEOTY Silver NO;KOTY WX CLE;COTY Nova SF;CBPOTY Ways ARI;ROTY Leafy CLE"],
+ ["UFL",5,"SBMVP Fashion SF;AFCMVP Corbin MIN;NFCMVP Tify SF;MVP Savior JAX;OPOY Breezy NO;DPOY Epicly ATL;QBOTY Scalp NO;WROTY Breezy NO;TEOTY Creed JAX;OLOTY Shazam NO;DBOTY Marsh PIT;DEOTY Epicly ATL;KOTY WX ATL;COTY DK SF;CBPOTY Tee ATL;ROTY Wendyslover TEN"],
+ ["UFL",6,"SBMVP Zachiefy LV;POMVP Vajy LV;AFCMVP Sealio LV;NFCMVP Jeaty PHI;MVP Jeaty PHI;OPOY Facts GB;DPOY Ynif TB;QBOTY Leafy MIA;WROTY Nova PHI;TEOTY Viper MIA;OLOTY Mirmir TB;DBOTY Wary PHI;DEOTY Ynif TB;KOTY Leafy MIA;COTY Kai MIA;CBPOTY Swag GB;ROTY Sponge TB"],
+ ["UFL",7,"SBMVP Quinn LV;POMVP Ryan LV;AFCMVP Red BAL;NFCMVP Jeaty LV;MVP Rahbizzy LV;OPOY Oxy CAR;DPOY Rahbizzy LV;QBOTY Ben BAL;WROTY Oxy CAR;TEOTY Fakez BAL;OLOTY Megaballz CAR;DBOTY Rahbizzy LV;DEOTY Desty CAR;KOTY Leafy NYJ;COTY Vajy LV;CBPOTY Red BAL;ROTY Megaballz CAR"],
+ ["UFL",8,"SBMVP Static WAS;AFCMVP Static WAS;NFCMVP Ben DAL;MVP Ben DAL;OPOY Wary WAS;DPOY Oxy BAL;QBOTY Ben DAL;WROTY Wary WAS;TEOTY Kam DAL;OLOTY Megaballz BAL;DBOTY Oxy BAL;DEOTY Desty DAL;KOTY Wary WAS;COTY Jeaty BAL;CBPOTY WX DEN;ROTY Jak DEN"],
+ ["VFG",1,"SBMVP Rahbizzy ATL;AFCMVP Busternelson DEN;NFCMVP Konjure ATL;MVP Rahbizzy ATL;OPOY Wary TB;DPOY Woa CIN;QBOTY Twizzy TB;WROTY Rahbizzy ATL;TEOTY Alam DEN;OLOTY Koda ATL;DBOTY Jeaty DEN;DEOTY Marsh DEN;KOTY Alejandro DAL;COTY Twizzy TB;CBPOTY Twizzy TB;ROTY Zazabug CIN"],
+ ["UFL",9,"SBMVP Rahbizzy NO;AFCMVP Noka JAX;NFCMVP Konjure NO;MVP Noka JAX;OPOY Sealio JAX;DPOY Mirmir NO;QBOTY Noka JAX;WROTY Sealio JAX;TEOTY Facts TEN;OLOTY Alam JAX;DBOTY Sextpa JAX;DEOTY Mirmir NO;KOTY Alam JAX;COTY Alam JAX;MIP Barney TEN;ROTY FWKB MIA"],
+ ["UFL",10,"SBMVP Bestwill NE;AFCMVP Quinn NE;NFCMVP Ben LAR;MVP Wary NE;OPOY Mek LAR;DPOY Sealio JAX;QBOTY Konjure CAR;WROTY Wary NE;TEOTY Megaballz NE;OLOTY Mirmir NE;DBOTY Rahbizzy CAR;DEOTY Desty LAR;KOTY Mirmir NE;COTY Quinn NE;MIP Nova LAR;ROTY 4vrm JAX;LBOTY Warstar JAX;FSOTY Sealio JAX;DLOTY Ynif NE;DLOTY Mirmir NE;DLOTY Megaballz NE"],
+ ["UFL",11,"SBMVP Zxch LAR;AFCMVP Mirmir PIT;NFCMVP Thissboy LAR;MVP Rahbizzy LAR;OPOY Nova PIT;DPOY Alam NE;QBOTY Thissboy LAR;WROTY Jeaty CIN;TEOTY Tiffany LAR;OLOTY Megaballz LAR;DBOTY Barney CIN;DEOTY Epicly NE;KOTY Mirmir PIT;COTY Nova PIT;MIP Zonex LV;ROTY DrD5 CIN;LBOTY Rahbizzy LAR;FSOTY DK NE;DLOTY Megaballz LAR;DLOTY Tiffany LAR"],
+ ["CFL",1,"SBMVP Warstar LV;AFCMVP Nicky LV;NFCMVP Flood HOU;MVP Jeaty HOU;OPOY Jaymerle SF;DPOY Alam TEN;QBOTY Tinu SF;WROTY Naugy HOU;TEOTY Trelly HOU;OLOTY Epicly SF;DBOTY Nutmilk NE;DEOTY Megaballz HOU;COTY Flood HOU;ROTY Pepper MIA"],
+ ["CFL",2,"MVP Jeaty NE;OPOY Mirmir WAS;DPOY Zxch WAS;QBOTY Mirmir WAS;WROTY Warstar WAS;TEOTY Tinu JAX;OLOTY Miles WAS;DBOTY Zxch WAS;DEOTY Epicly NE;KOTY Silver SF;COTY Nutmilk NE"],
+ ["VFG",2,"SBMVP Quinn NE;POMVP Fakez LAR;AFCMVP Warstar NE;NFCMVP Fakez LAR;MVP Barney NE;OPOY Nicky NE;DPOY Fakez LAR;QBOTY Nicky NE;WROTY Static LAR;TEOTY Kame JAX;OLOTY Miles NE;DBOTY Warstar NE;DEOTY DrD5 NE;KOTY Alam LAR;ROTY Ace LAR;CBPOTY Creed LAR"],
+ ["VFG",3,"SBMVP Xen LV;POMVP Quinn LV;AFCMVP Quinn LV;NFCMVP Static SF;MVP Static SF;OPOY Jeaty JAX;DPOY Megaballz LV;QBOTY Nicky LV;WROTY Alam SF;TEOTY Fakez SF;OLOTY Megaballz LV;DBOTY Barney LV;DEOTY Desty LV;KOTY Fakez SF;COTY Alam SF"],
+ ["AXFL",1,"SBMVP Red JAX;POMVP Zxch MIN;AFCMVP Thissboy JAX;NFCMVP Nicky MIN;MVP Rahbizzy JAX;OPOY Vajy MIN;DPOY Barney JAX;QBOTY Nicky MIN;WROTY Nova KC;TEOTY DrD5 MIN;OLOTY Lock MIN;DBOTY Warstar MIN;DEOTY Ynif IND;KOTY Pickens KC;COTY Thissboy JAX;ROTY Megatron ATL;MIP Steve IND;FSOTY DK JAX;LBOTY Rahbizzy JAX;DLOTY Ynif IND;DLOTY Miles IND"],
+ ["AXFL",2,"SBMVP Jeaty CAR;POMVP Xen LV;AFCMVP Lord LV;NFCMVP Jeaty CAR;MVP Rahbizzy CHI;OPOY Vajy CAR;DPOY Warstar LV;QBOTY Thissboy CHI;WROTY Pickens LV;TEOTY DrD5 CAR;OLOTY Miles LV;DBOTY Pepper CHI;DEOTY Epicly SF;KOTY Mirmir CHI;COTY Nicky CAR;ROTY Jamm LAC"]
+];
+/* All-Pro teams for seasons that have them: key "LEAGUE n" */
+const ALLPROS = {"CFL 2":{first:[["QB","Mirmir","WAS"],["OL","Miles","WAS"],["TE","Tinu","JAX"],["WR","Warstar","WAS"],["WR","Oxy","NE"],["DB","Zxch","WAS"],["DB","Jeaty","NE"],["DE","Epicly","NE"]],second:[["QB","Thizz","NE"],["OL","DrD5","CHI"],["TE","Fakez","NE"],["WR","Bestwill","SF"],["WR","Jaymerle","WAS"],["DB","Naugy","NE"],["DB","Xen","SF"],["DE","Tappz","JAX"]]}};
+const AWN = {SBMVP:"Super Bowl MVP",POMVP:"Playoff MVP",AFCMVP:"AFC MVP",NFCMVP:"NFC MVP",MVP:"Most Valuable Player",OPOY:"Offensive Player of the Year",DPOY:"Defensive Player of the Year",QBOTY:"Quarterback of the Year",RBOTY:"Running Back of the Year",WROTY:"Wide Receiver of the Year",TEOTY:"Tight End of the Year",OLOTY:"Offensive Lineman of the Year",DBOTY:"Defensive Back of the Year",DEOTY:"Defensive End of the Year",KOTY:"Kicker of the Year",LBOTY:"Linebacker of the Year",FSOTY:"Free Safety of the Year",DLOTY:"D-Line of the Year",COTY:"Coach of the Year",CBPOTY:"Comeback Player of the Year",ROTY:"Rookie of the Year",MIP:"Most Improved Player"};
+const SEASONS = SEASONS_RAW.map(([lg,n,s],i)=>({lg,n,i,key:lg+" "+n,a:s.split(";").map(x=>x.trim().split(/\s+/)).filter(x=>x.length===3)}));
+const FL_SEASONS = SEASONS.filter(s=>s.lg!=="VFG"), VFG_SEASONS = SEASONS.filter(s=>s.lg==="VFG");
+/* award leaders, counted from every Football Legends season (VFG seasons not included) */
+const AWARD_LEADERS = ["MVP","OPOY","DPOY","SBMVP","QBOTY","RBOTY","WROTY","TEOTY","OLOTY","DBOTY","DEOTY","KOTY","COTY","ROTY","CBPOTY"].map(ab=>{
+  const m=new Map(); for (const S of FL_SEASONS) for (const [a,n,t] of S.a) if (a===ab) { const k=key(n); const e=m.get(k)||{n,c:0,t}; e.c++; e.t=t; m.set(k,e); }
+  return [ab, AWN[ab], [...m.values()].sort((x,y)=>y.c-x.c||x.n.localeCompare(y.n)).map(e=>[e.n,e.c,e.t])]; }).filter(x=>x[2].length);
+const SEAS_STATE = {fl:FL_SEASONS.length-1, vfg:VFG_SEASONS.length-1};
+function seasonHTML(list, which){
+  const S = list[SEAS_STATE[which]]; if (!S) return "";
+  const by = {}; S.a.forEach(([a,n,t])=>(by[a]=by[a]||[]).push([n,t]));
+  const ini = n => esc(String(n).charAt(0).toUpperCase());
+  const who = l => l.map(([n,t])=>`${esc(n)}${tbA(t)}`).join(" ");
+  const big = ["MVP","OPOY","DPOY","SBMVP"].filter(a=>by[a]);
+  const grp = (title, keys) => { const k=keys.filter(a=>by[a]); return k.length ? `<div class="lsub">${title}</div><div class="poy">${k.map(a=>`<div><span>${esc(AWN[a])}</span><b><i class="ini s">${ini(by[a][0][0])}</i>${who(by[a])}</b></div>`).join("")}</div>` : ""; };
+  const ap = ALLPROS[S.key];
+  return `<div class="lseas"><p class="kk">SEASON</p><div class="filter seasP" data-w="${which}">${list.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===SEAS_STATE[which]}">${esc(x.lg)} S${x.n}</button>`).slice().reverse().join("")}</div></div>
+   <p class="lsh">${esc(S.lg)} Season ${S.n} award winners</p><div class="big4">${big.map(a=>`<div class="bigc"><small>${esc(AWN[a])}</small><div class="ini">${ini(by[a][0][0])}</div><b>${who(by[a])}</b></div>`).join("")}</div>
+   ${grp("Postseason",["POMVP","AFCMVP","NFCMVP"])}${grp("Position of the year",["QBOTY","RBOTY","WROTY","TEOTY","OLOTY","DBOTY","DEOTY","KOTY","LBOTY","FSOTY","DLOTY"])}${grp("More awards",["COTY","ROTY","CBPOTY","MIP"])}
+   ${ap?`<div class="lsub">All-Pros</div><div class="apt">${[["First team",ap.first],["Second team",ap.second]].map(([t,l])=>`<div class="box"><h4>${t}</h4>${l.map(([p,n,tm])=>`<div class="rec2"><span class="ps">${p}</span>${tbA(tm)}${esc(n)}</div>`).join("")}</div>`).join("")}</div>`:""}`;
+}
+function drawSeasons(){ $("#flSeasons").innerHTML = seasonHTML(FL_SEASONS,"fl"); $("#vfgSeasons").innerHTML = seasonHTML(VFG_SEASONS,"vfg"); }
+document.addEventListener("click", e => { const b=e.target.closest(".seasP button"); if(!b) return; SEAS_STATE[b.parentElement.dataset.w]=+b.dataset.i; drawSeasons(); });
+
+const FL_OVR = {"A2WAYS":86,"AHMED":75,"ALAM":94,"ANTI":65,"ANX":80,"APOLLO":87,"ASENATH":82,"AZO":96,"BARNEY":93,"BEAST":88,"BELLUH":86,"BENMOSETABLET":98,"BESTWILL":91,"BLATO":70,"BUSTERNELSON":78,"CARA":62,"CHEFWAY":90,"CHUCKY":92,"CONR":90,"CREED":90,"DAVON":94,"DET":78,"DIANA":72,"DIZZY":82,"DK":96,"DOLLZ":88,"DORK":75,"DPT_GEEK":60,"DPT_KEAGAN":70,"DPT_MATT":60,"DR":85,"DRiSS":87,"ELEX":84,"ELITE":96,"ELLY":70,"ELON":80,"ELT_PICKENS":82,"EMANUEL":94,"EPICLY":97,"FACTS":99,"FAKEZ":91,"FASHION":91,"FATALCENA":81,"FBISLIFE":94,"FROOB":80,"FROZE":82,"GAMBLIFY":60,"GEO":70,"GERALD":88,"TIFFANY":97,"GP":79,"GRHEATNESS":94,"HAZARD":85,"ILLUSIONAL":70,"JADEN":85,"JAIY":60,"JAK":77,"JALEN":99,"JAY/DESTY":85,"JAYBIRD":95,"JAYMERLE":88,"JAYSEE":78,"JEATY":99,"JOJO":64,"JUICE":81,"JUJU":69,"JULIUS":60,"JXM":63,"KAARA/WOKE":92,"KAI":76,"KAM100":73,"KAME":80,"KAP":60,"KAREEM":79,"KAYLEE":90,"KENNETH":93,"KIRAZI":80,"KODA":97,"KONJURE":99,"KROMERS":91,"KRUSHER":83,"KTG":80,"LATE":88,"LEAFY":88,"LETTUCE":89,"LOCK":86,"LOCKDOWN":94,"LOOPING":72,"LORD":95,"LUX":70,"MANY":72,"MARSH":96,"MEGA":96,"MEGATRON":65,"MEK":90,"MEON":80,"MEOW":84,"MILES":90,"MIRMIR":99,"MOON":60,"MRCOLOR":75,"MRSTEWEY":68,"MUK":92,"MXY":81,"NAUGY":93,"NEON":90,"NICKY":91,"NOKA":92,"NOT_UZI":80,"NOVA":96,"NUTMILK":87,"OKO":94,"OUTLEC":85,"OXY":99,"PACK":80,"PAIN":79,"PEPPER":85,"PERC":80,"PLUM":60,"POSER":75,"QUINN":99,"RACKS":60,"RAHBIZZY":99,"RANA":82,"RED":96,"RED_ALT":60,"REKID":88,"RETROSPECT":73,"RG1IO":87,"RIDER":85,"RIZZV2":74,"RL3X":60,"ROBIN":60,"ROBLOXIANSIGMASAVESU":66,"ROHUN":97,"ROOK":78,"ROY":67,"RYAN":97,"RYY":81,"SARURU":82,"SAVVY":73,"SCALP":98,"SHAZAM":98,"SHO SYSTEM":83,"SILVER":98,"SIX JR":91,"SLIME":88,"SPRAY":93,"ST BREEZY":99,"STATIC":95,"STEVE":90,"STICKY":82,"SWAG":88,"SYMETRICI":93,"SYMVETIS":84,"TA'VION":77,"TAE":76,"TAY":82,"TEE":68,"THIZZBOY":95,"THUG":70,"TIFY":96,"TINU":85,"TORA":76,"TRELLY":75,"TREZ":79,"TROLLAGE":77,"TRUZZ":87,"TURABLE":83,"TUTU":80,"TWIZZY":98,"VAJY":96,"VBLADE":82,"VENTAGE":60,"VIC":77,"VIPER":92,"VOID":80,"VOYA":81,"WARSTAR":90,"WARY":98,"WASEF":76,"WILL/FLOODUH":83,"WOA":90,"WX":87,"XAVIER":80,"XEN":97,"XINOFWAR":66,"XQ":92,"XV":84,"BREEZYEZZY":80,"ZACHIFY":85,"ZEN":84,"ZIPPERABLE":78,"ZONEX":77,"ZXCK ATTACK":91,"GXMQ":94,"SIRA":60,"KOZY":60};
+/* ===================== PLAYER RATINGS (OVR) =====================
+   Used by "Can you go 10–0?" and the ratings list in Football Legends history.
+   OVR_ALIAS: other names a rated player shows up under elsewhere on the site. */
+const OVR_ALIAS = {BEN:"BENMOSETABLET",BENMOSE:"BENMOSETABLET",DRD5:"DR",MANYOUWELL:"MANY",UZI:"RIZZV2",RIZZ:"RIZZV2",MUKALCIOUS:"MUK",DESTY:"JAY/DESTY",JAY:"JAY/DESTY",WOKE:"KAARA/WOKE",KAARA:"KAARA/WOKE",FLOOD:"WILL/FLOODUH",FLOODUH:"WILL/FLOODUH",BREEZY:"ST BREEZY",MEGABALLZ:"MEGA",ZXCH:"ZXCK ATTACK",ZACHIEFY:"ZACHIFY",THISSBOY:"THIZZBOY",THIZZ:"THIZZBOY",PICKENS:"ELT_PICKENS",FBISLIF3:"FBISLIFE"};
+function ovrKey(n){ const u=String(n).toUpperCase(); return FL_OVR[u]!=null ? u : (OVR_ALIAS[u] && FL_OVR[OVR_ALIAS[u]]!=null ? OVR_ALIAS[u] : null); }
+function ovrOf(n){ const k=ovrKey(n); return k ? FL_OVR[k] : null; }
+const OVR_SHOW = {MUK:"Mukalcious",BENMOSETABLET:"Ben (Benmosetablet)",DR:"DrD5",MANY:"Manyouwell",RIZZV2:"Uzi (RizzV2)"};
+function ovrName(k){ if (OVR_SHOW[k]) return OVR_SHOW[k]; return k.split(/([\/ _])/).map(w=>/^[\/ _]$/.test(w)?w:w.charAt(0)+w.slice(1).toLowerCase()).join(""); }
+
+const ALL_DECADE = [
+  {era:"Seasons I–X", team:"New Orleans Saints", t:"NO", note:"3 Super Bowl rings · 49-17", roster:{QB:["Jalen","Scalp","Epicly"],TE:["Oko","75_x4"],WR:["WX","Silver","Manyouwell","Jaybird","Goodutify","Breezy","Twizzy","Wary","Marsh","Steve"]}},
+  {era:"Seasons XI–XX", team:"Las Vegas Raiders", t:"LV", note:"2 Super Bowl rings · best team of the decade", roster:{QB:["Konjure","Thizzboy","Noka"],OL:["Mir","Megaballz"],TE:["Alam","Ynif"],WR:["Rahbizzy","Oxy","Zxch","Nova","Jeaty","Red123True","Fakez","Static"]}}
+];
+const PLAYOFF_WINS = [["Mirmir","29-6","WAS"],["Rahbizzy","24-3","ATL"],["Fakez","17-11","NE"],["Static","15-14","CHI"],["WX","12-6","ATL"],["Epicly","11-12","ATL"],["Jalen","11-6","MIA"],["Scalp","10-4","NO"]];
+const WR_STREAKS = [["WX",10,"ATL",true],["Rahbizzy",8,"LAR",true],["Static",5,"CHI"],["Wary",4,"WAS"],["Silver",3,"SF"],["Breezy",3,"NO"],["Alam",3,"WAS"],["Oxy",3,"LV"],["Fakez",2,"NE"]];
+const TRIPLE_CROWNS = [["WX",3,"ATL"],["Silver",2,"HOU"],["Mek",1,"LAR"],["Oxy",1,"LAR"]];
+/* [title, season, story] */
+const TOP_PLAYS = [
+  ["Froze mosses Marsh & Driss for game, 0:00","IV","Saints' Froze mosses the Rams' Marsh and Driss to win 82-80 in the divisional round of the playoffs."],
+  ["Tify toss-up to Silver, F4 game-winning TD, 0:00","XII","49ers' Tify tosses it from one end zone to the other and Silver hauls it in for the game-winning touchdown against Vajy's Eagles."],
+  ["Fashion & DK, F4 game-winning TD, 0:00","XI","49ers' Fashion throws against the Saints' Fbislif3, who gets mossed by DK to end the game."],
+  ["Goodutify 1v3 moss","SB III","Eagles' Goodutify gets the toss and domes three defenders for 82 yards against the Cardinals in Super Bowl III."],
+  ["Symetrici picks off Slime for the SB IV win","SB IV","Saints' Symetrici intercepts the Chargers' Slime to win Super Bowl IV."],
+  ["Alam game-winning INT against Ben, 0:00","SB XVIII","Patriots' Alam subs in late and ends the game by picking off the Rams' Ben with no time left."],
+  ["Epicly & WX out route for game, 0:00","II","Down 94-96, Falcons' WX runs an out route and Epicly hits him for the win against the Dolphins."],
+  ["WX catch-and-run TD + 2-pt","SB I","Steelers' WX gets open, takes it in for the touchdown, then scores the 2-point conversion to seal it against the Patriots."],
+  ["DK 1v5 moss for game, 0:00","XI","With the game tied, 49ers' Fashion tosses it up and DK beats five Browns defenders to hand the undefeated Browns their first loss."],
+  ["Jalen & Swag TD for game, 1st round, 0:00","XI","Lions' Jalen hits Swag against the Titans to win the playoff game."],
+  ["Jalen & Glocky TD for game, 2nd round, 0:00","XI","Lions' Jalen finds Glocky open in the end zone to beat the Browns as underdogs."],
+  ["Konjure OT game-winning run","SB XVII","Saints' Konjure runs it in for a touchdown and his 4th straight Super Bowl win, against the Jaguars."],
+  ["Konjure & Mirmir TD to win","XIX","Rams' Konjure connects with Mirmir to beat the Bears."],
+  ["Tee 99-yard catch and run, divisional","V","Bengals' Tee catches it at the 1 and jukes the whole Cardinals defense for 99 yards in the playoffs."],
+  ["Quinn domes Naugy and Zxch to reach the Super Bowl","XXIII","Raiders' Quinn, with the game on the line, mosses Naugy and Zxch to send his team to the Super Bowl."]
+];
+function drawLegacy2(){
+  const NF = n => esc(n);
+  const awc = ([ab,full,l]) => `<div class="award"><h3>${ab}<small>${full}</small></h3><ol class="alst">${l.map(([n,c,t],i)=>`<li class="${i>=5?"more2":""}${i===0?" top":""}"><span class="lr">${i+1}</span>${tbA(t)}<span class="pn">${NF(n)}</span><b>${c}</b></li>`).join("")}</ol>${l.length>5?`<button class="ghostb shw" type="button">show all ${l.length}</button>`:""}</div>`;
+  const dec = D => `<div class="box dec"><p class="kk">ALL-DECADE TEAM · ${esc(D.era.toUpperCase())}</p><h3>${tbA(D.t)} ${esc(D.team)}</h3><p class="sm">${esc(D.note)}</p>${Object.entries(D.roster).map(([p,l])=>`<div class="drow"><span class="ps">${p}</span><div>${l.map((n,i)=>`<span class="dch${i===0?" one":""}"><i>${p}${i+1}</i>${esc(n)}</span>`).join("")}</div></div>`).join("")}</div>`;
+  const lst = (title,sub,rows,fmt) => `<div class="box"><h4 class="lh">${title}</h4><p class="sm" style="margin-bottom:6px">${sub}</p>${rows.map((r,i)=>`<div class="rec"><span class="lr">${i+1}</span><span class="who" style="flex:1">${tbA(r[2])}${fmt?fmt(r):esc(r[0])}</span><b>${esc(String(r[1]))}</b></div>`).join("")}</div>`;
+  $("#leg2").innerHTML = `<div class="lsub" style="margin-top:34px">Award leaders · every Football Legends season (VFG not included)</div><div class="awards">${AWARD_LEADERS.map(awc).join("")}</div>
+   <div class="lsub" style="margin-top:34px">All-decade teams</div><div class="legs">${ALL_DECADE.map(dec).join("")}</div>
+   <div class="lsub" style="margin-top:34px">More records</div><div class="legs three">${lst("Playoff wins","All-time leaders (W-L)",PLAYOFF_WINS)}${lst("1K-yard streaks (WR)","Bold = active streak",WR_STREAKS,r=>r[3]?`<strong>${esc(r[0])}</strong>`:esc(r[0]))}${lst("Triple crowns (WR)","Most receiving yards, TDs and catches in a season",TRIPLE_CROWNS)}</div>
+   <div class="lsub" id="topplays" style="margin-top:34px">Top 15 plays of all time</div><ol class="plays">${TOP_PLAYS.map(([t,s,d],i)=>`<li><span class="pn2">${i+1}</span><div><b>${esc(t)}</b><span class="sbadge">${esc(s.startsWith("SB")?s:"Season "+s)}</span><p>${esc(d)}</p></div></li>`).join("")}</ol>`;
+}
+document.addEventListener("click", e => { const b=e.target.closest(".shw"); if(!b) return; const a=b.closest(".award"); const o=a.classList.toggle("open2"); b.textContent = o ? "show less" : `show all ${a.querySelectorAll("li").length}`; });
+/* play of the visit: a small card on each page load with one random top play */
+function playToast(){
+  try { if (sessionStorage.getItem("vfgPlay")) return; sessionStorage.setItem("vfgPlay","1"); } catch(e) {}
+  const i = Math.floor(Math.random()*TOP_PLAYS.length), [t,s,d] = TOP_PLAYS[i];
+  const el = document.createElement("aside"); el.className = "ptoast"; el.setAttribute("role","status");
+  el.innerHTML = `<button type="button" class="px" aria-label="Close">×</button><p class="kk">&#10052; FOOTBALL LEGENDS · TOP PLAYS · #${i+1}</p><b>${esc(t)}</b><p>${esc(d)}</p><a href="#legacy" data-go="topplays">See all 15 &rarr;</a>`;
+  document.body.appendChild(el); requestAnimationFrame(()=>el.classList.add("on"));
+  const close = () => { el.classList.remove("on"); setTimeout(()=>el.remove(),300); };
+  el.querySelector(".px").addEventListener("click", close); el.querySelector("a").addEventListener("click", close); setTimeout(close, 14000);
+}
+
+/* ===================== CAN YOU GO 10-0? =====================
+   Spin a team + era, pick one player into an open spot, seven picks, then play a 10-game season. */
+const G_SLOTS = [["DE","DE"],["DB","DB"],["WR","WR1"],["OL","OL"],["TE","TE"],["WR","WR2"],["QB","QB"]];
+const AW2POS = {QBOTY:"QB",WROTY:"WR",TEOTY:"TE",OLOTY:"OL",DBOTY:"DB",DEOTY:"DE"};
+const AWW = {MVP:12,OPOY:7,DPOY:7,QBOTY:6,WROTY:6,TEOTY:6,OLOTY:6,DBOTY:6,DEOTY:6,KOTY:2};
+let G_POOL = null;
+function gBuild(){
+  const P = new Map(), get = n => { const k=key(n); if(!P.has(k)) P.set(k,{n,score:0,pos:new Set(),teams:new Set()}); return P.get(k); };
+  for (const [ab,,l] of AWARD_LEADERS) for (const [n,c,t] of l) { const p=get(n); p.score += (AWW[ab]||3)*c; if(AW2POS[ab]) p.pos.add(AW2POS[ab]); p.teams.add(t); }
+  for (const [n,r] of PLAYOFF_WINS) get(n).score += (+r.split("-")[0])*0.6;
+  for (const [n,c] of WR_STREAKS) { const p=get(n); p.score += c*1.5; p.pos.add("WR"); }
+  for (const [n,c] of TRIPLE_CROWNS) get(n).score += c*3;
+  const legRating = p => Math.round(64 + 35*(1-Math.exp(-p.score/28)));
+  const packs = [];
+  for (const D of ALL_DECADE) { const pl=[]; for (const [pos,l] of Object.entries(D.roster)) l.forEach((n,i)=>{ const p=get(n); p.pos.add(pos); p.score += i===0?8:3; pl.push({n,pos}); });
+    packs.push({team:D.team.split(" ").pop(), t:D.t, era:"FL "+D.era, players:pl}); }
+  /* legacy packs: award winners grouped by team */
+  const byT = {}; for (const p of P.values()) for (const t of p.teams) (byT[t]=byT[t]||[]).push(p);
+  const TN = {ATL:"Falcons",SF:"49ers",LV:"Raiders",NO:"Saints",MIA:"Dolphins",LAR:"Rams",CHI:"Bears",WAS:"Commanders",PHI:"Eagles",JAX:"Jaguars",CAR:"Panthers",PIT:"Steelers",ARI:"Cardinals",CLE:"Browns",TB:"Buccaneers",NE:"Patriots",CIN:"Bengals",KC:"Chiefs",MIN:"Vikings",HOU:"Texans"};
+  for (const [t,l] of Object.entries(byT)) if (l.length>=3) packs.push({team:TN[t]||t, t, era:"FL award winners", players:l.map(p=>({n:p.n,pos:[...p.pos][0]||"FLEX"}))});
+  /* VFG packs: current franchises, players with VFG career stats */
+  const POSMAP = {QBs:"QB",WRs:"WR",TEs:"TE",OLs:"OL",DEFs:"DB",Kickers:null};
+  const vfg = new Map();
+  for (const [pos,list] of Object.entries(ALLTIME)) { const sp=POSMAP[pos]; if(!sp) continue; const mx=Math.max(1,...list.map(r=>ptsOf(pos,r)));
+    for (const r of list) { const k=key(r[0]); const v=Math.round(62+37*Math.pow(Math.max(0,ptsOf(pos,r))/mx,.6)); const cur=vfg.get(k); if(!cur||v>cur.r) vfg.set(k,{n:r[0],r:v,pos: pos==="DEFs" ? (r[7]*5>r[4]*8?"DE":"DB") : sp}); } }
+  for (const T of VFG.teams) { const pl=(T.players||[]).map(p=>vfg.get(key(p.name))||(p.user&&vfg.get(key(p.user)))).filter(Boolean); if (pl.length>=2) packs.push({team:T.name.split(" ").pop(), t:T.abbr, era:"VFG Seasons 1–4", vfg:true, color:T.color, players:pl.map(x=>({n:x.n,pos:x.pos,r:x.r}))}); }
+  /* final ratings */
+  { const covered=new Set(packs.flatMap(pk=>pk.players.map(p=>ovrKey(p.n)).filter(Boolean)));
+    const extra=Object.keys(FL_OVR).filter(k=>!covered.has(k)).sort(()=>Math.random()-.5);
+    for (let i=0;i<4&&extra.length;i++) packs.push({team:"Wildcard", t:"", era:"FL legends · pack "+(i+1), players:extra.splice(0,8).map(k=>({n:ovrName(k),pos:"FLEX"}))}); }
+  for (const pk of packs) for (const pl of pk.players) { if (pl.r==null) { const p=get(pl.n); pl.r = legRating(p); pl.all=[...p.pos]; } else pl.all=[pl.pos]; const o=ovrOf(pl.n); if (o) { pl.r=o; pl.ovr=true; } }
+  G_POOL = packs;
+}
+let G = null;
+function gReset(){ G = {roster:{}, used:new Set(), usedPk:new Set(), pack:null, pick:null, rerolls:1, spinning:false, result:null}; }
+function gFit(pl,slotPos){ if (pl.all.includes(slotPos)) return 1; if (pl.all.includes("FLEX")||!pl.all.length) return .9; if ((slotPos==="DB"&&pl.all.includes("DE"))||(slotPos==="DE"&&pl.all.includes("DB"))) return .9; if ((slotPos==="WR"&&pl.all.includes("TE"))||(slotPos==="TE"&&pl.all.includes("WR"))) return .92; return .78; }
+function gEff(pl,slotPos){ return Math.round(pl.r*gFit(pl,slotPos)); }
+function gOpen(){ return G_SLOTS.filter(([,id])=>!G.roster[id]); }
+function gSpin(){
+  if (G.spinning || gOpen().length===0) return; if (!G_POOL) gBuild();
+  const avail = G_POOL.filter(pk=>!G.usedPk.has(pk.team+pk.era) && pk.players.some(p=>!G.used.has(key(p.n))));
+  if (!avail.length) return;
+  G.spinning = true; G.pick = null; const target = avail[Math.floor(Math.random()*avail.length)]; let n = 0;
+  const tick = () => { const r = G_POOL[Math.floor(Math.random()*G_POOL.length)]; $("#gTeam").textContent = r.team; $("#gEra").textContent = r.era; n++;
+    if (n < 14) setTimeout(tick, 40 + n*9); else { G.pack = target; G.spinning = false; gDraw(); } };
+  tick(); $("#gPlayers").innerHTML = ""; $("#gSpin").disabled = true;
+}
+function gPlace(slotId){
+  const pl = G.pick, slot = G_SLOTS.find(s=>s[1]===slotId); if (!pl || !slot || G.roster[slotId]) return;
+  G.roster[slotId] = {...pl, slotPos:slot[0], eff:gEff(pl,slot[0]), from:G.pack.team+" · "+G.pack.era};
+  G.used.add(key(pl.n)); G.usedPk.add(G.pack.team+G.pack.era); G.pack = null; G.pick = null;
+  if (!gOpen().length) gSim(); gDraw();
+}
+function gSim(){
+  const W = {QB:1.6,OL:1,TE:1,WR1:1.1,WR2:1.1,DB:1,DE:1};
+  let s=0, w=0; for (const [,id] of G_SLOTS) { s += G.roster[id].eff*W[id]; w += W[id]; } const ovr = s/w;
+  let seed = [...G_SLOTS.map(([,id])=>G.roster[id].n+id).join("|")].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0, 7);
+  const rnd = () => { seed = (seed*1664525+1013904223)>>>0; return seed/4294967296; };
+  const OPP = ["Falcons","49ers","Raiders","Saints","Dolphins","Rams","Bears","Commanders","Eagles","Jaguars","Panthers","Steelers","Cardinals","Browns","Bengals","Chiefs"];
+  const games = []; for (let i=0;i<10;i++) { const opp = 72 + rnd()*22 + i*0.6, p = 1/(1+Math.exp(-(ovr-opp)/2.6)), win = rnd() < p;
+    const base = 40 + Math.round(rnd()*30), diff = 2 + Math.round(rnd()*18); games.push({opp:OPP[Math.floor(rnd()*OPP.length)], win, us: win?base+diff:base, them: win?base:base+diff}); }
+  G.result = {ovr:Math.round(ovr), games, w:games.filter(g=>g.win).length};
+}
+function gDraw(){
+  if (!G) gReset(); if (!G_POOL) gBuild();
+  const open = gOpen(), done = !open.length, pickNo = 7-open.length+1;
+  $("#gStep").textContent = done ? "DRAFT COMPLETE" : `PICK ${pickNo} OF 7`;
+  $("#gHint").textContent = done ? "your season is in" : G.pack ? (G.pick ? `place ${G.pick.n} in an open spot` : "pick one player") : "spin for a team and era";
+  if (G.pack) { $("#gTeam").textContent = G.pack.team; $("#gEra").textContent = G.pack.era; } else if (!G.spinning) { $("#gTeam").textContent = "—"; $("#gEra").textContent = "—"; }
+  $("#gSpin").disabled = !!G.pack || done || G.spinning;
+  $("#gRe").disabled = !G.pack || G.rerolls<1; $("#gRe").textContent = `Reroll (${G.rerolls} left)`;
+  $("#gPlayers").innerHTML = G.pack ? G.pack.players.map((p,i)=>{ const used=G.used.has(key(p.n)); const best=open.length?Math.max(...open.map(([sp])=>gEff(p,sp))):p.r;
+    return `<button type="button" class="gpl${G.pick&&G.pick.n===p.n?" on":""}" data-i="${i}"${used?" disabled":""}><span class="gr${p.ovr?" ovr":""}" title="${p.ovr?"OVR rating":"Estimated rating"}">${best}</span><span class="gn">${esc(p.n)}</span><small>${esc((p.all.filter(x=>x!=="FLEX").join(" / "))||"Any")}${used?" · drafted":""}</small></button>`; }).join("") : "";
+  $("#gField").innerHTML = G_SLOTS.map(([sp,id])=>{ const r=G.roster[id], can=G.pick&&!r;
+    return `<button type="button" class="gs gs-${id}${r?" full":""}${can?" can":""}" data-s="${id}"${!can&&!r?" tabindex=\"-1\"":""}><small>${sp}</small>${r?`<b>${esc(r.n)}</b><em>${r.eff} · ${esc(r.from)}</em>`:can?`<b>${gEff(G.pick,sp)}</b><em>place here</em>`:`<b>awaiting pick</b>`}</button>`; }).join("");
+  const R = G.result;
+  $("#gRec").innerHTML = R ? `<p class="kk" style="color:var(--mute)">FINAL RECORD</p><div class="grec${R.w===10?" perfect":""}">${R.w}–${10-R.w}</div><p class="gmsg">${R.w===10?"&#10052; PERFECT SEASON. You went 10–0.":R.w>=8?"So close. A playoff lock, but not perfect.":R.w>=5?"Playoff bubble. Try a stronger QB.":"Rough year. Spin again."}</p><p class="sm">Team rating ${R.ovr}</p><div class="ggames">${R.games.map((g,i)=>`<span class="${g.win?"w":"l"}" title="Week ${i+1} vs ${esc(g.opp)}: ${g.us}-${g.them}"><b>${g.win?"W":"L"}</b>${g.us}-${g.them}<small>${esc(g.opp)}</small></span>`).join("")}</div>`
+    : `<p class="kk" style="color:var(--mute)">PROJECTED RECORD</p><div class="grec">— –</div><p class="sm">VFG MODE · 10-GAME SEASON · SEVEN POSITIONS</p>`;
+}
+$("#gSpin").addEventListener("click", gSpin);
+$("#gRe").addEventListener("click", () => { if (!G.pack || G.rerolls<1) return; G.rerolls--; G.pack = null; gSpin(); });
+$("#gNew").addEventListener("click", () => { gReset(); gDraw(); });
+$("#gClear").addEventListener("click", () => { gReset(); gDraw(); });
+$("#gPlayers").addEventListener("click", e => { const b=e.target.closest(".gpl"); if(!b||b.disabled) return; const p=G.pack.players[+b.dataset.i];
+  const open=gOpen(); const natural=open.filter(([sp])=>p.all.includes(sp)); G.pick=p; if (natural.length===1 && open.length>0 && !e.shiftKey) { gPlace(natural[0][1]); return; } gDraw(); });
+$("#gField").addEventListener("click", e => { const b=e.target.closest(".gs"); if(b) gPlace(b.dataset.s); });
+
+
+
+
+/* ===================== FOOTBALL LEGENDS HISTORY (not VFG) ===================== */
+Object.assign(NFLC,{BAL:"#241773",BUF:"#00338D",DAL:"#003594",DET:"#0076B6",GB:"#203731",HOU:"#03202F",IND:"#002C5F",LAC:"#0080C6",MIN:"#4F2683",NYG:"#0B2265",NYJ:"#125740",SEA:"#002244",TEN:"#4B92DB",TB:"#D50A0A",CLE:"#311D00",KC:"#E31837",AFC:"#3a3a3a",NFC:"#3a3a3a"});
+const NFLN = {ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Panthers",CHI:"Bears",CIN:"Bengals",CLE:"Browns",DAL:"Cowboys",DEN:"Broncos",DET:"Lions",GB:"Packers",HOU:"Texans",IND:"Colts",JAX:"Jaguars",KC:"Chiefs",LV:"Raiders",LAC:"Chargers",LAR:"Rams",MIA:"Dolphins",MIN:"Vikings",NE:"Patriots",NO:"Saints",NYG:"Giants",NYJ:"Jets",PHI:"Eagles",PIT:"Steelers",SF:"49ers",SEA:"Seahawks",TB:"Buccaneers",TEN:"Titans",WAS:"Commanders",AFC:"AFC",NFC:"NFC"};
+/* FL team records, all time: [team, "W-L" or "W-L-T"] */
+const FL_TEAMS = [["ARI","56-23-1"],["ATL","49-41"],["BAL","52-55"],["BUF","13-17"],["CAR","62-31"],["CHI","45-45"],["CIN","42-28"],["CLE","7-1"],["DAL","41-17"],["DEN","25-19-1"],["DET","11-17"],["GB","25-22-1"],["HOU","45-21-1"],["IND","22-22"],["JAX","78-39"],["KC","33-23"],["LV","71-50"],["LAC","10-16"],["LAR","46-41-1"],["MIA","46-49-2"],["MIN","42-35"],["NE","54-37-1"],["NO","86-39"],["NYG","14-34-1"],["NYJ","7-13"],["PHI","46-26-1"],["PIT","51-28"],["SF","50-34-1"],["SEA","15-19-1"],["TB","38-35-1"],["TEN","40-49"],["WAS","33-17"]];
+/* FL Super Bowls in order (I, II, ...): [AFC side, score, score, NFC side]. "FFW"/"FFL" = forfeit win/loss, 0-0 = not played */
+const FL_SB = [["PIT",72,63,"NE"],["ATL","FFW","FFL","NFC"],["ARI",72,74,"PHI"],["LAC",68,76,"NO"],["MIA",46,42,"LAR"],["AFC",0,0,"NFC"],["AFC",0,0,"NFC"],["HOU",37,39,"NO"],["CIN",26,59,"NO"],["ATL","FFW","FFL","LAR"],["DET",24,45,"SF"],["MIN",27,63,"SF"],["LV",72,51,"PHI"],["BAL",27,28,"LV"],["WAS",36,25,"DAL"],["DEN","FFL","FFW","ATL"],["NO","52","46 OT","JAX"],["NE",52,46,"LAR"],["PIT",28,62,"LAR"],["HOU",34,38,"LV"],["AFC",0,0,"NFC"],["NE",67,28,"LAR"],["LV",45,42,"SF"],["JAX",59,53,"MIN"],["LV",44,61,"CAR"]];
+const QB_SB = {won:[["Uzi (Rizz)","1-0","PIT"],["Epicly","2-0","ATL"],["Jalen","2-3","MIA"],["Scalp","2-1","NO"],["Spray","1-0","ATL"],["Fashion","2-0","SF"],["Vajy","1-0","LV"],["Konjure","4-0","LAR"],["Quinn","1-0","NE"],["Thissboy","2-0","LAR"],["Nicky","4-1","LV"]],
+  none:[["Zipperable","0-1","NE"],["Tutu","0-1","ARI"],["Slime","0-2","LAC"],["Ben","0-6","LAR"],["Conner","0-1","LAR"],["Savior","0-1","PHI"],["Busternelson","0-1","DEN"],["Noka","0-1","JAX"],["Flood","0-1","HOU"],["Tinu","0-1","SF"],["Lord","0-1","LV"]]};
+/* ring list: rings -> [name, Super Bowl MVPs] */
+const RINGS = {8:[["Quinn",2]],6:[["Mirmir",0],["Rahbizzy",2],["Vajy",0]],5:[["Tiffany",0]],4:[["Konjure",0],["WX",3],["Nicky",0],["DrD5",0]],
+ 3:[["Koda",0],["Spray",1],["Breezy",0],["Ryan",0],["Steve",0],["Goodutify",0],["Mega",0],["Warstar",1],["Xen",1],["Barney",0],["DK",0],["Oxy",0],["Jeaty",1],["Wary",0]],
+ 2:[["Zxch",1],["Sealio",0],["Nova",0],["Fashion",0],["Twizzy",0],["Tify",0],["Viper",0],["Beast",0],["Woke",2],["Scalp",0],["KTG",0],["Jalen",1],["Epicly",0],["Tay",0],["Thissboy",0],["Desty",0],["Miles",0]],
+ 1:[["Uzi",0],["Elite",0],["Thug",0],["Ballinlobsta",0],["Lettuce",0],["Dxxd",0],["Emanuel",0],["Straps",0],["Jaybird",0],["Ghost",0],["Symetrici",1],["Froze",0],["Dav",0],["Manyouwell",0],["Marsh",0],["Suc",0],["Kaylee",0],["Belluh",0],["Skorxe",0],["Kareem",0],["Shazam",0],["Truzz",1],["Silver",0],["Downcast",0],["Ruby",0],["Zachiefy",1],["Qinnful",0],["Naugster",0],["Static",1],["Ynif",0],["Diana",0],["Bestwill",0],["Ventage",0],["Pack",0],["Xavier",0],["Alam",0],["Fakez",0],["Red",1],["Ben",0],["Lock",0],["Ryan",0],["Zonex",0],["Apolo",0]]};
+function roman(n){ const m=[[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; let s=""; for(const [v,r] of m) while(n>=v){s+=r;n-=v;} return s; }
+function sbWinner(g){ const [a,x,y,h]=g; if(x==="FFW") return a; if(y==="FFW") return h; const X=parseFloat(x), Y=parseFloat(y); if(!X&&!Y) return null; return X>Y?a:h; }
+document.addEventListener("input", e => { if (e.target.id!=="ovQ") return; const v=e.target.value.trim().toLowerCase(); document.querySelectorAll("#ovList .ov").forEach(el=>{ el.style.display = !v||el.dataset.k.includes(v) ? "" : "none"; }); });
+function drawFL(){
+  const titles={}, apps={}; FL_SB.forEach(g=>{ const w=sbWinner(g); if(!w) return; [g[0],g[3]].forEach(t=>{ if(NFLN[t]&&t!=="AFC"&&t!=="NFC") apps[t]=(apps[t]||0)+1; }); titles[w]=(titles[w]||0)+1; });
+  const champs = Object.entries(titles).filter(([t])=>t!=="AFC"&&t!=="NFC").sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const sbCard = (g,i) => { const [a,x,y,h]=g, w=sbWinner(g), np=!w;
+    const side = (t,sc,right) => `<div class="sbt${w&&w!==t?" lose":""}${right?" r":""}">${right?"":tbA(t)}<span>${esc(NFLN[t]||t)}</span><b>${np?"":esc(String(sc).replace("FFW","W").replace("FFL","L"))}</b>${right?tbA(t):""}</div>`;
+    return `<div class="sbc${np?" np":""}"><small>SUPER BOWL ${roman(i+1)}${String(x).startsWith("FF")||String(y).startsWith("FF")?" · FORFEIT":""}${np?" · NOT PLAYED":""}${String(y).includes("OT")?" · OT":""}</small>${side(a,x,false)}${side(h,y,true)}</div>`; };
+  const teams = FL_TEAMS.map(([t,r])=>{ const [w,l,ti=0]=r.split("-").map(Number); return {t,r,w,l,ti,p:(w+ti/2)/Math.max(1,w+l+ti)}; }).sort((a,b)=>b.p-a.p||b.w-a.w);
+  const ringCols = Object.keys(RINGS).map(Number).sort((a,b)=>b-a);
+  const qb = (title,l) => `<div class="box"><h4 class="lh">${title}</h4>${l.map(([n,r,t])=>`<div class="rec"><span class="who" style="flex:1">${tbA(t)}${esc(n)}</span><b>${esc(r)}</b></div>`).join("")}</div>`;
+  $("#fl3").innerHTML = `<div class="lsub">Super Bowl champions</div><div class="chmp">${champs.map(([t,c],i)=>`<div class="chc${i===0?" top":""}">${tbA(t)}<span>${esc(NFLN[t])}</span><b>${c}</b><small>${c===1?"title":"titles"}</small></div>`).join("")}</div>
+   <div class="lsub" style="margin-top:28px">Every Super Bowl</div><div class="sbg">${FL_SB.map(sbCard).join("")}</div>
+   <div class="lsub" style="margin-top:34px">Team records · all time</div><div class="scroll"><table class="stbl ftr"><thead><tr><th>#</th><th>Team</th><th class="n pts">Win %</th><th class="n">Record</th><th class="n">W</th><th class="n">L</th><th class="n">T</th><th class="n">SB titles</th><th class="n">SB apps</th></tr></thead><tbody>${teams.map((x,i)=>`<tr><td class="rk">${i+1}</td><td style="white-space:nowrap">${tbA(x.t)}<strong>${esc(NFLN[x.t])}</strong></td><td class="n pts">${(x.p*100).toFixed(1)}%</td><td class="n">${esc(x.r)}</td><td class="n">${x.w}</td><td class="n">${x.l}</td><td class="n">${x.ti}</td><td class="n">${titles[x.t]||0}</td><td class="n">${apps[x.t]||0}</td></tr>`).join("")}</tbody></table></div>
+   <div class="lsub" style="margin-top:34px">Player ratings (OVR)</div><div class="ovsearch"><input id="ovQ" type="search" placeholder="Find a player rating" aria-label="Find a player rating" autocomplete="off"></div><div class="ovrs" id="ovList">${Object.entries(FL_OVR).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([k,v])=>`<div class="ov${v>=95?" hi":""}" data-k="${esc(k.toLowerCase())}"><b>${v}</b>${esc(ovrName(k))}</div>`).join("")}</div>
+   <div class="lsub" style="margin-top:34px">Quarterbacks in the Super Bowl</div><div class="legs">${qb("QB records · with a win",QB_SB.won)}${qb("QB records · no wins yet",QB_SB.none)}</div>
+   <div class="lsub" style="margin-top:34px">Ring list</div><p class="sm" style="margin:-2px 0 12px">Gold MVP tag = Super Bowl MVP (×2 or ×3 = won it more than once).</p><div class="rings">${ringCols.map(c=>`<div class="box rcol"><h4><b>${c}</b> ${c===1?"ring":"rings"}</h4><div>${RINGS[c].map(([n,m])=>`<span class="rch">${esc(n)}${m?`<i class="mvp">MVP${m>1?" ×"+m:""}</i>`:""}</span>`).join("")}</div></div>`).join("")}</div>`;
+}
+/* ===================== VFG HISTORY ===================== */
+function drawVFGHist(){
+  const cards = SL.map(([t,pos,f])=>{ const top=(ALLTIME[pos]||[]).map(r=>[r,f(r)||0]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
+    return `<div class="award"><h3>${esc(t)}<small>VFG career leaders</small></h3><ol class="alst">${top.map(([r,v],i)=>`<li class="${i===0?"top":""}"><span class="lr">${i+1}</span>${nameBtn(r[0])}<b>${Number(v).toLocaleString()}</b></li>`).join("")}</ol></div>`; }).join("");
+  $("#vfgHist").innerHTML = `<div class="lsub">VFG career leaders · Seasons 1–${VFG.season}</div><div class="awards">${cards}</div><p class="sm" style="margin:10px 0 0">Full tables: <a href="#stats" data-sc="all">all-time VFG stats</a> · <a href="#stats" data-sc="awards">Season ${VFG.season} award races</a></p>`;
+  loadPfps();
+}
+function legTab(t){ $("#legTab").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.t===t)); $("#legFL").hidden = t!=="fl"; $("#legVFG").hidden = t!=="vfg"; }
+$("#legTab").addEventListener("click", e => { const b=e.target.closest("button"); if(b) legTab(b.dataset.t); });
+document.addEventListener("click", e => { if (e.target.closest('a[data-go="topplays"]')) legTab("fl"); }, true);
+$("#legVFG").addEventListener("click", e => { const p=e.target.closest("button.pn[data-n]"); if(p) openProfile(p.dataset.n); });
+
+
 /* routing */
-const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin"];
+const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft"];
 const nav = $("#nav"), menu = $("#menu");
 const route = () => {
   const h = location.hash.slice(1); const p = pages.includes(h) ? h : "home";
@@ -1287,7 +1640,7 @@ const route = () => {
 menu.addEventListener("click", () => { const o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", o); });
 window.addEventListener("hashchange", route);
 
-drawTeams(); drawStand(); drawSched(); drawStats(); drawBuild(); drawCmp(); drawLegacy(); drawHome(); drawSign(); route(); markNav();
+drawTeams(); drawStand(); drawSched(); drawStats(); drawBuild(); drawCmp(); drawLegacy(); drawHome(); drawSign(); drawLegacy2(); drawSeasons(); drawFL(); drawVFGHist(); gDraw(); route(); markNav(); playToast();
 
 /* christmas */
 if (VFG.xmas) {
