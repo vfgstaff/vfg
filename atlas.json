@@ -114,7 +114,7 @@
    "color": "#0076B6",
    "owner": "cartiergrief",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -126,6 +126,11 @@
     {
      "name": "c",
      "user": "coincurrencyburner",
+     "role": ""
+    },
+    {
+     "name": "breakxu",
+     "user": "",
      "role": ""
     }
    ]
@@ -763,6 +768,13 @@
  ],
  "news": [
   {
+   "ts": 1796221909,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: breakxu · Detroit Lions",
+   "body": "breakxu signed with the Detroit Lions."
+  },
+  {
    "ts": 1796218707,
    "date": "Dec 2",
    "type": "Signing",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: Red123true · Jacksonville Jaguars",
    "body": "Red123true signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796163846,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
-   "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T13:40:18+00:00"
+ "updated": "2026-12-02T14:32:18+00:00"
 }
