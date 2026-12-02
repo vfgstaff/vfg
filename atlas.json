@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -302,11 +302,6 @@
      "role": ""
     },
     {
-     "name": "47stars",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "Megami_Sunyto",
      "user": "",
      "role": ""
@@ -333,7 +328,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -359,6 +354,11 @@
     },
     {
      "name": "MundoAlex08",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "47stars",
      "user": "",
      "role": ""
     }
@@ -752,6 +752,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796179309,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: 47stars · Los Angeles Rams",
+   "body": "47stars signed with the Los Angeles Rams."
+  },
+  {
+   "ts": 1796179246,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: 47stars · Kansas City Chiefs",
+   "body": "47stars demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1796179213,
    "date": "Dec 1",
@@ -1157,21 +1171,7 @@
    "type": "Signing",
    "title": "Signing: Tandon02 · Jacksonville Jaguars",
    "body": "Tandon02 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796142412,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Demon grabs the milk · Jacksonville Jaguars",
-   "body": "Demon grabs the milk (corruptdemon_) was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796142197,
-   "date": "Dec 1",
-   "type": "Promotion",
-   "title": "Promotion: EpiclyBaconHair1 · Jacksonville Jaguars",
-   "body": "EpiclyBaconHair1 was named General Manager of the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T02:40:21+00:00"
+ "updated": "2026-12-02T02:42:21+00:00"
 }
