@@ -768,6 +768,13 @@
  ],
  "news": [
   {
+   "ts": 1796243909,
+   "date": "Dec 2",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs disbanded",
+   "body": "The Kansas City Chiefs franchise was disbanded."
+  },
+  {
    "ts": 1796221909,
    "date": "Dec 2",
    "type": "Signing",
@@ -1179,14 +1186,7 @@
    "type": "Release",
    "title": "Release: BrokenFaucet812 · Las Vegas Raiders",
    "body": "BrokenFaucet812 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796163865,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Red123true · Jacksonville Jaguars",
-   "body": "Red123true signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T15:58:14+00:00"
+ "updated": "2026-12-02T20:38:49+00:00"
 }
