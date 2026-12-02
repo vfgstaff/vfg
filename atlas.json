@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -387,11 +387,6 @@
      "name": "cja_u",
      "user": "",
      "role": "HC"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": ""
     },
     {
      "name": "cte",
@@ -757,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796180456,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: Idotsfrl · New England Patriots",
+   "body": "Idotsfrl demanded out of the New England Patriots."
+  },
   {
    "ts": 1796179419,
    "date": "Dec 1",
@@ -1169,14 +1171,7 @@
    "type": "Demand",
    "title": "Demand: Deadgoofys9 · Kansas City Chiefs",
    "body": "Deadgoofys9 demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796143219,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Marsh1180 · Jacksonville Jaguars",
-   "body": "Marsh1180 was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T02:44:21+00:00"
+ "updated": "2026-12-02T03:02:21+00:00"
 }
