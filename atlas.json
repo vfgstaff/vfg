@@ -277,6 +277,11 @@
      "role": "FO"
     },
     {
+     "name": "veMir",
+     "user": "",
+     "role": "HC"
+    },
+    {
      "name": "rxhlurx",
      "user": "",
      "role": ""
@@ -293,11 +298,6 @@
     },
     {
      "name": "destrxyrxd",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "veMir",
      "user": "",
      "role": ""
     },
@@ -753,6 +753,13 @@
  ],
  "news": [
   {
+   "ts": 1796189675,
+   "date": "Dec 1",
+   "type": "Promotion",
+   "title": "Promotion: veMir · Kansas City Chiefs",
+   "body": "veMir was named Head Coach of the Kansas City Chiefs."
+  },
+  {
    "ts": 1796187378,
    "date": "Dec 1",
    "type": "Demand",
@@ -1164,14 +1171,7 @@
    "type": "Signing",
    "title": "Signing: Ybxkame · Jacksonville Jaguars",
    "body": "Ybxkame signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796158039,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: bIassic · Philadelphia Eagles",
-   "body": "bIassic demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T05:18:21+00:00"
+ "updated": "2026-12-02T05:36:21+00:00"
 }
