@@ -317,12 +317,12 @@
      "role": ""
     },
     {
-     "name": "breakxu",
+     "name": "Wifebxater",
      "user": "",
      "role": ""
     },
     {
-     "name": "Wifebxater",
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -743,6 +743,20 @@
  ],
  "news": [
   {
+   "ts": 1796174522,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Kansas City Chiefs",
+   "body": "Eli6is signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796174433,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: breakxu · Kansas City Chiefs",
+   "body": "breakxu was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1796174395,
    "date": "Dec 1",
    "type": "Signing",
@@ -1147,21 +1161,7 @@
    "type": "Demand",
    "title": "Demand: AyyWarstar · Philadelphia Eagles",
    "body": "AyyWarstar demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796098263,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Boogiedownjayy · New England Patriots",
-   "body": "Boogiedownjayy signed with the New England Patriots."
-  },
-  {
-   "ts": 1796097547,
-   "date": "Nov 30",
-   "type": "Release",
-   "title": "Release: Boogiedownjayy · New England Patriots",
-   "body": "Boogiedownjayy was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-02T01:20:22+00:00"
+ "updated": "2026-12-02T01:22:22+00:00"
 }
