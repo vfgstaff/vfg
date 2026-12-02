@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -308,6 +308,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Kindfaze12",
      "user": "",
      "role": ""
     }
@@ -753,6 +758,13 @@
  ],
  "news": [
   {
+   "ts": 1796184838,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Kindfaze12 · Kansas City Chiefs",
+   "body": "Kindfaze12 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1796183147,
    "date": "Dec 1",
    "type": "Signing",
@@ -1164,14 +1176,7 @@
    "type": "Signing",
    "title": "Signing: noka · Jacksonville Jaguars",
    "body": "noka signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796154276,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Tandon02 · Jacksonville Jaguars",
-   "body": "Tandon02 was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T03:46:21+00:00"
+ "updated": "2026-12-02T04:14:21+00:00"
 }
