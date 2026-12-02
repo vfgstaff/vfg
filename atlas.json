@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "XenLorex",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -752,6 +757,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796180707,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · New England Patriots",
+   "body": "Astro3goat signed with the New England Patriots."
+  },
   {
    "ts": 1796180456,
    "date": "Dec 1",
@@ -1164,14 +1176,7 @@
    "type": "Signing",
    "title": "Signing: Deadgoofys9 · Jacksonville Jaguars",
    "body": "Deadgoofys9 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796143879,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: Deadgoofys9 · Kansas City Chiefs",
-   "body": "Deadgoofys9 demanded out of the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-02T03:02:21+00:00"
+ "updated": "2026-12-02T03:06:21+00:00"
 }
