@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "AyyWarstar",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "DrD5p000",
      "user": "",
      "role": ""
     }
@@ -752,6 +757,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796177422,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · New England Patriots",
+   "body": "DrD5p000 signed with the New England Patriots."
+  },
   {
    "ts": 1796176254,
    "date": "Dec 1",
@@ -1164,14 +1176,7 @@
    "type": "Signing",
    "title": "Signing: svd_q · Philadelphia Eagles",
    "body": "svd_q signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796104676,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: iinexistence · Houston Texans",
-   "body": "iinexistence signed with the Houston Texans."
   }
  ],
- "updated": "2026-12-02T01:52:21+00:00"
+ "updated": "2026-12-02T02:12:21+00:00"
 }
