@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -420,6 +420,11 @@
     },
     {
      "name": "Boogiedownjayy",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AyyWarstar",
      "user": "",
      "role": ""
     }
@@ -747,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796176254,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: AyyWarstar · New England Patriots",
+   "body": "AyyWarstar signed with the New England Patriots."
+  },
   {
    "ts": 1796175385,
    "date": "Dec 1",
@@ -1159,14 +1171,7 @@
    "type": "Signing",
    "title": "Signing: iinexistence · Houston Texans",
    "body": "iinexistence signed with the Houston Texans."
-  },
-  {
-   "ts": 1796103912,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: zerofearzzz7 · Philadelphia Eagles",
-   "body": "zerofearzzz7 demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T01:38:21+00:00"
+ "updated": "2026-12-02T01:52:21+00:00"
 }
