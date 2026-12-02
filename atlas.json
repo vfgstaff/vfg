@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 7,
    "w": 1,
    "l": 1,
    "players": [
@@ -278,11 +278,6 @@
     },
     {
      "name": "rxhlurx",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "tiffanyvq",
      "user": "",
      "role": ""
     },
@@ -308,11 +303,6 @@
     },
     {
      "name": "Wifebxater",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -763,6 +753,20 @@
  ],
  "news": [
   {
+   "ts": 1796182764,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: Eli6is · Kansas City Chiefs",
+   "body": "Eli6is demanded out of the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796182729,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: tiffanyvq · Kansas City Chiefs",
+   "body": "tiffanyvq demanded out of the Kansas City Chiefs."
+  },
+  {
    "ts": 1796182571,
    "date": "Dec 1",
    "type": "Demand",
@@ -1167,21 +1171,7 @@
    "type": "Signing",
    "title": "Signing: Red123true · Jacksonville Jaguars",
    "body": "Red123true signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796150449,
-   "date": "Dec 1",
-   "type": "Promotion",
-   "title": "Promotion: Red123true · Jacksonville Jaguars",
-   "body": "Red123true was named Head Coach of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796150268,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Tandon02 · Jacksonville Jaguars",
-   "body": "Tandon02 was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T03:36:21+00:00"
+ "updated": "2026-12-02T03:40:21+00:00"
 }
