@@ -414,17 +414,17 @@
      "role": ""
     },
     {
-     "name": "Boogiedownjayy",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "AyyWarstar",
      "user": "",
      "role": ""
     },
     {
      "name": "DrD5p000",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "loc_kk",
      "user": "",
      "role": ""
     }
@@ -752,6 +752,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796179213,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Boogiedownjayy · New England Patriots",
+   "body": "Boogiedownjayy was released by the New England Patriots."
+  },
+  {
+   "ts": 1796179131,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: loc_kk · New England Patriots",
+   "body": "loc_kk signed with the New England Patriots."
+  },
   {
    "ts": 1796179052,
    "date": "Dec 1",
@@ -1157,21 +1171,7 @@
    "type": "Promotion",
    "title": "Promotion: EpiclyBaconHair1 · Jacksonville Jaguars",
    "body": "EpiclyBaconHair1 was named General Manager of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796140483,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: zerofearzzz7 · Jacksonville Jaguars",
-   "body": "zerofearzzz7 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796140473,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Dudes_DaGoat72 · San Francisco 49ers",
-   "body": "Dudes_DaGoat72 signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-02T02:38:21+00:00"
+ "updated": "2026-12-02T02:40:21+00:00"
 }
