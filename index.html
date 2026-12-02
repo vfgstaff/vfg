@@ -721,6 +721,38 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 @media(max-width:1300px){.tr{opacity:.32}}
 @media(max-width:760px){.tr{--sz:22px!important;opacity:.28}.tr:nth-child(n+4):nth-child(-n+5){display:none}}
 @media(prefers-reduced-motion:reduce){.tr{animation:none}}
+.gawd{margin-top:16px;text-align:left;border-top:1px solid #ffffff1a;padding-top:14px}
+.gawd h4,.gbox h4{font:800 11px Barlow;letter-spacing:.12em;color:#a19f98;margin:0 0 8px}
+.gbox h4{margin-top:10px}
+.gaw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.gaw>div{display:block!important;border:1px solid #ffffff1c;border-radius:10px;padding:8px 10px;background:#ffffff08;min-width:0;text-align:left}
+.gaw div.gme{border-color:#c9a24a88;background:#c9a24a17}
+.gaw small{display:block;font:800 10px Barlow;letter-spacing:.1em;color:#c9a24a}
+.gaw b{display:block;font:700 14px Barlow;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gaw span{display:block;font-size:11px;line-height:1.35;color:#a19f98;overflow-wrap:anywhere}
+.gst p{display:grid;grid-template-columns:34px minmax(0,1fr);gap:1px 8px;margin:0;padding:7px 0;border-bottom:1px solid #ffffff12;font-size:13px;color:#d0d0ca;text-align:left}
+.gst i{font-style:normal;font:800 11px Barlow;color:#77776f;grid-row:span 2;align-self:center}
+.gst b{color:#fff;overflow-wrap:anywhere}
+.gst span{font-size:12px;color:#a19f98;overflow-wrap:anywhere}
+.gst small{display:block;font-size:11px;color:#77776f;margin-top:1px}
+.gst em{font-style:normal;display:inline-block;font:800 10px Barlow;letter-spacing:.06em;color:#0b0b0b;background:#c9a24a;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:middle}
+.gbox{margin-top:10px;text-align:left;border-top:1px solid #ffffff1a}
+.gbox summary{cursor:pointer;font:700 13px Barlow;color:#d0d0ca;padding:10px 0;min-height:24px}
+.gch{margin-top:16px;text-align:left;border-top:1px solid #ffffff1a;padding-top:14px}
+.gch .kk{color:#c9a24a;margin:0 0 6px}
+.glh{color:#a19f98!important;margin:6px 0 0}
+.glh2{font:800 11px Barlow;letter-spacing:.1em;color:#a19f98;margin:10px 0 0;text-align:left;text-transform:uppercase}
+.glink{display:flex;gap:6px;margin-top:10px}
+.glink input{flex:1;min-width:0;min-height:42px;border-radius:10px;border:1px solid #ffffff2e;background:#ffffff10;color:#fff;font:13px Barlow;padding:0 10px}
+.glink .gbtn2{background:#fff;color:#0b0b0b;border:0;font-weight:800}
+.gbtn2.wide2{width:100%;margin-top:8px;background:transparent;color:#d0d0ca;border-color:#ffffff2e}
+.gduel{border:1px solid #c9a24a88;border-radius:14px;padding:12px;margin-bottom:14px;background:#c9a24a14;text-align:left}
+.gduel .kk{color:#c9a24a;margin:0 0 4px}
+.gduel p{margin:0 0 6px}
+.gduel .oppl span{color:var(--ink);border-color:var(--line)}
+.gduel .oppl b{color:var(--ink)}
+.gduel .oppl i{color:var(--mute)}
+@media(max-width:520px){.gaw{grid-template-columns:1fr 1fr}.glink{flex-direction:column}.glink .gbtn2{min-height:42px}}
 </style>
 </head>
 <body>
@@ -901,7 +933,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
     <div class="rbtns"><button class="gbtn" id="gSpin" type="button">Spin &#8635;</button><button class="gbtn2" id="gRe" type="button" disabled>Reroll (1 left)</button></div>
    </div>
    <div class="gpls" id="gPlayers"></div>
-   <details class="ahow"><summary>How it works</summary><ul><li>Spin for a team and an era, then draft one player from that roll into an open spot. Seven picks: QB, two WRs, TE, OL, DB and DE. You get one reroll.</li><li>Players use their OVR rating when they have one. Anyone without an OVR is rated from VFG career stats, or from FL awards, playoff wins, 1K-yard streaks, triple crowns and All-Decade spots.</li><li>Players are rated lower out of position. The number on each player is their best rating for a spot you still have open.</li><li>Once all seven are in, you play computer teams head to head. First to 21 wins, each win brings a tougher team, and one loss ends the run. Go 10&ndash;0 for a perfect run, then save your score to the leaderboard.</li></ul></details>
+   <details class="ahow"><summary>How it works</summary><ul><li>Spin for a team and an era, then draft one player from that roll into an open spot. Seven picks: QB, two WRs, TE, OL, DB and DE. You get one reroll.</li><li>Players use their OVR rating when they have one. Anyone without an OVR is rated from VFG career stats, or from FL awards, playoff wins, 1K-yard streaks, triple crowns and All-Decade spots.</li><li>Players are rated lower out of position. The number on each player is their best rating for a spot you still have open.</li><li>Once all seven are in, you play computer teams head to head. First to 21 wins, each win brings a tougher team, and one loss ends the run. Go 10&ndash;0 for a perfect run, then save your score to the leaderboard.</li><li>Every game is played out with real stat lines. How each player plays comes from their VFG career stats, FL awards and rating. A box score follows every game, and the end of your run shows your seven's season stats and the season awards.</li><li>1v1: tap Challenge a friend to get a link. Your friend drafts their seven and plays yours, first to 21, then sends you a link to watch the same game.</li></ul></details>
   </div>
   <div class="gright">
    <div class="fhead"><div><span class="kk" style="margin:0">YOUR STARTING SEVEN</span><div class="meter"><span>Team rating</span><b id="gOvr">&mdash;</b><i><em id="gBar"></em></i></div></div><button class="gbtn2" id="gClear" type="button">Clear</button></div>
@@ -954,6 +986,7 @@ const VFG = {
   ],
   renames: {                // a franchise that moved: old name -> new name. Its games and results count for the new team.
     "Cincinnati Bengals": "Jacksonville Jaguars",
+    "Kansas City Chiefs": "Carolina Panthers",
   },
   playoffSpots: 0,
   events: [                 // home page "this week" panel: name, first day, last day (YYYY-MM-DD)
@@ -1831,7 +1864,7 @@ function gDraw(){
     return `<button type="button" class="gs gs-${id}${r?" full":" empty"}${r&&r.eff>=95?" gold":""}${can?" can":""}" data-s="${id}"${!can?' tabindex="-1"':""} aria-label="${sp} spot"><span class="jy"${r&&r.color?` style="--jc:${r.color};--jt:${(()=>{const n=parseInt(r.color.slice(1),16);return (0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255>0.6?"#0b0b0b":"#fff"})()}"`:""}><i></i><b>${r?r.eff:can?gEff(G.pick,sp):sp}</b></span><small>${sp}</small>${r?`<span class="nm3">${esc(r.n)}</span><span class="fr">${esc(r.from)}</span>`:can?`<span class="nm3">place here</span>`:""}</button>`; }).join("");
   const filled = G_SLOTS.filter(([,id])=>G.roster[id]); const avg = filled.length ? Math.round(filled.reduce((a,[,id])=>a+G.roster[id].eff,0)/filled.length) : null;
   $("#gOvr").textContent = avg ?? "—"; $("#gBar").style.width = avg ? Math.max(0,Math.min(100,(avg-60)/39*100))+"%" : "0";
-  const box = $("#gRec"); box.className = "grecb" + (G.run ? " res" + (G.run.over&&G.run.wins===10?" perfect":"") : ""); box.innerHTML = gRunHTML();
+  const box = $("#gRec"); box.className = "grecb" + (G.run||gReplayOn() ? " res" + (G.run&&G.run.over&&G.run.wins===10&&!gDuelOn()&&!gReplayOn()?" perfect":"") : ""); box.innerHTML = gRunHTML();
 }
 $("#gSpin").addEventListener("click", gSpin);
 $("#gRe").addEventListener("click", () => { if (!G.pack || G.rerolls<1) return; G.rerolls--; G.pack = null; gSpin(); });
@@ -1936,26 +1969,54 @@ const CPU_NAMES = ["Frostbite","Blizzard","Nightshift","Ironclad","Wildfire","Th
 function gTeamRatings(roster){ const r=id=>roster[id]?roster[id].eff:70; return { off:(r("QB")*1.6+r("WR1")+r("WR2")+r("TE")+r("OL"))/5.6, def:(r("DE")+r("DB"))/2, ovr:Math.round((r("QB")*1.6+r("OL")+r("TE")+r("WR1")*1.1+r("WR2")*1.1+r("DB")+r("DE"))/7.8) }; }
 function gMakeOpp(i){
   if (!G_POOL) gBuild(); const all = new Map(); G_POOL.forEach(pk=>pk.players.forEach(p=>{ if(!all.has(key(p.n))) all.set(key(p.n),p); }));
+  /* real positions only: a computer team's QB is an actual quarterback (QB on any pack or a Super Bowl QB), WRs are WRs, and so on */
+  const qbK = new Set([...QB_SB.won, ...QB_SB.none].map(([n])=>ovrKey(n)||key(n)));
+  const isPos = (p,sp) => p.all.includes(sp) || (sp==="QB" && qbK.has(ovrKey(p.n)||key(p.n)));
   const pool = [...all.values()].filter(p=>!G.used.has(key(p.n))), target = 80 + i*1.6 + (Math.random()*6-3), roster = {}, taken = new Set();
-  for (const [sp,id] of G_SLOTS) { const c = pool.filter(p=>!taken.has(key(p.n))).map(p=>({p,e:gEff(p,sp)})).sort((a,b)=>Math.abs(a.e-target)-Math.abs(b.e-target)).slice(0,6);
+  const order = [...G_SLOTS].sort((a,b)=>(b[0]==="QB")-(a[0]==="QB"));
+  for (const [sp,id] of order) { const free = pool.filter(p=>!taken.has(key(p.n))), nat = free.filter(p=>isPos(p,sp)), src = nat.length ? nat : free;
+    const c = src.map(p=>({p,e:isPos(p,sp)?p.r:gEff(p,sp)})).sort((a,b)=>Math.abs(a.e-target)-Math.abs(b.e-target)).slice(0,6);
     const pick = c[Math.floor(Math.random()*c.length)]; if (pick) { taken.add(key(pick.p.n)); roster[id] = {...pick.p, eff:pick.e}; } }
   return { name: CPU_NAMES[(i*5+Math.floor(Math.random()*3))%CPU_NAMES.length], roster, ...gTeamRatings(roster) };
 }
-function gPlayGame(me, opp){
-  const drives = []; let a=0, b=0, poss = Math.random()<.5 ? 0 : 1, guard = 0;
-  const nm = (T,id) => (T.roster[id]||{}).n || id;
-  while (a<21 && b<21 && guard++<60) {
-    const O = poss===0 ? me : opp, D = poss===0 ? opp : me;
-    const pTD = Math.max(.14, Math.min(.82, .42 + (O.off - D.def)/32)), r = Math.random();
-    let pts = 0, txt;
-    if (r < pTD) { pts = 7; const tgt = ["WR1","WR2","TE"][Math.floor(Math.random()*3)];
-      txt = Math.random()<.18 ? `${nm(O,"QB")} keeps it and scores` : `${nm(O,"QB")} finds ${nm(O,tgt)} for a touchdown`; }
-    else if (r < pTD + .1) { txt = `${nm(O,"QB")}'s drive stalls, the field goal is no good`; }
-    else { const k = Math.random(); txt = k<.35 ? `${nm(D,"DE")} sacks ${nm(O,"QB")} on 4th down` : k<.6 ? `${nm(D,"DB")} picks off ${nm(O,"QB")}` : `${nm(D,"DB")} breaks up the pass, turnover on downs`; }
-    if (poss===0) a+=pts; else b+=pts;
-    drives.push({side:poss, pts, txt, a, b}); poss = 1-poss;
+function gPlayGame(me, opp, rnd){
+  /* every drive is played out pass by pass. Who gets the ball and how it goes comes from each player's profile (gProf):
+     VFG career stats (completion %, yards per catch, INT rate, sacks and picks per game) blended with their rating. */
+  rnd = rnd || Math.random;
+  const T = [me, opp], P = T.map(t=>{ const o={}; for (const [,id] of G_SLOTS) if (t.roster[id]) o[id]=gProf(t.roster[id]); return o; });
+  const S = T.map(()=>({QB:{cmp:0,att:0,yds:0,td:0,int:0,sk:0,rtd:0},WR1:{rec:0,yds:0,td:0},WR2:{rec:0,yds:0,td:0},TE:{rec:0,yds:0,td:0},OL:{pb:0,sa:0},DB:{tkl:0,int:0,pd:0},DE:{tkl:0,sk:0}}));
+  const drives = []; let a=0, b=0, poss = rnd()<.5 ? 0 : 1, guard = 0;
+  const nm = (t,id) => (T[t].roster[id]||{}).n || id, ri = (lo,hi) => lo+Math.floor(rnd()*(hi-lo+1));
+  const TG = ["WR1","WR2","TE"];
+  const pickTgt = t => { const ws = TG.map(id=>{ const p=P[t][id]; return p ? Math.max(1,p.e-55)*(.6+p.rpg/8)*(id==="TE"?.78:1) : .5; }); let x = rnd()*ws.reduce((s,v)=>s+v,0); for (let i=0;i<3;i++) { x-=ws[i]; if (x<=0) return TG[i]; } return "TE"; };
+  while (a<21 && b<21 && guard++<300) {
+    const o = poss, d = 1-poss, O = T[o], D = T[d], qb = P[o].QB || {cmp:.6, intr:.04};
+    const pTD = Math.max(.14 + Math.max(0,guard-30)*.03, Math.min(.82, .42 + (O.off - D.def)/32)), r = rnd(); /* long games: defenses tire, so it always ends */
+    let pts = 0, txt, yds = 0;
+    const so = S[o], sd = S[d];
+    const caught = (id, y, td) => { const s = so[id]; s.rec++; s.yds+=y; so.QB.cmp++; so.QB.att++; so.QB.yds+=y; yds+=y;
+      if (td) { s.td++; so.QB.td++; } else sd[rnd()<.62?"DB":"DE"].tkl++; if (rnd()<.2) so.OL.pb++; };
+    const miss = () => { so.QB.att++; if (rnd()<.4) sd.DB.pd++; };
+    /* a drive: n catches that add up to about `total` yards, split by who is targeted (better and deeper receivers get more) */
+    const drive = (n, total, tdLast) => { let last = null; if (!n) return last;
+      const ids = [], ws = []; for (let i=0;i<n;i++) { const id = pickTgt(o); ids.push(id); ws.push(((P[o][id]||{}).rypc||10)*(.5+rnd())); }
+      const sw = ws.reduce((s,v)=>s+v,0) || 1; let left = total;
+      for (let i=0;i<n;i++) { if (rnd() > qb.cmp) miss(); const rest = n-1-i;
+        const y = rest ? gCl(Math.round(total*ws[i]/sw), 2, Math.max(2, left-2*rest)) : Math.max(2, left); left -= y; caught(ids[i], y, tdLast && !rest); last = {id:ids[i], y}; }
+      return last; };
+    if (r < pTD) { pts = 7;
+      if (rnd() < .16) { const y = ri(3,22); drive(ri(2,4), ri(78,98)-y, false); so.QB.rtd++; yds+=y; txt = `${nm(o,"QB")} keeps it and runs ${y} yards for a touchdown`; }
+      else { const L = drive(ri(2,5), ri(80,100), true); txt = `${nm(o,"QB")} finds ${nm(o,L.id)} for a ${L.y}-yard touchdown`; } }
+    else if (r < pTD + .1) { drive(ri(2,4), ri(55,78), false); miss(); txt = `${nm(o,"QB")} drives them ${yds} yards, but the field goal is no good`; }
+    else { const n = ri(1,3); drive(n, ri(30,65), false);
+      const pPick = gCl(.22 + qb.intr*5 + ((P[d].DB||{}).ipg||0)*.08, .18, .6), pSack = gCl(.3*(1+((P[d].DE||{}).skpg||0)*.18), .2, .5), k = rnd();
+      if (k < pSack) { sd.DE.sk++; sd.DE.tkl++; so.QB.sk++; so.OL.sa++; txt = `${nm(d,"DE")} sacks ${nm(o,"QB")} on 4th down`; }
+      else if (k < pSack+pPick) { so.QB.att++; so.QB.int++; sd.DB.int++; txt = `${nm(d,"DB")} picks off ${nm(o,"QB")}${yds?` after a ${yds}-yard drive`:""}`; }
+      else { so.QB.att+=2; sd.DB.pd++; txt = `${nm(d,"DB")} breaks up the pass on 4th down, turnover on downs`; } }
+    if (o===0) a+=pts; else b+=pts;
+    drives.push({side:o, pts, txt, a, b, yds}); poss = d;
   }
-  return { drives, a, b, win: a>b };
+  return { drives, a, b, win: a>b, stats: S };
 }
 function gStartRun(){ G.run = {games:[], wins:0, pf:0, pa:0, over:false, saved:false, cur:null, my:gTeamRatings(G.roster)}; gNextGame(false); }
 function gNextGame(play){
@@ -1968,7 +2029,7 @@ function gKick(){
   const R = G.run, C = R && R.cur; if (!C || C.playing || C.res) return;
   C.res = gPlayGame({roster:G.roster, ...R.my}, C.opp); C.playing = true; C.shown = 0;
   const step = () => { C.shown++; gDraw(); if (C.shown < C.res.drives.length) setTimeout(step, matchMedia("(prefers-reduced-motion: reduce)").matches ? 60 : 380); else { C.playing=false;
-      R.games.push({opp:C.opp.name, oppOvr:C.opp.ovr, a:C.res.a, b:C.res.b, win:C.res.win}); R.pf+=C.res.a; R.pa+=C.res.b; if (C.res.win) R.wins++;
+      gAcc(R, C.res, C.opp); R.games.push({opp:C.opp.name, oppOvr:C.opp.ovr, a:C.res.a, b:C.res.b, win:C.res.win}); R.pf+=C.res.a; R.pa+=C.res.b; if (C.res.win) R.wins++;
       if (!C.res.win || R.games.length>=10) R.over = true; gDraw(); } };
   step();
 }
@@ -1992,19 +2053,22 @@ function drawBoard(){
   loadPfps();
 }
 function gRunHTML(){
-  const R = G.run; if (!R) return `<p class="kk" style="color:var(--mute)">HEAD TO HEAD</p><div class="grec" style="color:var(--line)">?–?</div><p class="sm">Finish your seven, then play computer teams head to head. First to 21 wins. One loss ends the run. Can you go 10–0?</p>`;
+  const R = G.run; if (gReplayOn()) return gReplayHTML();
+  if (!R) return gDuelBanner() + `<p class="kk" style="color:var(--mute)">HEAD TO HEAD</p><div class="grec" style="color:var(--line)">?–?</div><p class="sm">Finish your seven, then play computer teams head to head. First to 21 wins. One loss ends the run. Can you go 10–0?</p>`;
+  if (gDuelOn()) return gDuelHTML();
   const C = R.cur, opp = C && C.opp, res = C && C.res, sh = res ? res.drives.slice(0, C.shown) : [], last = sh[sh.length-1] || {a:0,b:0};
   const top = `<div class="runbar">${[...Array(10)].map((_,i)=>{ const g=R.games[i]; return `<span class="${g?(g.win?"w":"l"):(C&&C.i===i&&!R.over?"cur":"")}">${g?(g.win?"W":"L"):i+1}</span>`; }).join("")}</div>`;
   if (R.over && !C.playing) {
     const perfect = R.wins===10, u = vfgUser();
     return top + `<p class="kk" style="color:#a19f98">RUN OVER</p><div class="grec">${R.wins}–${perfect?0:1}</div><p class="gmsg">${perfect?"&#10052; PERFECT. You went 10–0.":R.wins>=7?"So close to perfect.":R.wins>=3?"Solid run. Spin a better seven.":"Tough draw. Run it back."}</p><p class="sm" style="color:#a19f98">Points ${R.pf}–${R.pa} · Team rating ${R.my.ovr}</p>
      ${res?`<div class="glog">${res.drives.slice(-4).map(d=>`<p class="${d.side?"them":"us"}"><b>${d.a}–${d.b}</b>${esc(d.txt)}</p>`).join("")}</div>`:""}
-     ${R.saved?`<p class="saved">Saved to the leaderboard as <b>${esc(R.savedAs)}</b></p>`: u ? `<div class="gsave"><button class="gbtn" data-act="save-me">Save score as ${esc(u.name)}</button></div>` : `<form class="gsave" data-act="save-form"><input id="gName" maxlength="20" placeholder="Your Roblox username" aria-label="Your name" autocomplete="username"><button class="gbtn" type="submit">Save score</button></form><p class="sm" style="color:#a19f98;margin-top:6px">or <a href="#signin">sign in</a> to save under your account</p>`}`;
+     ${gSeasonHTML(R)}
+     ${R.saved?`<p class="saved">Saved to the leaderboard as <b>${esc(R.savedAs)}</b></p>`: u ? `<div class="gsave"><button class="gbtn" data-act="save-me">Save score as ${esc(u.name)}</button></div>` : `<form class="gsave" data-act="save-form"><input id="gName" maxlength="20" placeholder="Your Roblox username" aria-label="Your name" autocomplete="username"><button class="gbtn" type="submit">Save score</button></form><p class="sm" style="color:#a19f98;margin-top:6px">or <a href="#signin">sign in</a> to save under your account</p>`}${gChalHTML()}`;
   }
   return top + `<p class="kk" style="color:#a19f98">GAME ${C.i+1} OF 10 · FIRST TO 21</p>
     <div class="sb"><div><small>YOU</small><b>${last.a}</b><span>Rating ${R.my.ovr}</span></div><i>${res&&!C.playing?"FINAL":res?"LIVE":"VS"}</i><div><small>${esc(opp.name.toUpperCase())}</small><b>${last.b}</b><span>Rating ${opp.ovr}</span></div></div>
-    ${!res?`<div class="oppl">${G_SLOTS.map(([sp,id])=>opp.roster[id]?`<span><i>${sp}</i>${esc(opp.roster[id].n)}<b>${opp.roster[id].eff}</b></span>`:"").join("")}</div><button class="gbtn wide" data-act="kick">Kick off &rarr;</button>`
-      : `<div class="glog">${sh.slice(-6).map(d=>`<p class="${d.side?"them":"us"}${d.pts?" sc":""}"><b>${d.a}–${d.b}</b>${esc(d.txt)}</p>`).join("")}</div>${!C.playing?`<p class="gmsg" style="margin-top:10px">${res.win?"You win! On to the next one.":"You lose."}</p>${res.win&&!R.over?`<button class="gbtn wide" data-act="next">Next game &rarr;</button>`:""}`:""}`}`;
+    ${!res?`<div class="oppl">${G_SLOTS.map(([sp,id])=>opp.roster[id]?`<span><i>${sp}</i>${esc(opp.roster[id].n)}<b>${opp.roster[id].eff}</b></span>`:"").join("")}</div><button class="gbtn wide" data-act="kick">Kick off &rarr;</button>${C.i===0?gChalHTML():""}`
+      : `<div class="glog">${sh.slice(-6).map(d=>`<p class="${d.side?"them":"us"}${d.pts?" sc":""}"><b>${d.a}–${d.b}</b>${esc(d.txt)}</p>`).join("")}</div>${!C.playing?`<p class="gmsg" style="margin-top:10px">${res.win?"You win! On to the next one.":"You lose."}</p>${gBoxHTML(res,"You",opp.name,G.roster,opp.roster)}${res.win&&!R.over?`<button class="gbtn wide" data-act="next">Next game &rarr;</button>`:""}`:""}`}`;
 }
 document.addEventListener("click", e => { const b = e.target.closest("#gRec [data-act]"); if (!b) return; const a = b.dataset.act;
   if (a==="kick") gKick(); else if (a==="next") { gNextGame(false); gDraw(); } else if (a==="save-me") { const u=vfgUser(); if (u) boardSave(u.name); } });
@@ -2012,6 +2076,161 @@ document.addEventListener("submit", e => { const f = e.target.closest("#gRec [da
   if (!/^[A-Za-z0-9_ ]{3,20}$/.test(v)) { $("#gName").setCustomValidity("3 to 20 letters, numbers or underscores"); $("#gName").reportValidity(); return; } boardSave(v); });
 
 
+
+
+/* ===================== 10–0: PLAYER PROFILES, STATS, AWARDS =====================
+   gProf: how a player plays, from their VFG career stats (when they have them) blended with their rating. */
+const gCl = (v,a,b) => Math.max(a, Math.min(b, v));
+let G_VLm = null;
+function gVL(n){
+  if (!G_VLm) { G_VLm = {}; for (const [pos,l] of Object.entries(ALLTIME)) for (const r of l) { const k=key(r[0]); (G_VLm[k]=G_VLm[k]||{})[pos]=r; } }
+  const k = key(n); if (G_VLm[k]) return G_VLm[k]; let c = null; try { c = key(canon(n)); } catch(e) {} return (c && G_VLm[c]) || {};
+}
+function gProf(p){
+  const v = gVL(p.n), e = +p.eff || 70, z = gCl((e-60)/39, 0, 1), q = v.QBs, w = v.WRs || v.TEs, d = v.DEFs;
+  return { e,
+    cmp:  q && q[4]>=20 ? gCl(q[3]/q[4],.5,.9)*.6 + (.58+z*.3)*.4 : .58+z*.3,
+    intr: q && q[4]>=20 ? gCl(q[7]/q[4],.01,.08) : gCl(.06-z*.035,.015,.07),
+    rypc: w && w[3]>=5 ? gCl(w[4]/w[3],7,24) : 9+z*7,
+    rpg:  w && w[2] ? gCl(w[3]/w[2],1,12) : 2+z*5,
+    skpg: d && d[2] ? gCl(d[7]/d[2],0,3) : z*1.2,
+    ipg:  d && d[2] ? gCl(d[4]/d[2],0,2) : z*.6 };
+}
+const G_SHOW = ["QB","WR1","WR2","TE","OL","DB","DE"];
+const gP = id => String(id).replace(/\d$/,"");
+function gPts(id,s){ s = s||{}; switch (gP(id)) {
+  case "QB": return (s.yds||0)/20 + (s.td||0)*4 + (s.rtd||0)*6 - (s.int||0)*3 - (s.sk||0)*.5;
+  case "WR": case "TE": return (s.rec||0)*.5 + (s.yds||0)/10 + (s.td||0)*6;
+  case "DB": return (s.tkl||0)*.5 + (s.int||0)*8 + (s.pd||0)*2;
+  case "DE": return (s.tkl||0) + (s.sk||0)*5;
+  case "OL": return 4 + (s.pb||0)*2 - (s.sa||0)*3; } return 0; }
+function gLine(id,s){ s = s||{}; switch (gP(id)) {
+  case "QB": return `${s.cmp||0}/${s.att||0} · ${s.yds||0} yds · ${s.td||0} TD · ${s.int||0} INT${s.rtd?` · ${s.rtd} rush TD`:""}`;
+  case "WR": case "TE": return `${s.rec||0} rec · ${s.yds||0} yds · ${s.td||0} TD`;
+  case "DB": return `${s.tkl||0} tkl · ${s.int||0} INT · ${s.pd||0} PD`;
+  case "DE": return `${s.tkl||0} tkl · ${s.sk||0} sack${s.sk===1?"":"s"}`;
+  case "OL": return `${s.pb||0} pancake${s.pb===1?"":"s"} · ${s.sa||0} sack${s.sa===1?"":"s"} allowed`; } return ""; }
+function gAdd(dst, src){ for (const id in src) { const t = dst[id] = dst[id]||{}; for (const k in src[id]) t[k] = (t[k]||0) + src[id][k]; } }
+function gAcc(R, res, opp){
+  if (!res || !res.stats) return; R.gp = (R.gp||0) + 1; R.season = R.season || {}; R.rivals = R.rivals || [];
+  gAdd(R.season, res.stats[0]);
+  for (const id of G_SHOW) { const p = opp.roster[id]; if (p) R.rivals.push({n:p.n, team:opp.name, id, st:res.stats[1][id]}); }
+}
+/* awards: your seven over the run vs every player you faced (a rival's one big game counts for less than a full season) */
+const G_AW = [
+  ["MVP",  c=>["QB","WR","TE"].includes(gP(c.id)), c=>c.pg*(gP(c.id)==="QB"?1:.85) + (c.me ? c.wp*6 : 2)],
+  ["OPOY", c=>["WR","TE"].includes(gP(c.id))],
+  ["DPOY", c=>["DB","DE"].includes(gP(c.id)), c=>c.pg*(gP(c.id)==="DB"?1.15:1)],
+  ["QBOTY",c=>gP(c.id)==="QB"], ["WROTY",c=>gP(c.id)==="WR"], ["TEOTY",c=>gP(c.id)==="TE"],
+  ["OLOTY",c=>gP(c.id)==="OL"], ["DBOTY",c=>gP(c.id)==="DB"], ["DEOTY",c=>gP(c.id)==="DE"] ];
+function gAwards(R){
+  const gp = Math.max(1, R.gp||0), wp = (R.wins||0)/gp, C = [];
+  for (const id of G_SHOW) { const p = G.roster[id]; if (p) C.push({n:p.n, id, me:true, st:(R.season||{})[id]||{}, pg:gPts(id,(R.season||{})[id])/gp, wp}); }
+  for (const x of R.rivals||[]) C.push({...x, me:false, pg:gPts(x.id,x.st)*.6, wp:0});
+  /* one major award (MVP, OPOY, DPOY) per player and one position award per player; a major plus a position award is fine */
+  const out = [], major = new Set(), posAw = new Set(), MAJ = ["MVP","OPOY","DPOY"], who = c => key(c.n);
+  for (const [a,f,sc] of G_AW) { const s = sc || (c=>c.pg), isMaj = MAJ.includes(a);
+    const w = C.filter(c=>f(c) && !(isMaj ? major : posAw).has(who(c))).sort((x,y)=>s(y)-s(x))[0];
+    if (w) { out.push([a,w]); (isMaj ? major : posAw).add(who(w)); } }
+  return out;
+}
+function gResume(n, id){
+  try { const v = gVL(n), bits = [], o = ovrOf(n); if (o) bits.push("OVR "+o);
+    let aw = 0; try { aw = awardsOf(n).filter(x=>x.lg!=="VFG").length; } catch(e) {} if (aw) bits.push(aw+" FL award"+(aw>1?"s":""));
+    const want = {QB:["QBs"],WR:["WRs","TEs"],TE:["TEs","WRs"],OL:["OLs"],DB:["DEFs"],DE:["DEFs"]}[gP(id)] || [], pos = [...want, "QBs","WRs","TEs","DEFs","OLs"].find(p=>v[p]); if (pos) bits.push("VFG career: "+line(pos,v[pos]));
+    return bits.join(" · "); } catch(e) { return ""; }
+}
+function gSeasonHTML(R){
+  if (!R || !R.gp) return "";
+  const A = gAwards(R), mine = {}; A.forEach(([a,c])=>{ if (c.me) (mine[c.id]=mine[c.id]||[]).push(a); });
+  return `<div class="gawd"><h4>SEASON AWARDS</h4><div class="gaw">${A.map(([a,c])=>`<div class="${c.me?"gme":""}"><small>${a}</small><b>${esc(c.n)}</b><span>${esc(c.me?"Your "+gP(c.id):c.team+" "+gP(c.id)+" · 1 game")}</span><span>${esc(gLine(c.id,c.st))}</span></div>`).join("")}</div>
+    <h4 style="margin-top:16px">YOUR SEVEN · ${R.gp} GAME${R.gp>1?"S":""}</h4><div class="gst">${G_SHOW.map(id=>{ const p = G.roster[id]; if (!p) return ""; const rz = gResume(p.n, id);
+      return `<p><i>${id}</i><b>${esc(p.n)}${(mine[id]||[]).map(a=>`<em>${a}</em>`).join("")}</b><span>${esc(gLine(id,R.season[id]))}${rz?`<small>${esc(rz)}</small>`:""}</span></p>`; }).join("")}</div></div>`;
+}
+function gBoxHTML(res, lN, rN, lR, rR){
+  if (!res || !res.stats) return "";
+  const side = (i,N,Ro) => `<h4>${esc(String(N).toUpperCase())}</h4><div class="gst">${G_SHOW.map(id=>Ro[id]?`<p><i>${id}</i><b>${esc(Ro[id].n)}</b><span>${esc(gLine(id,res.stats[i][id]))}</span></p>`:"").join("")}</div>`;
+  return `<details class="gbox"><summary>Box score</summary>${side(0,lN,lR)}${side(1,rN,rR)}</details>`;
+}
+
+/* ===================== 1v1: PLAY A FRIEND BY LINK =====================
+   No accounts or server. "Challenge a friend" makes a link with your seven in it. Your friend drafts their seven and plays yours;
+   the game uses a fixed seed, so the result link they send back replays the exact same game for you. */
+const b64e = s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+const b64d = s => decodeURIComponent(escape(atob(String(s).replace(/-/g,"+").replace(/_/g,"/"))));
+function gPack(name, roster){ return {n:String(name).slice(0,20), r:G_SLOTS.map(([,id])=>{ const p = roster[id]||{}; return [String(p.n||""), +p.eff||0, (p.all||[]).join("|")]; })}; }
+function gUnpack(t){
+  if (!t || typeof t!=="object" || !Array.isArray(t.r) || t.r.length!==G_SLOTS.length) return null; const roster = {};
+  for (let i=0;i<G_SLOTS.length;i++) { const x = t.r[i]; if (!Array.isArray(x)) return null; const n = String(x[0]||"").slice(0,30), e = Math.round(+x[1]);
+    if (!n || !(e>=40 && e<=99)) return null;
+    roster[G_SLOTS[i][1]] = {n, eff:e, r:e, all:String(x[2]||"").split("|").filter(s=>/^(QB|WR|TE|OL|DB|DE|FLEX)$/.test(s)), slotPos:G_SLOTS[i][0]}; }
+  return {name:String(t.n||"").trim().slice(0,20)||"Your friend", roster, ...gTeamRatings(roster)};
+}
+function gSeedRnd(seed){ let s = (seed>>>0)||1; return () => { s = (s*1664525+1013904223)>>>0; return s/4294967296; }; }
+let DUEL_IN = null, REPLAY_IN = null;
+try { const q = new URLSearchParams(location.search);
+  if (q.get("vs")) { const t = JSON.parse(b64d(q.get("vs"))), T = gUnpack(t); if (T) DUEL_IN = {from:T, seed:(+t.s>>>0)||1}; }
+  if (q.get("duel")) { const t = JSON.parse(b64d(q.get("duel"))), A = gUnpack(t.a), B = gUnpack(t.b); if (A && B) REPLAY_IN = {a:A, b:B, seed:(+t.s>>>0)||1, res:null, shown:0, playing:false}; }
+  if ((DUEL_IN || REPLAY_IN) && location.hash!=="#draft") history.replaceState(null, "", location.pathname+location.search+"#draft");
+} catch(e) {}
+const gUser = () => { try { return vfgUser(); } catch(e) { return null; } };
+const gLink = q => location.origin + location.pathname + "?" + q + "#draft";
+function gShare(url, text){
+  try { if (navigator.share && matchMedia("(pointer:coarse)").matches) { navigator.share({title:"VFG · Can you go 10–0?", text, url}).catch(()=>{}); return; } } catch(e) {}
+  try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).catch(()=>{}); } catch(e) {}
+}
+function gUrlDrop(k){ try { const q = new URLSearchParams(location.search); q.delete(k); const s = q.toString(); history.replaceState(null, "", location.pathname+(s?"?"+s:"")+location.hash); } catch(e) {} }
+function gDuelOn(){ return !!(DUEL_IN && !DUEL_IN.done && G && G.run && !gOpen().length); }
+function gReplayOn(){ return !!(REPLAY_IN && !REPLAY_IN.closed); }
+function gAnim(S){ S.playing = true; S.shown = 0;
+  const step = () => { S.shown++; gDraw(); if (S.shown < S.res.drives.length) setTimeout(step, matchMedia("(prefers-reduced-motion: reduce)").matches ? 60 : 380); else { S.playing = false; gDraw(); } };
+  step(); }
+function gDuelState(){ if (!G.duel) G.duel = {opp:DUEL_IN.from, res:null, shown:0, playing:false}; return G.duel; }
+function gScoreHTML(S, lN, rN, lR, rR){
+  const sh = S.res ? S.res.drives.slice(0,S.shown) : [], last = sh[sh.length-1] || {a:0,b:0};
+  return `<div class="sb"><div><small>${esc(String(lN).toUpperCase())}</small><b>${last.a}</b><span>Rating ${lR}</span></div><i>${S.res&&!S.playing?"FINAL":S.res?"LIVE":"VS"}</i><div><small>${esc(String(rN).toUpperCase())}</small><b>${last.b}</b><span>Rating ${rR}</span></div></div>${S.res?`<div class="glog">${sh.slice(-6).map(d=>`<p class="${d.side?"them":"us"}${d.pts?" sc":""}"><b>${d.a}–${d.b}</b>${esc(d.txt)}</p>`).join("")}</div>`:""}`;
+}
+function gLineupHTML(T){ return `<div class="oppl">${G_SLOTS.map(([sp,id])=>T.roster[id]?`<span><i>${sp}</i>${esc(T.roster[id].n)}<b>${T.roster[id].eff}</b></span>`:"").join("")}</div>`; }
+function gLinkHTML(url){ return `<div class="glink"><input readonly value="${esc(url)}" aria-label="Link to send"><button class="gbtn2" type="button" data-act="copy" data-u="${esc(url)}">Copy</button></div><p class="sm glh">Send this link in Discord or a text.</p>`; }
+function gChalHTML(){
+  if (!G || !G.run) return ""; const u = gUser();
+  return `<div class="gch"><p class="kk">1V1 · PLAY A FRIEND</p><p class="sm glh">Send your seven to a friend. They draft their own seven and play yours head to head, first to 21, then send you the result to watch.</p>
+   <div class="gsave"><input id="gCName" maxlength="20" placeholder="Your name" aria-label="Your name" value="${esc(G.chName||(u?u.name:""))}"><button class="gbtn" type="button" data-act="chal">Challenge a friend</button></div>${G.chLink?gLinkHTML(G.chLink):""}</div>`;
+}
+function gDuelBanner(){
+  if (!DUEL_IN || DUEL_IN.done) return ""; const A = DUEL_IN.from;
+  return `<div class="gduel"><p class="kk">1V1 CHALLENGE</p><p><b>${esc(A.name)}</b> sent you their seven (team rating ${A.ovr}). Draft your seven, then play them head to head.</p>${gLineupHTML(A)}<button class="gbtn2" type="button" data-act="dskip">No thanks</button></div>`;
+}
+function gDuelHTML(){
+  const D = gDuelState(), A = D.opp, u = gUser(), my = gTeamRatings(G.roster).ovr, fin = D.res && !D.playing;
+  return `<p class="kk" style="color:#c9a24a">1V1 VS ${esc(A.name.toUpperCase())} · FIRST TO 21</p>${gScoreHTML(D,"You",A.name,my,A.ovr)}
+   ${!D.res?`${gLineupHTML(A)}<div class="gsave"><input id="gDName" maxlength="20" placeholder="Your name" aria-label="Your name" value="${esc(D.meName||(u?u.name:""))}"><button class="gbtn" type="button" data-act="dkick">Kick off &rarr;</button></div><button class="gbtn2 wide2" type="button" data-act="dskip">Skip it, start my 10–0 run</button>`:""}
+   ${fin?`<p class="gmsg" style="margin-top:10px">${D.res.win?`You beat ${esc(A.name)}!`:`${esc(A.name)} wins this one.`}</p>${gBoxHTML(D.res,"You",A.name,D.me.roster,A.roster)}<div class="gsave"><button class="gbtn" type="button" data-act="dsend">Send the result to ${esc(A.name)}</button></div>${D.link?gLinkHTML(D.link):""}<button class="gbtn2 wide2" type="button" data-act="dskip">Start my 10–0 run &rarr;</button>`:""}`;
+}
+function gReplayHTML(){
+  const P = REPLAY_IN, fin = P.res && !P.playing, w = P.res ? (P.res.win ? P.b.name : P.a.name) : "";
+  return `<p class="kk" style="color:#c9a24a">1V1 RESULT</p>${gScoreHTML(P,P.b.name,P.a.name,P.b.ovr,P.a.ovr)}
+   ${!P.res?`<p class="glh2">${esc(P.b.name)}</p>${gLineupHTML(P.b)}<p class="glh2">${esc(P.a.name)}</p>${gLineupHTML(P.a)}<button class="gbtn wide" type="button" data-act="rwatch">Watch the game &#9654;</button><button class="gbtn2 wide2" type="button" data-act="rclose">Close</button>`:""}
+   ${fin?`<p class="gmsg" style="margin-top:10px">${esc(w)} wins ${Math.max(P.res.a,P.res.b)}–${Math.min(P.res.a,P.res.b)}.</p>${gBoxHTML(P.res,P.b.name,P.a.name,P.b.roster,P.a.roster)}<button class="gbtn wide" type="button" data-act="rclose">Close</button>`:""}`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("#gRec [data-act]"); if (!b) return; const a = b.dataset.act;
+  if (a==="chal") { if (!G.run) return; const u = gUser(), nm = ((($("#gCName")||{}).value||"").trim() || (u&&u.name) || "A friend").slice(0,20); G.chName = nm;
+    const url = gLink("vs="+b64e(JSON.stringify({...gPack(nm,G.roster), s:(Math.random()*4294967296)>>>0}))); G.chLink = url; gDraw(); gShare(url, `${nm} challenged you on VFG. Can your seven beat mine?`); }
+  else if (a==="copy") { const u = b.dataset.u, inp = b.previousElementSibling, ok = () => { b.textContent = "Copied!"; setTimeout(()=>{ if (b.isConnected) b.textContent = "Copy"; }, 1600); };
+    const fall = () => { try { inp.focus(); inp.select(); inp.setSelectionRange(0, 99999); if (document.execCommand("copy")) ok(); } catch(err) {} };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(u).then(ok).catch(fall); else fall(); }
+  else if (a==="dkick") { const D = gDuelState(); if (D.res || D.playing) return; const u = gUser();
+    D.meName = (((($("#gDName")||{}).value||"").trim()) || (u&&u.name) || "Player").slice(0,20);
+    D.me = gUnpack(gPack(D.meName, G.roster)); D.res = gPlayGame(D.me, D.opp, gSeedRnd(DUEL_IN.seed)); gAnim(D); }
+  else if (a==="dsend") { const D = G.duel; if (!D || !D.res) return;
+    const url = gLink("duel="+b64e(JSON.stringify({a:gPack(D.opp.name,D.opp.roster), b:gPack(D.meName,G.roster), s:DUEL_IN.seed}))); D.link = url; gDraw();
+    gShare(url, `${D.meName} ${D.res.win?"beat":"lost to"} ${D.opp.name} ${D.res.a}–${D.res.b} on VFG. Watch the game:`); }
+  else if (a==="dskip") { if (DUEL_IN) DUEL_IN.done = true; if (G) G.duel = null; gUrlDrop("vs"); gDraw(); }
+  else if (a==="rwatch") { const P = REPLAY_IN; if (!P || P.playing) return; P.res = gPlayGame(P.b, P.a, gSeedRnd(P.seed)); gAnim(P); }
+  else if (a==="rclose") { if (REPLAY_IN) REPLAY_IN.closed = true; gUrlDrop("duel"); gDraw(); }
+});
+document.addEventListener("focusin", e => { if (e.target.matches && e.target.matches(".glink input")) e.target.select(); });
 
 /* DB or DE for a defender: FL position awards decide first (DBOTY/FSOTY/LBOTY = DB, DEOTY/DLOTY = DE), then stats */
 function defPos(r){ let db=0, de=0; try { awardsOf(r[0]).forEach(x=>{ if(["DBOTY","FSOTY","LBOTY"].includes(x.a)) db++; if(["DEOTY","DLOTY"].includes(x.a)) de++; }); } catch(e) {}
