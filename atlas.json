@@ -783,6 +783,13 @@
  ],
  "news": [
   {
+   "ts": 1796172772,
+   "date": "Dec 1",
+   "type": "Suspension",
+   "title": "Suspension: Nicholas_isback",
+   "body": "Nicholas_isback was suspended indefinitely."
+  },
+  {
    "ts": 1796172022,
    "date": "Dec 1",
    "type": "Signing",
@@ -1194,14 +1201,7 @@
    "type": "Signing",
    "title": "Signing: sup27237 · Baltimore Ravens",
    "body": "sup27237 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796093077,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: sup27237 · Jacksonville Jaguars",
-   "body": "sup27237 demanded out of the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T00:42:03+00:00"
+ "updated": "2026-12-02T00:54:22+00:00"
 }
