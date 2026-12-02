@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -420,11 +420,6 @@
     },
     {
      "name": "Boogiedownjayy",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -752,6 +747,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796175385,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Astro3goat · New England Patriots",
+   "body": "Astro3goat was released by the New England Patriots."
+  },
   {
    "ts": 1796175032,
    "date": "Dec 1",
@@ -1164,14 +1166,7 @@
    "type": "Demand",
    "title": "Demand: zerofearzzz7 · Philadelphia Eagles",
    "body": "zerofearzzz7 demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796102359,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs claimed",
-   "body": "zupmuk is the new Franchise Owner of the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-02T01:31:55+00:00"
+ "updated": "2026-12-02T01:38:21+00:00"
 }
