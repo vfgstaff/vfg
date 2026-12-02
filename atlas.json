@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -318,6 +318,11 @@
     },
     {
      "name": "breakxu",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Wifebxater",
      "user": "",
      "role": ""
     }
@@ -738,6 +743,83 @@
  ],
  "news": [
   {
+   "ts": 1796174395,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Kansas City Chiefs",
+   "body": "Wifebxater signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: flooduh · Las Vegas Raiders",
+   "body": "flooduh was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: AyyWarstar · Las Vegas Raiders",
+   "body": "AyyWarstar was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Wifebxater · Las Vegas Raiders",
+   "body": "Wifebxater was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Eli6is · Las Vegas Raiders",
+   "body": "Eli6is was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: XenLorex · Las Vegas Raiders",
+   "body": "XenLorex was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: loc_kk · Las Vegas Raiders",
+   "body": "loc_kk was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796174366,
+   "date": "Dec 1",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders disbanded",
+   "body": "The Las Vegas Raiders franchise was disbanded."
+  },
+  {
    "ts": 1796173425,
    "date": "Dec 1",
    "type": "Signing",
@@ -1079,84 +1161,7 @@
    "type": "Release",
    "title": "Release: Boogiedownjayy · New England Patriots",
    "body": "Boogiedownjayy was released by the New England Patriots."
-  },
-  {
-   "ts": 1796097121,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Philadelphia Eagles",
-   "body": "850hitem signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796096224,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: oxy · Jacksonville Jaguars",
-   "body": "oxy (qzroy) signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796095018,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: DrewbieDrew14 · Baltimore Ravens",
-   "body": "DrewbieDrew14 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796094977,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: AGB_tfue · San Francisco 49ers",
-   "body": "AGB_tfue was named Head Coach of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796094969,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: Tankyfrfrf · San Francisco 49ers",
-   "body": "Tankyfrfrf was named General Manager of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796094462,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: 3kFlyShrimp · Baltimore Ravens",
-   "body": "3kFlyShrimp signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796094429,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: sup27237 · Baltimore Ravens",
-   "body": "sup27237 was named Assistant Coach of the Baltimore Ravens."
-  },
-  {
-   "ts": 1796094404,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: MrBeastBoy58383 · Baltimore Ravens",
-   "body": "MrBeastBoy58383 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796093649,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Tankyfrfrf · San Francisco 49ers",
-   "body": "Tankyfrfrf signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796093591,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: AmyIsCool475 · Baltimore Ravens",
-   "body": "AmyIsCool475 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796093408,
-   "date": "Nov 30",
-   "type": "Promotion",
-   "title": "Promotion: anti_warp · Baltimore Ravens",
-   "body": "anti_warp was named Head Coach of the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-02T01:14:22+00:00"
+ "updated": "2026-12-02T01:20:22+00:00"
 }
