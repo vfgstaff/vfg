@@ -110,6 +110,62 @@
    ]
   },
   {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "zupmuk",
+   "user": "",
+   "roster": 9,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "FO"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "HC"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "fakez_2x",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": ""
+    }
+   ]
+  },
+  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "cartiergrief",
@@ -267,62 +323,6 @@
     },
     {
      "name": "bIassic",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
-   "name": "Kansas City Chiefs",
-   "color": "#E31837",
-   "owner": "zupmuk",
-   "user": "",
-   "roster": 9,
-   "w": 1,
-   "l": 1,
-   "players": [
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "HC"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "fakez_2x",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Kindfaze12",
      "user": "",
      "role": ""
     }
@@ -1188,5 +1188,5 @@
    "body": "Red123true signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T14:32:18+00:00"
+ "updated": "2026-12-02T15:58:14+00:00"
 }
