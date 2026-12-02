@@ -114,7 +114,7 @@
    "color": "#0076B6",
    "owner": "cartiergrief",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -122,6 +122,11 @@
      "name": "cartiergrief",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "c",
+     "user": "coincurrencyburner",
+     "role": ""
     }
    ]
   },
@@ -758,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796218707,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: c · Detroit Lions",
+   "body": "c (coincurrencyburner) signed with the Detroit Lions."
+  },
+  {
    "ts": 1796212197,
    "date": "Dec 2",
    "type": "Signing",
@@ -1169,14 +1181,7 @@
    "type": "Release",
    "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
    "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796161034,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: exuqtr · New York Giants",
-   "body": "exuqtr signed with the New York Giants."
   }
  ],
- "updated": "2026-12-02T11:52:17+00:00"
+ "updated": "2026-12-02T13:40:18+00:00"
 }
