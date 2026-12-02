@@ -553,7 +553,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -579,6 +579,11 @@
     },
     {
      "name": "Shinybacon07907",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "0gemsto200b",
      "user": "",
      "role": ""
     }
@@ -767,6 +772,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796246280,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: 0gemsto200b · San Francisco 49ers",
+   "body": "0gemsto200b signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796243909,
    "date": "Dec 2",
@@ -1179,14 +1191,7 @@
    "type": "Demand",
    "title": "Demand: AyyWarstar · Las Vegas Raiders",
    "body": "AyyWarstar demanded out of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796164037,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: BrokenFaucet812 · Las Vegas Raiders",
-   "body": "BrokenFaucet812 was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T20:38:49+00:00"
+ "updated": "2026-12-02T21:18:49+00:00"
 }
