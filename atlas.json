@@ -754,7 +754,7 @@
   {
    "id": 12,
    "week": 2,
-   "date": "By Dec 4",
+   "date": "Dec 2 · 8:30 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Philadelphia Eagles",
    "as": "",
@@ -762,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796255689,
+   "date": "Dec 2",
+   "type": "Gametime",
+   "title": "Gametime: Tampa Bay Buccaneers vs Philadelphia Eagles",
+   "body": "Week 2 kicks off Dec 2 · 8:30 PM CT."
+  },
   {
    "ts": 1796255329,
    "date": "Dec 2",
@@ -1174,14 +1181,7 @@
    "type": "Franchise",
    "title": "Detroit Lions claimed",
    "body": "cartiergrief is the new Franchise Owner of the Detroit Lions."
-  },
-  {
-   "ts": 1796172772,
-   "date": "Dec 1",
-   "type": "Suspension",
-   "title": "Suspension: Nicholas_isback",
-   "body": "Nicholas_isback was suspended indefinitely."
   }
  ],
- "updated": "2026-12-02T23:50:49+00:00"
+ "updated": "2026-12-02T23:54:49+00:00"
 }
