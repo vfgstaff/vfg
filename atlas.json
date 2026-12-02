@@ -317,7 +317,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -363,6 +363,11 @@
     },
     {
      "name": "flooduh",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "MundoAlex08",
      "user": "",
      "role": ""
     }
@@ -778,6 +783,13 @@
  ],
  "news": [
   {
+   "ts": 1796172022,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796171964,
    "date": "Dec 1",
    "type": "Release",
@@ -1189,14 +1201,7 @@
    "type": "Demand",
    "title": "Demand: sup27237 · Jacksonville Jaguars",
    "body": "sup27237 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796093066,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: AGB_tfue · San Francisco 49ers",
-   "body": "AGB_tfue signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-02T00:40:03+00:00"
+ "updated": "2026-12-02T00:42:03+00:00"
 }
