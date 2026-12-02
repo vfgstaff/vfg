@@ -456,7 +456,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -492,11 +492,6 @@
     },
     {
      "name": "Lolprinceandking",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "svd_q",
      "user": "",
      "role": ""
     }
@@ -757,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796187378,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: svd_q · Philadelphia Eagles",
+   "body": "svd_q demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796184838,
    "date": "Dec 1",
@@ -1169,14 +1171,7 @@
    "type": "Demand",
    "title": "Demand: bIassic · Philadelphia Eagles",
    "body": "bIassic demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796155516,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: noka · Jacksonville Jaguars",
-   "body": "noka signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T04:14:21+00:00"
+ "updated": "2026-12-02T04:56:21+00:00"
 }
