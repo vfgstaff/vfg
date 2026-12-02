@@ -589,7 +589,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -615,11 +615,6 @@
     },
     {
      "name": "bombird18",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Jayjay655778",
      "user": "",
      "role": ""
     },
@@ -767,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796254235,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
+   "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796251230,
    "date": "Dec 2",
@@ -1179,14 +1181,7 @@
    "type": "Promotion",
    "title": "Promotion: 850hitem · Philadelphia Eagles",
    "body": "850hitem was named Head Coach of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796164435,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: AyyWarstar · Las Vegas Raiders",
-   "body": "AyyWarstar signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T22:40:49+00:00"
+ "updated": "2026-12-02T23:30:49+00:00"
 }
