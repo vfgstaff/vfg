@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "loc_kk",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "XenLorex",
      "user": "",
      "role": ""
     }
@@ -752,6 +757,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796179419,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: XenLorex · New England Patriots",
+   "body": "XenLorex signed with the New England Patriots."
+  },
   {
    "ts": 1796179309,
    "date": "Dec 1",
@@ -1164,14 +1176,7 @@
    "type": "Release",
    "title": "Release: Marsh1180 · Jacksonville Jaguars",
    "body": "Marsh1180 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796142431,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Tandon02 · Jacksonville Jaguars",
-   "body": "Tandon02 signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T02:42:21+00:00"
+ "updated": "2026-12-02T02:44:21+00:00"
 }
