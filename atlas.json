@@ -451,7 +451,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 7,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -488,6 +488,16 @@
     {
      "name": "Lolprinceandking",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "cuzofzeik",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "†𝓩𝓸𝓷𝓮𝓧†",
+     "user": "x.sythe.0",
      "role": ""
     }
    ]
@@ -747,6 +757,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796212197,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: †𝓩𝓸𝓷𝓮𝓧† · Philadelphia Eagles",
+   "body": "†𝓩𝓸𝓷𝓮𝓧† (x.sythe.0) signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796212146,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: cuzofzeik · Philadelphia Eagles",
+   "body": "cuzofzeik signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796189675,
    "date": "Dec 1",
@@ -1152,21 +1176,7 @@
    "type": "Signing",
    "title": "Signing: exuqtr · New York Giants",
    "body": "exuqtr signed with the New York Giants."
-  },
-  {
-   "ts": 1796160813,
-   "date": "Dec 1",
-   "type": "Franchise",
-   "title": "New York Giants claimed",
-   "body": "mec43216 is the new Franchise Owner of the New York Giants."
-  },
-  {
-   "ts": 1796158306,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Ybxkame · Jacksonville Jaguars",
-   "body": "Ybxkame signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T06:44:21+00:00"
+ "updated": "2026-12-02T11:50:18+00:00"
 }
