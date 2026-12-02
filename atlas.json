@@ -702,7 +702,7 @@
   {
    "id": 4,
    "week": 1,
-   "date": "By Dec 4",
+   "date": "Dec 1 · 9:15 PM CT",
    "away": "New England Patriots",
    "home": "Las Vegas Raiders",
    "as": "",
@@ -782,6 +782,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796171403,
+   "date": "Dec 1",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Las Vegas Raiders",
+   "body": "Week 1 kicks off Dec 1 · 9:15 PM CT."
+  },
   {
    "ts": 1796168168,
    "date": "Dec 1",
@@ -1194,14 +1201,7 @@
    "type": "Signing",
    "title": "Signing: anti_warp · Baltimore Ravens",
    "body": "anti_warp signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1796092868,
-   "date": "Nov 30",
-   "type": "Franchise",
-   "title": "San Francisco 49ers claimed",
-   "body": "urcasualplayer0 is the new Franchise Owner of the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-02T00:04:03+00:00"
+ "updated": "2026-12-02T00:30:03+00:00"
 }
