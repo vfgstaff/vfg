@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -323,6 +323,11 @@
     },
     {
      "name": "Eli6is",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "XenLorex",
      "user": "",
      "role": ""
     }
@@ -743,6 +748,13 @@
  ],
  "news": [
   {
+   "ts": 1796175018,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: XenLorex · Kansas City Chiefs",
+   "body": "XenLorex signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1796174522,
    "date": "Dec 1",
    "type": "Signing",
@@ -1154,14 +1166,7 @@
    "type": "Signing",
    "title": "Signing: AyyWarstar · Las Vegas Raiders",
    "body": "AyyWarstar signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796101371,
-   "date": "Nov 30",
-   "type": "Demand",
-   "title": "Demand: AyyWarstar · Philadelphia Eagles",
-   "body": "AyyWarstar demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T01:22:22+00:00"
+ "updated": "2026-12-02T01:30:22+00:00"
 }
