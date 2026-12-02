@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -323,11 +323,6 @@
     },
     {
      "name": "Eli6is",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "XenLorex",
      "user": "",
      "role": ""
     }
@@ -763,6 +758,13 @@
  ],
  "news": [
   {
+   "ts": 1796178825,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: XenLorex · Kansas City Chiefs",
+   "body": "XenLorex was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1796177721,
    "date": "Dec 1",
    "type": "Signing",
@@ -1174,14 +1176,7 @@
    "type": "Signing",
    "title": "Signing: ToxicJuice576 · Arizona Cardinals",
    "body": "ToxicJuice576 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1796133580,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: kfwuoqgoqug · Tampa Bay Buccaneers",
-   "body": "kfwuoqgoqug signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-02T02:16:21+00:00"
+ "updated": "2026-12-02T02:34:21+00:00"
 }
