@@ -389,11 +389,6 @@
      "role": ""
     },
     {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "Tayyy0009",
      "user": "",
      "role": ""
@@ -425,6 +420,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -752,6 +752,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796182901,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Eli6is · New England Patriots",
+   "body": "Eli6is signed with the New England Patriots."
+  },
+  {
+   "ts": 1796182828,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Kindfaze12 · New England Patriots",
+   "body": "Kindfaze12 was released by the New England Patriots."
+  },
   {
    "ts": 1796182764,
    "date": "Dec 1",
@@ -1157,21 +1171,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · Las Vegas Raiders",
    "body": "Astro3goat was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796150904,
-   "date": "Dec 1",
-   "type": "Promotion",
-   "title": "Promotion: oxy · Jacksonville Jaguars",
-   "body": "oxy was named Assistant Coach of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796150619,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Red123true · Jacksonville Jaguars",
-   "body": "Red123true signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T03:40:21+00:00"
+ "updated": "2026-12-02T03:42:21+00:00"
 }
