@@ -328,7 +328,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -364,6 +364,11 @@
     },
     {
      "name": "Idotsfrl",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AdoIescenes",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796181624,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: AdoIescenes · Los Angeles Rams",
+   "body": "AdoIescenes signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796181477,
    "date": "Dec 1",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · San Francisco 49ers",
    "body": "Shinybacon07907 signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796143926,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: StickyRobertBanks · Jacksonville Jaguars",
-   "body": "StickyRobertBanks was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T03:18:21+00:00"
+ "updated": "2026-12-02T03:22:21+00:00"
 }
