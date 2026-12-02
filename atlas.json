@@ -364,7 +364,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -415,11 +415,6 @@
     },
     {
      "name": "XenLorex",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     },
@@ -752,6 +747,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796182998,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: Astro3goat · New England Patriots",
+   "body": "Astro3goat was released by the New England Patriots."
+  },
   {
    "ts": 1796182901,
    "date": "Dec 1",
@@ -1164,14 +1166,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · Las Vegas Raiders",
    "body": "Astro3goat signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796153782,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Astro3goat · Las Vegas Raiders",
-   "body": "Astro3goat was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T03:42:21+00:00"
+ "updated": "2026-12-02T03:44:21+00:00"
 }
