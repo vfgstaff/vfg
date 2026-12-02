@@ -372,14 +372,14 @@
   {
    "name": "New England Patriots",
    "color": "#002244",
-   "owner": "twizzys bitch",
+   "owner": "Twizzy's owner",
    "user": "thizzinfu",
    "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "twizzys bitch",
+     "name": "Twizzy's owner",
      "user": "thizzinfu",
      "role": "FO"
     },
@@ -1173,5 +1173,5 @@
    "body": "bIassic demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T05:16:21+00:00"
+ "updated": "2026-12-02T05:18:21+00:00"
 }
