@@ -328,7 +328,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -359,6 +359,11 @@
     },
     {
      "name": "47stars",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Idotsfrl",
      "user": "",
      "role": ""
     }
@@ -757,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796181477,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Los Angeles Rams",
+   "body": "Idotsfrl signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796180707,
    "date": "Dec 1",
@@ -1169,14 +1181,7 @@
    "type": "Release",
    "title": "Release: StickyRobertBanks · Jacksonville Jaguars",
    "body": "StickyRobertBanks was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796143910,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Jacksonville Jaguars",
-   "body": "Deadgoofys9 signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T03:06:21+00:00"
+ "updated": "2026-12-02T03:18:21+00:00"
 }
