@@ -115,6 +115,22 @@
    ]
   },
   {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "cartiergrief",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cartiergrief",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Houston Texans",
    "color": "#03202F",
    "owner": "tezslar",
@@ -722,6 +738,13 @@
  ],
  "news": [
   {
+   "ts": 1796172998,
+   "date": "Dec 1",
+   "type": "Franchise",
+   "title": "Detroit Lions claimed",
+   "body": "cartiergrief is the new Franchise Owner of the Detroit Lions."
+  },
+  {
    "ts": 1796172772,
    "date": "Dec 1",
    "type": "Suspension",
@@ -1133,14 +1156,7 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Jacksonville Jaguars",
    "body": "Mr_noobtotw signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796093162,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: sup27237 · Baltimore Ravens",
-   "body": "sup27237 signed with the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-02T00:56:25+00:00"
+ "updated": "2026-12-02T00:58:22+00:00"
 }
