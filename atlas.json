@@ -574,7 +574,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -630,6 +630,11 @@
     },
     {
      "name": "kfwuoqgoqug",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Shinybacon07907",
      "user": "",
      "role": ""
     }
@@ -747,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796255195,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Tampa Bay Buccaneers",
+   "body": "Shinybacon07907 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796255079,
    "date": "Dec 2",
@@ -1159,14 +1171,7 @@
    "type": "Signing",
    "title": "Signing: 0nistic · Los Angeles Rams",
    "body": "0nistic signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796167595,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: flooduh · Las Vegas Raiders",
-   "body": "flooduh signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T23:44:49+00:00"
+ "updated": "2026-12-02T23:46:49+00:00"
 }
