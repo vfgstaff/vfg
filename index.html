@@ -538,7 +538,7 @@ html.dk .jl{filter:invert(1);mix-blend-mode:multiply}
 #intro::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,#fff5 0 1.5px,transparent 2px) 0 0/60px 60px,radial-gradient(circle at 70% 60%,#fff3 0 1px,transparent 1.5px) 0 0/40px 40px;animation:isnow 6s linear infinite}
 #intro.out{opacity:0;visibility:hidden}
 .ispin{width:min(240px,55vw);aspect-ratio:1;display:grid;place-items:center;animation:ispin 1.6s cubic-bezier(.3,.7,.3,1) both;transform-style:preserve-3d}
-.ispin img{width:100%;height:auto;mix-blend-mode:lighten;filter:drop-shadow(0 0 30px #ffffff22)}
+.ispin img{width:100%;height:auto;filter:drop-shadow(0 0 24px #ffffff30)}
 .iw{font:800 clamp(30px,6vw,52px)/1 Barlow;letter-spacing:-.03em;margin:6px 0 0;opacity:0;animation:iup .5s .9s forwards}.iw b{font-weight:800}
 .is{font:600 13px Barlow;color:#a19f98;margin:0;opacity:0;animation:iup .5s 1.1s forwards}
 .iskip{position:absolute;bottom:22px;font:600 12px Barlow;color:#77776f}
@@ -701,6 +701,26 @@ header .btn.red{box-shadow:0 6px 16px -8px #0009}
 .ini{font-variant-numeric:tabular-nums;position:relative}.ini.g95{background:linear-gradient(#3a3020,#1a160e);border-color:#e6c77d;color:#ffe9b0;box-shadow:0 0 14px #c9a24a55}
 .ini.noo{opacity:.75}.bigc .ini:not(.noo)::after{content:"OVR";position:absolute;bottom:6px;font:800 8px Barlow;letter-spacing:.12em;color:#c9a24a}
 .bigc .ini:not(.noo){padding-bottom:6px}
+.sph{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.sph h3{font:700 18px Barlow}.sptab{margin-left:auto}.sptab button{min-height:34px;padding:0 14px;font:700 12px Barlow}
+.spot.pots{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.potc{position:relative;overflow:hidden;border-radius:16px;padding:20px 22px;color:#fff;background:radial-gradient(120% 140% at 0 0,#3a3020,#0b0b0b 62%);border:1px solid #c9a24a77;box-shadow:inset 0 -3px 0 var(--xr)}
+.potc .kk{color:var(--gold)}.potc .big{position:absolute;right:10px;bottom:-34px;font:800 170px/1 "Barlow Condensed";opacity:.08;pointer-events:none}
+.potc .top1{display:flex;gap:14px;align-items:center}.potc .pfp{width:64px;height:64px;margin:0;border:2px solid var(--gold);font-size:24px}
+.potc .nm{flex:1;min-width:0}.potc .nm .pn{font:800 28px/1.05 "Barlow Condensed";color:#fff}.potc .nm small{display:block;font:600 12px Barlow;color:#d0c8b4}
+.potc .pts{text-align:right;font:800 44px/1 "Barlow Condensed";color:#ffe9b0}.potc .pts small{display:block;font:700 10px Barlow;color:#c9a24a}
+.potc .ln{font:600 14px Barlow;margin:14px 0 12px}.potc .rest{border-top:1px solid #ffffff22;padding-top:10px;font:600 13px Barlow;display:flex;gap:18px;flex-wrap:wrap}.potc .rest .pn{color:#fff;font-weight:700}
+.potl .rl li{padding:8px 2px}
+.pwr{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);font:600 14px Barlow}.pwr>span{color:var(--mute);min-width:70px}.pwr .lpn{flex:1;text-align:left;font-weight:700}.pwr b{font:800 16px "Barlow Condensed"}
+@media(max-width:760px){.spot.pots{grid-template-columns:1fr}.sptab{margin-left:0;width:100%}.potc .nm .pn{font-size:22px}.potc .pts{font-size:34px}}
+#trees{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.tr{position:absolute;top:0;width:var(--sz);transform-origin:50% 0;animation:sway var(--d) ease-in-out var(--dl) infinite alternate;opacity:.55}
+.tr::before{content:"";display:block;width:1px;height:calc(var(--len) + 80px);margin:0 auto;background:linear-gradient(#ffffff00,#ffffff40)}
+.tr svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 10px #0008)}
+html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradient(#0000,#0003)}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@media(max-width:1300px){.tr{opacity:.32}}
+@media(max-width:760px){.tr{--sz:22px!important;opacity:.28}.tr:nth-child(n+4):nth-child(-n+5){display:none}}
+@media(prefers-reduced-motion:reduce){.tr{animation:none}}
 </style>
 </head>
 <body>
@@ -738,7 +758,7 @@ header .btn.red{box-shadow:0 6px 16px -8px #0009}
   <a class="ban" href="#schedule"><small>VFG &middot; SEASON 4 &middot; &#10052; HOLIDAY SEASON</small><b>Series 1 is underway</b><span>16 franchises, one title, a 100K Robux prize. Weeks 1 and 2 must be played by December 4.</span><em>See the schedule &rarr;</em></a>
   <div class="tiles" id="tiles"></div></div>
  <a class="tw" href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg><div><small>WATCH LIVE</small><b>VFG on Twitch</b><span>Game nights, highlights and VFG Bowl streams at twitch.tv/vfgstaff.</span></div><em>WATCH ON TWITCH &rarr;</em></a>
- <div class="sec"><h3>player of the season race <small id="spNote"></small></h3><div class="spot" id="spot"></div></div>
+ <div class="sec"><div class="sph"><h3 id="spTitle">player of the series</h3><small class="sm" id="spNote"></small><div class="filter sptab" id="spTab"><button data-v="series" aria-pressed="true">Player of the series</button><button data-v="season" aria-pressed="false">Season race</button></div></div><div class="spot" id="spot"></div><div id="spPast"></div></div>
  <div class="two"><div>
    <div class="box"><div class="bh2"><h3 class="ttl">AWARD WATCH</h3><span class="tag" id="awTag">LIVE RACE</span></div><div class="ctl"><select id="awSel" aria-label="Award"></select><a class="ghostb" href="#stats" data-sc="awards">full tracker &rarr;</a></div><ol class="rl" id="awList"></ol></div>
    <div class="box"><div class="bh2"><h3 class="ttl">MATCHUPS</h3><span class="tag" id="muTag"></span></div><div class="ctl"><select id="muSel" aria-label="Week"></select><a class="ghostb" href="#schedule">all scores &rarr;</a></div><div id="muList"></div></div>
@@ -938,6 +958,9 @@ const VFG = {
   playoffSpots: 0,
   events: [                 // home page "this week" panel: name, first day, last day (YYYY-MM-DD)
     {name:"Series 1 · Weeks 1 and 2", start:"2026-12-01", end:"2026-12-04"},
+  ],
+  series: {name:"Series 1", baseline:null},   // Player of the series. baseline = stat totals when the series started (null = start of season)
+  seriesWinners: [                // past Player of the series winners, newest first: {series:"Series 1", name:"", team:"KC", pts:0}
   ],          // set e.g. 12 to draw a playoff cut line in standings
   teams: [
     // {name:"Team Name", abbr:"ABC", color:"#hex", owner:"Discord name", user:"username", roster:0, w:0, l:0},
@@ -1481,7 +1504,25 @@ function ymd(d){ return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate(); 
 function gameDay(g, today){ const m=String(g.date||"").match(/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})/i); if(!m) return null; const mo=MON.indexOf(m[1].toLowerCase()); let y=today.getFullYear(); if(today.getMonth()===11&&mo===0) y++; if(today.getMonth()===0&&mo===11) y--; return y*10000+(mo+1)*100+(+m[2]); }
 function played(g){ return g.hs!==""&&g.hs!=null&&g.as!==""&&g.as!=null; }
 function fmtD(s){ const d=new Date(s+"T12:00:00"); return d.toLocaleDateString("en-US",{month:"short",day:"numeric"}); }
-let awI = 0, slI = 0, muW = null;
+let awI = 0, slI = 0, muW = null, spV = "series";
+function seriesLeaders(){ const B = VFG.series && VFG.series.baseline; if (!B) return VFG.leaders||{}; const out = {};
+  for (const [pos,list] of Object.entries(VFG.leaders||{})) { const base = B[pos]||[]; out[pos] = list.map(r=>{ const b = base.find(x=>key(x[0])===key(r[0])); if (!b) return r; return r.map((v,i)=>i<2||typeof v!=="number"?v:Math.max(0,v-(b[i]||0))); }).filter(r=>r.slice(2).some(v=>v>0)); }
+  return out; }
+function drawSeriesSpot(){
+  const L = seriesLeaders(), any = Object.values(L).some(l=>l&&l.length), nm = (VFG.series&&VFG.series.name)||"Series";
+  $("#spNote").textContent = `${nm.toLowerCase()} race · every position`;
+  const top = awardRace(["QB","WR","TE","DEF","OL"], 8, L), e = top[0], strip = h => h.replace(/<span class="pfp"[^>]*>.*?<\/span>/,"");
+  $("#spot").className = "spot pots";
+  if (!any || !e) { $("#spot").innerHTML = `<div class="empty">The ${esc(nm)} race starts once stats are submitted with /addstats.</div>`; }
+  else { const t = teamOf(e.n), o = ovrOf(e.n);
+    $("#spot").innerHTML = `<div class="potc"><span class="big">${esc(String(nm).replace(/\D/g,"")||"★")}</span><p class="kk">PLAYER OF THE SERIES · ${esc(nm.toUpperCase())} LEADER</p>
+      <div class="top1"><span class="pfp" data-u="${esc(e.n)}">${esc(e.n.charAt(0).toUpperCase())}</span><div class="nm">${strip(nameBtn(e.n))}<small>${e.best.k}${t?" · "+esc(t.name):""} · ${e.best.r[2]} GP${o?" · "+o+" OVR":""}</small></div><div class="pts">${e.pts.toFixed(1)}<small>PTS</small></div></div>
+      <p class="ln">${AWP[e.best.k].s(e.best.r).map(([h,v])=>`${esc(String(numF(v)))} ${h.toLowerCase()}`).join(" · ")}</p>
+      <div class="rest">${top.slice(1,3).map((x,i)=>`<span>${i+2}. ${strip(nameBtn(x.n))} ${x.pts.toFixed(1)}</span>`).join("")}</div></div>
+      <div class="box potl"><p class="sth" style="margin-top:0">Chasing</p><ol class="rl">${top.slice(1).map((x,i)=>`<li><span class="r">${i+2}</span>${nameBtn(x.n)}<span class="pt">${x.best.k}</span><b>${x.pts.toFixed(1)}</b></li>`).join("")}</ol></div>`; }
+  const W = VFG.seriesWinners||[];
+  $("#spPast").innerHTML = W.length ? `<p class="sth" style="margin:14px 0 4px">Past winners this season</p>${W.map(w=>`<div class="pwr"><span>${esc(w.series)}</span>${w.team?tbA(w.team):""}<button type="button" class="lpn" data-n="${esc(w.name)}">${esc(w.name)}</button><b>${w.pts?Number(w.pts).toFixed(1):""}</b></div>`).join("")}` : "";
+}
 const SL = [["Passing yards","QBs",r=>r[5]],["Passing TDs","QBs",r=>r[6]],["Receiving yards","WRs",r=>r[4]],["Receiving TDs","WRs",r=>r[5]],["TE receiving yards","TEs",r=>r[4]],["Tackles","DEFs",r=>r[3]],["Interceptions","DEFs",r=>r[4]],["Sacks","DEFs",r=>r[7]],["Plays blocked","OLs",r=>r[5]],["Field goals","Kickers",r=>r[3]]];
 function drawHome(){
   const today = nowCT(), tk = ymd(today), sun = new Date(today); sun.setDate(today.getDate()-today.getDay());
@@ -1496,11 +1537,17 @@ function drawHome(){
   $("#tiles").innerHTML = [{img:(g2[0]||{}).src,k:"THE ERA CHALLENGE",b:"Can you go 10–0?",s:"Spin a team and an era, draft seven legends, then win ten straight head-to-head games.",e:"Take the challenge",h:"#draft"},{img:(g2[4]||g2[1]||{}).src,k:"VFG GFX",b:"Made by the community",s:"Game-day graphics, edits and awards art from VFG designers.",e:"See all GFX",h:"#gfx"}].map(t=>`<a class="tile" href="${t.h}">${t.img?`<img src="${esc(t.img)}" alt="" loading="lazy">`:""}<small>${t.k}</small><b>${t.b}</b><span>${t.s}</span><em>${t.e} &rarr;</em></a>`).join("");
   /* spotlight */
   const live = hasS4(), L = live ? VFG.leaders : ALLTIME;
+  $("#spTab").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.v===spV));
+  $("#spTitle").textContent = spV==="series" ? "player of the series" : "player of the season race";
+  if (spV==="series") { drawSeriesSpot(); } else {
+  $("#spPast").innerHTML = "";
   $("#spNote").textContent = live ? `season ${VFG.season} race` : `all-time leaders until season ${VFG.season} stats come in`;
+  $("#spot").className = "spot";
   $("#spot").innerHTML = [["OPOY","Offense","O",["QB","WR","TE"],""],["DPOY","Defense","D",["DEF"]," alt"]].map(([ab,lab,ltr,keys,cls])=>{ const top=awardRace(keys,3,L); const e=top[0];
     if(!e) return `<div class="sp${cls}"><span class="big">${ltr}</span><p class="ln">${lab}: no stats yet.</p></div>`;
     const t=teamOf(e.n);
     return `<div class="sp${cls}"><span class="big">${ltr}</span><div class="top1"><span class="pfp" data-u="${esc(e.n)}">${esc(e.n.charAt(0).toUpperCase())}</span><div class="nm">${nameBtn(e.n).replace(/<span class="pfp"[^>]*>.*?<\/span>/,"")}<small>${esc(lab)} · ${e.best.k}${t?" · "+esc(t.name):""} · ${e.best.r[2]} GP</small></div><div class="pts">${e.pts.toFixed(1)}<small>PTS</small></div></div><p class="ln">${AWP[e.best.k].s(e.best.r).map(([h,v])=>`${esc(String(numF(v)))} ${h.toLowerCase()}`).join(" · ")}</p><div class="rest">${top.slice(1).map((x,i)=>`<span>${i+2}. ${nameBtn(x.n).replace(/<span class="pfp"[^>]*>.*?<\/span>/,"")} ${x.pts.toFixed(1)}</span>`).join("")}</div></div>`; }).join("");
+  }
   /* award watch */
   const aw = $("#awSel"); if (!aw.options.length) aw.innerHTML = AWARDS.map((a,i)=>`<option value="${i}">${a[0]} — ${a[1]}</option>`).join(""); aw.value = awI;
   const A = AWARDS[awI]; $("#awTag").textContent = live ? "LIVE RACE" : "ALL-TIME";
@@ -1533,6 +1580,7 @@ function drawHome(){
   loadPfps();
 }
 $("#awSel").addEventListener("change", e => { awI=+e.target.value; drawHome(); });
+$("#spTab").addEventListener("click", e => { const b=e.target.closest("button"); if(b){ spV=b.dataset.v; drawHome(); } });
 $("#slSel").addEventListener("change", e => { slI=+e.target.value; drawHome(); });
 $("#muSel").addEventListener("change", e => { muW=+e.target.value; drawHome(); });
 $("#p-home").addEventListener("click", e => { const p=e.target.closest("button.pn[data-n]"); if(p) openProfile(p.dataset.n); });
@@ -1808,8 +1856,8 @@ const QB_SB = {won:[["Uzi (Rizz)","1-0","PIT"],["Epicly","2-0","ATL"],["Jalen","
 /* ring list: rings -> [name, Super Bowl MVPs] */
 const RINGS = {8:[["Quinn",2]],6:[["Mirmir",0],["Rahbizzy",2],["Vajy",0]],5:[["Tiffany",0]],4:[["Konjure",0],["WX",3],["Nicky",0],["DrD5",0]],
  3:[["Koda",0],["Spray",1],["Breezy",0],["Ryan",0],["Steve",0],["Goodutify",0],["Mega",0],["Warstar",1],["Xen",1],["Barney",0],["DK",0],["Oxy",0],["Jeaty",1],["Wary",0]],
- 2:[["Zxch",1],["Sealio",0],["Nova",0],["Fashion",0],["Twizzy",0],["Tify",0],["Viper",0],["Beast",0],["Woke",2],["Scalp",0],["KTG",0],["Jalen",1],["Epicly",0],["Tay",0],["Thissboy",0],["Desty",0],["Miles",0]],
- 1:[["Uzi",0],["Elite",0],["Thug",0],["Ballinlobsta",0],["Lettuce",0],["Dxxd",0],["Emanuel",0],["Straps",0],["Jaybird",0],["Ghost",0],["Symetrici",1],["Froze",0],["Dav",0],["Manyouwell",0],["Marsh",0],["Suc",0],["Kaylee",0],["Belluh",0],["Skorxe",0],["Kareem",0],["Shazam",0],["Truzz",1],["Silver",0],["Downcast",0],["Ruby",0],["Zachiefy",1],["Qinnful",0],["Naugster",0],["Static",1],["Ynif",0],["Diana",0],["Bestwill",0],["Ventage",0],["Pack",0],["Xavier",0],["Alam",0],["Fakez",0],["Red",1],["Ben",0],["Lock",0],["Ryan",0],["Zonex",0],["Apolo",0]]};
+ 2:[["Zxch",1],["Sealio",0],["Nova",0],["Fashion",0],["Twizzy",0],["Tify",0],["Viper",0],["Beast",0],["Woke",2],["Scalp",0],["KTG",0],["Jalen",1],["Epicly",0],["Tay",0],["Thissboy",0],["Desty",0],["Miles",0],["Alam",0]],
+ 1:[["Uzi",0],["Elite",0],["Thug",0],["Ballinlobsta",0],["Lettuce",0],["Dxxd",0],["Emanuel",0],["Straps",0],["Jaybird",0],["Ghost",0],["Symetrici",1],["Froze",0],["Dav",0],["Manyouwell",0],["Marsh",0],["Suc",0],["Kaylee",0],["Belluh",0],["Skorxe",0],["Kareem",0],["Shazam",0],["Truzz",1],["Silver",0],["Downcast",0],["Ruby",0],["Zachiefy",1],["Qinnful",0],["Naugster",0],["Static",1],["Ynif",0],["Diana",0],["Bestwill",0],["Ventage",0],["Pack",0],["Xavier",0],["Fakez",0],["Red",1],["Ben",0],["Lock",0],["Ryan",0],["Zonex",0],["Apolo",0]]};
 function roman(n){ const m=[[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; let s=""; for(const [v,r] of m) while(n>=v){s+=r;n-=v;} return s; }
 function sbWinner(g){ const [a,x,y,h]=g; if(x==="FFW") return a; if(y==="FFW") return h; const X=parseFloat(x), Y=parseFloat(y); if(!X&&!Y) return null; return X>Y?a:h; }
 document.addEventListener("input", e => { if (e.target.id!=="ovQ") return; const v=e.target.value.trim().toLowerCase(); document.querySelectorAll("#ovList .ov").forEach(el=>{ el.style.display = !v||el.dataset.k.includes(v) ? "" : "none"; }); });
@@ -1847,7 +1895,12 @@ $("#legVFG").addEventListener("click", e => { const p=e.target.closest("button.p
 /* ===================== INTRO + PLAYER CARD ===================== */
 (function intro(){
   const el = $("#intro"); if (!el) return;
-  $("#introL").src = LOGO;
+  const il=$("#introL"); il.style.visibility="hidden";
+  /* knock the black background out of the logo so only the white artwork spins */
+  const src=new Image(); src.onload=()=>{ try { const c=document.createElement("canvas"); c.width=src.naturalWidth; c.height=src.naturalHeight; const x=c.getContext("2d"); x.drawImage(src,0,0);
+      const d=x.getImageData(0,0,c.width,c.height), p=d.data; for(let i=0;i<p.length;i+=4){ const l=Math.max(p[i],p[i+1],p[i+2]); p[i+3]=Math.round(Math.min(1,Math.max(0,(l-28)/90))*p[i+3]); }
+      x.putImageData(d,0,0); il.src=c.toDataURL("image/png"); } catch(e) { il.src=LOGO; } il.style.visibility=""; };
+  src.onerror=()=>{ il.src=LOGO; il.style.visibility=""; }; src.src=LOGO;
   const u = vfgUser(); if (u) { $("#introW").textContent = "Welcome back,"; $("#introN").textContent = u.name; }
   const rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const done = () => { el.classList.add("out"); setTimeout(()=>el.remove(), 500); };
@@ -1992,6 +2045,14 @@ function drawFLStats(){
 }
 $("#statBody").addEventListener("click", e => { const th=e.target.closest("th[data-fk]"); if(!th) return; const c=th.dataset.fk; if (flSort.k===c) flSort.dir*=-1; else flSort={k:c,dir:-1}; drawFLStats(); });
 
+/* hanging Christmas trees in the background (Christmas theme only) */
+if (VFG.xmas) (function(){
+  const tree = (o1,o2,o3) => `<svg viewBox="0 0 40 60" aria-hidden="true"><path d="M20 4l2.2 4.6 5 .6-3.7 3.4 1 5-4.5-2.5-4.5 2.5 1-5-3.7-3.4 5-.6z" fill="#e6c77d"/><path d="M20 12 8 28h6L5 40h8L3 52h34l-10-12h8l-9-12h6z" fill="#1d5c3b"/><path d="M20 12 8 28h6L5 40h8L3 52h17z" fill="#164a2f"/><rect x="17" y="52" width="6" height="6" rx="1" fill="#5a3b24"/><circle cx="16" cy="26" r="1.8" fill="${o1}"/><circle cx="24" cy="35" r="1.8" fill="${o2}"/><circle cx="13" cy="44" r="1.8" fill="${o3}"/><circle cx="27" cy="47" r="1.8" fill="${o1}"/><circle cx="21" cy="21" r="1.4" fill="${o3}"/></svg>`;
+  const C = ["#e23b3b","#f6d36b","#9fd8ff","#fff6dc"], spots = [[2.5,8],[7,34],[3,58],[10.5,20],[89.5,14],[95,42],[91,64],[97.5,26]];
+  const el = document.createElement("div"); el.id = "trees"; el.setAttribute("aria-hidden","true");
+  el.innerHTML = spots.map(([x,y],i)=>`<span class="tr" style="left:${x}%;--len:${y}vh;--d:${4+(i%4)*1.1}s;--dl:${-(i*.7)}s;--sz:${30+(i*7)%22}px">${tree(C[i%4],C[(i+1)%4],C[(i+2)%4])}</span>`).join("");
+  document.body.prepend(el);
+})();
 /* dialogs live at the top level so they show from any page */
 ["#prof","#pickDlg"].forEach(id=>{ const d=$(id); if(d) document.body.appendChild(d); });
 /* routing */
