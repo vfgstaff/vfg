@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -420,6 +420,11 @@
     },
     {
      "name": "Boogiedownjayy",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -747,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796175032,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · New England Patriots",
+   "body": "Astro3goat signed with the New England Patriots."
+  },
   {
    "ts": 1796175018,
    "date": "Dec 1",
@@ -1159,14 +1171,7 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs claimed",
    "body": "zupmuk is the new Franchise Owner of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796101437,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: AyyWarstar · Las Vegas Raiders",
-   "body": "AyyWarstar signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T01:30:22+00:00"
+ "updated": "2026-12-02T01:31:55+00:00"
 }
