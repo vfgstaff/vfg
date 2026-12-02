@@ -369,7 +369,7 @@
    "color": "#002244",
    "owner": "Thizzyboi",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -405,11 +405,6 @@
     },
     {
      "name": "Tayyy0009",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "vBestwill",
      "user": "",
      "role": ""
     },
@@ -757,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796179052,
+   "date": "Dec 1",
+   "type": "Release",
+   "title": "Release: vBestwill · New England Patriots",
+   "body": "vBestwill was released by the New England Patriots."
+  },
   {
    "ts": 1796178825,
    "date": "Dec 1",
@@ -1169,14 +1171,7 @@
    "type": "Signing",
    "title": "Signing: Dudes_DaGoat72 · San Francisco 49ers",
    "body": "Dudes_DaGoat72 signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796138115,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Arizona Cardinals",
-   "body": "ToxicJuice576 signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-02T02:34:21+00:00"
+ "updated": "2026-12-02T02:38:21+00:00"
 }
