@@ -317,7 +317,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -335,11 +335,6 @@
      "name": "DrD5p000",
      "user": "",
      "role": "HC"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": ""
     },
     {
      "name": "MundoAlex08",
@@ -1208,5 +1203,5 @@
    "body": "urcasualplayer0 is the new Franchise Owner of the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-01T23:38:03+00:00"
+ "updated": "2026-12-02T00:04:03+00:00"
 }
