@@ -338,7 +338,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -359,6 +359,11 @@
     },
     {
      "name": "realaimbxtter",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "MundoAlex08",
      "user": "",
      "role": ""
     }
@@ -757,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796177721,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: MundoAlex08 · Los Angeles Rams",
+   "body": "MundoAlex08 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796177422,
    "date": "Dec 1",
@@ -1169,14 +1181,7 @@
    "type": "Signing",
    "title": "Signing: kfwuoqgoqug · Tampa Bay Buccaneers",
    "body": "kfwuoqgoqug signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796115482,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: svd_q · Philadelphia Eagles",
-   "body": "svd_q signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-02T02:12:21+00:00"
+ "updated": "2026-12-02T02:16:21+00:00"
 }
