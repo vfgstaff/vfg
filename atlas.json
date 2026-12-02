@@ -269,7 +269,7 @@
    "user": "",
    "roster": 10,
    "w": 1,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "zupmuk",
@@ -726,8 +726,8 @@
    "date": "Dec 1 · 8:30 PM CT",
    "away": "Kansas City Chiefs",
    "home": "Cincinnati Bengals",
-   "as": "",
-   "hs": ""
+   "as": 56,
+   "hs": 65
   },
   {
    "id": 9,
@@ -767,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796182341,
+   "date": "Dec 1",
+   "type": "Final",
+   "title": "Final: Kansas City Chiefs 56-65 Cincinnati Bengals",
+   "body": "Week 2. The Cincinnati Bengals win."
+  },
   {
    "ts": 1796181624,
    "date": "Dec 1",
@@ -1034,13 +1041,6 @@
    "body": "flooduh signed with the Las Vegas Raiders."
   },
   {
-   "ts": 1796165523,
-   "date": "Dec 1",
-   "type": "Gametime",
-   "title": "Gametime: Kansas City Chiefs vs Cincinnati Bengals",
-   "body": "Week 2 kicks off Dec 1 · 8:30 PM CT."
-  },
-  {
    "ts": 1796165217,
    "date": "Dec 1",
    "type": "Signing",
@@ -1188,5 +1188,5 @@
    "body": "Shinybacon07907 signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-02T03:22:21+00:00"
+ "updated": "2026-12-02T03:32:21+00:00"
 }
