@@ -323,7 +323,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -349,11 +349,6 @@
     },
     {
      "name": "MundoAlex08",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "47stars",
      "user": "",
      "role": ""
     },
@@ -1173,5 +1168,5 @@
    "body": "Ybxkame signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T05:36:21+00:00"
+ "updated": "2026-12-02T06:44:21+00:00"
 }
