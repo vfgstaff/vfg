@@ -109,7 +109,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -160,6 +160,11 @@
     },
     {
      "name": "XenLorex",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -758,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796255329,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Carolina Panthers",
+   "body": "Eli6is signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796255285,
    "date": "Dec 2",
    "type": "Signing",
@@ -1169,14 +1181,7 @@
    "type": "Suspension",
    "title": "Suspension: Nicholas_isback",
    "body": "Nicholas_isback was suspended indefinitely."
-  },
-  {
-   "ts": 1796172022,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: MundoAlex08 · Las Vegas Raiders",
-   "body": "MundoAlex08 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-02T23:48:49+00:00"
+ "updated": "2026-12-02T23:50:49+00:00"
 }
