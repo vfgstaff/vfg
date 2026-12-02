@@ -267,7 +267,7 @@
    "color": "#E31837",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -298,11 +298,6 @@
     },
     {
      "name": "destrxyrxd",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     },
@@ -768,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796182571,
+   "date": "Dec 1",
+   "type": "Demand",
+   "title": "Demand: Megami_Sunyto · Kansas City Chiefs",
+   "body": "Megami_Sunyto demanded out of the Kansas City Chiefs."
+  },
+  {
    "ts": 1796182341,
    "date": "Dec 1",
    "type": "Final",
@@ -1179,14 +1181,7 @@
    "type": "Release",
    "title": "Release: Tandon02 · Jacksonville Jaguars",
    "body": "Tandon02 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796146185,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · San Francisco 49ers",
-   "body": "Shinybacon07907 signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-02T03:32:21+00:00"
+ "updated": "2026-12-02T03:36:21+00:00"
 }
