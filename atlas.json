@@ -333,7 +333,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -349,6 +349,11 @@
     },
     {
      "name": "0nistic",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "realaimbxtter",
      "user": "",
      "role": ""
     }
@@ -737,6 +742,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796173425,
+   "date": "Dec 1",
+   "type": "Signing",
+   "title": "Signing: realaimbxtter · Los Angeles Rams",
+   "body": "realaimbxtter signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796172998,
    "date": "Dec 1",
@@ -1149,14 +1161,7 @@
    "type": "Promotion",
    "title": "Promotion: anti_warp · Baltimore Ravens",
    "body": "anti_warp was named Head Coach of the Baltimore Ravens."
-  },
-  {
-   "ts": 1796093245,
-   "date": "Nov 30",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Jacksonville Jaguars",
-   "body": "Mr_noobtotw signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-02T00:58:22+00:00"
+ "updated": "2026-12-02T01:04:22+00:00"
 }
