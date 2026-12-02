@@ -697,6 +697,10 @@ header .btn.red{box-shadow:0 6px 16px -8px #0009}
 @media(max-width:860px){.bt2{grid-template-columns:1fr}.bh2h{position:static}}
 @media(max-width:520px){.pkl{grid-template-columns:1fr}.bslots{grid-template-columns:1fr 1fr}.bsl{min-width:30px}}
 
+.lpn{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}.lpn:hover{text-decoration:underline;text-underline-offset:3px}
+.ini{font-variant-numeric:tabular-nums;position:relative}.ini.g95{background:linear-gradient(#3a3020,#1a160e);border-color:#e6c77d;color:#ffe9b0;box-shadow:0 0 14px #c9a24a55}
+.ini.noo{opacity:.75}.bigc .ini:not(.noo)::after{content:"OVR";position:absolute;bottom:6px;font:800 8px Barlow;letter-spacing:.12em;color:#c9a24a}
+.bigc .ini:not(.noo){padding-bottom:6px}
 </style>
 </head>
 <body>
@@ -1626,16 +1630,17 @@ const SEAS_STATE = {fl:FL_SEASONS.length-1, vfg:VFG_SEASONS.length-1};
 function seasonHTML(list, which){
   const S = list[SEAS_STATE[which]]; if (!S) return "";
   const by = {}; S.a.forEach(([a,n,t])=>(by[a]=by[a]||[]).push([n,t]));
-  const ini = n => esc(String(n).charAt(0).toUpperCase());
-  const who = l => l.map(([n,t])=>`${esc(n)}${tbA(t)}`).join(" ");
+  const ini = n => { const o=ovrOf(n); return o!=null ? String(o) : esc(String(n).charAt(0).toUpperCase()); }; const ovc = n => { const o=ovrOf(n); return o==null?" noo":o>=95?" g95":""; };
+  const who = l => l.map(([n,t])=>`<button type="button" class="lpn" data-n="${esc(n)}">${esc(n)}</button>${tbA(t)}`).join(" ");
   const big = ["MVP","OPOY","DPOY","SBMVP"].filter(a=>by[a]);
-  const grp = (title, keys) => { const k=keys.filter(a=>by[a]); return k.length ? `<div class="lsub">${title}</div><div class="poy">${k.map(a=>`<div><span>${esc(AWN[a])}</span><b><i class="ini s">${ini(by[a][0][0])}</i>${who(by[a])}</b></div>`).join("")}</div>` : ""; };
+  const grp = (title, keys) => { const k=keys.filter(a=>by[a]); return k.length ? `<div class="lsub">${title}</div><div class="poy">${k.map(a=>`<div><span>${esc(AWN[a])}</span><b><i class="ini s${ovc(by[a][0][0])}" title="${ovrOf(by[a][0][0])!=null?"OVR rating":"No OVR on file"}">${ini(by[a][0][0])}</i>${who(by[a])}</b></div>`).join("")}</div>` : ""; };
   const ap = ALLPROS[S.key];
   return `<div class="lseas"><p class="kk">SEASON</p><div class="filter seasP" data-w="${which}">${list.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===SEAS_STATE[which]}">${esc(x.lg)} S${x.n}</button>`).slice().reverse().join("")}</div></div>
-   <p class="lsh">${esc(S.lg)} Season ${S.n} award winners</p><div class="big4">${big.map(a=>`<div class="bigc"><small>${esc(AWN[a])}</small><div class="ini">${ini(by[a][0][0])}</div><b>${who(by[a])}</b></div>`).join("")}</div>
+   <p class="lsh">${esc(S.lg)} Season ${S.n} award winners</p><div class="big4">${big.map(a=>`<div class="bigc"><small>${esc(AWN[a])}</small><div class="ini${ovc(by[a][0][0])}" title="${ovrOf(by[a][0][0])!=null?"OVR rating":"No OVR on file"}">${ini(by[a][0][0])}</div><b>${who(by[a])}</b></div>`).join("")}</div>
    ${grp("Postseason",["POMVP","AFCMVP","NFCMVP"])}${grp("Position of the year",["QBOTY","RBOTY","WROTY","TEOTY","OLOTY","DBOTY","DEOTY","KOTY","LBOTY","FSOTY","DLOTY"])}${grp("More awards",["COTY","ROTY","CBPOTY","MIP"])}
    ${ap?`<div class="lsub">All-Pros</div><div class="apt">${[["First team",ap.first],["Second team",ap.second]].map(([t,l])=>`<div class="box"><h4>${t}</h4>${l.map(([p,n,tm])=>`<div class="rec2"><span class="ps">${p}</span>${tbA(tm)}${esc(n)}</div>`).join("")}</div>`).join("")}</div>`:""}`;
 }
+document.addEventListener("click", e => { const b=e.target.closest(".lpn[data-n]"); if (b) openProfile(b.dataset.n); });
 function drawSeasons(){ $("#flSeasons").innerHTML = seasonHTML(FL_SEASONS,"fl"); $("#vfgSeasons").innerHTML = seasonHTML(VFG_SEASONS,"vfg"); }
 document.addEventListener("click", e => { const b=e.target.closest(".seasP button"); if(!b) return; SEAS_STATE[b.parentElement.dataset.w]=+b.dataset.i; drawSeasons(); });
 
@@ -1987,6 +1992,8 @@ function drawFLStats(){
 }
 $("#statBody").addEventListener("click", e => { const th=e.target.closest("th[data-fk]"); if(!th) return; const c=th.dataset.fk; if (flSort.k===c) flSort.dir*=-1; else flSort={k:c,dir:-1}; drawFLStats(); });
 
+/* dialogs live at the top level so they show from any page */
+["#prof","#pickDlg"].forEach(id=>{ const d=$(id); if(d) document.body.appendChild(d); });
 /* routing */
 const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft"];
 const nav = $("#nav"), menu = $("#menu");
