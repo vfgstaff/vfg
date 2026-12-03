@@ -191,7 +191,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -203,6 +203,11 @@
     {
      "name": "kAi",
      "user": "staticallylv1",
+     "role": ""
+    },
+    {
+     "name": "7ktrashio",
+     "user": "",
      "role": ""
     }
    ]
@@ -779,6 +784,13 @@
  ],
  "news": [
   {
+   "ts": 1796273856,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: 7ktrashio · Green Bay Packers",
+   "body": "7ktrashio signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796273474,
    "date": "Dec 2",
    "type": "Signing",
@@ -1190,14 +1202,7 @@
    "type": "Release",
    "title": "Release: Boogiedownjayy · New England Patriots",
    "body": "Boogiedownjayy was released by the New England Patriots."
-  },
-  {
-   "ts": 1796179131,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: loc_kk · New England Patriots",
-   "body": "loc_kk signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-03T04:52:49+00:00"
+ "updated": "2026-12-03T04:58:49+00:00"
 }
