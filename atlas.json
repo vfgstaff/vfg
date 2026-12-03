@@ -104,7 +104,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -130,11 +130,6 @@
     },
     {
      "name": "Wifebxater",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     },
@@ -799,6 +794,13 @@
  ],
  "news": [
   {
+   "ts": 1796337695,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: Astro3goat · Carolina Panthers",
+   "body": "Astro3goat was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796336210,
    "date": "Dec 3",
    "type": "Signing",
@@ -1210,14 +1212,7 @@
    "type": "Demand",
    "title": "Demand: Eli6is · Kansas City Chiefs",
    "body": "Eli6is demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796182729,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: tiffanyvq · Kansas City Chiefs",
-   "body": "tiffanyvq demanded out of the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T22:18:09+00:00"
+ "updated": "2026-12-03T22:42:09+00:00"
 }
