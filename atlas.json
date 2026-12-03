@@ -104,7 +104,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -157,6 +157,11 @@
      "name": "Eli6is",
      "user": "",
      "role": ""
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -191,7 +196,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -208,6 +213,11 @@
     {
      "name": "kAi",
      "user": "staticallylv1",
+     "role": ""
+    },
+    {
+     "name": "iinexistence",
+     "user": "",
      "role": ""
     }
    ]
@@ -779,6 +789,20 @@
  ],
  "news": [
   {
+   "ts": 1796275696,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · Carolina Panthers",
+   "body": "rxhlurx signed with the Carolina Panthers."
+  },
+  {
+   "ts": 1796275644,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: iinexistence · Green Bay Packers",
+   "body": "iinexistence signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796275411,
    "date": "Dec 2",
    "type": "Promotion",
@@ -1183,21 +1207,7 @@
    "type": "Demand",
    "title": "Demand: Idotsfrl · New England Patriots",
    "body": "Idotsfrl demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796179419,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: XenLorex · New England Patriots",
-   "body": "XenLorex signed with the New England Patriots."
-  },
-  {
-   "ts": 1796179309,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: 47stars · Los Angeles Rams",
-   "body": "47stars signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-03T05:24:49+00:00"
+ "updated": "2026-12-03T05:28:49+00:00"
 }
