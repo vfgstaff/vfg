@@ -109,7 +109,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -155,11 +155,6 @@
     },
     {
      "name": "XenLorex",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -456,7 +451,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -502,6 +497,11 @@
     },
     {
      "name": "ToxicJuice576",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -762,6 +762,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796261956,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Philadelphia Eagles",
+   "body": "Eli6is signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796261935,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: Eli6is · Carolina Panthers",
+   "body": "Eli6is was released by the Carolina Panthers."
+  },
   {
    "ts": 1796261502,
    "date": "Dec 2",
@@ -1167,21 +1181,7 @@
    "type": "Release",
    "title": "Release: AyyWarstar · Las Vegas Raiders",
    "body": "AyyWarstar was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Astro3goat · Las Vegas Raiders",
-   "body": "Astro3goat was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Wifebxater · Las Vegas Raiders",
-   "body": "Wifebxater was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T01:32:49+00:00"
+ "updated": "2026-12-03T01:40:49+00:00"
 }
