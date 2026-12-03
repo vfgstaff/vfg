@@ -104,7 +104,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -125,11 +125,6 @@
     },
     {
      "name": "wasoofs",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "destrxyrxd",
      "user": "",
      "role": ""
     },
@@ -794,6 +789,13 @@
  ],
  "news": [
   {
+   "ts": 1796332628,
+   "date": "Dec 3",
+   "type": "Demand",
+   "title": "Demand: destrxyrxd · Carolina Panthers",
+   "body": "destrxyrxd demanded out of the Carolina Panthers."
+  },
+  {
    "ts": 1796319579,
    "date": "Dec 3",
    "type": "Suspension",
@@ -1205,14 +1207,7 @@
    "type": "Final",
    "title": "Final: Kansas City Chiefs 56-65 Cincinnati Bengals",
    "body": "Week 2. The Cincinnati Bengals win."
-  },
-  {
-   "ts": 1796181624,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: AdoIescenes · Los Angeles Rams",
-   "body": "AdoIescenes signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-03T21:09:10+00:00"
+ "updated": "2026-12-03T21:18:19+00:00"
 }
