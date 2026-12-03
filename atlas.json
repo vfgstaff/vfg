@@ -191,7 +191,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -199,6 +199,11 @@
      "name": "svd_q",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "kAi",
+     "user": "staticallylv1",
+     "role": ""
     }
    ]
   },
@@ -774,6 +779,20 @@
  ],
  "news": [
   {
+   "ts": 1796273474,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: kAi · Green Bay Packers",
+   "body": "kAi (staticallylv1) signed with the Green Bay Packers."
+  },
+  {
+   "ts": 1796273455,
+   "date": "Dec 2",
+   "type": "Suspension",
+   "title": "Suspension: NervousHeartt",
+   "body": "NervousHeartt was suspended indefinitely."
+  },
+  {
    "ts": 1796273395,
    "date": "Dec 2",
    "type": "Demand",
@@ -1178,21 +1197,7 @@
    "type": "Signing",
    "title": "Signing: loc_kk · New England Patriots",
    "body": "loc_kk signed with the New England Patriots."
-  },
-  {
-   "ts": 1796179052,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: vBestwill · New England Patriots",
-   "body": "vBestwill was released by the New England Patriots."
-  },
-  {
-   "ts": 1796178825,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: XenLorex · Kansas City Chiefs",
-   "body": "XenLorex was released by the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T04:50:49+00:00"
+ "updated": "2026-12-03T04:52:49+00:00"
 }
