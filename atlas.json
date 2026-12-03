@@ -548,7 +548,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -574,6 +574,11 @@
     },
     {
      "name": "0gemsto200b",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "ThatBoyHoddie",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796266709,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: ThatBoyHoddie · San Francisco 49ers",
+   "body": "ThatBoyHoddie signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796265776,
    "date": "Dec 2",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Kansas City Chiefs",
    "body": "Eli6is signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796174433,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: breakxu · Kansas City Chiefs",
-   "body": "breakxu was released by the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T02:44:49+00:00"
+ "updated": "2026-12-03T02:58:49+00:00"
 }
