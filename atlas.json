@@ -104,7 +104,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -150,6 +150,11 @@
     },
     {
      "name": "XenLorex",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Eli6is",
      "user": "",
      "role": ""
     }
@@ -768,6 +773,13 @@
  ],
  "news": [
   {
+   "ts": 1796267248,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Carolina Panthers",
+   "body": "Eli6is signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796266709,
    "date": "Dec 2",
    "type": "Signing",
@@ -1179,14 +1191,7 @@
    "type": "Signing",
    "title": "Signing: XenLorex · Kansas City Chiefs",
    "body": "XenLorex signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796174522,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Kansas City Chiefs",
-   "body": "Eli6is signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T02:58:49+00:00"
+ "updated": "2026-12-03T03:08:49+00:00"
 }
