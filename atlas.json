@@ -252,7 +252,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -262,22 +262,12 @@
      "role": "FO"
     },
     {
-     "name": "EpiclyBaconHair1",
-     "user": "",
-     "role": "GM"
-    },
-    {
      "name": "oxy",
      "user": "qzroy",
      "role": "AC"
     },
     {
      "name": "tinu",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Zazbug59",
      "user": "",
      "role": ""
     },
@@ -773,6 +763,20 @@
  ],
  "news": [
   {
+   "ts": 1796272235,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: EpiclyBaconHair1 · Jacksonville Jaguars",
+   "body": "EpiclyBaconHair1 was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796272158,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: Zazbug59 · Jacksonville Jaguars",
+   "body": "Zazbug59 was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796272089,
    "date": "Dec 2",
    "type": "Release",
@@ -1177,21 +1181,7 @@
    "type": "Signing",
    "title": "Signing: DrD5p000 · New England Patriots",
    "body": "DrD5p000 signed with the New England Patriots."
-  },
-  {
-   "ts": 1796176254,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: AyyWarstar · New England Patriots",
-   "body": "AyyWarstar signed with the New England Patriots."
-  },
-  {
-   "ts": 1796175385,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Astro3goat · New England Patriots",
-   "body": "Astro3goat was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-03T04:28:49+00:00"
+ "updated": "2026-12-03T04:30:49+00:00"
 }
