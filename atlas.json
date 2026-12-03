@@ -196,7 +196,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -222,6 +222,11 @@
     },
     {
      "name": "deadlywombat4",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Ahmed_Alt17",
      "user": "",
      "role": ""
     }
@@ -794,6 +799,13 @@
  ],
  "news": [
   {
+   "ts": 1796286903,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Green Bay Packers",
+   "body": "Ahmed_Alt17 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796276027,
    "date": "Dec 2",
    "type": "Signing",
@@ -1205,14 +1217,7 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · Los Angeles Rams",
    "body": "Idotsfrl signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796180707,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · New England Patriots",
-   "body": "Astro3goat signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-03T05:34:49+00:00"
+ "updated": "2026-12-03T08:36:49+00:00"
 }
