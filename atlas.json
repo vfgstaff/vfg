@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -58,6 +58,11 @@
     },
     {
      "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "tiffanyvq",
      "user": "",
      "role": ""
     }
@@ -763,6 +768,13 @@
  ],
  "news": [
   {
+   "ts": 1796257539,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: tiffanyvq · Arizona Cardinals",
+   "body": "tiffanyvq signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1796256389,
    "date": "Dec 2",
    "type": "Signing",
@@ -1174,14 +1186,7 @@
    "type": "Release",
    "title": "Release: DrD5p000 · Las Vegas Raiders",
    "body": "DrD5p000 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Franchise",
-   "title": "Las Vegas Raiders disbanded",
-   "body": "The Las Vegas Raiders franchise was disbanded."
   }
  ],
- "updated": "2026-12-03T00:06:49+00:00"
+ "updated": "2026-12-03T00:26:49+00:00"
 }
