@@ -374,7 +374,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "vBestwill",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796262289,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Megami_Sunyto · New England Patriots",
+   "body": "Megami_Sunyto signed with the New England Patriots."
+  },
   {
    "ts": 1796261956,
    "date": "Dec 2",
@@ -1174,14 +1186,7 @@
    "type": "Release",
    "title": "Release: flooduh · Las Vegas Raiders",
    "body": "flooduh was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: AyyWarstar · Las Vegas Raiders",
-   "body": "AyyWarstar was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T01:40:49+00:00"
+ "updated": "2026-12-03T01:46:49+00:00"
 }
