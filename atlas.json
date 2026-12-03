@@ -252,7 +252,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -293,11 +293,6 @@
     },
     {
      "name": "Deadgoofys9",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "noka",
      "user": "",
      "role": ""
     },
@@ -778,6 +773,13 @@
  ],
  "news": [
   {
+   "ts": 1796272089,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: noka · Jacksonville Jaguars",
+   "body": "noka was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796267339,
    "date": "Dec 2",
    "type": "Signing",
@@ -1189,14 +1191,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · New England Patriots",
    "body": "Astro3goat was released by the New England Patriots."
-  },
-  {
-   "ts": 1796175032,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · New England Patriots",
-   "body": "Astro3goat signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-03T03:10:49+00:00"
+ "updated": "2026-12-03T04:28:49+00:00"
 }
