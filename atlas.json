@@ -5,21 +5,16 @@
   {
    "name": "Arizona Cardinals",
    "color": "#97233F",
-   "owner": "Qxusa4",
+   "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "Qxusa4",
-     "user": "",
-     "role": "FO"
-    },
-    {
      "name": "Tappzzzzzzz",
      "user": "",
-     "role": "GM"
+     "role": "FO"
     },
     {
      "name": "evinbreak666",
@@ -794,6 +789,13 @@
  ],
  "news": [
   {
+   "ts": 1796338980,
+   "date": "Dec 3",
+   "type": "Franchise",
+   "title": "Arizona Cardinals claimed",
+   "body": "Tappzzzzzzz is the new Franchise Owner of the Arizona Cardinals."
+  },
+  {
    "ts": 1796338770,
    "date": "Dec 3",
    "type": "Suspension",
@@ -1205,14 +1207,7 @@
    "type": "Signing",
    "title": "Signing: Eli6is · New England Patriots",
    "body": "Eli6is signed with the New England Patriots."
-  },
-  {
-   "ts": 1796182828,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Kindfaze12 · New England Patriots",
-   "body": "Kindfaze12 was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-03T23:01:28+00:00"
+ "updated": "2026-12-03T23:03:28+00:00"
 }
