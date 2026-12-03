@@ -191,7 +191,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -227,6 +227,11 @@
     },
     {
      "name": "StickyRobertBanks",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Marsh1180",
      "user": "",
      "role": ""
     }
@@ -794,6 +799,13 @@
  ],
  "news": [
   {
+   "ts": 1796336210,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: Marsh1180 · Green Bay Packers",
+   "body": "Marsh1180 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796336152,
    "date": "Dec 3",
    "type": "Signing",
@@ -1205,14 +1217,7 @@
    "type": "Demand",
    "title": "Demand: tiffanyvq · Kansas City Chiefs",
    "body": "tiffanyvq demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796182571,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: Megami_Sunyto · Kansas City Chiefs",
-   "body": "Megami_Sunyto demanded out of the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T22:16:09+00:00"
+ "updated": "2026-12-03T22:18:09+00:00"
 }
