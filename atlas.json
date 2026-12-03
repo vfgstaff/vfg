@@ -389,7 +389,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -435,6 +435,11 @@
     },
     {
      "name": "loc_kk",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "vBestwill",
      "user": "",
      "role": ""
     }
@@ -767,6 +772,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796258013,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: vBestwill · New England Patriots",
+   "body": "vBestwill signed with the New England Patriots."
+  },
   {
    "ts": 1796257849,
    "date": "Dec 2",
@@ -1179,14 +1191,7 @@
    "type": "Release",
    "title": "Release: XenLorex · Las Vegas Raiders",
    "body": "XenLorex was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: loc_kk · Las Vegas Raiders",
-   "body": "loc_kk was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T00:30:49+00:00"
+ "updated": "2026-12-03T00:34:49+00:00"
 }
