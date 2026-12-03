@@ -196,7 +196,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -217,6 +217,11 @@
     },
     {
      "name": "iinexistence",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "deadlywombat4",
      "user": "",
      "role": ""
     }
@@ -789,6 +794,13 @@
  ],
  "news": [
   {
+   "ts": 1796276027,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Green Bay Packers",
+   "body": "deadlywombat4 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796275696,
    "date": "Dec 2",
    "type": "Signing",
@@ -1200,14 +1212,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · New England Patriots",
    "body": "Astro3goat signed with the New England Patriots."
-  },
-  {
-   "ts": 1796180456,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-03T05:28:49+00:00"
+ "updated": "2026-12-03T05:34:49+00:00"
 }
