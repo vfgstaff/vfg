@@ -201,7 +201,7 @@
    "color": "#03202F",
    "owner": "tezslar",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -252,11 +252,6 @@
     },
     {
      "name": "blanna",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "iinexistence",
      "user": "",
      "role": ""
     }
@@ -763,6 +758,13 @@
  ],
  "news": [
   {
+   "ts": 1796256201,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: iinexistence · Houston Texans",
+   "body": "iinexistence demanded out of the Houston Texans."
+  },
+  {
    "ts": 1796255689,
    "date": "Dec 2",
    "type": "Gametime",
@@ -1174,14 +1176,7 @@
    "type": "Signing",
    "title": "Signing: realaimbxtter · Los Angeles Rams",
    "body": "realaimbxtter signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796172998,
-   "date": "Dec 1",
-   "type": "Franchise",
-   "title": "Detroit Lions claimed",
-   "body": "cartiergrief is the new Franchise Owner of the Detroit Lions."
   }
  ],
- "updated": "2026-12-02T23:54:49+00:00"
+ "updated": "2026-12-03T00:04:49+00:00"
 }
