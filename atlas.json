@@ -191,7 +191,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -222,6 +222,11 @@
     },
     {
      "name": "Ahmed_Alt17",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "StickyRobertBanks",
      "user": "",
      "role": ""
     }
@@ -789,6 +794,13 @@
  ],
  "news": [
   {
+   "ts": 1796336152,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: StickyRobertBanks · Green Bay Packers",
+   "body": "StickyRobertBanks signed with the Green Bay Packers."
+  },
+  {
    "ts": 1796332628,
    "date": "Dec 3",
    "type": "Demand",
@@ -1200,14 +1212,7 @@
    "type": "Demand",
    "title": "Demand: Megami_Sunyto · Kansas City Chiefs",
    "body": "Megami_Sunyto demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796182341,
-   "date": "Dec 1",
-   "type": "Final",
-   "title": "Final: Carolina Panthers 56-65 Jacksonville Jaguars",
-   "body": "Week 2. The Jacksonville Jaguars win."
   }
  ],
- "updated": "2026-12-03T21:27:54+00:00"
+ "updated": "2026-12-03T22:16:09+00:00"
 }
