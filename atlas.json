@@ -187,6 +187,22 @@
    ]
   },
   {
+   "name": "Green Bay Packers",
+   "color": "#203731",
+   "owner": "svd_q",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "svd_q",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Houston Texans",
    "color": "#03202F",
    "owner": "tezslar",
@@ -543,7 +559,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -564,11 +580,6 @@
     },
     {
      "name": "Dudes_DaGoat72",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "0gemsto200b",
      "user": "",
      "role": ""
     },
@@ -762,6 +773,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796273395,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: 0gemsto200b · San Francisco 49ers",
+   "body": "0gemsto200b demanded out of the San Francisco 49ers."
+  },
+  {
+   "ts": 1796273345,
+   "date": "Dec 2",
+   "type": "Franchise",
+   "title": "Green Bay Packers claimed",
+   "body": "svd_q is the new Franchise Owner of the Green Bay Packers."
+  },
   {
    "ts": 1796272235,
    "date": "Dec 2",
@@ -1167,21 +1192,7 @@
    "type": "Release",
    "title": "Release: XenLorex · Kansas City Chiefs",
    "body": "XenLorex was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796177721,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: MundoAlex08 · Los Angeles Rams",
-   "body": "MundoAlex08 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796177422,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · New England Patriots",
-   "body": "DrD5p000 signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-03T04:30:49+00:00"
+ "updated": "2026-12-03T04:50:49+00:00"
 }
