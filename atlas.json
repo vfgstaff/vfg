@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -20,11 +20,6 @@
      "name": "Tappzzzzzzz",
      "user": "",
      "role": "GM"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": ""
     },
     {
      "name": "evinbreak666",
@@ -372,14 +367,14 @@
   {
    "name": "New England Patriots",
    "color": "#002244",
-   "owner": "Twizzy's owner",
+   "owner": "twizzys cumdump",
    "user": "thizzinfu",
    "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "Twizzy's owner",
+     "name": "twizzys cumdump",
      "user": "thizzinfu",
      "role": "FO"
     },
@@ -767,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796263560,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: BibiYahu271thousand · Arizona Cardinals",
+   "body": "BibiYahu271thousand demanded out of the Arizona Cardinals."
+  },
   {
    "ts": 1796262289,
    "date": "Dec 2",
@@ -1179,14 +1181,7 @@
    "type": "Release",
    "title": "Release: MundoAlex08 · Las Vegas Raiders",
    "body": "MundoAlex08 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: flooduh · Las Vegas Raiders",
-   "body": "flooduh was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T01:46:49+00:00"
+ "updated": "2026-12-03T02:06:49+00:00"
 }
