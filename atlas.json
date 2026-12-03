@@ -660,7 +660,7 @@
   {
    "id": 1,
    "week": 1,
-   "date": "By Dec 4",
+   "date": "Dec 2 · 7:00 PM CT",
    "away": "Los Angeles Rams",
    "home": "Arizona Cardinals",
    "as": "",
@@ -767,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796257849,
+   "date": "Dec 2",
+   "type": "Gametime",
+   "title": "Gametime: Los Angeles Rams vs Arizona Cardinals",
+   "body": "Week 1 kicks off Dec 2 · 7:00 PM CT."
+  },
   {
    "ts": 1796257539,
    "date": "Dec 2",
@@ -1179,14 +1186,7 @@
    "type": "Release",
    "title": "Release: loc_kk · Las Vegas Raiders",
    "body": "loc_kk was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T00:26:49+00:00"
+ "updated": "2026-12-03T00:30:49+00:00"
 }
