@@ -794,6 +794,13 @@
  ],
  "news": [
   {
+   "ts": 1796338770,
+   "date": "Dec 3",
+   "type": "Suspension",
+   "title": "Suspension: Qxusa4",
+   "body": "Qxusa4 was suspended indefinitely."
+  },
+  {
    "ts": 1796337695,
    "date": "Dec 3",
    "type": "Release",
@@ -1205,14 +1212,7 @@
    "type": "Release",
    "title": "Release: Kindfaze12 · New England Patriots",
    "body": "Kindfaze12 was released by the New England Patriots."
-  },
-  {
-   "ts": 1796182764,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: Eli6is · Kansas City Chiefs",
-   "body": "Eli6is demanded out of the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T22:42:09+00:00"
+ "updated": "2026-12-03T23:01:28+00:00"
 }
