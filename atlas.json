@@ -456,7 +456,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -507,6 +507,11 @@
     },
     {
      "name": "BibiYahu271thousand",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Mrcolor33",
      "user": "",
      "role": ""
     }
@@ -772,6 +777,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796267339,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: Mrcolor33 · Philadelphia Eagles",
+   "body": "Mrcolor33 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796267248,
    "date": "Dec 2",
@@ -1184,14 +1196,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · New England Patriots",
    "body": "Astro3goat signed with the New England Patriots."
-  },
-  {
-   "ts": 1796175018,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Kansas City Chiefs",
-   "body": "XenLorex signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T03:08:49+00:00"
+ "updated": "2026-12-03T03:10:49+00:00"
 }
