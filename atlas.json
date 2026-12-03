@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "Qxusa4",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -58,11 +58,6 @@
     },
     {
      "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "tiffanyvq",
      "user": "",
      "role": ""
     }
@@ -773,6 +768,13 @@
  ],
  "news": [
   {
+   "ts": 1796259083,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: tiffanyvq · Arizona Cardinals",
+   "body": "tiffanyvq was released by the Arizona Cardinals."
+  },
+  {
    "ts": 1796258013,
    "date": "Dec 2",
    "type": "Signing",
@@ -1184,14 +1186,7 @@
    "type": "Release",
    "title": "Release: Eli6is · Las Vegas Raiders",
    "body": "Eli6is was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: XenLorex · Las Vegas Raiders",
-   "body": "XenLorex was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T00:34:49+00:00"
+ "updated": "2026-12-03T00:52:49+00:00"
 }
