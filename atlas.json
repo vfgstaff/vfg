@@ -109,7 +109,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -122,11 +122,6 @@
      "name": "veMir",
      "user": "",
      "role": "HC"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": ""
     },
     {
      "name": "fakez_2x",
@@ -768,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796261502,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: rxhlurx · Carolina Panthers",
+   "body": "rxhlurx was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796259083,
    "date": "Dec 2",
    "type": "Release",
@@ -1179,14 +1181,7 @@
    "type": "Release",
    "title": "Release: Wifebxater · Las Vegas Raiders",
    "body": "Wifebxater was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Eli6is · Las Vegas Raiders",
-   "body": "Eli6is was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T00:52:49+00:00"
+ "updated": "2026-12-03T01:32:49+00:00"
 }
