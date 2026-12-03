@@ -99,7 +99,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -145,6 +145,11 @@
     },
     {
      "name": "rxhlurx",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "tiffanyvq",
      "user": "",
      "role": ""
     }
@@ -789,6 +794,13 @@
  ],
  "news": [
   {
+   "ts": 1796339567,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: tiffanyvq · Carolina Panthers",
+   "body": "tiffanyvq signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796338980,
    "date": "Dec 3",
    "type": "Franchise",
@@ -1200,14 +1212,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · New England Patriots",
    "body": "Astro3goat was released by the New England Patriots."
-  },
-  {
-   "ts": 1796182901,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Eli6is · New England Patriots",
-   "body": "Eli6is signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-03T23:03:28+00:00"
+ "updated": "2026-12-03T23:13:28+00:00"
 }
