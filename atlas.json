@@ -620,7 +620,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -661,11 +661,6 @@
     },
     {
      "name": "Dafishydory",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "kenvibin",
      "user": "",
      "role": ""
     },
@@ -1219,5 +1214,5 @@
    "body": "AdoIescenes signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-03T17:40:49+00:00"
+ "updated": "2026-12-03T21:09:10+00:00"
 }
