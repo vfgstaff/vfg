@@ -451,7 +451,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -497,11 +497,6 @@
     },
     {
      "name": "ToxicJuice576",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Eli6is",
      "user": "",
      "role": ""
     },
@@ -767,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796265776,
+   "date": "Dec 2",
+   "type": "Release",
+   "title": "Release: Eli6is · Philadelphia Eagles",
+   "body": "Eli6is was released by the Philadelphia Eagles."
+  },
   {
    "ts": 1796263763,
    "date": "Dec 2",
@@ -1179,14 +1181,7 @@
    "type": "Release",
    "title": "Release: breakxu · Kansas City Chiefs",
    "body": "breakxu was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796174395,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Kansas City Chiefs",
-   "body": "Wifebxater signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T02:10:49+00:00"
+ "updated": "2026-12-03T02:44:49+00:00"
 }
