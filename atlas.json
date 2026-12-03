@@ -799,6 +799,13 @@
  ],
  "news": [
   {
+   "ts": 1796319579,
+   "date": "Dec 3",
+   "type": "Suspension",
+   "title": "Suspension: blanna",
+   "body": "blanna was suspended indefinitely."
+  },
+  {
    "ts": 1796286903,
    "date": "Dec 3",
    "type": "Signing",
@@ -1210,14 +1217,7 @@
    "type": "Signing",
    "title": "Signing: AdoIescenes · Los Angeles Rams",
    "body": "AdoIescenes signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796181477,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Los Angeles Rams",
-   "body": "Idotsfrl signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-03T08:36:49+00:00"
+ "updated": "2026-12-03T17:40:49+00:00"
 }
