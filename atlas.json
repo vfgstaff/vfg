@@ -333,7 +333,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -369,6 +369,11 @@
     },
     {
      "name": "AdoIescenes",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "iinexistence",
      "user": "",
      "role": ""
     }
@@ -757,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796256389,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: iinexistence · Los Angeles Rams",
+   "body": "iinexistence signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796256201,
    "date": "Dec 2",
@@ -1169,14 +1181,7 @@
    "type": "Franchise",
    "title": "Las Vegas Raiders disbanded",
    "body": "The Las Vegas Raiders franchise was disbanded."
-  },
-  {
-   "ts": 1796173425,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: realaimbxtter · Los Angeles Rams",
-   "body": "realaimbxtter signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-03T00:04:49+00:00"
+ "updated": "2026-12-03T00:06:49+00:00"
 }
