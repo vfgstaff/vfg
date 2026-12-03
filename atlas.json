@@ -105,8 +105,8 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 10,
-   "w": 0,
-   "l": 0,
+   "w": 1,
+   "l": 1,
    "players": [
     {
      "name": "zupmuk",
@@ -701,7 +701,7 @@
    "week": 1,
    "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
-   "home": "Kansas City Chiefs",
+   "home": "Carolina Panthers",
    "as": 12,
    "hs": 52
   },
@@ -745,7 +745,7 @@
    "id": 8,
    "week": 2,
    "date": "Dec 1 · 8:30 PM CT",
-   "away": "Kansas City Chiefs",
+   "away": "Carolina Panthers",
    "home": "Jacksonville Jaguars",
    "as": 56,
    "hs": 65
@@ -1205,9 +1205,9 @@
    "ts": 1796182341,
    "date": "Dec 1",
    "type": "Final",
-   "title": "Final: Kansas City Chiefs 56-65 Jacksonville Jaguars",
+   "title": "Final: Carolina Panthers 56-65 Jacksonville Jaguars",
    "body": "Week 2. The Jacksonville Jaguars win."
   }
  ],
- "updated": "2026-12-03T21:25:35+00:00"
+ "updated": "2026-12-03T21:27:54+00:00"
 }
