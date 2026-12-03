@@ -242,7 +242,7 @@
    "color": "#03202F",
    "owner": "tezslar",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -288,11 +288,6 @@
     },
     {
      "name": "2222222222222222223s",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "blanna",
      "user": "",
      "role": ""
     }
@@ -1219,5 +1214,5 @@
    "body": "Astro3goat signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T23:28:30+00:00"
+ "updated": "2026-12-03T23:34:30+00:00"
 }
