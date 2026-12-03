@@ -367,14 +367,14 @@
   {
    "name": "New England Patriots",
    "color": "#002244",
-   "owner": "twizzys cumdump",
+   "owner": "Twizzy's owner",
    "user": "thizzinfu",
    "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "twizzys cumdump",
+     "name": "Twizzy's owner",
      "user": "thizzinfu",
      "role": "FO"
     },
@@ -451,7 +451,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -502,6 +502,11 @@
     },
     {
      "name": "Eli6is",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "BibiYahu271thousand",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796263763,
+   "date": "Dec 2",
+   "type": "Signing",
+   "title": "Signing: BibiYahu271thousand · Philadelphia Eagles",
+   "body": "BibiYahu271thousand signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796263560,
    "date": "Dec 2",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Kansas City Chiefs",
    "body": "Wifebxater signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796174366,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: MundoAlex08 · Las Vegas Raiders",
-   "body": "MundoAlex08 was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-03T02:06:49+00:00"
+ "updated": "2026-12-03T02:10:49+00:00"
 }
