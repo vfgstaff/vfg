@@ -201,13 +201,13 @@
      "role": "FO"
     },
     {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": ""
-    },
-    {
      "name": "7ktrashio",
      "user": "",
+     "role": "GM"
+    },
+    {
+     "name": "kAi",
+     "user": "staticallylv1",
      "role": ""
     }
    ]
@@ -334,7 +334,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -370,11 +370,6 @@
     },
     {
      "name": "AdoIescenes",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "iinexistence",
      "user": "",
      "role": ""
     }
@@ -784,6 +779,20 @@
  ],
  "news": [
   {
+   "ts": 1796275411,
+   "date": "Dec 2",
+   "type": "Promotion",
+   "title": "Promotion: 7ktrashio · Green Bay Packers",
+   "body": "7ktrashio was named General Manager of the Green Bay Packers."
+  },
+  {
+   "ts": 1796275399,
+   "date": "Dec 2",
+   "type": "Demand",
+   "title": "Demand: iinexistence · Los Angeles Rams",
+   "body": "iinexistence demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1796273856,
    "date": "Dec 2",
    "type": "Signing",
@@ -1188,21 +1197,7 @@
    "type": "Signing",
    "title": "Signing: 47stars · Los Angeles Rams",
    "body": "47stars signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796179246,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: 47stars · Kansas City Chiefs",
-   "body": "47stars demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796179213,
-   "date": "Dec 1",
-   "type": "Release",
-   "title": "Release: Boogiedownjayy · New England Patriots",
-   "body": "Boogiedownjayy was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-03T04:58:49+00:00"
+ "updated": "2026-12-03T05:24:49+00:00"
 }
