@@ -294,7 +294,7 @@
    "owner": "Awesome635635",
    "user": "",
    "roster": 9,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -692,7 +692,7 @@
    "week": 1,
    "date": "By Dec 4",
    "away": "Houston Texans",
-   "home": "Cincinnati Bengals",
+   "home": "Jacksonville Jaguars",
    "as": "",
    "hs": ""
   },
@@ -746,7 +746,7 @@
    "week": 2,
    "date": "Dec 1 · 8:30 PM CT",
    "away": "Kansas City Chiefs",
-   "home": "Cincinnati Bengals",
+   "home": "Jacksonville Jaguars",
    "as": 56,
    "hs": 65
   },
@@ -1205,9 +1205,9 @@
    "ts": 1796182341,
    "date": "Dec 1",
    "type": "Final",
-   "title": "Final: Kansas City Chiefs 56-65 Cincinnati Bengals",
-   "body": "Week 2. The Cincinnati Bengals win."
+   "title": "Final: Kansas City Chiefs 56-65 Jacksonville Jaguars",
+   "body": "Week 2. The Jacksonville Jaguars win."
   }
  ],
- "updated": "2026-12-03T21:18:19+00:00"
+ "updated": "2026-12-03T21:25:35+00:00"
 }
