@@ -538,7 +538,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -579,6 +579,11 @@
     },
     {
      "name": "geek_67676767",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "VividExplorer3541",
      "user": "",
      "role": ""
     }
@@ -762,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796398754,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: VividExplorer3541 · San Francisco 49ers",
+   "body": "VividExplorer3541 signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796354648,
    "date": "Dec 3",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: ToxicJuice576 · Philadelphia Eagles",
    "body": "ToxicJuice576 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796255268,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: ToxicJuice576 · Arizona Cardinals",
-   "body": "ToxicJuice576 was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-04T03:25:30+00:00"
+ "updated": "2026-12-04T15:39:30+00:00"
 }
