@@ -395,7 +395,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 4,
+   "roster": 2,
    "w": 1,
    "l": 0,
    "players": [
@@ -405,17 +405,7 @@
      "role": "FO"
     },
     {
-     "name": "cja_u",
-     "user": "",
-     "role": "HC"
-    },
-    {
      "name": "cte",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     }
@@ -757,6 +747,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796421514,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: cja_u · New England Patriots",
+   "body": "cja_u demanded out of the New England Patriots."
+  },
+  {
+   "ts": 1796421514,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Megami_Sunyto · New England Patriots",
+   "body": "Megami_Sunyto was released by the New England Patriots."
+  },
   {
    "ts": 1796421456,
    "date": "Dec 4",
@@ -1162,21 +1166,7 @@
    "type": "Suspension",
    "title": "Suspension: NervousHeartt",
    "body": "NervousHeartt was suspended indefinitely."
-  },
-  {
-   "ts": 1796273395,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: 0gemsto200b · San Francisco 49ers",
-   "body": "0gemsto200b demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796273345,
-   "date": "Dec 2",
-   "type": "Franchise",
-   "title": "Green Bay Packers claimed",
-   "body": "svd_q is the new Franchise Owner of the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T21:57:39+00:00"
+ "updated": "2026-12-04T21:59:39+00:00"
 }
