@@ -395,7 +395,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 6,
+   "roster": 4,
    "w": 1,
    "l": 0,
    "players": [
@@ -405,22 +405,12 @@
      "role": "FO"
     },
     {
-     "name": "snaples",
-     "user": "",
-     "role": "GM"
-    },
-    {
      "name": "cja_u",
      "user": "",
      "role": "HC"
     },
     {
      "name": "cte",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Txulps",
      "user": "",
      "role": ""
     },
@@ -783,6 +773,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796421241,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: snaples · New England Patriots",
+   "body": "snaples was released by the New England Patriots."
+  },
+  {
+   "ts": 1796421241,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Txulps · New England Patriots",
+   "body": "Txulps was released by the New England Patriots."
+  },
   {
    "ts": 1796421180,
    "date": "Dec 4",
@@ -1188,21 +1192,7 @@
    "type": "Release",
    "title": "Release: EpiclyBaconHair1 · Jacksonville Jaguars",
    "body": "EpiclyBaconHair1 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796272158,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: Zazbug59 · Jacksonville Jaguars",
-   "body": "Zazbug59 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796272089,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: noka · Jacksonville Jaguars",
-   "body": "noka was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-04T21:53:39+00:00"
+ "updated": "2026-12-04T21:55:39+00:00"
 }
