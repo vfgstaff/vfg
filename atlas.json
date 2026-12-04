@@ -394,7 +394,7 @@
    "color": "#008E97",
    "owner": "cartiergrief",
    "user": "",
-   "roster": 1,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -402,6 +402,16 @@
      "name": "cartiergrief",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "breakxu",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "c",
+     "user": "coincurrencyburner",
+     "role": ""
     }
    ]
   },
@@ -762,6 +772,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796425348,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: c · Miami Dolphins",
+   "body": "c (coincurrencyburner) signed with the Miami Dolphins."
+  },
+  {
+   "ts": 1796425342,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: breakxu · Miami Dolphins",
+   "body": "breakxu signed with the Miami Dolphins."
+  },
   {
    "ts": 1796425079,
    "date": "Dec 4",
@@ -1167,21 +1191,7 @@
    "type": "Signing",
    "title": "Signing: Marsh1180 · Green Bay Packers",
    "body": "Marsh1180 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796336152,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: StickyRobertBanks · Green Bay Packers",
-   "body": "StickyRobertBanks signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796332628,
-   "date": "Dec 3",
-   "type": "Demand",
-   "title": "Demand: destrxyrxd · Carolina Panthers",
-   "body": "destrxyrxd demanded out of the Carolina Panthers."
   }
  ],
- "updated": "2026-12-04T22:59:02+00:00"
+ "updated": "2026-12-04T23:03:02+00:00"
 }
