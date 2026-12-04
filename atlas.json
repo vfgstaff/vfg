@@ -538,7 +538,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -574,6 +574,11 @@
     },
     {
      "name": "evinbreak666",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "geek_67676767",
      "user": "",
      "role": ""
     }
@@ -757,6 +762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796348169,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · San Francisco 49ers",
+   "body": "geek_67676767 signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796347060,
    "date": "Dec 3",
@@ -1169,14 +1181,7 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · Tampa Bay Buccaneers",
    "body": "Shinybacon07907 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796255079,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: Eli6is · New England Patriots",
-   "body": "Eli6is demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-04T01:19:11+00:00"
+ "updated": "2026-12-04T01:37:10+00:00"
 }
