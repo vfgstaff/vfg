@@ -543,7 +543,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -589,6 +589,11 @@
     },
     {
      "name": "VividExplorer3541",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "fakez_2x",
      "user": "",
      "role": ""
     }
@@ -772,6 +777,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796426125,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: fakez_2x · San Francisco 49ers",
+   "body": "fakez_2x signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796425348,
    "date": "Dec 4",
@@ -1184,14 +1196,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · Carolina Panthers",
    "body": "Astro3goat was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796336210,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: Marsh1180 · Green Bay Packers",
-   "body": "Marsh1180 signed with the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T23:13:05+00:00"
+ "updated": "2026-12-04T23:17:05+00:00"
 }
