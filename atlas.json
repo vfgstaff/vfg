@@ -309,7 +309,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -330,11 +330,6 @@
     },
     {
      "name": "realaimbxtter",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "MundoAlex08",
      "user": "",
      "role": ""
     },
@@ -779,6 +774,13 @@
  ],
  "news": [
   {
+   "ts": 1796418924,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: MundoAlex08 · Los Angeles Rams",
+   "body": "MundoAlex08 demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1796418912,
    "date": "Dec 4",
    "type": "Final",
@@ -1190,14 +1192,7 @@
    "type": "Signing",
    "title": "Signing: iinexistence · Los Angeles Rams",
    "body": "iinexistence signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796256201,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: iinexistence · Houston Texans",
-   "body": "iinexistence demanded out of the Houston Texans."
   }
  ],
- "updated": "2026-12-04T21:15:12+00:00"
+ "updated": "2026-12-04T21:15:30+00:00"
 }
