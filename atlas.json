@@ -3,57 +3,6 @@
  "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
  "teams": [
   {
-   "name": "Arizona Cardinals",
-   "color": "#97233F",
-   "owner": "Tappzzzzzzz",
-   "user": "",
-   "roster": 8,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "evinbreak666",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "LettuceDealer13",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "yearnmiah",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "woo",
-     "user": "milltickt",
-     "role": ""
-    },
-    {
-     "name": "Gumutic",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Baltimore Ravens",
    "color": "#241773",
    "owner": "nerfkurothree3",
@@ -794,6 +743,69 @@
  ],
  "news": [
   {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: xXGamingwitAustinXx · Arizona Cardinals",
+   "body": "xXGamingwitAustinXx was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: Tappzzzzzzz · Arizona Cardinals",
+   "body": "Tappzzzzzzz was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: Gumutic · Arizona Cardinals",
+   "body": "Gumutic was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: woo · Arizona Cardinals",
+   "body": "woo (milltickt) was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: yearnmiah · Arizona Cardinals",
+   "body": "yearnmiah was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: LettuceDealer13 · Arizona Cardinals",
+   "body": "LettuceDealer13 was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: geek_67676767 · Arizona Cardinals",
+   "body": "geek_67676767 was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: evinbreak666 · Arizona Cardinals",
+   "body": "evinbreak666 was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Franchise",
+   "title": "Arizona Cardinals disbanded",
+   "body": "The Arizona Cardinals franchise was disbanded."
+  },
+  {
    "ts": 1796340491,
    "date": "Dec 3",
    "type": "Signing",
@@ -1149,70 +1161,7 @@
    "type": "Signing",
    "title": "Signing: 0gemsto200b · San Francisco 49ers",
    "body": "0gemsto200b signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796243909,
-   "date": "Dec 2",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs disbanded",
-   "body": "The Kansas City Chiefs franchise was disbanded."
-  },
-  {
-   "ts": 1796221909,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: breakxu · Detroit Lions",
-   "body": "breakxu signed with the Detroit Lions."
-  },
-  {
-   "ts": 1796218707,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: c · Detroit Lions",
-   "body": "c (coincurrencyburner) signed with the Detroit Lions."
-  },
-  {
-   "ts": 1796212197,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: LMXZC2 · Philadelphia Eagles",
-   "body": "LMXZC2 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796212146,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: cuzofzeik · Philadelphia Eagles",
-   "body": "cuzofzeik signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796189675,
-   "date": "Dec 1",
-   "type": "Promotion",
-   "title": "Promotion: veMir · Kansas City Chiefs",
-   "body": "veMir was named Head Coach of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796187378,
-   "date": "Dec 1",
-   "type": "Demand",
-   "title": "Demand: svd_q · Philadelphia Eagles",
-   "body": "svd_q demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796184838,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Kindfaze12 · Kansas City Chiefs",
-   "body": "Kindfaze12 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1796183147,
-   "date": "Dec 1",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Kansas City Chiefs",
-   "body": "Astro3goat signed with the Kansas City Chiefs."
   }
  ],
- "updated": "2026-12-03T23:34:30+00:00"
+ "updated": "2026-12-04T00:15:46+00:00"
 }
