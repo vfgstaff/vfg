@@ -666,7 +666,7 @@
   {
    "id": 5,
    "week": 1,
-   "date": "Dec 3 · 8:30 PM CT",
+   "date": "Dec 4 · 9:00 PM CT",
    "away": "Philadelphia Eagles",
    "home": "San Francisco 49ers",
    "as": "",
@@ -737,6 +737,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796422059,
+   "date": "Dec 4",
+   "type": "Gametime",
+   "title": "Gametime: Philadelphia Eagles vs San Francisco 49ers",
+   "body": "Week 1 kicks off Dec 4 · 9:00 PM CT."
+  },
   {
    "ts": 1796421592,
    "date": "Dec 4",
@@ -962,13 +969,6 @@
    "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
   },
   {
-   "ts": 1796345470,
-   "date": "Dec 3",
-   "type": "Gametime",
-   "title": "Gametime: Philadelphia Eagles vs San Francisco 49ers",
-   "body": "Week 1 kicks off Dec 3 · 8:30 PM CT."
-  },
-  {
    "ts": 1796344298,
    "date": "Dec 3",
    "type": "Final",
@@ -1158,5 +1158,5 @@
    "body": "7ktrashio was named General Manager of the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T22:01:39+00:00"
+ "updated": "2026-12-04T22:07:39+00:00"
 }
