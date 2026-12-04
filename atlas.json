@@ -206,7 +206,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -262,6 +262,11 @@
     },
     {
      "name": "Zazbug59",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "cja_u",
      "user": "",
      "role": ""
     }
@@ -712,6 +717,13 @@
  ],
  "news": [
   {
+   "ts": 1796428179,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: cja_u · Jacksonville Jaguars",
+   "body": "cja_u signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796427304,
    "date": "Dec 4",
    "type": "Final",
@@ -1123,14 +1135,7 @@
    "type": "Franchise",
    "title": "Arizona Cardinals claimed",
    "body": "Tappzzzzzzz is the new Franchise Owner of the Arizona Cardinals."
-  },
-  {
-   "ts": 1796338770,
-   "date": "Dec 3",
-   "type": "Suspension",
-   "title": "Suspension: Qxusa4",
-   "body": "Qxusa4 was suspended indefinitely."
   }
  ],
- "updated": "2026-12-04T23:35:04+00:00"
+ "updated": "2026-12-04T23:51:04+00:00"
 }
