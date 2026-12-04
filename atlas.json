@@ -43,7 +43,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -94,11 +94,6 @@
     },
     {
      "name": "tiffanyvq",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -768,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796409851,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Astro3goat · Carolina Panthers",
+   "body": "Astro3goat was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796408130,
    "date": "Dec 4",
    "type": "Final",
@@ -1179,14 +1181,7 @@
    "type": "Gametime",
    "title": "Gametime: Tampa Bay Buccaneers vs Philadelphia Eagles",
    "body": "Week 2 kicks off Dec 2 · 8:30 PM CT."
-  },
-  {
-   "ts": 1796255329,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Carolina Panthers",
-   "body": "Eli6is signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-04T18:15:30+00:00"
+ "updated": "2026-12-04T18:45:30+00:00"
 }
