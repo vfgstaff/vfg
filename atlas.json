@@ -303,7 +303,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -339,6 +339,11 @@
     },
     {
      "name": "AdoIescenes",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "xXGamingwitAustinXx",
      "user": "",
      "role": ""
     }
@@ -753,6 +758,13 @@
  ],
  "news": [
   {
+   "ts": 1796347060,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
+   "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1796345470,
    "date": "Dec 3",
    "type": "Gametime",
@@ -1164,14 +1176,7 @@
    "type": "Demand",
    "title": "Demand: Eli6is · New England Patriots",
    "body": "Eli6is demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796255056,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: Shinybacon07907 · San Francisco 49ers",
-   "body": "Shinybacon07907 demanded out of the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-04T00:51:10+00:00"
+ "updated": "2026-12-04T01:19:11+00:00"
 }
