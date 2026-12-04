@@ -95,22 +95,6 @@
    ]
   },
   {
-   "name": "Detroit Lions",
-   "color": "#0076B6",
-   "owner": "cja_u",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "FO"
-    }
-   ]
-  },
-  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "svd_q",
@@ -387,6 +371,22 @@
      "name": "Rob_thundercat",
      "user": "",
      "role": ""
+    }
+   ]
+  },
+  {
+   "name": "Miami Dolphins",
+   "color": "#008E97",
+   "owner": "cartiergrief",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cartiergrief",
+     "user": "",
+     "role": "FO"
     }
    ]
   },
@@ -747,6 +747,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796423668,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "Detroit Lions disbanded",
+   "body": "The Detroit Lions franchise was disbanded."
+  },
+  {
+   "ts": 1796423623,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "Miami Dolphins claimed",
+   "body": "cartiergrief is the new Franchise Owner of the Miami Dolphins."
+  },
   {
    "ts": 1796422989,
    "date": "Dec 4",
@@ -1152,21 +1166,7 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Green Bay Packers",
    "body": "Ahmed_Alt17 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796276027,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · Green Bay Packers",
-   "body": "deadlywombat4 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796275696,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Carolina Panthers",
-   "body": "rxhlurx signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-04T22:23:29+00:00"
+ "updated": "2026-12-04T22:34:30+00:00"
 }
