@@ -206,7 +206,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -257,6 +257,11 @@
     },
     {
      "name": "kayd0h",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Zazbug59",
      "user": "",
      "role": ""
     }
@@ -758,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796425079,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Jacksonville Jaguars",
+   "body": "Zazbug59 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796423757,
    "date": "Dec 4",
    "type": "Signing",
@@ -1169,14 +1181,7 @@
    "type": "Demand",
    "title": "Demand: destrxyrxd · Carolina Panthers",
    "body": "destrxyrxd demanded out of the Carolina Panthers."
-  },
-  {
-   "ts": 1796319579,
-   "date": "Dec 3",
-   "type": "Suspension",
-   "title": "Suspension: blanna",
-   "body": "blanna was suspended indefinitely."
   }
  ],
- "updated": "2026-12-04T22:43:29+00:00"
+ "updated": "2026-12-04T22:59:02+00:00"
 }
