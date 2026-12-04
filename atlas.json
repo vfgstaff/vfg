@@ -533,7 +533,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -559,6 +559,11 @@
     },
     {
      "name": "ThatBoyHoddie",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tappzzzzzzz",
      "user": "",
      "role": ""
     }
@@ -742,6 +747,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796343624,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: Tappzzzzzzz · San Francisco 49ers",
+   "body": "Tappzzzzzzz signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796343322,
    "date": "Dec 3",
@@ -1154,14 +1166,7 @@
    "type": "Demand",
    "title": "Demand: cuzofzeik · Philadelphia Eagles",
    "body": "cuzofzeik demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796246280,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: 0gemsto200b · San Francisco 49ers",
-   "body": "0gemsto200b signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-04T00:15:46+00:00"
+ "updated": "2026-12-04T00:20:30+00:00"
 }
