@@ -278,7 +278,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -329,6 +329,11 @@
     },
     {
      "name": "snaples",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     }
@@ -743,6 +748,13 @@
  ],
  "news": [
   {
+   "ts": 1796422989,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Megami_Sunyto · Las Vegas Raiders",
+   "body": "Megami_Sunyto signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796422633,
    "date": "Dec 4",
    "type": "Signing",
@@ -1154,14 +1166,7 @@
    "type": "Signing",
    "title": "Signing: rxhlurx · Carolina Panthers",
    "body": "rxhlurx signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796275644,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: iinexistence · Green Bay Packers",
-   "body": "iinexistence signed with the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T22:17:29+00:00"
+ "updated": "2026-12-04T22:23:29+00:00"
 }
