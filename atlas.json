@@ -333,7 +333,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -374,6 +374,11 @@
     },
     {
      "name": "Rob_thundercat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "47stars",
      "user": "",
      "role": ""
     }
@@ -1173,5 +1178,5 @@
    "body": "blanna was suspended indefinitely."
   }
  ],
- "updated": "2026-12-04T22:37:29+00:00"
+ "updated": "2026-12-04T22:43:29+00:00"
 }
