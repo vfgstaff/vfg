@@ -95,6 +95,22 @@
    ]
   },
   {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "cja_u",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "svd_q",
@@ -722,6 +738,13 @@
  ],
  "news": [
   {
+   "ts": 1796421592,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "Detroit Lions claimed",
+   "body": "cja_u is the new Franchise Owner of the Detroit Lions."
+  },
+  {
    "ts": 1796421583,
    "date": "Dec 4",
    "type": "Release",
@@ -1133,14 +1156,7 @@
    "type": "Promotion",
    "title": "Promotion: 7ktrashio · Green Bay Packers",
    "body": "7ktrashio was named General Manager of the Green Bay Packers."
-  },
-  {
-   "ts": 1796275399,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: iinexistence · Los Angeles Rams",
-   "body": "iinexistence demanded out of the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-04T21:59:48+00:00"
+ "updated": "2026-12-04T22:01:39+00:00"
 }
