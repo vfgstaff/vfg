@@ -293,7 +293,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 2,
+   "roster": 4,
    "w": 1,
    "l": 0,
    "players": [
@@ -304,6 +304,16 @@
     },
     {
      "name": "MundoAlex08",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "rook",
+     "user": "rookvq",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -779,6 +789,20 @@
  ],
  "news": [
   {
+   "ts": 1796419075,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796419062,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: rook · Las Vegas Raiders",
+   "body": "rook (rookvq) signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796418957,
    "date": "Dec 4",
    "type": "Signing",
@@ -1183,21 +1207,7 @@
    "type": "Release",
    "title": "Release: tiffanyvq · Arizona Cardinals",
    "body": "tiffanyvq was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796258013,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: vBestwill · New England Patriots",
-   "body": "vBestwill signed with the New England Patriots."
-  },
-  {
-   "ts": 1796257539,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: tiffanyvq · Arizona Cardinals",
-   "body": "tiffanyvq signed with the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-04T21:16:47+00:00"
+ "updated": "2026-12-04T21:19:39+00:00"
 }
