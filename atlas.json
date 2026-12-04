@@ -188,7 +188,7 @@
    "user": "",
    "roster": 9,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "tezslar",
@@ -243,7 +243,7 @@
    "owner": "Awesome635635",
    "user": "",
    "roster": 9,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -672,8 +672,8 @@
    "date": "By Dec 4",
    "away": "Houston Texans",
    "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 40
   },
   {
    "id": 3,
@@ -767,6 +767,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796408130,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Houston Texans 0-40 Jacksonville Jaguars",
+   "body": "Week 1. The Jacksonville Jaguars win."
+  },
   {
    "ts": 1796398754,
    "date": "Dec 4",
@@ -1179,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Carolina Panthers",
    "body": "Eli6is signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796255285,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Philadelphia Eagles",
-   "body": "ToxicJuice576 signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-04T15:39:30+00:00"
+ "updated": "2026-12-04T18:15:30+00:00"
 }
