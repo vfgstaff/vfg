@@ -43,7 +43,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -56,11 +56,6 @@
      "name": "veMir",
      "user": "",
      "role": "HC"
-    },
-    {
-     "name": "fakez_2x",
-     "user": "",
-     "role": ""
     },
     {
      "name": "wasoofs",
@@ -293,7 +288,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -334,6 +329,11 @@
     },
     {
      "name": "AyyWarstar",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "loc_kk",
      "user": "",
      "role": ""
     }
@@ -395,7 +395,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 7,
+   "roster": 6,
    "w": 1,
    "l": 0,
    "players": [
@@ -421,11 +421,6 @@
     },
     {
      "name": "Txulps",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "loc_kk",
      "user": "",
      "role": ""
     },
@@ -788,6 +783,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796421180,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: fakez_2x · Carolina Panthers",
+   "body": "fakez_2x demanded out of the Carolina Panthers."
+  },
+  {
+   "ts": 1796421144,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: loc_kk · Las Vegas Raiders",
+   "body": "loc_kk signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796421121,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: loc_kk · New England Patriots",
+   "body": "loc_kk demanded out of the New England Patriots."
+  },
   {
    "ts": 1796421050,
    "date": "Dec 4",
@@ -1186,28 +1202,7 @@
    "type": "Release",
    "title": "Release: noka · Jacksonville Jaguars",
    "body": "noka was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796267339,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Mrcolor33 · Philadelphia Eagles",
-   "body": "Mrcolor33 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796267248,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Carolina Panthers",
-   "body": "Eli6is signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796266709,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: ThatBoyHoddie · San Francisco 49ers",
-   "body": "ThatBoyHoddie signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-04T21:51:39+00:00"
+ "updated": "2026-12-04T21:53:39+00:00"
 }
