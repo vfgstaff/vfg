@@ -681,7 +681,7 @@
   {
    "id": 5,
    "week": 1,
-   "date": "By Dec 4",
+   "date": "Dec 3 · 8:30 PM CT",
    "away": "Philadelphia Eagles",
    "home": "San Francisco 49ers",
    "as": "",
@@ -752,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796345470,
+   "date": "Dec 3",
+   "type": "Gametime",
+   "title": "Gametime: Philadelphia Eagles vs San Francisco 49ers",
+   "body": "Week 1 kicks off Dec 3 · 8:30 PM CT."
+  },
   {
    "ts": 1796344298,
    "date": "Dec 3",
@@ -1164,14 +1171,7 @@
    "type": "Demand",
    "title": "Demand: Shinybacon07907 · San Francisco 49ers",
    "body": "Shinybacon07907 demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796255051,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: XenLorex · New England Patriots",
-   "body": "XenLorex demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-04T00:31:38+00:00"
+ "updated": "2026-12-04T00:51:10+00:00"
 }
