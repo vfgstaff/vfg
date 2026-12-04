@@ -294,7 +294,7 @@
    "owner": "Nicholas_isback",
    "user": "",
    "roster": 1,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -764,8 +764,8 @@
    "date": "By Dec 4",
    "away": "Las Vegas Raiders",
    "home": "Washington Commanders",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 12,
@@ -778,6 +778,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796418912,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Las Vegas Raiders 1-0 Washington Commanders",
+   "body": "Week 2. The Las Vegas Raiders win."
+  },
   {
    "ts": 1796409851,
    "date": "Dec 4",
@@ -1190,14 +1197,7 @@
    "type": "Demand",
    "title": "Demand: iinexistence · Houston Texans",
    "body": "iinexistence demanded out of the Houston Texans."
-  },
-  {
-   "ts": 1796255689,
-   "date": "Dec 2",
-   "type": "Gametime",
-   "title": "Gametime: Tampa Bay Buccaneers vs Philadelphia Eagles",
-   "body": "Week 2 kicks off Dec 2 · 8:30 PM CT."
   }
  ],
- "updated": "2026-12-04T21:05:30+00:00"
+ "updated": "2026-12-04T21:15:12+00:00"
 }
