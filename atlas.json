@@ -385,7 +385,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -416,11 +416,6 @@
     },
     {
      "name": "AyyWarstar",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "DrD5p000",
      "user": "",
      "role": ""
     },
@@ -788,6 +783,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796420852,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: DrD5p000 · New England Patriots",
+   "body": "DrD5p000 demanded out of the New England Patriots."
+  },
   {
    "ts": 1796419526,
    "date": "Dec 4",
@@ -1200,14 +1202,7 @@
    "type": "Demand",
    "title": "Demand: BibiYahu271thousand · Arizona Cardinals",
    "body": "BibiYahu271thousand demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1796262289,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Megami_Sunyto · New England Patriots",
-   "body": "Megami_Sunyto signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-04T21:25:39+00:00"
+ "updated": "2026-12-04T21:47:39+00:00"
 }
