@@ -303,7 +303,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -344,6 +344,11 @@
     },
     {
      "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Rob_thundercat",
      "user": "",
      "role": ""
     }
@@ -763,6 +768,13 @@
  ],
  "news": [
   {
+   "ts": 1796348651,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: Rob_thundercat · Los Angeles Rams",
+   "body": "Rob_thundercat signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1796348169,
    "date": "Dec 3",
    "type": "Signing",
@@ -1174,14 +1186,7 @@
    "type": "Signing",
    "title": "Signing: XenLorex · Carolina Panthers",
    "body": "XenLorex signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796255195,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Tampa Bay Buccaneers",
-   "body": "Shinybacon07907 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-04T01:37:10+00:00"
+ "updated": "2026-12-04T01:45:30+00:00"
 }
