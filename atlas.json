@@ -206,7 +206,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -252,6 +252,11 @@
     },
     {
      "name": "bIassic",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "kayd0h",
      "user": "",
      "role": ""
     }
@@ -748,6 +753,13 @@
  ],
  "news": [
   {
+   "ts": 1796423757,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: kayd0h · Jacksonville Jaguars",
+   "body": "kayd0h signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796423668,
    "date": "Dec 4",
    "type": "Franchise",
@@ -1159,14 +1171,7 @@
    "type": "Suspension",
    "title": "Suspension: blanna",
    "body": "blanna was suspended indefinitely."
-  },
-  {
-   "ts": 1796286903,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Green Bay Packers",
-   "body": "Ahmed_Alt17 signed with the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T22:34:30+00:00"
+ "updated": "2026-12-04T22:37:29+00:00"
 }
