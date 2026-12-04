@@ -533,7 +533,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -564,6 +564,11 @@
     },
     {
      "name": "Tappzzzzzzz",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "evinbreak666",
      "user": "",
      "role": ""
     }
@@ -747,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796343646,
+   "date": "Dec 3",
+   "type": "Signing",
+   "title": "Signing: evinbreak666 · San Francisco 49ers",
+   "body": "evinbreak666 signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796343624,
    "date": "Dec 3",
@@ -1159,14 +1171,7 @@
    "type": "Release",
    "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
    "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796251230,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: cuzofzeik · Philadelphia Eagles",
-   "body": "cuzofzeik demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-04T00:20:30+00:00"
+ "updated": "2026-12-04T00:22:30+00:00"
 }
