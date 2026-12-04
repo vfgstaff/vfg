@@ -422,22 +422,6 @@
    ]
   },
   {
-   "name": "New York Giants",
-   "color": "#0B2265",
-   "owner": "mec43216",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "mec43216",
-     "user": "",
-     "role": "FO"
-    }
-   ]
-  },
-  {
    "name": "Philadelphia Eagles",
    "color": "#004C54",
    "owner": "xcalliussss",
@@ -773,6 +757,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796421456,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "New York Giants disbanded",
+   "body": "The New York Giants franchise was disbanded."
+  },
   {
    "ts": 1796421241,
    "date": "Dec 4",
@@ -1185,14 +1176,7 @@
    "type": "Franchise",
    "title": "Green Bay Packers claimed",
    "body": "svd_q is the new Franchise Owner of the Green Bay Packers."
-  },
-  {
-   "ts": 1796272235,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: EpiclyBaconHair1 · Jacksonville Jaguars",
-   "body": "EpiclyBaconHair1 was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-04T21:55:39+00:00"
+ "updated": "2026-12-04T21:57:39+00:00"
 }
