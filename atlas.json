@@ -668,8 +668,8 @@
    "date": "Dec 2 · 7:00 PM CT",
    "away": "Los Angeles Rams",
    "home": "Arizona Cardinals",
-   "as": 63,
-   "hs": 20
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 2,
@@ -1063,7 +1063,7 @@
    "ts": 1796344298,
    "date": "Dec 3",
    "type": "Final",
-   "title": "Final: Los Angeles Rams 63-20 Arizona Cardinals",
+   "title": "Final: Los Angeles Rams 1-0 Arizona Cardinals",
    "body": "Week 1. The Los Angeles Rams win."
   },
   {
@@ -1193,5 +1193,5 @@
    "body": "Marsh1180 signed with the Green Bay Packers."
   }
  ],
- "updated": "2026-12-04T23:05:03+00:00"
+ "updated": "2026-12-04T23:13:05+00:00"
 }
