@@ -350,7 +350,7 @@
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -702,8 +702,8 @@
    "date": "By Dec 4",
    "away": "Arizona Cardinals",
    "home": "New England Patriots",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 8,
@@ -752,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796344295,
+   "date": "Dec 3",
+   "type": "Final",
+   "title": "Final: Arizona Cardinals 0-1 New England Patriots",
+   "body": "Week 2. The New England Patriots win."
+  },
   {
    "ts": 1796343646,
    "date": "Dec 3",
@@ -1164,14 +1171,7 @@
    "type": "Demand",
    "title": "Demand: XenLorex · New England Patriots",
    "body": "XenLorex demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796254235,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
-   "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-04T00:22:30+00:00"
+ "updated": "2026-12-04T00:31:35+00:00"
 }
