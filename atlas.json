@@ -293,7 +293,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 4,
+   "roster": 6,
    "w": 1,
    "l": 0,
    "players": [
@@ -314,6 +314,16 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tayyy0009",
      "user": "",
      "role": ""
     }
@@ -375,7 +385,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -400,11 +410,6 @@
      "role": ""
     },
     {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "Txulps",
      "user": "",
      "role": ""
@@ -421,11 +426,6 @@
     },
     {
      "name": "loc_kk",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "vBestwill",
      "user": "",
      "role": ""
     },
@@ -788,6 +788,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796419526,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Tayyy0009 · Las Vegas Raiders",
+   "body": "Tayyy0009 signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796419520,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: vBestwill · Las Vegas Raiders",
+   "body": "vBestwill signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796419490,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: vBestwill · New England Patriots",
+   "body": "vBestwill demanded out of the New England Patriots."
+  },
+  {
+   "ts": 1796419439,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: Tayyy0009 · New England Patriots",
+   "body": "Tayyy0009 demanded out of the New England Patriots."
+  },
   {
    "ts": 1796419075,
    "date": "Dec 4",
@@ -1179,35 +1207,7 @@
    "type": "Signing",
    "title": "Signing: Megami_Sunyto · New England Patriots",
    "body": "Megami_Sunyto signed with the New England Patriots."
-  },
-  {
-   "ts": 1796261956,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Philadelphia Eagles",
-   "body": "Eli6is signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796261935,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: Eli6is · Carolina Panthers",
-   "body": "Eli6is was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796261502,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: rxhlurx · Carolina Panthers",
-   "body": "rxhlurx was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796259083,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: tiffanyvq · Arizona Cardinals",
-   "body": "tiffanyvq was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-04T21:19:39+00:00"
+ "updated": "2026-12-04T21:25:39+00:00"
 }
