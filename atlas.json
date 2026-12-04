@@ -289,6 +289,22 @@
    ]
   },
   {
+   "name": "Las Vegas Raiders",
+   "color": "#A5ACAF",
+   "owner": "Nicholas_isback",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Nicholas_isback",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Los Angeles Rams",
    "color": "#003594",
    "owner": "benmosetablet",
@@ -1183,5 +1199,5 @@
    "body": "Week 2 kicks off Dec 2 · 8:30 PM CT."
   }
  ],
- "updated": "2026-12-04T18:45:30+00:00"
+ "updated": "2026-12-04T21:05:30+00:00"
 }
