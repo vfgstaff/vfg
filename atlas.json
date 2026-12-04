@@ -95,32 +95,6 @@
    ]
   },
   {
-   "name": "Detroit Lions",
-   "color": "#0076B6",
-   "owner": "cartiergrief",
-   "user": "",
-   "roster": 3,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "cartiergrief",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "c",
-     "user": "coincurrencyburner",
-     "role": ""
-    },
-    {
-     "name": "breakxu",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "svd_q",
@@ -748,6 +722,27 @@
  ],
  "news": [
   {
+   "ts": 1796421583,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: breakxu · Detroit Lions",
+   "body": "breakxu was released by the Detroit Lions."
+  },
+  {
+   "ts": 1796421583,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: c · Detroit Lions",
+   "body": "c (coincurrencyburner) was released by the Detroit Lions."
+  },
+  {
+   "ts": 1796421583,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "Detroit Lions disbanded",
+   "body": "The Detroit Lions franchise was disbanded."
+  },
+  {
    "ts": 1796421514,
    "date": "Dec 4",
    "type": "Demand",
@@ -1145,28 +1140,7 @@
    "type": "Demand",
    "title": "Demand: iinexistence · Los Angeles Rams",
    "body": "iinexistence demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1796273856,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: 7ktrashio · Green Bay Packers",
-   "body": "7ktrashio signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796273474,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: kAi · Green Bay Packers",
-   "body": "kAi (staticallylv1) signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796273455,
-   "date": "Dec 2",
-   "type": "Suspension",
-   "title": "Suspension: NervousHeartt",
-   "body": "NervousHeartt was suspended indefinitely."
   }
  ],
- "updated": "2026-12-04T21:59:39+00:00"
+ "updated": "2026-12-04T21:59:48+00:00"
 }
