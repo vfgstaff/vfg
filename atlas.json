@@ -304,7 +304,7 @@
    "owner": "benmosetablet",
    "user": "",
    "roster": 7,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -648,8 +648,8 @@
    "date": "Dec 2 · 7:00 PM CT",
    "away": "Los Angeles Rams",
    "home": "Arizona Cardinals",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 2,
@@ -752,6 +752,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796344298,
+   "date": "Dec 3",
+   "type": "Final",
+   "title": "Final: Los Angeles Rams 1-0 Arizona Cardinals",
+   "body": "Week 1. The Los Angeles Rams win."
+  },
   {
    "ts": 1796344295,
    "date": "Dec 3",
@@ -1082,13 +1089,6 @@
    "body": "vBestwill signed with the New England Patriots."
   },
   {
-   "ts": 1796257849,
-   "date": "Dec 2",
-   "type": "Gametime",
-   "title": "Gametime: Los Angeles Rams vs Arizona Cardinals",
-   "body": "Week 1 kicks off Dec 2 · 7:00 PM CT."
-  },
-  {
    "ts": 1796257539,
    "date": "Dec 2",
    "type": "Signing",
@@ -1173,5 +1173,5 @@
    "body": "XenLorex demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-04T00:31:35+00:00"
+ "updated": "2026-12-04T00:31:38+00:00"
 }
