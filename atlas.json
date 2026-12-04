@@ -7,7 +7,7 @@
    "color": "#241773",
    "owner": "nerfkurothree3",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -33,11 +33,6 @@
     },
     {
      "name": "MrBeastBoy58383",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "3kFlyShrimp",
      "user": "",
      "role": ""
     }
@@ -768,6 +763,13 @@
  ],
  "news": [
   {
+   "ts": 1796354648,
+   "date": "Dec 3",
+   "type": "Demand",
+   "title": "Demand: 3kFlyShrimp · Baltimore Ravens",
+   "body": "3kFlyShrimp demanded out of the Baltimore Ravens."
+  },
+  {
    "ts": 1796348651,
    "date": "Dec 3",
    "type": "Signing",
@@ -1179,14 +1181,7 @@
    "type": "Release",
    "title": "Release: ToxicJuice576 · Arizona Cardinals",
    "body": "ToxicJuice576 was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796255240,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Carolina Panthers",
-   "body": "XenLorex signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-04T03:19:30+00:00"
+ "updated": "2026-12-04T03:25:30+00:00"
 }
