@@ -293,7 +293,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 1,
    "l": 0,
    "players": [
@@ -324,6 +324,11 @@
     },
     {
      "name": "Tayyy0009",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "DrD5p000",
      "user": "",
      "role": ""
     }
@@ -385,7 +390,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 8,
+   "roster": 7,
    "w": 1,
    "l": 0,
    "players": [
@@ -411,11 +416,6 @@
     },
     {
      "name": "Txulps",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "AyyWarstar",
      "user": "",
      "role": ""
     },
@@ -783,6 +783,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796420933,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: AyyWarstar · New England Patriots",
+   "body": "AyyWarstar was released by the New England Patriots."
+  },
+  {
+   "ts": 1796420885,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796420852,
    "date": "Dec 4",
@@ -1188,21 +1202,7 @@
    "type": "Release",
    "title": "Release: Eli6is · Philadelphia Eagles",
    "body": "Eli6is was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796263763,
-   "date": "Dec 2",
-   "type": "Signing",
-   "title": "Signing: BibiYahu271thousand · Philadelphia Eagles",
-   "body": "BibiYahu271thousand signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796263560,
-   "date": "Dec 2",
-   "type": "Demand",
-   "title": "Demand: BibiYahu271thousand · Arizona Cardinals",
-   "body": "BibiYahu271thousand demanded out of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-04T21:47:39+00:00"
+ "updated": "2026-12-04T21:49:39+00:00"
 }
