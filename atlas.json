@@ -293,7 +293,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -329,6 +329,11 @@
     },
     {
      "name": "DrD5p000",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AyyWarstar",
      "user": "",
      "role": ""
     }
@@ -784,6 +789,13 @@
  ],
  "news": [
   {
+   "ts": 1796421050,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: AyyWarstar · Las Vegas Raiders",
+   "body": "AyyWarstar signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796420933,
    "date": "Dec 4",
    "type": "Release",
@@ -1195,14 +1207,7 @@
    "type": "Signing",
    "title": "Signing: ThatBoyHoddie · San Francisco 49ers",
    "body": "ThatBoyHoddie signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796265776,
-   "date": "Dec 2",
-   "type": "Release",
-   "title": "Release: Eli6is · Philadelphia Eagles",
-   "body": "Eli6is was released by the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-04T21:49:39+00:00"
+ "updated": "2026-12-04T21:51:39+00:00"
 }
