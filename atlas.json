@@ -268,72 +268,6 @@
    ]
   },
   {
-   "name": "Las Vegas Raiders",
-   "color": "#A5ACAF",
-   "owner": "Nicholas_isback",
-   "user": "",
-   "roster": 11,
-   "w": 1,
-   "l": 0,
-   "players": [
-    {
-     "name": "Nicholas_isback",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "rook",
-     "user": "rookvq",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "vBestwill",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "AyyWarstar",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Megami_Sunyto",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Los Angeles Rams",
    "color": "#003594",
    "owner": "benmosetablet",
@@ -442,7 +376,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -606,7 +540,7 @@
    "user": "",
    "roster": 11,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "tryempathy",
@@ -772,11 +706,18 @@
    "date": "Dec 2 · 8:30 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Philadelphia Eagles",
-   "as": "",
-   "hs": ""
+   "as": 30,
+   "hs": 71
   }
  ],
  "news": [
+  {
+   "ts": 1796427304,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Tampa Bay Buccaneers 30-71 Philadelphia Eagles",
+   "body": "Week 2. The Philadelphia Eagles win."
+  },
   {
    "ts": 1796426125,
    "date": "Dec 4",
@@ -1189,14 +1130,7 @@
    "type": "Suspension",
    "title": "Suspension: Qxusa4",
    "body": "Qxusa4 was suspended indefinitely."
-  },
-  {
-   "ts": 1796337695,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: Astro3goat · Carolina Panthers",
-   "body": "Astro3goat was released by the Carolina Panthers."
   }
  ],
- "updated": "2026-12-04T23:17:05+00:00"
+ "updated": "2026-12-04T23:35:04+00:00"
 }
