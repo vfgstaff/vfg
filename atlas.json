@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 1,
    "l": 1,
    "players": [
@@ -38,6 +38,11 @@
     },
     {
      "name": "ailaissweet",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Missingspray",
      "user": "",
      "role": ""
     }
@@ -962,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796509020,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Missingspray · Atlanta Falcons",
+   "body": "Missingspray signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1796508507,
    "date": "Dec 5",
    "type": "Gametime",
@@ -1373,14 +1385,7 @@
    "type": "Signing",
    "title": "Signing: Txulps · Las Vegas Raiders",
    "body": "Txulps signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796431473,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: kayd0h · Jacksonville Jaguars",
-   "body": "kayd0h was released by the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-05T22:08:27+00:00"
+ "updated": "2026-12-05T22:18:27+00:00"
 }
