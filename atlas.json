@@ -45,7 +45,7 @@
    "user": "",
    "roster": 9,
    "w": 1,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "zupmuk",
@@ -273,7 +273,7 @@
    "owner": "Nicholas_isback",
    "user": "",
    "roster": 12,
-   "w": 2,
+   "w": 3,
    "l": 0,
    "players": [
     {
@@ -889,8 +889,8 @@
    "date": "Dec 4 · 10:30 PM CT",
    "away": "Carolina Panthers",
    "home": "Las Vegas Raiders",
-   "as": "",
-   "hs": ""
+   "as": 38,
+   "hs": 49
   },
   {
    "id": 34,
@@ -939,6 +939,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796445100,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Carolina Panthers 38-49 Las Vegas Raiders",
+   "body": "Week 4. The Las Vegas Raiders win."
+  },
   {
    "ts": 1796444819,
    "date": "Dec 4",
@@ -1050,13 +1057,6 @@
    "type": "Promotion",
    "title": "Promotion: MundoAlex08 · Las Vegas Raiders",
    "body": "MundoAlex08 was named Head Coach of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796438652,
-   "date": "Dec 4",
-   "type": "Gametime",
-   "title": "Gametime: Carolina Panthers vs Las Vegas Raiders",
-   "body": "Week 4 kicks off Dec 4 · 10:30 PM CT."
   },
   {
    "ts": 1796438544,
@@ -1360,5 +1360,5 @@
    "body": "vBestwill demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-05T04:29:40+00:00"
+ "updated": "2026-12-05T04:31:40+00:00"
 }
