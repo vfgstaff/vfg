@@ -3,6 +3,22 @@
  "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
  "teams": [
   {
+   "name": "Atlanta Falcons",
+   "color": "#A71930",
+   "owner": "twentyfourdreams",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "twentyfourdreams",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Baltimore Ravens",
    "color": "#241773",
    "owner": "nerfkurothree3",
@@ -945,6 +961,13 @@
  ],
  "news": [
   {
+   "ts": 1796450495,
+   "date": "Dec 5",
+   "type": "Franchise",
+   "title": "Atlanta Falcons claimed",
+   "body": "twentyfourdreams is the new Franchise Owner of the Atlanta Falcons."
+  },
+  {
    "ts": 1796448723,
    "date": "Dec 4",
    "type": "Signing",
@@ -1356,14 +1379,7 @@
    "type": "Demand",
    "title": "Demand: fakez_2x · Carolina Panthers",
    "body": "fakez_2x demanded out of the Carolina Panthers."
-  },
-  {
-   "ts": 1796421144,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: loc_kk · Las Vegas Raiders",
-   "body": "loc_kk signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T05:45:10+00:00"
+ "updated": "2026-12-05T06:03:10+00:00"
 }
