@@ -74,7 +74,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 2,
    "players": [
@@ -120,6 +120,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Minij33jayt33",
      "user": "",
      "role": ""
     }
@@ -1360,5 +1365,5 @@
    "body": "c (coincurrencyburner) signed with the Miami Dolphins."
   }
  ],
- "updated": "2026-12-05T20:19:17+00:00"
+ "updated": "2026-12-05T20:21:17+00:00"
 }
