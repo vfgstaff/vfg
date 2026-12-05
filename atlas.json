@@ -43,7 +43,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 2,
    "players": [
@@ -89,6 +89,11 @@
     },
     {
      "name": "Minij33jayt33",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "zerofearzzz7",
      "user": "",
      "role": ""
     }
@@ -935,6 +940,13 @@
  ],
  "news": [
   {
+   "ts": 1796445789,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · Carolina Panthers",
+   "body": "zerofearzzz7 signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796445470,
    "date": "Dec 4",
    "type": "Demand",
@@ -1346,14 +1358,7 @@
    "type": "Signing",
    "title": "Signing: Tayyy0009 · Las Vegas Raiders",
    "body": "Tayyy0009 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796419520,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: vBestwill · Las Vegas Raiders",
-   "body": "vBestwill signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T04:39:40+00:00"
+ "updated": "2026-12-05T04:43:10+00:00"
 }
