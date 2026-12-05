@@ -242,7 +242,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -278,11 +278,6 @@
     },
     {
      "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "cja_u",
      "user": "",
      "role": ""
     },
@@ -1365,5 +1360,5 @@
    "body": "cja_u is the new Franchise Owner of the Detroit Lions."
   }
  ],
- "updated": "2026-12-05T19:02:16+00:00"
+ "updated": "2026-12-05T19:12:15+00:00"
 }
