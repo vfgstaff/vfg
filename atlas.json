@@ -119,7 +119,7 @@
      "role": ""
     },
     {
-     "name": "MicklePickle289",
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -940,6 +940,20 @@
  ],
  "news": [
   {
+   "ts": 1796492921,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Carolina Panthers",
+   "body": "Astro3goat signed with the Carolina Panthers."
+  },
+  {
+   "ts": 1796492914,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: MicklePickle289 · Carolina Panthers",
+   "body": "MicklePickle289 was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796492376,
    "date": "Dec 5",
    "type": "Signing",
@@ -1344,21 +1358,7 @@
    "type": "Release",
    "title": "Release: breakxu · Detroit Lions",
    "body": "breakxu was released by the Detroit Lions."
-  },
-  {
-   "ts": 1796421583,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: c · Detroit Lions",
-   "body": "c (coincurrencyburner) was released by the Detroit Lions."
-  },
-  {
-   "ts": 1796421583,
-   "date": "Dec 4",
-   "type": "Franchise",
-   "title": "Detroit Lions disbanded",
-   "body": "The Detroit Lions franchise was disbanded."
   }
  ],
- "updated": "2026-12-05T17:40:18+00:00"
+ "updated": "2026-12-05T17:50:18+00:00"
 }
