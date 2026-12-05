@@ -298,7 +298,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 0,
    "players": [
@@ -344,11 +344,6 @@
     },
     {
      "name": "snaples",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     },
@@ -456,7 +451,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 5,
+   "roster": 6,
    "w": 1,
    "l": 1,
    "players": [
@@ -482,6 +477,11 @@
     },
     {
      "name": "armaanini",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Megami_Sunyto",
      "user": "",
      "role": ""
     }
@@ -945,6 +945,20 @@
  ],
  "news": [
   {
+   "ts": 1796499774,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Megami_Sunyto · New England Patriots",
+   "body": "Megami_Sunyto signed with the New England Patriots."
+  },
+  {
+   "ts": 1796499759,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: Megami_Sunyto · Las Vegas Raiders",
+   "body": "Megami_Sunyto was released by the Las Vegas Raiders."
+  },
+  {
    "ts": 1796499725,
    "date": "Dec 5",
    "type": "Signing",
@@ -1349,21 +1363,7 @@
    "type": "Franchise",
    "title": "Miami Dolphins claimed",
    "body": "cartiergrief is the new Franchise Owner of the Miami Dolphins."
-  },
-  {
-   "ts": 1796422989,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Megami_Sunyto · Las Vegas Raiders",
-   "body": "Megami_Sunyto signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796422633,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: snaples · Las Vegas Raiders",
-   "body": "snaples signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T19:42:15+00:00"
+ "updated": "2026-12-05T19:44:15+00:00"
 }
