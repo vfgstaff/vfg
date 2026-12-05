@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
+ "series_note": "",
  "teams": [
   {
    "name": "Baltimore Ravens",
@@ -44,8 +44,8 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 10,
-   "w": 1,
-   "l": 1,
+   "w": 0,
+   "l": 0,
    "players": [
     {
      "name": "zupmuk",
@@ -157,7 +157,7 @@
    "user": "",
    "roster": 9,
    "w": 0,
-   "l": 1,
+   "l": 0,
    "players": [
     {
      "name": "tezslar",
@@ -212,7 +212,7 @@
    "owner": "Awesome635635",
    "user": "",
    "roster": 10,
-   "w": 2,
+   "w": 0,
    "l": 0,
    "players": [
     {
@@ -273,7 +273,7 @@
    "owner": "Nicholas_isback",
    "user": "",
    "roster": 12,
-   "w": 1,
+   "w": 0,
    "l": 0,
    "players": [
     {
@@ -344,7 +344,7 @@
    "owner": "benmosetablet",
    "user": "",
    "roster": 10,
-   "w": 1,
+   "w": 0,
    "l": 0,
    "players": [
     {
@@ -436,7 +436,7 @@
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
    "roster": 2,
-   "w": 1,
+   "w": 0,
    "l": 0,
    "players": [
     {
@@ -457,7 +457,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 1,
+   "w": 0,
    "l": 0,
    "players": [
     {
@@ -524,7 +524,7 @@
    "user": "",
    "roster": 5,
    "w": 0,
-   "l": 1,
+   "l": 0,
    "players": [
     {
      "name": "Mikeandjax",
@@ -636,8 +636,8 @@
    "owner": "tryempathy",
    "user": "",
    "roster": 11,
-   "w": 1,
-   "l": 1,
+   "w": 0,
+   "l": 0,
    "players": [
     {
      "name": "tryempathy",
@@ -697,224 +697,7 @@
    ]
   }
  ],
- "games": [
-  {
-   "id": 1,
-   "week": 1,
-   "date": "Dec 2 · 7:00 PM CT",
-   "away": "Los Angeles Rams",
-   "home": "Arizona Cardinals",
-   "as": 1,
-   "hs": 0
-  },
-  {
-   "id": 2,
-   "week": 1,
-   "date": "By Dec 4",
-   "away": "Houston Texans",
-   "home": "Jacksonville Jaguars",
-   "as": 0,
-   "hs": 40
-  },
-  {
-   "id": 3,
-   "week": 1,
-   "date": "Nov 30 · 8:30 PM CT",
-   "away": "Washington Commanders",
-   "home": "Carolina Panthers",
-   "as": 12,
-   "hs": 52
-  },
-  {
-   "id": 4,
-   "week": 1,
-   "date": "Dec 1 · 9:15 PM CT",
-   "away": "New England Patriots",
-   "home": "Las Vegas Raiders",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 5,
-   "week": 1,
-   "date": "Dec 4 · 9:00 PM CT",
-   "away": "Philadelphia Eagles",
-   "home": "San Francisco 49ers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 6,
-   "week": 1,
-   "date": "By Dec 4",
-   "away": "Tampa Bay Buccaneers",
-   "home": "Pittsburgh Steelers",
-   "as": 21,
-   "hs": 0
-  },
-  {
-   "id": 7,
-   "week": 2,
-   "date": "By Dec 4",
-   "away": "Arizona Cardinals",
-   "home": "New England Patriots",
-   "as": 0,
-   "hs": 1
-  },
-  {
-   "id": 8,
-   "week": 2,
-   "date": "Dec 1 · 8:30 PM CT",
-   "away": "Carolina Panthers",
-   "home": "Jacksonville Jaguars",
-   "as": 56,
-   "hs": 65
-  },
-  {
-   "id": 9,
-   "week": 2,
-   "date": "By Dec 4",
-   "away": "Pittsburgh Steelers",
-   "home": "San Francisco 49ers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 10,
-   "week": 2,
-   "date": "By Dec 4",
-   "away": "Los Angeles Rams",
-   "home": "Houston Texans",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 11,
-   "week": 2,
-   "date": "By Dec 4",
-   "away": "Las Vegas Raiders",
-   "home": "Washington Commanders",
-   "as": 1,
-   "hs": 0
-  },
-  {
-   "id": 12,
-   "week": 2,
-   "date": "Dec 2 · 8:30 PM CT",
-   "away": "Tampa Bay Buccaneers",
-   "home": "Philadelphia Eagles",
-   "as": 30,
-   "hs": 71
-  },
-  {
-   "id": 13,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "Philadelphia Eagles",
-   "home": "Houston Texans",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 14,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "Pittsburgh Steelers",
-   "home": "Green Bay Packers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 15,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "Detroit Lions",
-   "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 16,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "Jacksonville Jaguars",
-   "home": "New York Giants",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 17,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "New England Patriots",
-   "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 18,
-   "week": 3,
-   "date": "By Dec 8",
-   "away": "San Francisco 49ers",
-   "home": "Tampa Bay Buccaneers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 19,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "Houston Texans",
-   "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 20,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "Carolina Panthers",
-   "home": "Pittsburgh Steelers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 21,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "Los Angeles Rams",
-   "home": "Philadelphia Eagles",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 22,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "San Francisco 49ers",
-   "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 23,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "New England Patriots",
-   "home": "Green Bay Packers",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 24,
-   "week": 4,
-   "date": "By Dec 8",
-   "away": "Jacksonville Jaguars",
-   "home": "Tampa Bay Buccaneers",
-   "as": "",
-   "hs": ""
-  }
- ],
+ "games": [],
  "news": [
   {
    "ts": 1796436968,
@@ -922,13 +705,6 @@
    "type": "Signing",
    "title": "Signing: kamill08 · Miami Dolphins",
    "body": "kamill08 signed with the Miami Dolphins."
-  },
-  {
-   "ts": 1796434908,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 21-0 Pittsburgh Steelers",
-   "body": "Week 1. The Tampa Bay Buccaneers win."
   },
   {
    "ts": 1796434715,
@@ -1001,13 +777,6 @@
    "body": "cja_u signed with the Jacksonville Jaguars."
   },
   {
-   "ts": 1796427304,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 30-71 Philadelphia Eagles",
-   "body": "Week 2. The Philadelphia Eagles win."
-  },
-  {
    "ts": 1796426125,
    "date": "Dec 4",
    "type": "Signing",
@@ -1069,13 +838,6 @@
    "type": "Signing",
    "title": "Signing: snaples · Las Vegas Raiders",
    "body": "snaples signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796422059,
-   "date": "Dec 4",
-   "type": "Gametime",
-   "title": "Gametime: Philadelphia Eagles vs San Francisco 49ers",
-   "body": "Week 1 kicks off Dec 4 · 9:00 PM CT."
   },
   {
    "ts": 1796421592,
@@ -1246,25 +1008,11 @@
    "body": "MundoAlex08 demanded out of the Los Angeles Rams."
   },
   {
-   "ts": 1796418912,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Las Vegas Raiders 1-0 Washington Commanders",
-   "body": "Week 2. The Las Vegas Raiders win."
-  },
-  {
    "ts": 1796409851,
    "date": "Dec 4",
    "type": "Release",
    "title": "Release: Astro3goat · Carolina Panthers",
    "body": "Astro3goat was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796408130,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Houston Texans 0-40 Jacksonville Jaguars",
-   "body": "Week 1. The Jacksonville Jaguars win."
   },
   {
    "ts": 1796398754,
@@ -1302,20 +1050,6 @@
    "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
   },
   {
-   "ts": 1796344298,
-   "date": "Dec 3",
-   "type": "Final",
-   "title": "Final: Los Angeles Rams 1-0 Arizona Cardinals",
-   "body": "Week 1. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1796344295,
-   "date": "Dec 3",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 0-1 New England Patriots",
-   "body": "Week 2. The New England Patriots win."
-  },
-  {
    "ts": 1796343646,
    "date": "Dec 3",
    "type": "Signing",
@@ -1335,7 +1069,56 @@
    "type": "Release",
    "title": "Release: xXGamingwitAustinXx · Arizona Cardinals",
    "body": "xXGamingwitAustinXx was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: Tappzzzzzzz · Arizona Cardinals",
+   "body": "Tappzzzzzzz was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: Gumutic · Arizona Cardinals",
+   "body": "Gumutic was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: ⃟ · Arizona Cardinals",
+   "body": "⃟ (pentthousee) was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: yearnmiah · Arizona Cardinals",
+   "body": "yearnmiah was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: LettuceDealer13 · Arizona Cardinals",
+   "body": "LettuceDealer13 was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: geek_67676767 · Arizona Cardinals",
+   "body": "geek_67676767 was released by the Arizona Cardinals."
+  },
+  {
+   "ts": 1796343322,
+   "date": "Dec 3",
+   "type": "Release",
+   "title": "Release: evinbreak666 · Arizona Cardinals",
+   "body": "evinbreak666 was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T02:17:48+00:00"
+ "updated": "2026-12-05T02:19:48+00:00"
 }
