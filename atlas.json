@@ -457,7 +457,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -560,7 +560,7 @@
    "user": "",
    "roster": 10,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "urcasualplayer0",
@@ -745,8 +745,8 @@
    "date": "Dec 4 · 9:00 PM CT",
    "away": "Philadelphia Eagles",
    "home": "San Francisco 49ers",
-   "as": "",
-   "hs": ""
+   "as": 39,
+   "hs": 32
   },
   {
    "id": 6,
@@ -939,6 +939,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796445220,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Philadelphia Eagles 39-32 San Francisco 49ers",
+   "body": "Week 1. The Philadelphia Eagles win."
+  },
   {
    "ts": 1796445100,
    "date": "Dec 4",
@@ -1220,13 +1227,6 @@
    "body": "snaples signed with the Las Vegas Raiders."
   },
   {
-   "ts": 1796422059,
-   "date": "Dec 4",
-   "type": "Gametime",
-   "title": "Gametime: Philadelphia Eagles vs San Francisco 49ers",
-   "body": "Week 1 kicks off Dec 4 · 9:00 PM CT."
-  },
-  {
    "ts": 1796421592,
    "date": "Dec 4",
    "type": "Franchise",
@@ -1360,5 +1360,5 @@
    "body": "vBestwill demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-05T04:31:40+00:00"
+ "updated": "2026-12-05T04:33:40+00:00"
 }
