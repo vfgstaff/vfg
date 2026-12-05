@@ -430,7 +430,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 4,
+   "roster": 5,
    "w": 1,
    "l": 1,
    "players": [
@@ -451,6 +451,11 @@
     },
     {
      "name": "Idotsfrl",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "armaanini",
      "user": "",
      "role": ""
     }
@@ -945,6 +950,13 @@
  ],
  "news": [
   {
+   "ts": 1796448723,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: armaanini · New England Patriots",
+   "body": "armaanini signed with the New England Patriots."
+  },
+  {
    "ts": 1796448398,
    "date": "Dec 4",
    "type": "Signing",
@@ -1356,14 +1368,7 @@
    "type": "Signing",
    "title": "Signing: loc_kk · Las Vegas Raiders",
    "body": "loc_kk signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796421121,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: loc_kk · New England Patriots",
-   "body": "loc_kk demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-05T05:27:10+00:00"
+ "updated": "2026-12-05T05:33:10+00:00"
 }
