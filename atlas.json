@@ -69,7 +69,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 2,
    "players": [
@@ -115,6 +115,11 @@
     },
     {
      "name": "zerofearzzz7",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "MicklePickle289",
      "user": "",
      "role": ""
     }
@@ -935,6 +940,13 @@
  ],
  "news": [
   {
+   "ts": 1796492376,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: MicklePickle289 · Carolina Panthers",
+   "body": "MicklePickle289 signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796482027,
    "date": "Dec 5",
    "type": "Promotion",
@@ -1346,14 +1358,7 @@
    "type": "Franchise",
    "title": "Detroit Lions disbanded",
    "body": "The Detroit Lions franchise was disbanded."
-  },
-  {
-   "ts": 1796421514,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: cja_u · New England Patriots",
-   "body": "cja_u demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-05T14:48:18+00:00"
+ "updated": "2026-12-05T17:40:18+00:00"
 }
