@@ -272,7 +272,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -328,6 +328,11 @@
     },
     {
      "name": "flooduh",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Txulps",
      "user": "",
      "role": ""
     }
@@ -778,6 +783,13 @@
  ],
  "news": [
   {
+   "ts": 1796431879,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Txulps · Las Vegas Raiders",
+   "body": "Txulps signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796431473,
    "date": "Dec 4",
    "type": "Release",
@@ -1189,14 +1201,7 @@
    "type": "Release",
    "title": "Release: LettuceDealer13 · Arizona Cardinals",
    "body": "LettuceDealer13 was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: geek_67676767 · Arizona Cardinals",
-   "body": "geek_67676767 was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T00:45:48+00:00"
+ "updated": "2026-12-05T00:51:48+00:00"
 }
