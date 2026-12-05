@@ -784,7 +784,7 @@
    "id": 9,
    "week": 2,
    "date": "By Dec 4",
-   "away": "Pittsburgh Steelers",
+   "away": "Atlanta Falcons",
    "home": "San Francisco 49ers",
    "as": "",
    "hs": ""
@@ -874,7 +874,7 @@
    "id": 31,
    "week": 3,
    "date": "By Dec 8",
-   "away": "Pittsburgh Steelers",
+   "away": "Atlanta Falcons",
    "home": "Philadelphia Eagles",
    "as": "",
    "hs": ""
@@ -937,7 +937,7 @@
    "id": 38,
    "week": 4,
    "date": "By Dec 8",
-   "away": "Pittsburgh Steelers",
+   "away": "Atlanta Falcons",
    "home": "New England Patriots",
    "as": "",
    "hs": ""
@@ -1365,5 +1365,5 @@
    "body": "c (coincurrencyburner) signed with the Miami Dolphins."
   }
  ],
- "updated": "2026-12-05T19:52:34+00:00"
+ "updated": "2026-12-05T19:53:17+00:00"
 }
