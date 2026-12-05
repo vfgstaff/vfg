@@ -655,7 +655,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -701,6 +701,11 @@
     },
     {
      "name": "Jayjay655778",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Acetocool671",
      "user": "",
      "role": ""
     }
@@ -944,6 +949,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796503101,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Acetocool671 · Tampa Bay Buccaneers",
+   "body": "Acetocool671 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796500346,
    "date": "Dec 5",
@@ -1356,14 +1368,7 @@
    "type": "Signing",
    "title": "Signing: fakez_2x · San Francisco 49ers",
    "body": "fakez_2x signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796425348,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: c · Miami Dolphins",
-   "body": "c (coincurrencyburner) signed with the Miami Dolphins."
   }
  ],
- "updated": "2026-12-05T20:21:17+00:00"
+ "updated": "2026-12-05T20:39:17+00:00"
 }
