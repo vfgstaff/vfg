@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team | Victory Football Gridiron</title>
+<meta name="description" content="A VFG franchise: roster, record, schedule and results.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Team page: same scoreboard look as the main site (black header, chalk/black body, Barlow Condensed numbers).
+   The team's own colour shows only in its badge and the hero stripe. Data: atlas.json + avatars.json from the league bot. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f1ea,#0b0b0b);--card:light-dark(#fff,#161616);--ink:light-dark(#0b0b0b,#f3f1ea);
+ --mute:light-dark(#5c5a54,#a19f98);--line:light-dark(#dedad0,#2a2a2a);--blk:#050505;--chalk:#f3f1ea;--focus:light-dark(#000,#fff);--tc:#f3f1ea}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+header{position:sticky;top:0;z-index:20;background:var(--blk);color:var(--chalk);border-bottom:1px solid #2a2a2a}
+.hd{display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:40px;width:40px;border-radius:8px}
+.brand span{font:600 15px/1.1 Barlow;color:#bdbbb4}
+.hd nav{margin-inline-start:auto;display:flex;gap:2px;flex-wrap:wrap}
+.hd nav a{text-decoration:none;font:800 18px/1 "Barlow Condensed",sans-serif;padding:13px 12px;border-radius:6px;color:#d8d6cf}
+.hd nav a:hover{background:#1c1c1c;color:#fff}
+a:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+header :focus-visible{outline-color:#fff}
+.hero{background:var(--blk);color:var(--chalk);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,color-mix(in oklab,var(--tc) 38%,transparent),transparent 60%)}
+.hero .in{position:relative;display:flex;gap:clamp(16px,3vw,32px);align-items:center;flex-wrap:wrap;padding:clamp(28px,5vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.badge{flex:none;width:52px;height:52px;border-radius:10px;display:grid;place-items:center;font:800 20px "Barlow Condensed";background:var(--ink);color:var(--bg)}
+.hero .badge{width:clamp(84px,12vw,120px);height:clamp(84px,12vw,120px);border-radius:18px;font-size:clamp(34px,5vw,48px);box-shadow:0 20px 40px -16px #000}
+.hero h1{font-size:clamp(40px,7vw,76px);text-transform:uppercase;font-style:italic;letter-spacing:-.01em}
+.hero .sub{color:#c9c7c0;margin-top:8px;font-size:17px}
+.nums{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.nums div{background:#141414;border:1px solid #2b2b2b;border-radius:8px;padding:8px 14px;text-align:center;min-width:84px}
+.nums b{display:block;font:800 clamp(26px,4vw,36px)/1 "Barlow Condensed";font-variant-numeric:tabular-nums}
+.nums span{font-size:13px;color:#a19f98}
+.pick{margin-inline-start:auto;align-self:start}
+select{font:600 15px Barlow;background:#141414;color:#f3f1ea;border:1px solid #333;border-radius:8px;min-height:44px;padding:0 12px;max-width:100%}
+main{padding:clamp(24px,4vw,48px) 0 64px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,3vw,32px)}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.pick{margin-inline-start:0;width:100%}.pick select{width:100%}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h2{font-size:30px;margin-bottom:12px}
+ul.pl{list-style:none;margin:0;padding:0}
+ul.pl li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+ul.pl li:first-child{border-top:0}
+.pfp{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--line) center/cover no-repeat;color:var(--mute);font:800 16px "Barlow Condensed";overflow:hidden}
+.pfp.on{color:transparent}
+.who{flex:1;min-width:0}.who b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.who small{color:var(--mute)}
+.role{font:800 15px "Barlow Condensed";letter-spacing:.04em;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font:800 15px "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase;color:var(--mute);text-align:start;padding:6px 8px;border-bottom:2px solid var(--line)}
+td{padding:10px 8px;border-bottom:1px solid var(--line)}
+td.r{font:800 20px "Barlow Condensed";white-space:nowrap}
+.W{color:light-dark(#0a7a3a,#4ade80)}.L{color:light-dark(#b42318,#f87171)}
+.tag{font:800 13px "Barlow Condensed";letter-spacing:.04em;background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 6px;margin-inline-end:6px}
+.empty{color:var(--mute);padding:8px 0}
+.scroll{overflow-x:auto}
+@media(max-width:560px){.brand span{display:none}.hd nav a{padding:12px 8px;font-size:17px}}
+footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd">
+  <a class="brand" href="index.html#home" aria-label="VFG home"><img src="icon.png" alt=""><span>Victory Football<br>Gridiron</span></a>
+  <nav><a href="index.html#teams">Teams</a><a href="index.html#schedule">Schedule</a><a href="index.html#standings">Standings</a></nav>
+ </div>
+</header>
+<section class="hero" id="hero">
+ <div class="in">
+  <div class="badge" id="bdg">VFG</div>
+  <div>
+   <h1 id="nm">Loading…</h1>
+   <div class="sub" id="sub"></div>
+   <div class="nums" id="nums"></div>
+  </div>
+  <label class="pick"><span class="cond" style="display:block;color:#a19f98;font-size:14px;margin-bottom:4px">OTHER TEAMS</span><select id="sel" aria-label="Pick a team"></select></label>
+ </div>
+</section>
+<main class="wrap">
+ <div class="grid">
+  <section class="card"><h2>Roster</h2><ul class="pl" id="roster"></ul></section>
+  <section class="card"><h2>Schedule &amp; results</h2><div class="scroll"><table><thead><tr><th>Week</th><th>Opponent</th><th>Result</th></tr></thead><tbody id="games"></tbody></table></div></section>
+ </div>
+</main>
+<footer>Updated live by the league bot · <a href="index.html#teams">All teams</a></footer>
+<script>
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okColor = c => /^#[0-9a-f]{6}$/i.test(c||"") ? c : null;
+const lum = c => { const n=parseInt(c.slice(1),16); return (0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255; };
+const abbr = t => t.abbr || t.name.split(" ").pop().slice(0,3).toUpperCase();
+const ROLE = {FO:"Owner",GM:"GM",HC:"Head Coach",AC:"Asst. Coach"};
+const want = decodeURIComponent((location.search.match(/[?&]t=([^&]*)/)||[])[1]||"").replace(/\+/g," ");
+
+(async () => {
+  let A = {}, AV = {};
+  try { const r = await fetch("atlas.json?t=" + Date.now(), {cache:"no-store"}); if (r.ok) A = await r.json(); } catch (e) {}
+  try { const r = await fetch("avatars.json?h=" + Math.floor(Date.now()/36e5), {cache:"no-store"}); if (r.ok) AV = (await r.json()).users || {}; } catch (e) {}
+  const teams = (A.teams || []).slice().sort((a,b) => a.name.localeCompare(b.name));
+  const t = teams.find(x => x.name.toLowerCase() === want.toLowerCase()) || teams[0];
+  $("#sel").innerHTML = teams.map(x => `<option${x===t?" selected":""}>${esc(x.name)}</option>`).join("");
+  $("#sel").onchange = e => location.search = "?t=" + encodeURIComponent(e.target.value);
+  if (!t) { $("#nm").textContent = "Team not found"; return; }
+  document.title = `${t.name} | Victory Football Gridiron`;
+  const c = okColor(t.color);
+  if (c) { document.documentElement.style.setProperty("--tc", c); $("#bdg").style.background = c; $("#bdg").style.color = lum(c) > .6 ? "#000" : "#fff"; }
+  $("#bdg").textContent = abbr(t);
+  $("#nm").textContent = t.name;
+  $("#sub").textContent = `Franchise Owner: ${t.owner || "TBA"}${t.user ? ` (${t.user})` : ""}`;
+
+  // standings rank, same order as the main site's standings
+  const ranked = (A.teams || []).slice().sort((a,b) => (b.w-a.w) || (a.l-b.l) || a.name.localeCompare(b.name));
+  const rank = ranked.indexOf(t) + 1;
+  const mine = [...(A.games || []), ...((A.playoffs && A.playoffs.games) || [])].filter(g => g.home === t.name || g.away === t.name);
+  let pf = 0, pa = 0, streak = "";
+  const finals = mine.filter(g => g.hs !== "" && g.as !== "");
+  for (const g of finals) { const home = g.home === t.name; pf += +(home ? g.hs : g.as); pa += +(home ? g.as : g.hs); }
+  for (const g of finals.slice().reverse()) { const home = g.home === t.name; const w = (home ? +g.hs > +g.as : +g.as > +g.hs) ? "W" : "L";
+    if (!streak) streak = w + "1"; else if (streak[0] === w) streak = w + (+streak.slice(1) + 1); else break; }
+  const nums = [[`${+t.w||0}-${+t.l||0}`, "record"], [rank ? `#${rank}` : "–", "standings"], [finals.length ? (pf-pa > 0 ? "+" : "") + (pf-pa) : "–", "point diff"], [streak || "–", "streak"], [`${t.roster||0}`, "players"]];
+  $("#nums").innerHTML = nums.map(([v,l]) => `<div><b>${esc(v)}</b><span>${l}</span></div>`).join("");
+
+  const pl = Array.isArray(t.players) ? t.players : [];
+  $("#roster").innerHTML = pl.length ? pl.map(p => {
+    const a = AV[String(p.name).toLowerCase()] || AV[String(p.user||"").toLowerCase()];
+    return `<li><span class="pfp${a&&a.head?" on":""}" ${a&&a.head?`style="background-image:url('${esc(a.head)}')"`:""}>${esc(String(p.name).slice(0,1).toUpperCase())}</span>
+      <span class="who"><b>${esc(p.name)}</b>${p.user && p.user.toLowerCase() !== String(p.name).toLowerCase() ? `<small>${esc(p.user)}</small>` : ""}</span>
+      ${p.role ? `<span class="role">${esc(ROLE[p.role] || p.role)}</span>` : ""}</li>`; }).join("") : `<li class="empty">No players signed yet.</li>`;
+
+  $("#games").innerHTML = mine.length ? mine.map(g => {
+    const home = g.home === t.name, opp = home ? g.away : g.home, done = g.hs !== "" && g.as !== "";
+    const us = home ? g.hs : g.as, them = home ? g.as : g.hs, w = done && +us > +them;
+    const wk = g.po ? `<span class="tag">PLAYOFFS</span>R${g.po}` : `Week ${g.week}`;
+    const o = teams.find(x => x.name === opp);
+    return `<tr><td>${wk}</td><td>${home ? "vs" : "@"} ${o ? `<a href="?t=${encodeURIComponent(opp)}">${esc(opp)}</a>` : esc(opp)}</td>
+      <td class="r ${done ? (w ? "W" : "L") : ""}">${done ? `${w ? "W" : "L"} ${esc(us)}-${esc(them)}` : `<small style="font:500 14px Barlow;color:var(--mute)">${esc(g.date || "TBD")}</small>`}</td></tr>`; }).join("")
+    : `<tr><td colspan="3" class="empty">No games scheduled yet.</td></tr>`;
+})();
+</script>
+</body>
+</html>
