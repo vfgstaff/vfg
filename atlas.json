@@ -466,7 +466,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -487,11 +487,6 @@
     },
     {
      "name": "yoboicurry1",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "fwly",
      "user": "",
      "role": ""
     },
@@ -950,6 +945,13 @@
  ],
  "news": [
   {
+   "ts": 1796443152,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: fwly · Philadelphia Eagles",
+   "body": "fwly demanded out of the Philadelphia Eagles."
+  },
+  {
    "ts": 1796442133,
    "date": "Dec 4",
    "type": "Signing",
@@ -1361,14 +1363,7 @@
    "type": "Signing",
    "title": "Signing: VividExplorer3541 · San Francisco 49ers",
    "body": "VividExplorer3541 signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796354648,
-   "date": "Dec 3",
-   "type": "Demand",
-   "title": "Demand: 3kFlyShrimp · Baltimore Ravens",
-   "body": "3kFlyShrimp demanded out of the Baltimore Ravens."
   }
  ],
- "updated": "2026-12-05T03:43:40+00:00"
+ "updated": "2026-12-05T03:59:40+00:00"
 }
