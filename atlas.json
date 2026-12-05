@@ -404,7 +404,7 @@
    "color": "#008E97",
    "owner": "cartiergrief",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -421,6 +421,11 @@
     {
      "name": "c",
      "user": "coincurrencyburner",
+     "role": ""
+    },
+    {
+     "name": "kamill08",
+     "user": "",
      "role": ""
     }
    ]
@@ -912,6 +917,13 @@
  ],
  "news": [
   {
+   "ts": 1796436968,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: kamill08 · Miami Dolphins",
+   "body": "kamill08 signed with the Miami Dolphins."
+  },
+  {
    "ts": 1796434908,
    "date": "Dec 4",
    "type": "Final",
@@ -1323,14 +1335,7 @@
    "type": "Release",
    "title": "Release: xXGamingwitAustinXx · Arizona Cardinals",
    "body": "xXGamingwitAustinXx was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: Tappzzzzzzz · Arizona Cardinals",
-   "body": "Tappzzzzzzz was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T02:15:48+00:00"
+ "updated": "2026-12-05T02:17:48+00:00"
 }
