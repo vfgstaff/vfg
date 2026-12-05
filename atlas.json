@@ -788,6 +788,13 @@
  ],
  "news": [
   {
+   "ts": 1796429824,
+   "date": "Dec 4",
+   "type": "Suspension",
+   "title": "Suspension: Nicholas_isback",
+   "body": "Nicholas_isback was suspended indefinitely."
+  },
+  {
    "ts": 1796429439,
    "date": "Dec 4",
    "type": "Signing",
@@ -1199,14 +1206,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · Carolina Panthers",
    "body": "Astro3goat signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796339567,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: tiffanyvq · Carolina Panthers",
-   "body": "tiffanyvq signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-05T00:11:04+00:00"
+ "updated": "2026-12-05T00:17:04+00:00"
 }
