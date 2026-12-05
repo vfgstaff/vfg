@@ -43,7 +43,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -59,11 +59,6 @@
     },
     {
      "name": "wasoofs",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Wifebxater",
      "user": "",
      "role": ""
     },
@@ -650,7 +645,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -696,6 +691,11 @@
     },
     {
      "name": "6044gzX0",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Jayjay655778",
      "user": "",
      "role": ""
     }
@@ -939,6 +939,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796444819,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Wifebxater · Carolina Panthers",
+   "body": "Wifebxater was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796444782,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Jayjay655778 · Tampa Bay Buccaneers",
+   "body": "Jayjay655778 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796444718,
    "date": "Dec 4",
@@ -1344,21 +1358,7 @@
    "type": "Demand",
    "title": "Demand: vBestwill · New England Patriots",
    "body": "vBestwill demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796419439,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: Tayyy0009 · New England Patriots",
-   "body": "Tayyy0009 demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796419075,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Las Vegas Raiders",
-   "body": "Astro3goat signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T04:25:40+00:00"
+ "updated": "2026-12-05T04:27:40+00:00"
 }
