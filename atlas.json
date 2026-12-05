@@ -211,7 +211,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -257,6 +257,16 @@
     },
     {
      "name": "cja_u",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Broodmuh192",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "destrxyrxd",
      "user": "",
      "role": ""
     }
@@ -940,6 +950,20 @@
  ],
  "news": [
   {
+   "ts": 1796442133,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Jacksonville Jaguars",
+   "body": "destrxyrxd signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796442124,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Broodmuh192 · Jacksonville Jaguars",
+   "body": "Broodmuh192 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796439668,
    "date": "Dec 4",
    "type": "Signing",
@@ -1344,21 +1368,7 @@
    "type": "Demand",
    "title": "Demand: 3kFlyShrimp · Baltimore Ravens",
    "body": "3kFlyShrimp demanded out of the Baltimore Ravens."
-  },
-  {
-   "ts": 1796348651,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: Rob_thundercat · Los Angeles Rams",
-   "body": "Rob_thundercat signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796348169,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · San Francisco 49ers",
-   "body": "geek_67676767 signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-05T03:01:40+00:00"
+ "updated": "2026-12-05T03:43:40+00:00"
 }
