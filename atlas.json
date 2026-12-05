@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
+ "series_note": "Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.",
  "teams": [
   {
    "name": "Atlanta Falcons",
@@ -9,7 +9,7 @@
    "user": "",
    "roster": 6,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "twentyfourdreams",
@@ -564,7 +564,7 @@
    "owner": "urcasualplayer0",
    "user": "",
    "roster": 12,
-   "w": 0,
+   "w": 1,
    "l": 1,
    "players": [
     {
@@ -801,8 +801,8 @@
    "date": "By Dec 4",
    "away": "Atlanta Falcons",
    "home": "San Francisco 49ers",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 10,
@@ -961,6 +961,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796504939,
+   "date": "Dec 5",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 0-1 San Francisco 49ers",
+   "body": "Week 2. The San Francisco 49ers win."
+  },
   {
    "ts": 1796504931,
    "date": "Dec 5",
@@ -1373,14 +1380,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · Las Vegas Raiders",
    "body": "Astro3goat was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796431198,
-   "date": "Dec 4",
-   "type": "Promotion",
-   "title": "Promotion: snaples · Las Vegas Raiders",
-   "body": "snaples was named General Manager of the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T21:08:51+00:00"
+ "updated": "2026-12-05T21:08:59+00:00"
 }
