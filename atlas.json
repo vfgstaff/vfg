@@ -211,7 +211,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -262,6 +262,11 @@
     },
     {
      "name": "destrxyrxd",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Wifebxater",
      "user": "",
      "role": ""
     }
@@ -940,6 +945,13 @@
  ],
  "news": [
   {
+   "ts": 1796446310,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Jacksonville Jaguars",
+   "body": "Wifebxater signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796445789,
    "date": "Dec 4",
    "type": "Signing",
@@ -1351,14 +1363,7 @@
    "type": "Demand",
    "title": "Demand: DrD5p000 · New England Patriots",
    "body": "DrD5p000 demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796419526,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Tayyy0009 · Las Vegas Raiders",
-   "body": "Tayyy0009 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T04:43:10+00:00"
+ "updated": "2026-12-05T04:53:10+00:00"
 }
