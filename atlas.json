@@ -277,7 +277,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -333,6 +333,11 @@
     },
     {
      "name": "Megami_Sunyto",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "flooduh",
      "user": "",
      "role": ""
     }
@@ -783,6 +788,13 @@
  ],
  "news": [
   {
+   "ts": 1796429439,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: flooduh · Las Vegas Raiders",
+   "body": "flooduh signed with the Las Vegas Raiders."
+  },
+  {
    "ts": 1796428179,
    "date": "Dec 4",
    "type": "Signing",
@@ -1194,14 +1206,7 @@
    "type": "Signing",
    "title": "Signing: tiffanyvq · Carolina Panthers",
    "body": "tiffanyvq signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796338980,
-   "date": "Dec 3",
-   "type": "Franchise",
-   "title": "Arizona Cardinals claimed",
-   "body": "Tappzzzzzzz is the new Franchise Owner of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T00:03:04+00:00"
+ "updated": "2026-12-05T00:11:04+00:00"
 }
