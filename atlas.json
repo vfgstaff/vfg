@@ -430,17 +430,17 @@
      "role": "FO"
     },
     {
-     "name": "breakxu",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "c",
      "user": "coincurrencyburner",
-     "role": ""
+     "role": "GM"
     },
     {
      "name": "kamill08",
+     "user": "",
+     "role": "AC"
+    },
+    {
+     "name": "breakxu",
      "user": "",
      "role": ""
     }
@@ -935,6 +935,20 @@
  ],
  "news": [
   {
+   "ts": 1796482027,
+   "date": "Dec 5",
+   "type": "Promotion",
+   "title": "Promotion: kamill08 · Miami Dolphins",
+   "body": "kamill08 was named Assistant Coach of the Miami Dolphins."
+  },
+  {
+   "ts": 1796481999,
+   "date": "Dec 5",
+   "type": "Promotion",
+   "title": "Promotion: c · Miami Dolphins",
+   "body": "c was named General Manager of the Miami Dolphins."
+  },
+  {
    "ts": 1796453609,
    "date": "Dec 5",
    "type": "Promotion",
@@ -1339,21 +1353,7 @@
    "type": "Demand",
    "title": "Demand: cja_u · New England Patriots",
    "body": "cja_u demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796421514,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Megami_Sunyto · New England Patriots",
-   "body": "Megami_Sunyto was released by the New England Patriots."
-  },
-  {
-   "ts": 1796421456,
-   "date": "Dec 4",
-   "type": "Franchise",
-   "title": "New York Giants disbanded",
-   "body": "The New York Giants franchise was disbanded."
   }
  ],
- "updated": "2026-12-05T14:42:18+00:00"
+ "updated": "2026-12-05T14:48:18+00:00"
 }
