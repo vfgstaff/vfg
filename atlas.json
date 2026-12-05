@@ -430,7 +430,7 @@
    "color": "#002244",
    "owner": "Twizzy's owner",
    "user": "thizzinfu",
-   "roster": 2,
+   "roster": 3,
    "w": 1,
    "l": 1,
    "players": [
@@ -442,6 +442,11 @@
     {
      "name": "cte",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "oxy",
+     "user": "qzroy",
      "role": ""
     }
    ]
@@ -935,6 +940,13 @@
  ],
  "news": [
   {
+   "ts": 1796439668,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: oxy · New England Patriots",
+   "body": "oxy (qzroy) signed with the New England Patriots."
+  },
+  {
    "ts": 1796439132,
    "date": "Dec 4",
    "type": "Final",
@@ -1346,14 +1358,7 @@
    "type": "Signing",
    "title": "Signing: geek_67676767 · San Francisco 49ers",
    "body": "geek_67676767 signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796347060,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
-   "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
   }
  ],
- "updated": "2026-12-05T02:52:12+00:00"
+ "updated": "2026-12-05T03:01:30+00:00"
 }
