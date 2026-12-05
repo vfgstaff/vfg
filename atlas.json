@@ -252,7 +252,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -303,6 +303,11 @@
     },
     {
      "name": "Red123true",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "fwly",
      "user": "",
      "role": ""
     }
@@ -967,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796513188,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: fwly · Jacksonville Jaguars",
+   "body": "fwly signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796513064,
    "date": "Dec 5",
    "type": "Demand",
@@ -1378,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: Diztanced · Los Angeles Rams",
    "body": "Diztanced signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796431995,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Minij33jayt33 · Carolina Panthers",
-   "body": "Minij33jayt33 signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-05T23:24:51+00:00"
+ "updated": "2026-12-05T23:26:51+00:00"
 }
