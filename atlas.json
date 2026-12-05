@@ -645,7 +645,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 10,
+   "roster": 8,
    "w": 1,
    "l": 1,
    "players": [
@@ -676,16 +676,6 @@
     },
     {
      "name": "superanima2012",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Mewli777",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Dafishydory",
      "user": "",
      "role": ""
     },
@@ -939,6 +929,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796444289,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Dafishydory · Tampa Bay Buccaneers",
+   "body": "Dafishydory was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796444274,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Mewli777 · Tampa Bay Buccaneers",
+   "body": "Mewli777 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796444251,
    "date": "Dec 4",
@@ -1344,21 +1348,7 @@
    "type": "Signing",
    "title": "Signing: MundoAlex08 · Las Vegas Raiders",
    "body": "MundoAlex08 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796418924,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: MundoAlex08 · Los Angeles Rams",
-   "body": "MundoAlex08 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1796418912,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Las Vegas Raiders 1-0 Washington Commanders",
-   "body": "Week 2. The Las Vegas Raiders win."
   }
  ],
- "updated": "2026-12-05T04:17:40+00:00"
+ "updated": "2026-12-05T04:19:40+00:00"
 }
