@@ -615,6 +615,22 @@
    ]
   },
   {
+   "name": "Seattle Seahawks",
+   "color": "#69BE28",
+   "owner": "DimerGamingYT",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "DimerGamingYT",
+     "user": "",
+     "role": "FO"
+    }
+   ]
+  },
+  {
    "name": "Tampa Bay Buccaneers",
    "color": "#D50A0A",
    "owner": "tryempathy",
@@ -792,6 +808,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796434715,
+   "date": "Dec 4",
+   "type": "Franchise",
+   "title": "Seattle Seahawks claimed",
+   "body": "DimerGamingYT is the new Franchise Owner of the Seattle Seahawks."
+  },
   {
    "ts": 1796433687,
    "date": "Dec 4",
@@ -1204,14 +1227,7 @@
    "type": "Release",
    "title": "Release: Gumutic · Arizona Cardinals",
    "body": "Gumutic was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: ⃟ · Arizona Cardinals",
-   "body": "⃟ (pentthousee) was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T01:21:48+00:00"
+ "updated": "2026-12-05T01:39:48+00:00"
 }
