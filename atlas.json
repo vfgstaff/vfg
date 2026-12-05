@@ -524,7 +524,7 @@
    "user": "",
    "roster": 5,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Mikeandjax",
@@ -636,7 +636,7 @@
    "owner": "tryempathy",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 1,
    "players": [
     {
@@ -749,8 +749,8 @@
    "date": "By Dec 4",
    "away": "Tampa Bay Buccaneers",
    "home": "Pittsburgh Steelers",
-   "as": "",
-   "hs": ""
+   "as": 21,
+   "hs": 0
   },
   {
    "id": 7,
@@ -808,6 +808,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796434908,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: Tampa Bay Buccaneers 21-0 Pittsburgh Steelers",
+   "body": "Week 1. The Tampa Bay Buccaneers win."
+  },
   {
    "ts": 1796434715,
    "date": "Dec 4",
@@ -1220,14 +1227,7 @@
    "type": "Release",
    "title": "Release: Tappzzzzzzz · Arizona Cardinals",
    "body": "Tappzzzzzzz was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: Gumutic · Arizona Cardinals",
-   "body": "Gumutic was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T01:39:48+00:00"
+ "updated": "2026-12-05T01:41:48+00:00"
 }
