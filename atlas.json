@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -15,6 +15,11 @@
      "name": "twentyfourdreams",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "s0whatiffffwe_died",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -961,6 +966,13 @@
  ],
  "news": [
   {
+   "ts": 1796453527,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: s0whatiffffwe_died · Atlanta Falcons",
+   "body": "s0whatiffffwe_died signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1796450495,
    "date": "Dec 5",
    "type": "Franchise",
@@ -1372,14 +1384,7 @@
    "type": "Release",
    "title": "Release: Txulps · New England Patriots",
    "body": "Txulps was released by the New England Patriots."
-  },
-  {
-   "ts": 1796421180,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: fakez_2x · Carolina Panthers",
-   "body": "fakez_2x demanded out of the Carolina Panthers."
   }
  ],
- "updated": "2026-12-05T06:03:10+00:00"
+ "updated": "2026-12-05T06:52:18+00:00"
 }
