@@ -43,7 +43,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 2,
    "players": [
@@ -79,11 +79,6 @@
     },
     {
      "name": "rxhlurx",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "tiffanyvq",
      "user": "",
      "role": ""
     },
@@ -1370,5 +1365,5 @@
    "body": "loc_kk signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T05:33:10+00:00"
+ "updated": "2026-12-05T05:45:10+00:00"
 }
