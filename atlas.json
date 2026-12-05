@@ -549,42 +549,6 @@
    ]
   },
   {
-   "name": "Pittsburgh Steelers",
-   "color": "#FFB612",
-   "owner": "Mikeandjax",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "Mikeandjax",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "YT_Raxy",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "EthanwitIce",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "OOsamudiamen3",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Janix",
-     "user": "janixtheone",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "San Francisco 49ers",
    "color": "#AA0000",
    "owner": "urcasualplayer0",
@@ -1391,5 +1355,5 @@
    "body": "The New York Giants franchise was disbanded."
   }
  ],
- "updated": "2026-12-05T06:54:18+00:00"
+ "updated": "2026-12-05T14:42:18+00:00"
 }
