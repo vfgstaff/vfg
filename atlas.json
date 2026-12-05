@@ -284,7 +284,7 @@
     {
      "name": "MundoAlex08",
      "user": "",
-     "role": ""
+     "role": "HC"
     },
     {
      "name": "rook",
@@ -930,6 +930,13 @@
  ],
  "news": [
   {
+   "ts": 1796438657,
+   "date": "Dec 4",
+   "type": "Promotion",
+   "title": "Promotion: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 was named Head Coach of the Las Vegas Raiders."
+  },
+  {
    "ts": 1796438652,
    "date": "Dec 4",
    "type": "Gametime",
@@ -1341,14 +1348,7 @@
    "type": "Final",
    "title": "Final: Arizona Cardinals 0-1 New England Patriots",
    "body": "Week 2. The New England Patriots win."
-  },
-  {
-   "ts": 1796343646,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: evinbreak666 · San Francisco 49ers",
-   "body": "evinbreak666 signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-05T02:44:12+00:00"
+ "updated": "2026-12-05T02:46:13+00:00"
 }
