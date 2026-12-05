@@ -888,7 +888,7 @@
   {
    "id": 31,
    "week": 3,
-   "date": "By Dec 8",
+   "date": "Dec 5 · 9:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "Philadelphia Eagles",
    "as": "",
@@ -961,6 +961,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796508507,
+   "date": "Dec 5",
+   "type": "Gametime",
+   "title": "Gametime: Atlanta Falcons vs Philadelphia Eagles",
+   "body": "Week 3 kicks off Dec 5 · 9:00 PM CT."
+  },
   {
    "ts": 1796504939,
    "date": "Dec 5",
@@ -1373,14 +1380,7 @@
    "type": "Release",
    "title": "Release: kayd0h · Jacksonville Jaguars",
    "body": "kayd0h was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796431218,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Astro3goat · Las Vegas Raiders",
-   "body": "Astro3goat was released by the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T21:40:27+00:00"
+ "updated": "2026-12-05T22:08:27+00:00"
 }
