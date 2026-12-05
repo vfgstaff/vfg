@@ -558,7 +558,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -609,6 +609,11 @@
     },
     {
      "name": "fakez_2x",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "3kFlyShrimp",
      "user": "",
      "role": ""
     }
@@ -934,6 +939,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796447801,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: 3kFlyShrimp · San Francisco 49ers",
+   "body": "3kFlyShrimp signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796447417,
    "date": "Dec 4",
@@ -1346,14 +1358,7 @@
    "type": "Signing",
    "title": "Signing: AyyWarstar · Las Vegas Raiders",
    "body": "AyyWarstar signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796420933,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: AyyWarstar · New England Patriots",
-   "body": "AyyWarstar was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-05T05:11:10+00:00"
+ "updated": "2026-12-05T05:17:10+00:00"
 }
