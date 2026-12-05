@@ -206,7 +206,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -252,11 +252,6 @@
     },
     {
      "name": "bIassic",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "kayd0h",
      "user": "",
      "role": ""
     },
@@ -783,6 +778,13 @@
  ],
  "news": [
   {
+   "ts": 1796431473,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: kayd0h · Jacksonville Jaguars",
+   "body": "kayd0h was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796431218,
    "date": "Dec 4",
    "type": "Release",
@@ -1194,14 +1196,7 @@
    "type": "Release",
    "title": "Release: geek_67676767 · Arizona Cardinals",
    "body": "geek_67676767 was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: evinbreak666 · Arizona Cardinals",
-   "body": "evinbreak666 was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T00:40:39+00:00"
+ "updated": "2026-12-05T00:45:48+00:00"
 }
