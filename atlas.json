@@ -268,7 +268,7 @@
    "owner": "Nicholas_isback",
    "user": "",
    "roster": 12,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -432,7 +432,7 @@
    "user": "thizzinfu",
    "roster": 2,
    "w": 1,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Twizzy's owner",
@@ -731,8 +731,8 @@
    "date": "Dec 1 · 9:15 PM CT",
    "away": "New England Patriots",
    "home": "Las Vegas Raiders",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 21
   },
   {
    "id": 5,
@@ -934,6 +934,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796439132,
+   "date": "Dec 4",
+   "type": "Final",
+   "title": "Final: New England Patriots 0-21 Las Vegas Raiders",
+   "body": "Week 1. The Las Vegas Raiders win."
+  },
   {
    "ts": 1796438810,
    "date": "Dec 4",
@@ -1346,14 +1353,7 @@
    "type": "Signing",
    "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
    "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796344298,
-   "date": "Dec 3",
-   "type": "Final",
-   "title": "Final: Los Angeles Rams 1-0 Arizona Cardinals",
-   "body": "Week 1. The Los Angeles Rams win."
   }
  ],
- "updated": "2026-12-05T02:48:13+00:00"
+ "updated": "2026-12-05T02:52:12+00:00"
 }
