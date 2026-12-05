@@ -211,7 +211,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -219,11 +219,6 @@
      "name": "Awesome635635",
      "user": "",
      "role": "FO"
-    },
-    {
-     "name": "oxy",
-     "user": "qzroy",
-     "role": "AC"
     },
     {
      "name": "tinu",
@@ -881,7 +876,7 @@
   {
    "id": 33,
    "week": 4,
-   "date": "By Dec 8",
+   "date": "Dec 4 · 10:30 PM CT",
    "away": "Carolina Panthers",
    "home": "Las Vegas Raiders",
    "as": "",
@@ -934,6 +929,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796438652,
+   "date": "Dec 4",
+   "type": "Gametime",
+   "title": "Gametime: Carolina Panthers vs Las Vegas Raiders",
+   "body": "Week 4 kicks off Dec 4 · 10:30 PM CT."
+  },
+  {
+   "ts": 1796438544,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: oxy · Jacksonville Jaguars",
+   "body": "oxy (qzroy) demanded out of the Jacksonville Jaguars."
+  },
   {
    "ts": 1796436968,
    "date": "Dec 4",
@@ -1339,21 +1348,7 @@
    "type": "Signing",
    "title": "Signing: evinbreak666 · San Francisco 49ers",
    "body": "evinbreak666 signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796343624,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: Tappzzzzzzz · San Francisco 49ers",
-   "body": "Tappzzzzzzz signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: xXGamingwitAustinXx · Arizona Cardinals",
-   "body": "xXGamingwitAustinXx was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T02:27:45+00:00"
+ "updated": "2026-12-05T02:44:12+00:00"
 }
