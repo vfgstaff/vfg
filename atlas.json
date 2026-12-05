@@ -645,7 +645,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -686,11 +686,6 @@
     },
     {
      "name": "Shinybacon07907",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "6044gzX0",
      "user": "",
      "role": ""
     },
@@ -939,6 +934,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796447417,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: 6044gzX0 · Tampa Bay Buccaneers",
+   "body": "6044gzX0 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796446616,
    "date": "Dec 4",
@@ -1351,14 +1353,7 @@
    "type": "Release",
    "title": "Release: AyyWarstar · New England Patriots",
    "body": "AyyWarstar was released by the New England Patriots."
-  },
-  {
-   "ts": 1796420885,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T04:57:10+00:00"
+ "updated": "2026-12-05T05:11:10+00:00"
 }
