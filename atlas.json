@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -33,6 +33,11 @@
     },
     {
      "name": "StBreeezy",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "ailaissweet",
      "user": "",
      "role": ""
     }
@@ -79,7 +84,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 2,
    "players": [
@@ -125,11 +130,6 @@
     },
     {
      "name": "Astro3goat",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Minij33jayt33",
      "user": "",
      "role": ""
     }
@@ -563,7 +563,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -619,6 +619,11 @@
     },
     {
      "name": "3kFlyShrimp",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "31M1RI",
      "user": "",
      "role": ""
     }
@@ -956,6 +961,27 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796504749,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: 31M1RI · San Francisco 49ers",
+   "body": "31M1RI signed with the San Francisco 49ers."
+  },
+  {
+   "ts": 1796504709,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: ailaissweet · Atlanta Falcons",
+   "body": "ailaissweet signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1796504707,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: Minij33jayt33 · Carolina Panthers",
+   "body": "Minij33jayt33 was released by the Carolina Panthers."
+  },
   {
    "ts": 1796503991,
    "date": "Dec 5",
@@ -1354,28 +1380,7 @@
    "type": "Suspension",
    "title": "Suspension: Nicholas_isback",
    "body": "Nicholas_isback was suspended indefinitely."
-  },
-  {
-   "ts": 1796429439,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: flooduh · Las Vegas Raiders",
-   "body": "flooduh signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796428179,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: cja_u · Jacksonville Jaguars",
-   "body": "cja_u signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796427304,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 30-71 Philadelphia Eagles",
-   "body": "Week 2. The Philadelphia Eagles win."
   }
  ],
- "updated": "2026-12-05T20:54:58+00:00"
+ "updated": "2026-12-05T21:06:28+00:00"
 }
