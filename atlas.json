@@ -384,7 +384,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "47stars",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Diztancedd",
      "user": "",
      "role": ""
     }
@@ -967,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796513759,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Diztancedd · Los Angeles Rams",
+   "body": "Diztancedd signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1796513617,
    "date": "Dec 5",
    "type": "Release",
@@ -1378,14 +1390,7 @@
    "type": "Final",
    "title": "Final: Tampa Bay Buccaneers 21-0 Pittsburgh Steelers",
    "body": "Week 1. The Tampa Bay Buccaneers win."
-  },
-  {
-   "ts": 1796434715,
-   "date": "Dec 4",
-   "type": "Franchise",
-   "title": "Seattle Seahawks claimed",
-   "body": "DimerGamingYT is the new Franchise Owner of the Seattle Seahawks."
   }
  ],
- "updated": "2026-12-05T23:34:51+00:00"
+ "updated": "2026-12-05T23:36:51+00:00"
 }
