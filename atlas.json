@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -28,6 +28,11 @@
     },
     {
      "name": "5A1vS",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "StBreeezy",
      "user": "",
      "role": ""
     }
@@ -950,6 +955,13 @@
  ],
  "news": [
   {
+   "ts": 1796503991,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: StBreeezy · Atlanta Falcons",
+   "body": "StBreeezy signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1796503101,
    "date": "Dec 5",
    "type": "Signing",
@@ -1361,14 +1373,7 @@
    "type": "Final",
    "title": "Final: Tampa Bay Buccaneers 30-71 Philadelphia Eagles",
    "body": "Week 2. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1796426125,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: fakez_2x · San Francisco 49ers",
-   "body": "fakez_2x signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-05T20:39:17+00:00"
+ "updated": "2026-12-05T20:53:17+00:00"
 }
