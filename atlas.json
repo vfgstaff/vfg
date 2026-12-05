@@ -206,7 +206,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -222,11 +222,6 @@
     },
     {
      "name": "123Dontmindme12",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "zerofearzzz7",
      "user": "",
      "role": ""
     },
@@ -940,6 +935,13 @@
  ],
  "news": [
   {
+   "ts": 1796445470,
+   "date": "Dec 4",
+   "type": "Demand",
+   "title": "Demand: zerofearzzz7 · Jacksonville Jaguars",
+   "body": "zerofearzzz7 demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796445220,
    "date": "Dec 4",
    "type": "Final",
@@ -1351,14 +1353,7 @@
    "type": "Signing",
    "title": "Signing: vBestwill · Las Vegas Raiders",
    "body": "vBestwill signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796419490,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: vBestwill · New England Patriots",
-   "body": "vBestwill demanded out of the New England Patriots."
   }
  ],
- "updated": "2026-12-05T04:33:40+00:00"
+ "updated": "2026-12-05T04:39:40+00:00"
 }
