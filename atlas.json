@@ -193,7 +193,7 @@
    "user": "",
    "roster": 9,
    "w": 0,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "tezslar",
@@ -370,7 +370,7 @@
    "owner": "benmosetablet",
    "user": "",
    "roster": 9,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -810,8 +810,8 @@
    "date": "By Dec 4",
    "away": "Los Angeles Rams",
    "home": "Houston Texans",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 11,
@@ -961,6 +961,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796504931,
+   "date": "Dec 5",
+   "type": "Final",
+   "title": "Final: Los Angeles Rams 1-0 Houston Texans",
+   "body": "Week 2. The Los Angeles Rams win."
+  },
   {
    "ts": 1796504749,
    "date": "Dec 5",
@@ -1373,14 +1380,7 @@
    "type": "Promotion",
    "title": "Promotion: snaples · Las Vegas Raiders",
    "body": "snaples was named General Manager of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796429824,
-   "date": "Dec 4",
-   "type": "Suspension",
-   "title": "Suspension: Nicholas_isback",
-   "body": "Nicholas_isback was suspended indefinitely."
   }
  ],
- "updated": "2026-12-05T21:06:28+00:00"
+ "updated": "2026-12-05T21:08:51+00:00"
 }
