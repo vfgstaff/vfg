@@ -507,7 +507,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -558,11 +558,6 @@
     },
     {
      "name": "Mrcolor33",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "fwly",
      "user": "",
      "role": ""
     }
@@ -971,6 +966,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796513064,
+   "date": "Dec 5",
+   "type": "Demand",
+   "title": "Demand: fwly · Philadelphia Eagles",
+   "body": "fwly demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796509020,
    "date": "Dec 5",
@@ -1383,14 +1385,7 @@
    "type": "Signing",
    "title": "Signing: Minij33jayt33 · Carolina Panthers",
    "body": "Minij33jayt33 signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796431879,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Txulps · Las Vegas Raiders",
-   "body": "Txulps signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T23:08:27+00:00"
+ "updated": "2026-12-05T23:24:51+00:00"
 }
