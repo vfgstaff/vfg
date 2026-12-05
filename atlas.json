@@ -273,6 +273,72 @@
    ]
   },
   {
+   "name": "Las Vegas Raiders",
+   "color": "#A5ACAF",
+   "owner": "Nicholas_isback",
+   "user": "",
+   "roster": 11,
+   "w": 1,
+   "l": 0,
+   "players": [
+    {
+     "name": "Nicholas_isback",
+     "user": "",
+     "role": "FO"
+    },
+    {
+     "name": "MundoAlex08",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "rook",
+     "user": "rookvq",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "AyyWarstar",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Megami_Sunyto",
+     "user": "",
+     "role": ""
+    }
+   ]
+  },
+  {
    "name": "Los Angeles Rams",
    "color": "#003594",
    "owner": "benmosetablet",
@@ -1137,5 +1203,5 @@
    "body": "Tappzzzzzzz is the new Franchise Owner of the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-04T23:51:04+00:00"
+ "updated": "2026-12-05T00:03:04+00:00"
 }
