@@ -645,7 +645,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -686,11 +686,6 @@
     },
     {
      "name": "Dafishydory",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "stopsuspendingme67",
      "user": "",
      "role": ""
     },
@@ -944,6 +939,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796444251,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: stopsuspendingme67 · Tampa Bay Buccaneers",
+   "body": "stopsuspendingme67 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796444023,
    "date": "Dec 4",
@@ -1356,14 +1358,7 @@
    "type": "Final",
    "title": "Final: Las Vegas Raiders 1-0 Washington Commanders",
    "body": "Week 2. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1796409851,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Astro3goat · Carolina Panthers",
-   "body": "Astro3goat was released by the Carolina Panthers."
   }
  ],
- "updated": "2026-12-05T04:15:40+00:00"
+ "updated": "2026-12-05T04:17:40+00:00"
 }
