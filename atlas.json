@@ -277,7 +277,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -287,6 +287,11 @@
      "role": "FO"
     },
     {
+     "name": "snaples",
+     "user": "",
+     "role": "GM"
+    },
+    {
      "name": "MundoAlex08",
      "user": "",
      "role": ""
@@ -294,11 +299,6 @@
     {
      "name": "rook",
      "user": "rookvq",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
      "role": ""
     },
     {
@@ -323,11 +323,6 @@
     },
     {
      "name": "loc_kk",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "snaples",
      "user": "",
      "role": ""
     },
@@ -788,6 +783,20 @@
  ],
  "news": [
   {
+   "ts": 1796431218,
+   "date": "Dec 4",
+   "type": "Release",
+   "title": "Release: Astro3goat · Las Vegas Raiders",
+   "body": "Astro3goat was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796431198,
+   "date": "Dec 4",
+   "type": "Promotion",
+   "title": "Promotion: snaples · Las Vegas Raiders",
+   "body": "snaples was named General Manager of the Las Vegas Raiders."
+  },
+  {
    "ts": 1796429824,
    "date": "Dec 4",
    "type": "Suspension",
@@ -1192,21 +1201,7 @@
    "type": "Release",
    "title": "Release: evinbreak666 · Arizona Cardinals",
    "body": "evinbreak666 was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Franchise",
-   "title": "Arizona Cardinals disbanded",
-   "body": "The Arizona Cardinals franchise was disbanded."
-  },
-  {
-   "ts": 1796340491,
-   "date": "Dec 3",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Carolina Panthers",
-   "body": "Astro3goat signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-05T00:17:04+00:00"
+ "updated": "2026-12-05T00:40:39+00:00"
 }
