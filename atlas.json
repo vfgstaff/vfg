@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -15,6 +15,11 @@
      "name": "twentyfourdreams",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "Alteriormotivve",
+     "user": "",
+     "role": "GM"
     },
     {
      "name": "s0whatiffffwe_died",
@@ -966,6 +971,20 @@
  ],
  "news": [
   {
+   "ts": 1796453609,
+   "date": "Dec 5",
+   "type": "Promotion",
+   "title": "Promotion: Alteriormotivve · Atlanta Falcons",
+   "body": "Alteriormotivve was named General Manager of the Atlanta Falcons."
+  },
+  {
+   "ts": 1796453542,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Alteriormotivve · Atlanta Falcons",
+   "body": "Alteriormotivve signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1796453527,
    "date": "Dec 5",
    "type": "Signing",
@@ -1370,21 +1389,7 @@
    "type": "Franchise",
    "title": "New York Giants disbanded",
    "body": "The New York Giants franchise was disbanded."
-  },
-  {
-   "ts": 1796421241,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: snaples · New England Patriots",
-   "body": "snaples was released by the New England Patriots."
-  },
-  {
-   "ts": 1796421241,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Txulps · New England Patriots",
-   "body": "Txulps was released by the New England Patriots."
   }
  ],
- "updated": "2026-12-05T06:52:18+00:00"
+ "updated": "2026-12-05T06:54:18+00:00"
 }
