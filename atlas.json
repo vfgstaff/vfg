@@ -348,7 +348,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -394,6 +394,11 @@
     },
     {
      "name": "47stars",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Diztanced",
      "user": "",
      "role": ""
     }
@@ -787,6 +792,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796433687,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Diztanced · Los Angeles Rams",
+   "body": "Diztanced signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796431995,
    "date": "Dec 4",
@@ -1199,14 +1211,7 @@
    "type": "Release",
    "title": "Release: ⃟ · Arizona Cardinals",
    "body": "⃟ (pentthousee) was released by the Arizona Cardinals."
-  },
-  {
-   "ts": 1796343322,
-   "date": "Dec 3",
-   "type": "Release",
-   "title": "Release: yearnmiah · Arizona Cardinals",
-   "body": "yearnmiah was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T00:53:48+00:00"
+ "updated": "2026-12-05T01:21:48+00:00"
 }
