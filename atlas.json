@@ -614,7 +614,7 @@
    "color": "#69BE28",
    "owner": "DimerGamingYT",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -622,6 +622,11 @@
      "name": "DimerGamingYT",
      "user": "",
      "role": "FO"
+    },
+    {
+     "name": "kayd0h",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -929,6 +934,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796438810,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: kayd0h · Seattle Seahawks",
+   "body": "kayd0h signed with the Seattle Seahawks."
+  },
   {
    "ts": 1796438657,
    "date": "Dec 4",
@@ -1341,14 +1353,7 @@
    "type": "Final",
    "title": "Final: Los Angeles Rams 1-0 Arizona Cardinals",
    "body": "Week 1. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1796344295,
-   "date": "Dec 3",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 0-1 New England Patriots",
-   "body": "Week 2. The New England Patriots win."
   }
  ],
- "updated": "2026-12-05T02:46:13+00:00"
+ "updated": "2026-12-05T02:48:13+00:00"
 }
