@@ -428,14 +428,14 @@
   {
    "name": "New England Patriots",
    "color": "#002244",
-   "owner": "Twizzy's owner",
+   "owner": "The False Fl Hero",
    "user": "thizzinfu",
    "roster": 3,
    "w": 1,
    "l": 1,
    "players": [
     {
-     "name": "Twizzy's owner",
+     "name": "The False Fl Hero",
      "user": "thizzinfu",
      "role": "FO"
     },
@@ -1360,5 +1360,5 @@
    "body": "AyyWarstar signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T05:17:10+00:00"
+ "updated": "2026-12-05T05:23:10+00:00"
 }
