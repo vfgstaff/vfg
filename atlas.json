@@ -619,7 +619,7 @@
    "color": "#69BE28",
    "owner": "DimerGamingYT",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -630,6 +630,11 @@
     },
     {
      "name": "kayd0h",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Tandon02",
      "user": "",
      "role": ""
     }
@@ -939,6 +944,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796444023,
+   "date": "Dec 4",
+   "type": "Signing",
+   "title": "Signing: Tandon02 · Seattle Seahawks",
+   "body": "Tandon02 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1796443291,
    "date": "Dec 4",
@@ -1351,14 +1363,7 @@
    "type": "Release",
    "title": "Release: Astro3goat · Carolina Panthers",
    "body": "Astro3goat was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796408130,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Houston Texans 0-40 Jacksonville Jaguars",
-   "body": "Week 1. The Jacksonville Jaguars win."
   }
  ],
- "updated": "2026-12-05T04:01:40+00:00"
+ "updated": "2026-12-05T04:15:40+00:00"
 }
