@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "",
+ "series_note": "Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.",
  "teams": [
   {
    "name": "Baltimore Ravens",
@@ -697,7 +697,134 @@
    ]
   }
  ],
- "games": [],
+ "games": [
+  {
+   "id": 25,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "Pittsburgh Steelers",
+   "home": "Baltimore Ravens",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 26,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "New England Patriots",
+   "home": "Carolina Panthers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 27,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "Miami Dolphins",
+   "home": "Green Bay Packers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 28,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "Las Vegas Raiders",
+   "home": "Houston Texans",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 29,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 30,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "Seattle Seahawks",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 31,
+   "week": 3,
+   "date": "By Dec 8",
+   "away": "San Francisco 49ers",
+   "home": "Philadelphia Eagles",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 32,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Baltimore Ravens",
+   "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 33,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Carolina Panthers",
+   "home": "Las Vegas Raiders",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 34,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Green Bay Packers",
+   "home": "San Francisco 49ers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 35,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Los Angeles Rams",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 36,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Houston Texans",
+   "home": "Tampa Bay Buccaneers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 37,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Philadelphia Eagles",
+   "home": "Miami Dolphins",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 38,
+   "week": 4,
+   "date": "By Dec 8",
+   "away": "Pittsburgh Steelers",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  }
+ ],
  "news": [
   {
    "ts": 1796436968,
@@ -1120,5 +1247,5 @@
    "body": "evinbreak666 was released by the Arizona Cardinals."
   }
  ],
- "updated": "2026-12-05T02:19:48+00:00"
+ "updated": "2026-12-05T02:21:13+00:00"
 }
