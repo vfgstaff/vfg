@@ -252,7 +252,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -298,6 +298,11 @@
     },
     {
      "name": "destrxyrxd",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Red123true",
      "user": "",
      "role": ""
     }
@@ -1387,5 +1392,5 @@
    "body": "Txulps signed with the Las Vegas Raiders."
   }
  ],
- "updated": "2026-12-05T22:50:27+00:00"
+ "updated": "2026-12-05T23:08:27+00:00"
 }
