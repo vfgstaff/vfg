@@ -945,6 +945,41 @@
  ],
  "news": [
   {
+   "ts": 1796500346,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: Janix · Pittsburgh Steelers",
+   "body": "Janix (janixtheone) was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796500346,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: OOsamudiamen3 · Pittsburgh Steelers",
+   "body": "OOsamudiamen3 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796500346,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: EthanwitIce · Pittsburgh Steelers",
+   "body": "EthanwitIce was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796500346,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: YT_Raxy · Pittsburgh Steelers",
+   "body": "YT_Raxy was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1796500346,
+   "date": "Dec 5",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers disbanded",
+   "body": "The Pittsburgh Steelers franchise was disbanded."
+  },
+  {
    "ts": 1796499774,
    "date": "Dec 5",
    "type": "Signing",
@@ -1328,42 +1363,7 @@
    "type": "Signing",
    "title": "Signing: c · Miami Dolphins",
    "body": "c (coincurrencyburner) signed with the Miami Dolphins."
-  },
-  {
-   "ts": 1796425342,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: breakxu · Miami Dolphins",
-   "body": "breakxu signed with the Miami Dolphins."
-  },
-  {
-   "ts": 1796425079,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Jacksonville Jaguars",
-   "body": "Zazbug59 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796423757,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: kayd0h · Jacksonville Jaguars",
-   "body": "kayd0h signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796423668,
-   "date": "Dec 4",
-   "type": "Franchise",
-   "title": "Detroit Lions disbanded",
-   "body": "The Detroit Lions franchise was disbanded."
-  },
-  {
-   "ts": 1796423623,
-   "date": "Dec 4",
-   "type": "Franchise",
-   "title": "Miami Dolphins claimed",
-   "body": "cartiergrief is the new Franchise Owner of the Miami Dolphins."
   }
  ],
- "updated": "2026-12-05T19:44:15+00:00"
+ "updated": "2026-12-05T19:52:34+00:00"
 }
