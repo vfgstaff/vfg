@@ -953,6 +953,8 @@
    "hs": ""
   }
  ],
+ "playoffs": null,
+ "hall_of_fame": [],
  "news": [
   {
    "ts": 1796503991,
@@ -1375,5 +1377,5 @@
    "body": "Week 2. The Philadelphia Eagles win."
   }
  ],
- "updated": "2026-12-05T20:53:17+00:00"
+ "updated": "2026-12-05T20:54:58+00:00"
 }
