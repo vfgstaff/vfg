@@ -257,7 +257,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -273,11 +273,6 @@
     },
     {
      "name": "Deadgoofys9",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Ybxkame",
      "user": "",
      "role": ""
     },
@@ -967,6 +962,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796527539,
+   "date": "Dec 5",
+   "type": "Demand",
+   "title": "Demand: Ybxkame · Jacksonville Jaguars",
+   "body": "Ybxkame demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796527280,
    "date": "Dec 5",
    "type": "Release",
@@ -1378,14 +1380,7 @@
    "type": "Release",
    "title": "Release: stopsuspendingme67 · Tampa Bay Buccaneers",
    "body": "stopsuspendingme67 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796444023,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Tandon02 · Seattle Seahawks",
-   "body": "Tandon02 signed with the Seattle Seahawks."
   }
  ],
- "updated": "2026-12-06T03:22:23+00:00"
+ "updated": "2026-12-06T03:26:23+00:00"
 }
