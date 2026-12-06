@@ -435,7 +435,7 @@
    "color": "#008E97",
    "owner": "cartiergrief",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -457,6 +457,11 @@
     {
      "name": "breakxu",
      "user": "",
+     "role": ""
+    },
+    {
+     "name": "zb",
+     "user": "zachballa",
      "role": ""
     }
    ]
@@ -962,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796573663,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: zb · Miami Dolphins",
+   "body": "zb (zachballa) signed with the Miami Dolphins."
+  },
+  {
    "ts": 1796541959,
    "date": "Dec 6",
    "type": "Demand",
@@ -1373,14 +1385,7 @@
    "type": "Demand",
    "title": "Demand: zerofearzzz7 · Jacksonville Jaguars",
    "body": "zerofearzzz7 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796445220,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Philadelphia Eagles 39-32 San Francisco 49ers",
-   "body": "Week 1. The Philadelphia Eagles win."
   }
  ],
- "updated": "2026-12-06T15:58:00+00:00"
+ "updated": "2026-12-06T16:16:00+00:00"
 }
