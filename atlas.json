@@ -257,7 +257,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -268,11 +268,6 @@
     },
     {
      "name": "tinu",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "123Dontmindme12",
      "user": "",
      "role": ""
     },
@@ -977,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796523253,
+   "date": "Dec 5",
+   "type": "Demand",
+   "title": "Demand: 123Dontmindme12 · Jacksonville Jaguars",
+   "body": "123Dontmindme12 demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796520242,
    "date": "Dec 5",
    "type": "Signing",
@@ -1388,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: destrxyrxd · Jacksonville Jaguars",
    "body": "destrxyrxd signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796442124,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Broodmuh192 · Jacksonville Jaguars",
-   "body": "Broodmuh192 signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-06T01:56:23+00:00"
+ "updated": "2026-12-06T02:14:23+00:00"
 }
