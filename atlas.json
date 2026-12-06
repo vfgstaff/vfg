@@ -908,7 +908,7 @@
    "id": 32,
    "week": 4,
    "date": "By Dec 8",
-   "away": "Baltimore Ravens",
+   "away": "Houston Texans",
    "home": "Seattle Seahawks",
    "as": "",
    "hs": ""
@@ -944,7 +944,7 @@
    "id": 36,
    "week": 4,
    "date": "By Dec 8",
-   "away": "Houston Texans",
+   "away": "Baltimore Ravens",
    "home": "Tampa Bay Buccaneers",
    "as": "",
    "hs": ""
@@ -1392,5 +1392,5 @@
    "body": "Week 1. The Tampa Bay Buccaneers win."
   }
  ],
- "updated": "2026-12-06T00:20:27+00:00"
+ "updated": "2026-12-06T00:29:07+00:00"
 }
