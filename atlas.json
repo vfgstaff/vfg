@@ -962,6 +962,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796528143,
+   "date": "Dec 5",
+   "type": "Demand",
+   "title": "Demand: TheTrollageBoy · Philadelphia Eagles",
+   "body": "TheTrollageBoy demanded out of the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796528097,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: cja_u",
+   "body": "cja_u was suspended indefinitely."
+  },
+  {
    "ts": 1796527539,
    "date": "Dec 5",
    "type": "Demand",
@@ -1366,21 +1380,7 @@
    "type": "Release",
    "title": "Release: Dafishydory · Tampa Bay Buccaneers",
    "body": "Dafishydory was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796444274,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Mewli777 · Tampa Bay Buccaneers",
-   "body": "Mewli777 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796444251,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: stopsuspendingme67 · Tampa Bay Buccaneers",
-   "body": "stopsuspendingme67 was released by the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T03:26:23+00:00"
+ "updated": "2026-12-06T03:36:23+00:00"
 }
