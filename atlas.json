@@ -972,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796524996,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: cja_u",
+   "body": "cja_u was suspended indefinitely."
+  },
+  {
    "ts": 1796523942,
    "date": "Dec 5",
    "type": "Suspension",
@@ -1383,14 +1390,7 @@
    "type": "Demand",
    "title": "Demand: Idotsfrl · Los Angeles Rams",
    "body": "Idotsfrl demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1796443152,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: fwly · Philadelphia Eagles",
-   "body": "fwly demanded out of the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-06T02:26:23+00:00"
+ "updated": "2026-12-06T02:44:23+00:00"
 }
