@@ -323,7 +323,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 9,
    "w": 4,
    "l": 0,
    "players": [
@@ -368,17 +368,7 @@
      "role": ""
     },
     {
-     "name": "snaples",
-     "user": "",
-     "role": ""
-    },
-    {
      "name": "flooduh",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Txulps",
      "user": "",
      "role": ""
     }
@@ -971,7 +961,7 @@
   {
    "id": 38,
    "week": 4,
-   "date": "By Dec 8",
+   "date": "Dec 6 · 8:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "New England Patriots",
    "as": "",
@@ -981,6 +971,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796598750,
+   "date": "Dec 6",
+   "type": "Gametime",
+   "title": "Gametime: Atlanta Falcons vs New England Patriots",
+   "body": "Week 4 kicks off Dec 6 · 8:00 PM CT."
+  },
   {
    "ts": 1796596262,
    "date": "Dec 6",
@@ -1393,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · New England Patriots",
    "body": "Idotsfrl signed with the New England Patriots."
-  },
-  {
-   "ts": 1796447801,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: 3kFlyShrimp · San Francisco 49ers",
-   "body": "3kFlyShrimp signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-06T23:04:30+00:00"
+ "updated": "2026-12-06T23:12:30+00:00"
 }
