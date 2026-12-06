@@ -379,7 +379,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -430,6 +430,11 @@
     },
     {
      "name": "tryme236",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "123Dontmindme12",
      "user": "",
      "role": ""
     }
@@ -967,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796530529,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: 123Dontmindme12 · Los Angeles Rams",
+   "body": "123Dontmindme12 signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1796529876,
    "date": "Dec 5",
    "type": "Signing",
@@ -1378,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: 6044gzX0 · Tampa Bay Buccaneers",
    "body": "6044gzX0 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796444693,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: fwly · Philadelphia Eagles",
-   "body": "fwly signed with the Philadelphia Eagles."
   }
  ],
- "updated": "2026-12-06T04:06:23+00:00"
+ "updated": "2026-12-06T04:16:23+00:00"
 }
