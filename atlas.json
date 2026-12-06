@@ -659,7 +659,7 @@
    "color": "#69BE28",
    "owner": "DimerGamingYT",
    "user": "",
-   "roster": 4,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -675,11 +675,6 @@
     },
     {
      "name": "Tandon02",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "HalerFries_821",
      "user": "",
      "role": ""
     }
@@ -1407,5 +1402,5 @@
    "body": "3kFlyShrimp signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-06T22:32:00+00:00"
+ "updated": "2026-12-06T22:34:00+00:00"
 }
