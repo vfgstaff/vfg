@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 0,
    "players": [
@@ -283,11 +283,6 @@
     },
     {
      "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "destrxyrxd",
      "user": "",
      "role": ""
     },
@@ -967,6 +962,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796541959,
+   "date": "Dec 6",
+   "type": "Demand",
+   "title": "Demand: destrxyrxd · Jacksonville Jaguars",
+   "body": "destrxyrxd demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796535601,
    "date": "Dec 5",
    "type": "Release",
@@ -1378,14 +1380,7 @@
    "type": "Final",
    "title": "Final: Philadelphia Eagles 39-32 San Francisco 49ers",
    "body": "Week 1. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1796445100,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Carolina Panthers 38-49 Las Vegas Raiders",
-   "body": "Week 4. The Las Vegas Raiders win."
   }
  ],
- "updated": "2026-12-06T07:16:00+00:00"
+ "updated": "2026-12-06T07:26:00+00:00"
 }
