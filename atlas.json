@@ -89,7 +89,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 2,
    "players": [
@@ -135,11 +135,6 @@
     },
     {
      "name": "Astro3goat",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "tiffanyvq",
      "user": "",
      "role": ""
     }
@@ -1397,5 +1392,5 @@
    "body": "Week 1. The Tampa Bay Buccaneers win."
   }
  ],
- "updated": "2026-12-06T00:06:26+00:00"
+ "updated": "2026-12-06T00:20:27+00:00"
 }
