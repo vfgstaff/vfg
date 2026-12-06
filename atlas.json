@@ -880,7 +880,7 @@
   {
    "id": 29,
    "week": 3,
-   "date": "By Dec 8",
+   "date": "Dec 5 · 9:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Jacksonville Jaguars",
    "as": "",
@@ -971,6 +971,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796517863,
+   "date": "Dec 5",
+   "type": "Gametime",
+   "title": "Gametime: Las Vegas Raiders vs Jacksonville Jaguars",
+   "body": "Week 3 kicks off Dec 5 · 9:00 PM CT."
+  },
   {
    "ts": 1796513759,
    "date": "Dec 5",
@@ -1383,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: kamill08 · Miami Dolphins",
    "body": "kamill08 signed with the Miami Dolphins."
-  },
-  {
-   "ts": 1796434908,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 21-0 Pittsburgh Steelers",
-   "body": "Week 1. The Tampa Bay Buccaneers win."
   }
  ],
- "updated": "2026-12-06T00:30:24+00:00"
+ "updated": "2026-12-06T00:44:23+00:00"
 }
