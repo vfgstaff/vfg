@@ -972,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796519638,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: cja_u",
+   "body": "cja_u was suspended indefinitely."
+  },
+  {
    "ts": 1796518512,
    "date": "Dec 5",
    "type": "Suspension",
@@ -1383,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: oxy · New England Patriots",
    "body": "oxy (qzroy) signed with the New England Patriots."
-  },
-  {
-   "ts": 1796439132,
-   "date": "Dec 4",
-   "type": "Final",
-   "title": "Final: New England Patriots 0-21 Las Vegas Raiders",
-   "body": "Week 1. The Las Vegas Raiders win."
   }
  ],
- "updated": "2026-12-06T00:56:23+00:00"
+ "updated": "2026-12-06T01:14:23+00:00"
 }
