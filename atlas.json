@@ -972,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796518026,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: Tankyfrfrf",
+   "body": "Tankyfrfrf was suspended indefinitely."
+  },
+  {
    "ts": 1796517863,
    "date": "Dec 5",
    "type": "Gametime",
@@ -1383,14 +1390,7 @@
    "type": "Demand",
    "title": "Demand: oxy · Jacksonville Jaguars",
    "body": "oxy (qzroy) demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796436968,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: kamill08 · Miami Dolphins",
-   "body": "kamill08 signed with the Miami Dolphins."
   }
  ],
- "updated": "2026-12-06T00:44:23+00:00"
+ "updated": "2026-12-06T00:48:23+00:00"
 }
