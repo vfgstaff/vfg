@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 2,
    "l": 0,
    "players": [
@@ -293,11 +293,6 @@
     },
     {
      "name": "fwly",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "cja_u",
      "user": "",
      "role": ""
     }
@@ -1392,5 +1387,5 @@
    "body": "zerofearzzz7 signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-06T16:56:00+00:00"
+ "updated": "2026-12-06T17:00:00+00:00"
 }
