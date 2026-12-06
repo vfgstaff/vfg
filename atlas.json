@@ -379,7 +379,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -410,11 +410,6 @@
     },
     {
      "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Rob_thundercat",
      "user": "",
      "role": ""
     },
@@ -972,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796535601,
+   "date": "Dec 5",
+   "type": "Release",
+   "title": "Release: Rob_thundercat · Los Angeles Rams",
+   "body": "Rob_thundercat was released by the Los Angeles Rams."
+  },
+  {
    "ts": 1796533966,
    "date": "Dec 5",
    "type": "Signing",
@@ -1383,14 +1385,7 @@
    "type": "Final",
    "title": "Final: Carolina Panthers 38-49 Las Vegas Raiders",
    "body": "Week 4. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1796444819,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Wifebxater · Carolina Panthers",
-   "body": "Wifebxater was released by the Carolina Panthers."
   }
  ],
- "updated": "2026-12-06T05:34:57+00:00"
+ "updated": "2026-12-06T05:40:37+00:00"
 }
