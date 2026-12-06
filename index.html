@@ -798,7 +798,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
   <div class="wkin"><div><p class="sm" id="wkRange"></p><div class="days" id="wkDays"></div><p class="sm">Outlined: today &middot; Dot: VFG game day</p></div>
   <div><p class="lbl">Ongoing &amp; upcoming</p><div id="wkEv"></div></div></div></div>
  <div class="box"><div class="bh"><h3>around the league</h3><span class="sm" id="ssnTag">S4 &middot; new season</span></div>
-  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 4 &middot; &#10052; HOLIDAY SEASON</small><b>Series 1 is underway</b><span>16 franchises, one title, a 100K Robux prize. Weeks 1 and 2 must be played by December 4.</span><em>See the schedule &rarr;</em></a>
+  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 4 &middot; &#10052; HOLIDAY SEASON</small><b>Series 2 is underway</b><span>16 franchises, one title, a 100K Robux prize. Weeks 3 and 4 must be played by December 8.</span><em>See the schedule &rarr;</em></a>
   <div class="tiles" id="tiles"></div></div>
  <a class="tw" href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg><div><small>WATCH LIVE</small><b>VFG on Twitch</b><span>Game nights, highlights and VFG Bowl streams at twitch.tv/vfgstaff.</span></div><em>WATCH ON TWITCH &rarr;</em></a>
  <div class="sec"><div class="sph"><h3 id="spTitle">player of the series</h3><small class="sm" id="spNote"></small><div class="filter sptab" id="spTab"><button data-v="series" aria-pressed="true">Player of the series</button><button data-v="season" aria-pressed="false">Season race</button></div></div><div class="spot" id="spot"></div><div id="spPast"></div></div>
@@ -824,7 +824,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 
 <!-- SCHEDULE -->
 <section class="page band" id="p-schedule"><div class="wrap">
- <div class="head"><div><h2>Season 4 schedule</h2><p>Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CST.</p></div></div>
+ <div class="head"><div><h2>Season 4 schedule</h2><p>Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.</p></div></div>
  <div id="sched"></div>
 </div></section>
 
@@ -1003,6 +1003,7 @@ const VFG = {
   playoffSpots: 0,
   events: [                 // home page "this week" panel: name, first day, last day (YYYY-MM-DD)
     {name:"Series 1 · Weeks 1 and 2", start:"2026-12-01", end:"2026-12-04"},
+    {name:"Series 2 · Weeks 3 and 4", start:"2026-12-05", end:"2026-12-08"},
   ],
   series: {name:"Series 1", baseline:null},   // Player of the series. baseline = stat totals when the series started (null = start of season)
   seriesWinners: [                // past Player of the series winners, newest first: {series:"Series 1", name:"", team:"KC", pts:0}
