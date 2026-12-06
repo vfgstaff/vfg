@@ -94,7 +94,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 2,
    "players": [
@@ -140,6 +140,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Deadgoofys9",
      "user": "",
      "role": ""
     }
@@ -967,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796533966,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: Deadgoofys9 · Carolina Panthers",
+   "body": "Deadgoofys9 signed with the Carolina Panthers."
+  },
+  {
    "ts": 1796532956,
    "date": "Dec 5",
    "type": "Demand",
@@ -1378,14 +1390,7 @@
    "type": "Release",
    "title": "Release: Wifebxater · Carolina Panthers",
    "body": "Wifebxater was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796444782,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Jayjay655778 · Tampa Bay Buccaneers",
-   "body": "Jayjay655778 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T05:11:34+00:00"
+ "updated": "2026-12-06T05:13:34+00:00"
 }
