@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 1,
    "l": 1,
    "players": [
@@ -43,6 +43,11 @@
     },
     {
      "name": "Missingspray",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "snowcutiee0",
      "user": "",
      "role": ""
     }
@@ -972,6 +977,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796520242,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: snowcutiee0 · Atlanta Falcons",
+   "body": "snowcutiee0 signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1796519638,
    "date": "Dec 5",
    "type": "Suspension",
@@ -1383,14 +1395,7 @@
    "type": "Signing",
    "title": "Signing: Broodmuh192 · Jacksonville Jaguars",
    "body": "Broodmuh192 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796439668,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: oxy · New England Patriots",
-   "body": "oxy (qzroy) signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-06T01:14:23+00:00"
+ "updated": "2026-12-06T01:24:23+00:00"
 }
