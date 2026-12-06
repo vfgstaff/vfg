@@ -252,7 +252,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -308,6 +308,11 @@
     },
     {
      "name": "fwly",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "cja_u",
      "user": "",
      "role": ""
     }
@@ -573,7 +578,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -581,11 +586,6 @@
      "name": "urcasualplayer0",
      "user": "",
      "role": "FO"
-    },
-    {
-     "name": "Tankyfrfrf",
-     "user": "",
-     "role": "GM"
     },
     {
      "name": "AGB_tfue",
@@ -1392,5 +1392,5 @@
    "body": "oxy (qzroy) demanded out of the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-06T00:48:23+00:00"
+ "updated": "2026-12-06T00:50:23+00:00"
 }
