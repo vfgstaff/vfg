@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 2,
    "l": 0,
    "players": [
@@ -293,6 +293,11 @@
     },
     {
      "name": "fwly",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "starboycreed123",
      "user": "",
      "role": ""
     }
@@ -967,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796579651,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: starboycreed123 · Jacksonville Jaguars",
+   "body": "starboycreed123 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796576110,
    "date": "Dec 6",
    "type": "Signing",
@@ -1378,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Jacksonville Jaguars",
    "body": "Wifebxater signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796445789,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: zerofearzzz7 · Carolina Panthers",
-   "body": "zerofearzzz7 signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-06T17:32:00+00:00"
+ "updated": "2026-12-06T17:56:00+00:00"
 }
