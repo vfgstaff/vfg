@@ -1482,6 +1482,19 @@ function ptsOf(pos,r){ const k={QBs:"QB",WRs:"WR",TEs:"TE",OLs:"OL",DEFs:"DEF"}[
 const TABN = {QBs:"Passing",WRs:"Receiving",TEs:"Tight ends",OLs:"Offensive line",DEFs:"Defense",Kickers:"Kicking"};
 const numF = v => typeof v==="number" ? v.toLocaleString() : v;
 const HOW = `<details class="ahow"><summary>How the races are scored</summary><ul><li>QB: passing yards ÷ 20 + TD × 4 − INT × 3</li><li>WR and TE: catches × 0.5 + yards ÷ 10 + TD × 6</li><li>Defense (DPOY): tackles + INT × 5 + defensive TD × 6 + safeties × 4 + sacks × 4</li><li>DB: tackles × 0.5 + INT × 8 + defensive TD × 6 + safeties × 2</li><li>DE: tackles + sacks × 5 + safeties × 4 + defensive TD × 6. Each defender counts as a DB or a DE, whichever score is higher.</li><li>OL: plays blocked ÷ 10 − sacks allowed × 3 − safeties allowed × 4</li><li>MVP adds up a player's points at every position. OPOY adds QB, WR and TE. The stats shown are from the player's best position.</li><li>Kicker: field goals × 3 − missed field goals</li><li>HCOTY: the head coach of the team with the best record (most wins, then fewest losses).</li><li>All-Pro watch: the top players at each spot by the same points.</li></ul></details>`;
+/* All-Pro watch picks: manual swaps on top of the points ranking. first/second put a player on that team, drop takes one out. */
+const AP_PICKS = {
+  QB: {second:["twentyfournights"], drop:["xcalliuuusss"]}
+};
+function apPicks(k,c){
+  const P = AP_PICKS[k] || {}, has = (l,n) => (l||[]).some(x=>key(x)===key(n));
+  const pool = awardRace([k],99).filter(e=>!has(P.drop,e.n));
+  const pick = l => (l||[]).map(n=>pool.find(e=>key(e.n)===key(n))||{n,pts:0});
+  const f = pick(P.first), s2 = pick(P.second), used = [...f,...s2].map(e=>e.n);
+  const auto = pool.filter(e=>!has(used,e.n));
+  const first = [...f, ...auto].slice(0,c), rest = auto.filter(e=>!first.includes(e));
+  return [first, [...s2, ...rest].slice(0,c)];
+}
 function drawAwards(){
   const any = hasS4();
   const card = ([ab,t,sub,keys]) => {
@@ -1490,7 +1503,7 @@ function drawAwards(){
     return `<div class="award"><h3>${ab}<small>${t}${sub?" · "+sub:""}</small></h3>${top.length?`<ol>${top.map((e,i)=>`<li${i===0?' class="top"':""}><div class="arow"><span class="lr">${i+1}</span>${nameBtn(e.n)}${multi?`<i class="apos">${e.best.k}</i>`:""}<b>${e.pts.toFixed(1)}<small>pts</small></b></div><div class="achips">${AWP[e.best.k].s(e.best.r).map(([h,v])=>`<span><b>${esc(String(numF(v)))}</b>${h}</span>`).join("")}</div></li>`).join("")}</ol>${top.length>1?`<p class="agap">${esc(top[0].n)} leads by ${(top[0].pts-top[1].pts).toFixed(1)} pts</p>`:""}`:`<p>No contenders yet.</p>`}</div>`;
   };
   const slots = [["QB",1],["OL",1],["TE",1],["WR",2],["DB",2],["DE",2]];
-  const team = first => `<div class="award"><h3>${first?"First team":"Second team"}<small>All-Pro watch · Season ${VFG.season}</small></h3><ol>${slots.flatMap(([k,c])=>{ const r=awardRace([k],c*2).slice(first?0:c,first?c:c*2), out=[]; for(let i=0;i<c;i++){ const e=r[i]; out.push(`<li><span class="ps">${k}</span>${e?nameBtn(e.n)+`<small>${e.pts.toFixed(1)} pts</small>`:`<span class="pn" style="color:var(--mute)">—</span>`}</li>`);} return out; }).join("")}</ol></div>`;
+  const team = first => `<div class="award"><h3>${first?"First team":"Second team"}<small>All-Pro watch · Season ${VFG.season}</small></h3><ol>${slots.flatMap(([k,c])=>{ const r=apPicks(k,c)[first?0:1], out=[]; for(let i=0;i<c;i++){ const e=r[i]; out.push(`<li><span class="ps">${k}</span>${e?nameBtn(e.n)+`<small>${e.pts.toFixed(1)} pts</small>`:`<span class="pn" style="color:var(--mute)">—</span>`}</li>`);} return out; }).join("")}</ol></div>`;
   $("#statBody").innerHTML = (any?"":`<div class="empty" style="margin-bottom:18px"><h3>The races open with the first stats</h3>Season ${VFG.season} award races fill in once stats are submitted with /addstats.</div>`)
     + `<div class="awards">${AWARDS.map(card).join("")}</div><h3 id="allpro" style="margin:30px 0 0;font-size:28px">All-Pro watch</h3><div class="allpro">${team(true)}${team(false)}</div>` + HOW;
   loadPfps();
