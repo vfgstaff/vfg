@@ -379,7 +379,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -425,6 +425,11 @@
     },
     {
      "name": "Diztancedd",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "tryme236",
      "user": "",
      "role": ""
     }
@@ -962,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796529876,
+   "date": "Dec 5",
+   "type": "Signing",
+   "title": "Signing: tryme236 · Los Angeles Rams",
+   "body": "tryme236 signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1796528143,
    "date": "Dec 5",
    "type": "Demand",
@@ -1373,14 +1385,7 @@
    "type": "Signing",
    "title": "Signing: fwly · Philadelphia Eagles",
    "body": "fwly signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796444289,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: Dafishydory · Tampa Bay Buccaneers",
-   "body": "Dafishydory was released by the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T03:36:23+00:00"
+ "updated": "2026-12-06T04:06:23+00:00"
 }
