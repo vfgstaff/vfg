@@ -972,6 +972,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796518444,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: snaples",
+   "body": "snaples was suspended indefinitely."
+  },
+  {
+   "ts": 1796518363,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: Megami_Sunyto",
+   "body": "Megami_Sunyto was suspended indefinitely."
+  },
+  {
    "ts": 1796518026,
    "date": "Dec 5",
    "type": "Suspension",
@@ -1376,21 +1390,7 @@
    "type": "Signing",
    "title": "Signing: kayd0h · Seattle Seahawks",
    "body": "kayd0h signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1796438657,
-   "date": "Dec 4",
-   "type": "Promotion",
-   "title": "Promotion: MundoAlex08 · Las Vegas Raiders",
-   "body": "MundoAlex08 was named Head Coach of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796438544,
-   "date": "Dec 4",
-   "type": "Demand",
-   "title": "Demand: oxy · Jacksonville Jaguars",
-   "body": "oxy (qzroy) demanded out of the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-06T00:50:23+00:00"
+ "updated": "2026-12-06T00:54:23+00:00"
 }
