@@ -257,7 +257,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 2,
    "l": 0,
    "players": [
@@ -268,11 +268,6 @@
     },
     {
      "name": "tinu",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Deadgoofys9",
      "user": "",
      "role": ""
     },
@@ -972,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796532956,
+   "date": "Dec 5",
+   "type": "Demand",
+   "title": "Demand: Deadgoofys9 · Jacksonville Jaguars",
+   "body": "Deadgoofys9 demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796532687,
    "date": "Dec 5",
    "type": "Final",
@@ -1383,14 +1385,7 @@
    "type": "Signing",
    "title": "Signing: Jayjay655778 · Tampa Bay Buccaneers",
    "body": "Jayjay655778 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796444718,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: 6044gzX0 · Tampa Bay Buccaneers",
-   "body": "6044gzX0 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T04:51:27+00:00"
+ "updated": "2026-12-06T04:57:27+00:00"
 }
