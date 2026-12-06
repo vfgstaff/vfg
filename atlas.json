@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 8,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -519,7 +519,7 @@
    "user": "",
    "roster": 10,
    "w": 2,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "xcalliussss",
@@ -901,8 +901,8 @@
    "date": "Dec 5 · 9:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "Philadelphia Eagles",
-   "as": "",
-   "hs": ""
+   "as": 58,
+   "hs": 29
   },
   {
    "id": 32,
@@ -971,6 +971,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796532687,
+   "date": "Dec 5",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 58-29 Philadelphia Eagles",
+   "body": "Week 3. The Atlanta Falcons win."
+  },
   {
    "ts": 1796530529,
    "date": "Dec 5",
@@ -1117,13 +1124,6 @@
    "type": "Signing",
    "title": "Signing: Missingspray · Atlanta Falcons",
    "body": "Missingspray signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796508507,
-   "date": "Dec 5",
-   "type": "Gametime",
-   "title": "Gametime: Atlanta Falcons vs Philadelphia Eagles",
-   "body": "Week 3 kicks off Dec 5 · 9:00 PM CT."
   },
   {
    "ts": 1796504939,
@@ -1392,5 +1392,5 @@
    "body": "6044gzX0 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T04:47:27+00:00"
+ "updated": "2026-12-06T04:51:27+00:00"
 }
