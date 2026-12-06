@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 2,
    "l": 0,
    "players": [
@@ -298,6 +298,11 @@
     },
     {
      "name": "starboycreed123",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Mr_noobtotw",
      "user": "",
      "role": ""
     }
@@ -972,6 +977,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796579855,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Jacksonville Jaguars",
+   "body": "Mr_noobtotw signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796579651,
    "date": "Dec 6",
    "type": "Signing",
@@ -1383,14 +1395,7 @@
    "type": "Release",
    "title": "Release: Wifebxater · Jacksonville Jaguars",
    "body": "Wifebxater was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796446310,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Jacksonville Jaguars",
-   "body": "Wifebxater signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-06T17:56:00+00:00"
+ "updated": "2026-12-06T17:58:00+00:00"
 }
