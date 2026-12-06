@@ -267,7 +267,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -308,6 +308,11 @@
     },
     {
      "name": "Mr_noobtotw",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Desiredbottega",
      "user": "",
      "role": ""
     }
@@ -982,6 +987,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796596262,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Desiredbottega · Jacksonville Jaguars",
+   "body": "Desiredbottega signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796584549,
    "date": "Dec 6",
    "type": "Signing",
@@ -1393,14 +1405,7 @@
    "type": "Signing",
    "title": "Signing: 3kFlyShrimp · San Francisco 49ers",
    "body": "3kFlyShrimp signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796447417,
-   "date": "Dec 4",
-   "type": "Release",
-   "title": "Release: 6044gzX0 · Tampa Bay Buccaneers",
-   "body": "6044gzX0 was released by the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-06T22:28:00+00:00"
+ "updated": "2026-12-06T22:32:00+00:00"
 }
