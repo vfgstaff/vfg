@@ -972,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796523942,
+   "date": "Dec 5",
+   "type": "Suspension",
+   "title": "Suspension: gorilla_operator",
+   "body": "gorilla_operator was suspended indefinitely."
+  },
+  {
    "ts": 1796523253,
    "date": "Dec 5",
    "type": "Demand",
@@ -1383,14 +1390,7 @@
    "type": "Demand",
    "title": "Demand: fwly · Philadelphia Eagles",
    "body": "fwly demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796442133,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: destrxyrxd · Jacksonville Jaguars",
-   "body": "destrxyrxd signed with the Jacksonville Jaguars."
   }
  ],
- "updated": "2026-12-06T02:14:23+00:00"
+ "updated": "2026-12-06T02:26:23+00:00"
 }
