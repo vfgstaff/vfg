@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -308,11 +308,6 @@
     },
     {
      "name": "ThebignoobofPVP",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "3slasherjace",
      "user": "",
      "role": ""
     }
@@ -977,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796619696,
+   "date": "Dec 6",
+   "type": "Release",
+   "title": "Release: 3slasherjace · Jacksonville Jaguars",
+   "body": "3slasherjace was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796619467,
    "date": "Dec 6",
    "type": "Release",
@@ -1388,14 +1390,7 @@
    "type": "Release",
    "title": "Release: OOsamudiamen3 · Pittsburgh Steelers",
    "body": "OOsamudiamen3 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796500346,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: EthanwitIce · Pittsburgh Steelers",
-   "body": "EthanwitIce was released by the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-07T04:58:37+00:00"
+ "updated": "2026-12-07T05:02:37+00:00"
 }
