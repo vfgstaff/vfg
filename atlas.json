@@ -267,7 +267,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -313,6 +313,11 @@
     },
     {
      "name": "Desiredbottega",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Limitless",
      "user": "",
      "role": ""
     }
@@ -982,6 +987,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796602861,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Limitless · Jacksonville Jaguars",
+   "body": "Limitless signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796598750,
    "date": "Dec 6",
    "type": "Gametime",
@@ -1393,14 +1405,7 @@
    "type": "Signing",
    "title": "Signing: armaanini · New England Patriots",
    "body": "armaanini signed with the New England Patriots."
-  },
-  {
-   "ts": 1796448398,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-07T00:14:30+00:00"
+ "updated": "2026-12-07T00:22:30+00:00"
 }
