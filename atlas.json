@@ -474,7 +474,7 @@
      "user": "",
      "role": "",
      "display": "warstar",
-     "discord": "War"
+     "discord": "warstar"
     },
     {
      "name": "loc_kk",
@@ -2006,5 +2006,5 @@
  ],
  "stream": null,
  "api": "https://partnership-rough-horse-grain.trycloudflare.com",
- "updated": "2026-12-07T22:53:51+00:00"
+ "updated": "2026-12-07T23:03:51+00:00"
 }
