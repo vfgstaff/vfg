@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -308,6 +308,11 @@
     },
     {
      "name": "ThebignoobofPVP",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "3kFlyShrimp",
      "user": "",
      "role": ""
     }
@@ -977,6 +982,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796622496,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: 3kFlyShrimp · Jacksonville Jaguars",
+   "body": "3kFlyShrimp signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796620653,
    "date": "Dec 6",
    "type": "Signing",
@@ -1388,14 +1400,7 @@
    "type": "Signing",
    "title": "Signing: StBreeezy · Atlanta Falcons",
    "body": "StBreeezy signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796503101,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: Acetocool671 · Tampa Bay Buccaneers",
-   "body": "Acetocool671 signed with the Tampa Bay Buccaneers."
   }
  ],
- "updated": "2026-12-07T05:18:06+00:00"
+ "updated": "2026-12-07T05:50:06+00:00"
 }
