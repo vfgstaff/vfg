@@ -329,72 +329,6 @@
    ]
   },
   {
-   "name": "Las Vegas Raiders",
-   "color": "#A5ACAF",
-   "owner": "Nicholas_isback",
-   "user": "",
-   "roster": 11,
-   "w": 4,
-   "l": 0,
-   "players": [
-    {
-     "name": "Nicholas_isback",
-     "user": "",
-     "role": "FO"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "HC"
-    },
-    {
-     "name": "rook",
-     "user": "rookvq",
-     "role": ""
-    },
-    {
-     "name": "vBestwill",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "AyyWarstar",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": ""
-    }
-   ]
-  },
-  {
    "name": "Los Angeles Rams",
    "color": "#003594",
    "owner": "benmosetablet",
@@ -1412,5 +1346,5 @@
    "body": "twentyfourdreams is the new Franchise Owner of the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T00:56:30+00:00"
+ "updated": "2026-12-07T01:24:30+00:00"
 }
