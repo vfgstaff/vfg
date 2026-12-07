@@ -873,7 +873,7 @@
   {
    "id": 26,
    "week": 3,
-   "date": "By Dec 8",
+   "date": "Dec 6 · 9:30 PM CT",
    "away": "New England Patriots",
    "home": "Carolina Panthers",
    "as": "",
@@ -991,6 +991,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796613262,
+   "date": "Dec 6",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Carolina Panthers",
+   "body": "Week 3 kicks off Dec 6 · 9:30 PM CT."
+  },
   {
    "ts": 1796603059,
    "date": "Dec 6",
@@ -1403,14 +1410,7 @@
    "type": "Signing",
    "title": "Signing: s0whatiffffwe_died · Atlanta Falcons",
    "body": "s0whatiffffwe_died signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796450495,
-   "date": "Dec 5",
-   "type": "Franchise",
-   "title": "Atlanta Falcons claimed",
-   "body": "twentyfourdreams is the new Franchise Owner of the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T03:10:22+00:00"
+ "updated": "2026-12-07T03:14:22+00:00"
 }
