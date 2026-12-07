@@ -96,7 +96,7 @@
    "user": "",
    "roster": 9,
    "w": 1,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "zupmuk",
@@ -487,7 +487,7 @@
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
    "roster": 6,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -856,8 +856,8 @@
    "date": "Dec 6 · 9:30 PM CT",
    "away": "New England Patriots",
    "home": "Carolina Panthers",
-   "as": "",
-   "hs": ""
+   "as": 52,
+   "hs": 50
   },
   {
    "id": 27,
@@ -972,6 +972,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796618852,
+   "date": "Dec 6",
+   "type": "Final",
+   "title": "Final: New England Patriots 52-50 Carolina Panthers",
+   "body": "Week 3. The New England Patriots win."
+  },
+  {
    "ts": 1796618458,
    "date": "Dec 6",
    "type": "Demand",
@@ -1019,13 +1026,6 @@
    "type": "Suspension",
    "title": "Suspension: Megami_Sunyto",
    "body": "Megami_Sunyto was suspended indefinitely."
-  },
-  {
-   "ts": 1796613262,
-   "date": "Dec 6",
-   "type": "Gametime",
-   "title": "Gametime: New England Patriots vs Carolina Panthers",
-   "body": "Week 3 kicks off Dec 6 · 9:30 PM CT."
   },
   {
    "ts": 1796603059,
@@ -1392,5 +1392,5 @@
    "body": "Astro3goat signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-07T04:41:32+00:00"
+ "updated": "2026-12-07T04:47:32+00:00"
 }
