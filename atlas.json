@@ -267,7 +267,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -318,6 +318,11 @@
     },
     {
      "name": "Limitless",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Gumutic",
      "user": "",
      "role": ""
     }
@@ -987,6 +992,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796603059,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Gumutic · Jacksonville Jaguars",
+   "body": "Gumutic signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796602861,
    "date": "Dec 6",
    "type": "Signing",
@@ -1398,14 +1410,7 @@
    "type": "Franchise",
    "title": "Atlanta Falcons claimed",
    "body": "twentyfourdreams is the new Franchise Owner of the Atlanta Falcons."
-  },
-  {
-   "ts": 1796448723,
-   "date": "Dec 4",
-   "type": "Signing",
-   "title": "Signing: armaanini · New England Patriots",
-   "body": "armaanini signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-07T00:22:30+00:00"
+ "updated": "2026-12-07T00:24:30+00:00"
 }
