@@ -94,7 +94,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 3,
    "players": [
@@ -142,6 +142,11 @@
      "name": "Deadgoofys9",
      "user": "",
      "role": ""
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": ""
     }
    ]
   },
@@ -150,7 +155,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -191,11 +196,6 @@
     },
     {
      "name": "Marsh1180",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Binarytoucher",
      "user": "",
      "role": ""
     }
@@ -972,6 +972,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796618953,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Binarytoucher · Carolina Panthers",
+   "body": "Binarytoucher signed with the Carolina Panthers."
+  },
+  {
+   "ts": 1796618939,
+   "date": "Dec 6",
+   "type": "Demand",
+   "title": "Demand: Binarytoucher · Green Bay Packers",
+   "body": "Binarytoucher demanded out of the Green Bay Packers."
+  },
+  {
    "ts": 1796618852,
    "date": "Dec 6",
    "type": "Final",
@@ -1376,21 +1390,7 @@
    "type": "Signing",
    "title": "Signing: HalerFries_821 · Seattle Seahawks",
    "body": "HalerFries_821 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1796493912,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: 5A1vS · Atlanta Falcons",
-   "body": "5A1vS signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796492921,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Carolina Panthers",
-   "body": "Astro3goat signed with the Carolina Panthers."
   }
  ],
- "updated": "2026-12-07T04:47:32+00:00"
+ "updated": "2026-12-07T04:49:32+00:00"
 }
