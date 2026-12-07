@@ -977,6 +977,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796618375,
+   "date": "Dec 6",
+   "type": "Release",
+   "title": "Release: Red123true · New England Patriots",
+   "body": "Red123true was released by the New England Patriots."
+  },
+  {
+   "ts": 1796618374,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Red123true · New England Patriots",
+   "body": "Red123true signed with the New England Patriots."
+  },
+  {
    "ts": 1796618253,
    "date": "Dec 6",
    "type": "Release",
@@ -1381,21 +1395,7 @@
    "type": "Release",
    "title": "Release: MicklePickle289 · Carolina Panthers",
    "body": "MicklePickle289 was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796492376,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: MicklePickle289 · Carolina Panthers",
-   "body": "MicklePickle289 signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796482027,
-   "date": "Dec 5",
-   "type": "Promotion",
-   "title": "Promotion: kamill08 · Miami Dolphins",
-   "body": "kamill08 was named Assistant Coach of the Miami Dolphins."
   }
  ],
- "updated": "2026-12-07T04:38:22+00:00"
+ "updated": "2026-12-07T04:39:35+00:00"
 }
