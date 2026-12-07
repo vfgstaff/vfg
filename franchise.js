@@ -21,11 +21,16 @@ function frRate(name, user){
         if (!cur || v>cur.r) { let p = sp; if (pos==="DEFs") { try { p = defPos(r); } catch(e) { p = "DB"; } } FR_VFG.set(k,{r:v,pos:p}); } } } }
   const st = FR_VFG.get(key(name)) || (user && FR_VFG.get(key(user))), o = ovrOf(name) || (user && ovrOf(user));
   const r = o || (st ? st.r : 64 + frHash(name)%13);
-  return { r, all: st ? [st.pos] : ["ATH"] };
+  const fp = {"47STARS":["TE","DE"]}[String(name).toUpperCase()];   /* positions the owner set */
+  return { r, all: fp || (st ? [st.pos] : ["ATH"]) };
 }
 function frEff(p, sp){ return (p.all||[]).includes("ATH") ? Math.round(p.r*.95) : gEff(p, sp); }
 function frTeamsSrc(){
-  return [...(VFG.teams||[])].filter(t=>(t.players||[]).length).sort((a,b)=>(b.players.length-a.players.length)||((+b.w||0)-(+a.w||0))).slice(0,8);
+  /* the 8 franchise-mode teams are fixed; if one folds, the next biggest roster fills its spot */
+  const FIX = ["Jacksonville Jaguars","Las Vegas Raiders","Carolina Panthers","Los Angeles Rams","Philadelphia Eagles","San Francisco 49ers","Tampa Bay Buccaneers","Houston Texans"];
+  const all = [...(VFG.teams||[])].filter(t=>(t.players||[]).length), pick = FIX.map(n=>all.find(t=>t.name===n)).filter(Boolean);
+  all.sort((a,b)=>(b.players.length-a.players.length)||((+b.w||0)-(+a.w||0))).forEach(t=>{ if (pick.length<8 && !pick.includes(t)) pick.push(t); });
+  return pick;
 }
 function frAuto(t){
   const left = new Set(t.players.map(p=>p.id)), open = new Set(FR_SLOTS.map(s=>s[1])), d = {};
