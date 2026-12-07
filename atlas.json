@@ -94,7 +94,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 3,
    "players": [
@@ -111,7 +111,7 @@
     {
      "name": "wasoofs",
      "user": "",
-     "role": ""
+     "role": "AC"
     },
     {
      "name": "Kindfaze12",
@@ -145,6 +145,11 @@
     },
     {
      "name": "Binarytoucher",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Ady_WRLD",
      "user": "",
      "role": ""
     }
@@ -977,6 +982,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796626319,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: Ady_WRLD · Carolina Panthers",
+   "body": "Ady_WRLD signed with the Carolina Panthers."
+  },
+  {
+   "ts": 1796626298,
+   "date": "Dec 7",
+   "type": "Promotion",
+   "title": "Promotion: wasoofs · Carolina Panthers",
+   "body": "wasoofs was named Assistant Coach of the Carolina Panthers."
+  },
+  {
    "ts": 1796622496,
    "date": "Dec 6",
    "type": "Signing",
@@ -1381,21 +1400,7 @@
    "type": "Signing",
    "title": "Signing: ailaissweet · Atlanta Falcons",
    "body": "ailaissweet signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796504707,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: Minij33jayt33 · Carolina Panthers",
-   "body": "Minij33jayt33 was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796503991,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: StBreeezy · Atlanta Falcons",
-   "body": "StBreeezy signed with the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T06:24:06+00:00"
+ "updated": "2026-12-07T06:52:06+00:00"
 }
