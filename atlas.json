@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -283,11 +283,6 @@
     },
     {
      "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "fwly",
      "user": "",
      "role": ""
     },
@@ -972,6 +967,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796619049,
+   "date": "Dec 6",
+   "type": "Release",
+   "title": "Release: fwly · Jacksonville Jaguars",
+   "body": "fwly was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796618953,
    "date": "Dec 6",
    "type": "Signing",
@@ -1383,14 +1385,7 @@
    "type": "Release",
    "title": "Release: Megami_Sunyto · Las Vegas Raiders",
    "body": "Megami_Sunyto was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796499725,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: HalerFries_821 · Seattle Seahawks",
-   "body": "HalerFries_821 signed with the Seattle Seahawks."
   }
  ],
- "updated": "2026-12-07T04:49:32+00:00"
+ "updated": "2026-12-07T04:51:32+00:00"
 }
