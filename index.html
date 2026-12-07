@@ -764,6 +764,16 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 .gpbar span{flex:1;min-width:0;font:700 13px Barlow;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .gpbar .gbtn2{flex:none;min-height:34px;background:transparent;color:#d0d0ca;border-color:#ffffff2e}
 @media(max-width:520px){.gaw{grid-template-columns:1fr 1fr}.glink{flex-direction:column}.glink .gbtn2{min-height:42px}}
+/* active / inactive teams, roster names, live banner, all-stats search */
+.tsec{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;margin:18px 0 2px;font:800 22px "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase}
+.tsec:first-child{margin-top:0}.tsec small{font:600 13px Barlow;color:var(--mute);text-transform:none;letter-spacing:0}
+.team.inactive{opacity:.62}.team.inactive .badge{filter:saturate(.55)}
+.rpn{all:unset;cursor:pointer;font-weight:600}.rpn:hover,.rpn:focus-visible{text-decoration:underline}
+.pl small.un,.phead small.un{color:var(--mute);font-weight:500;margin-left:6px}
+.liveban{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:#d2141f;color:#fff;text-decoration:none;font:800 18px "Barlow Condensed";letter-spacing:.04em}
+.liveban i{width:10px;height:10px;border-radius:50%;background:#fff;animation:lvp 1.2s infinite}.liveban span{flex:1;font:600 14px Barlow;letter-spacing:0;opacity:.9}
+@keyframes lvp{50%{opacity:.25}}
+.allq h3{margin:22px 0 8px;font:800 20px "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase}.allq h3 small{font:600 13px Barlow;color:var(--mute);text-transform:none;margin-left:8px;letter-spacing:0}
 </style>
 </head>
 <body>
@@ -794,11 +804,12 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 <main>
 <!-- HOME -->
 <section class="page" id="p-home"><div class="hm">
+ <a class="liveban" id="liveBan" href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener" hidden><i></i>VFG IS LIVE<span id="liveTxt">Watch the stream</span>WATCH &rarr;</a>
  <div class="box"><div class="bh"><h3>this week in VFG <small class="sm" id="hi" style="margin-left:8px"></small></h3><a class="more" href="#schedule">full schedule &rarr;</a></div>
   <div class="wkin"><div><p class="sm" id="wkRange"></p><div class="days" id="wkDays"></div><p class="sm">Outlined: today &middot; Dot: VFG game day</p></div>
   <div><p class="lbl">Ongoing &amp; upcoming</p><div id="wkEv"></div></div></div></div>
  <div class="box"><div class="bh"><h3>around the league</h3><span class="sm" id="ssnTag">S4 &middot; new season</span></div>
-  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 4 &middot; &#10052; HOLIDAY SEASON</small><b>Series 2 is underway</b><span>16 franchises, one title, a 100K Robux prize. Weeks 3 and 4 must be played by December 8.</span><em>See the schedule &rarr;</em></a>
+  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 4 &middot; &#10052; HOLIDAY SEASON</small><b id="banT">Series 2 is underway</b><span id="banS">16 franchises, one title, a 100K Robux prize. Weeks 3 and 4 must be played by December 8.</span><em>See the schedule &rarr;</em></a>
   <div class="tiles" id="tiles"></div></div>
  <a class="tw" href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg><div><small>WATCH LIVE</small><b>VFG on Twitch</b><span>Game nights, highlights and VFG Bowl streams at twitch.tv/vfgstaff.</span></div><em>WATCH ON TWITCH &rarr;</em></a>
  <div class="sec"><div class="sph"><h3 id="spTitle">player of the series</h3><small class="sm" id="spNote"></small><div class="filter sptab" id="spTab"><button data-v="series" aria-pressed="true">Player of the series</button><button data-v="season" aria-pressed="false">Season race</button></div></div><div class="spot" id="spot"></div><div id="spPast"></div></div>
@@ -818,7 +829,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 <!-- TEAMS -->
 <section class="page band" id="p-teams"><div class="wrap">
  <div class="head"><div><h2>The Franchise Owners</h2><p id="teamSub"></p></div>
-  <div class="filter" id="tf"><button data-f="all" aria-pressed="true">All</button><button data-f="taken" aria-pressed="false">Owned</button><button data-f="open" aria-pressed="false">Open</button></div></div>
+  <div class="filter" id="tf"><button data-f="all" aria-pressed="true">All 32</button><button data-f="taken" aria-pressed="false">Active</button><button data-f="inactive" aria-pressed="false">Inactive</button></div></div>
  <div class="teams" id="teamGrid"></div>
 </div></section>
 
@@ -845,7 +856,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
  <div class="head"><div><h2>Stat leaders</h2><p id="statSub"></p></div>
   <div class="filter" id="scope"><button data-s="s4" aria-pressed="false">Season 4</button><button data-s="awards" aria-pressed="false">Award races</button><button data-s="all" aria-pressed="true">All-time</button><button data-s="fl" aria-pressed="false">FL all-time</button></div></div>
  <div class="tabs filter" id="statTabs"></div>
- <div style="margin-bottom:14px"><label for="q" class="cond" style="font-size:18px;display:block;margin-bottom:6px">Find a player</label><input id="q" type="search" placeholder="Search any player by username" autocomplete="off"></div>
+ <div style="margin-bottom:14px"><label for="q" class="cond" style="font-size:18px;display:block;margin-bottom:6px">Find a player</label><input id="q" type="search" placeholder="Search a player: every stat, every position at once" autocomplete="off"></div>
  <div id="statFind"></div>
  <div id="statBody"></div>
  <dialog id="prof" aria-label="Player profile"><div class="pin"><button id="profX" type="button">Close</button><div id="profBody"></div></div></dialog>
@@ -888,7 +899,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
  <div class="join">
   <div>
    <h2>Run a VFG franchise</h2>
-   <p>Want to own one of the 16 teams in Season 4? Franchise owners sign up through the VFG Discord. Join the server, head to the owner sign-up and claim your spot before kickoff on <span id="jStart">December 1</span>.</p>
+   <p>Want to own one of the <span class="nTeams">16</span> teams in Season 4? Franchise owners sign up through the VFG Discord. Join the server, head to the owner sign-up and claim your spot before kickoff on <span id="jStart">December 1</span>.</p>
    <p>Players looking for a team join the same server to get signed.</p>
   </div>
   <div class="inv">
@@ -1115,16 +1126,21 @@ tick(); const timer = setInterval(tick, 1000);
 const sorted = () => [...VFG.teams].sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name));
 /* atlas-roster: each team card can open its roster (players come from atlas.json) */
 const teamCard = t => { const r=Math.min(+t.roster||0,VFG.rosterMax); const pl=Array.isArray(t.players)?t.players:[];
-  const list=pl.length?`<details><summary>Roster (${pl.length})</summary><ul class="pl">${pl.map(p=>`<li><span>${esc(p.name)}${p.user&&p.user.toLowerCase()!==String(p.name).toLowerCase()?` <small>${esc(p.user)}</small>`:""}</span>${p.role?`<em>${esc(p.role)}</em>`:""}</li>`).join("")}</ul></details>`:"";
+  /* roster names: the name people know them by (tap for their profile), with the Roblox username under it */
+  const list=pl.length?`<details><summary>Roster (${pl.length})</summary><ul class="pl">${pl.map(p=>{ const kn=knownName(p.name,p.display,p.discord); return `<li><span><button type="button" class="rpn" data-n="${esc(p.name)}">${esc(kn)}</button>${key(kn)!==key(p.name)?`<small class="un">@${esc(p.name)}</small>`:""}</span>${p.role?`<em>${esc(p.role)}</em>`:""}</li>`; }).join("")}</ul></details>`:"";
   return `<div class="team${pl.length?" has-pl":""}" data-k="taken"><div class="badge" style="${badgeStyle(t)}">${esc(t.abbr)}</div><div style="flex:1;min-width:0"><b><a href="team.html?t=${encodeURIComponent(t.name)}" style="text-decoration:none">${esc(t.name)}</a></b><small>FO: @${esc(t.owner||"TBA")}${t.user?` (${esc(t.user)})`:""}</small><div class="roster"><i style="width:${r/VFG.rosterMax*100}%"></i></div><small>Roster ${r}/${VFG.rosterMax} · ${+t.w||0}-${+t.l||0}</small>${list}</div></div>`; };
 let tFilter = "all";
+/* all 32 NFL teams: the ones in VFG this season are active, the rest inactive (open to claim) */
+const NFL32 = {ARI:["Arizona Cardinals","#97233F"],ATL:["Atlanta Falcons","#A71930"],BAL:["Baltimore Ravens","#241773"],BUF:["Buffalo Bills","#00338D"],CAR:["Carolina Panthers","#0085CA"],CHI:["Chicago Bears","#0B162A"],CIN:["Cincinnati Bengals","#FB4F14"],CLE:["Cleveland Browns","#311D00"],DAL:["Dallas Cowboys","#041E42"],DEN:["Denver Broncos","#FB4F14"],DET:["Detroit Lions","#0076B6"],GB:["Green Bay Packers","#203731"],HOU:["Houston Texans","#03202F"],IND:["Indianapolis Colts","#002C5F"],JAX:["Jacksonville Jaguars","#006778"],KC:["Kansas City Chiefs","#E31837"],LV:["Las Vegas Raiders","#A5ACAF"],LAC:["Los Angeles Chargers","#0080C6"],LAR:["Los Angeles Rams","#003594"],MIA:["Miami Dolphins","#008E97"],MIN:["Minnesota Vikings","#4F2683"],NE:["New England Patriots","#002244"],NO:["New Orleans Saints","#D3BC8D"],NYG:["New York Giants","#0B2265"],NYJ:["New York Jets","#125740"],PHI:["Philadelphia Eagles","#004C54"],PIT:["Pittsburgh Steelers","#FFB612"],SF:["San Francisco 49ers","#AA0000"],SEA:["Seattle Seahawks","#002244"],TB:["Tampa Bay Buccaneers","#D50A0A"],TEN:["Tennessee Titans","#0C2340"],WAS:["Washington Commanders","#5A1414"]};
 const drawTeams = () => {
-  const cards = VFG.teams.map(teamCard);
-  const open = Math.max(0, VFG.totalTeams - VFG.teams.length);
-  for (let i = VFG.teams.length; i < VFG.totalTeams; i++) cards.push(`<div class="team open" data-k="open"><div class="badge">${i+1}</div><div><b>Open franchise</b><small>Claim it on Discord</small></div></div>`);
-  $("#teamGrid").innerHTML = cards.filter(c => tFilter==="all" || c.includes(`data-k="${tFilter}"`)).join("") || `<div class="empty" style="grid-column:1/-1"><h3>No owned teams yet</h3>Owners will show up here as franchises are claimed.</div>`;
-  $("#teamSub").textContent = `${VFG.teams.length} owned · ${open} open for Season ${VFG.season}`;
+  const act = new Set(VFG.teams.map(t=>t.name)), off = Object.entries(NFL32).filter(([,v])=>!act.has(v[0]));
+  const actC = VFG.teams.map(teamCard), offC = off.map(([ab,[n,c]])=>`<div class="team open inactive" data-k="inactive"><div class="badge" style="${badgeStyle({color:c})}">${esc(ab)}</div><div><b>${esc(n)}</b><small>Inactive this season · claim it on Discord</small></div></div>`);
+  const sec = (t,n,s) => `<h3 class="tsec">${t}<small>${n} team${n===1?"":"s"}${s?" · "+s:""}</small></h3>`;
+  const html = (tFilter!=="inactive" ? (tFilter==="all"?sec("Active",actC.length,"playing Season "+VFG.season):"")+actC.join("") : "") + (tFilter!=="taken" ? (tFilter==="all"?sec("Inactive",offC.length,"open to claim"):"")+offC.join("") : "");
+  $("#teamGrid").innerHTML = html || `<div class="empty" style="grid-column:1/-1"><h3>No teams here</h3></div>`;
+  $("#teamSub").textContent = `${actC.length} active · ${offC.length} inactive · Season ${VFG.season}`;
 };
+$("#teamGrid").addEventListener("click", e => { const b = e.target.closest(".rpn[data-n]"); if (b) openProfile(b.dataset.n); });
 $("#tf").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; tFilter=b.dataset.f; $("#tf").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); drawTeams(); });
 
 const standTable = (limit) => {
@@ -1232,6 +1248,15 @@ const drawStats = () => {
   const c = COLS[cat], src = (scope==="all" ? ALLTIME : VFG.leaders)[cat] || [];
   const hits = q ? allRows().filter(p=>p.n.toLowerCase().includes(q)).slice(0,12) : [];
   $("#statFind").innerHTML = q ? (hits.length ? `<div class="hits"><span>Players</span>${hits.map(p=>`<button class="hit" type="button" data-n="${esc(p.n)}">${esc(p.n)}<small>${p.pos.map(x=>POS_SHORT[x]).join(" · ")}</small></button>`).join("")}</div>` : "") : "";
+  if (q) {  /* one search, every stat: this season and all-time, at every position */
+    const qn = new Set(); VFG.teams.forEach(t=>(t.players||[]).forEach(p=>{ if (key(p.name).includes(q)||key(p.display||"").includes(q)) qn.add(key(knownName(p.name,p.display,p.discord))); }));
+    const hit = r => key(r[0]).includes(q) || key(canon(r[0])).includes(q) || qn.has(key(r[0]));
+    const block = (label, S, all) => { const h = Object.entries(COLS).map(([p,c])=>{ const rs = (S[p]||[]).filter(hit); if (!rs.length) return "";
+      return `<h3>${esc(c.label)}<small>${label}</small></h3><div class="scroll"><table class="stbl"><thead><tr><th>Player</th>${all?"<th>Seasons</th>":""}${c.h.map(x=>`<th class="n">${x}</th>`).join("")}</tr></thead><tbody>${rs.map(r=>`<tr><td style="white-space:nowrap">${teamTag(r[0])}${nameBtn(r[0])}</td>${all?`<td>${esc(String(r[1]).split("").map(n=>"S"+n).join(", "))}</td>`:""}${c.row(r).map(v=>`<td class="n">${esc(typeof v==="number"?v.toLocaleString():v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`; }).join(""); return h; };
+    const out = block(`Season ${VFG.season}`, VFG.leaders||{}, false) + block("All-time VFG", ALLTIME, true);
+    $("#statTabs").style.display = "none";
+    $("#statBody").innerHTML = out ? `<div class="allq">${out}</div>` : `<div class="empty"><h3>No stats for “${esc(q)}”</h3>Check the spelling, or try part of the name.</div>`;
+    loadPfps(); return; }
   if (!src.length) { $("#statBody").innerHTML = `<div class="empty"><h3>No ${c.label} stats yet</h3>Season ${VFG.season} leaders appear here once stats are submitted with /addstats.</div>`; return; }
   const k = sortK ?? 0;
   let rows = src.map(r=>({r, cells:[ptsOf(cat,r),...c.row(r)]}));
@@ -1245,8 +1270,15 @@ const drawStats = () => {
   loadPfps();
 };
 const POS_SHORT = {QBs:"QB",WRs:"WR",TEs:"TE",DEFs:"DEF",OLs:"OL",Kickers:"K"};
-const openProfile = name => {
+const openProfile = name0 => {
+  /* any name works: Roblox username, alias or OVR name. Stats are filed under the name on the stat sheets */
+  const has = n => n && (Object.values(ALLTIME).some(l=>l.some(r=>key(r[0])===key(n))) || Object.values(VFG.leaders||{}).some(l=>l.some(r=>key(r[0])===key(n))));
+  const rp = (()=>{ for (const t of VFG.teams) for (const p of (t.players||[])) if (key(p.name)===key(name0)) return p; return null; })();
+  const kn = knownName(name0, rp&&rp.display, rp&&rp.discord), ok = ovrKey(name0);
+  const name = [name0, canon(name0), ok&&ovrName(ok), kn].find(has) || kn;
   const k = key(name), d = $("#prof"); let seasons = new Set(), parts = "";
+  let s4p = ""; for (const [pos,c] of Object.entries(COLS)) { const r = (VFG.leaders[pos]||[]).find(x=>key(x[0])===k); if (!r) continue; const cells = c.row(r);
+    s4p += `<section><h3>${c.label}<small>Season ${VFG.season}</small></h3><div class="pgrid">${c.h.map((h,i)=>`<div${i===c.sort?' class="on"':""}><span>${h}</span><b>${esc(typeof cells[i]==="number"?cells[i].toLocaleString():cells[i])}</b></div>`).join("")}</div></section>`; }
   for (const [pos,c] of Object.entries(COLS)) {
     const list = ALLTIME[pos]||[], r = list.find(x=>key(x[0])===k); if (!r) continue;
     String(r[1]).split("").forEach(s=>seasons.add(s));
@@ -1254,11 +1286,11 @@ const openProfile = name => {
     const cells = c.row(r);
     parts += `<section><h3>${c.label}<small>#${rank} of ${list.length} in ${c.h[c.sort].toLowerCase()}</small></h3><div class="pgrid">${c.h.map((h,i)=>`<div${i===c.sort?' class="on"':""}><span>${h}</span><b>${esc(typeof cells[i]==="number"?cells[i].toLocaleString():cells[i])}</b></div>`).join("")}</div></section>`;
   }
-  if (!parts && !ovrOf(name) && !awardsOf(name).length && !ringsOf(name)) return;
+  if (!parts && !s4p && !ovrOf(name) && !ovrOf(name0) && !awardsOf(name).length && !ringsOf(name) && !teamOf(name0)) return;
   const s4 = Object.entries(VFG.leaders||{}).filter(([,l])=>l.some(x=>key(x[0])===k)).map(([p])=>COLS[p].label);
-  $("#profBody").innerHTML = `<div class="phead"><img id="profAv" alt="" hidden>${nameBtn(name).replace('<button class="pn" type="button"','<div class="pn big"').replace(/<\/button>$/,"</div>")}<p>${[...seasons].sort().map(s=>"Season "+s).join(" · ")}${s4.length?` · Season ${VFG.season} (${s4.join(", ")})`:""}</p></div>${profCard(name)}${parts||`<p class="sm" style="margin:14px 0">No VFG career stats under this name yet.</p>`}<p class="pnote">Career totals from the VFG season stat sheets. Alt and old names are combined.</p>`;
+  $("#profBody").innerHTML = `<div class="phead"><img id="profAv" alt="" hidden>${nameBtn(rp?name0:name).replace(`>${esc(rp?name0:name)}</button>`,`>${esc(kn&&rp?kn:name)}</button>`).replace('<button class="pn" type="button"','<div class="pn big"').replace(/<\/button>$/,"</div>")}<p>${[...seasons].sort().map(s=>"Season "+s).join(" · ")}${s4.length?` · Season ${VFG.season} (${s4.join(", ")})`:""}</p></div>${(rp&&key(kn)!==key(name0))||key(name)!==key(name0)?`<p class="sm" style="margin:-6px 0 10px">@${esc(name0)}</p>`:""}${profCard(ovrOf(name)!=null||!ovrOf(name0)?name:name0)}${s4p?`<p class="kk" style="margin:16px 0 0">THIS SEASON</p>${s4p}`:""}${parts?`<p class="kk" style="margin:16px 0 0">VFG CAREER</p>${parts}`:`<p class="sm" style="margin:14px 0">No VFG career stats under this name yet.</p>`}<p class="pnote">Career totals from the VFG season stat sheets. Alt and old names are combined.</p>`;
   if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open","");
-  loadPfps(); profAvatar(name);
+  loadPfps(); profAvatar(rp?name0:name);
 };
 /* the full Roblox avatar on a profile (names are Roblox usernames; PFP_ID covers ones that aren't) */
 const profAvatar = async name => {
@@ -1410,6 +1442,15 @@ const loadLive=async()=>{
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
         VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
       if(A.series_note){const p=document.querySelector("#p-schedule .head p");if(p)p.textContent=A.series_note}
+      /* series, team count and the live stream, straight from ATLAS */
+      {const m=String(A.series_note||"").match(/Series (\d+) \(Weeks (\d+) and (\d+)\) must be played by (\w+) (\d+)/);
+       if(m){const [,sn,lo,hi,mo,dy]=m; VFG.series=VFG.series||{}; if(VFG.series.name!=="Series "+sn) VFG.series={...VFG.series,name:"Series "+sn,baseline:null};
+         const bT=$("#banT"),bS=$("#banS"); if(bT) bT.textContent=`Series ${sn} is underway`; if(bS) bS.textContent=`${VFG.teams.length} franchises, one title, a 100K Robux prize. Weeks ${lo} and ${hi} must be played by ${mo} ${dy}.`;
+         const mi=MON.indexOf(mo.slice(0,3).toLowerCase()), end=`${nowCT().getFullYear()}-${String(mi+1).padStart(2,"0")}-${String(dy).padStart(2,"0")}`, ev=VFG.events=VFG.events||[];
+         if(mi>=0&&!ev.some(e=>String(e.name).startsWith(`Series ${sn} `))){const prev=ev.map(e=>e.end||e.start).sort().pop(); let st=end; if(prev){const d=new Date(prev+"T12:00:00"); d.setDate(d.getDate()+1); st=d.toISOString().slice(0,10);} if(st>end) st=end; ev.push({name:`Series ${sn} · Weeks ${lo} and ${hi}`,start:st,end});}
+         changed=true}}
+      VFG.totalTeams=VFG.teams.length; document.querySelectorAll(".nTeams").forEach(e=>e.textContent=VFG.teams.length);
+      {const s=A.stream, lb=$("#liveBan"); if(lb){ const on=!!(s&&s.url&&(Date.now()/1000-(+s.at||0))<4*3600); lb.hidden=!on; if(on){ lb.href=s.url; $("#liveTxt").textContent=s.title||"Watch the stream"; const ll=$("#lvLink"); if(ll) ll.href=s.url; } }}
       if(Array.isArray(A.news)&&A.news.length){
         const auto=/^(Signing|Release|Demand|Promotion|Trade|Suspension|Gametime|Final)\b|claimed$|disbanded$/i;
         const yr=new Date().getFullYear(), stamp=d=>{const t=Date.parse(`${d} ${yr} 12:00`);return isFinite(t)?t/1000:0};
@@ -1478,7 +1519,7 @@ function awardRace(keys,n,L){
 function coachOf(t){ const p=(t.players||[]).find(x=>/^(hc|head coach)$/i.test(x.role||"")); return p ? p.name : (t.owner||t.name); }
 function coachRace(n){ return [...VFG.teams].filter(t=>(+t.w||0)+(+t.l||0)>0).sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name)).slice(0,n).map(t=>({n:coachOf(t),t})); }
 function hasS4(){ return Object.values(VFG.leaders||{}).some(l=>l&&l.length); }
-function teamOf(n){ const k=key(n); return VFG.teams.find(t=>(t.players||[]).some(p=>key(p.name)===k||(p.user&&key(p.user)===k))||key(t.user||"")===k||key(t.owner||"")===k); }
+function teamOf(n){ const k=key(n), ck=key(canon(n)), ok=ovrKey(n); return VFG.teams.find(t=>(t.players||[]).some(p=>key(p.name)===k||(p.user&&key(p.user)===k)||key(canon(p.name))===ck||(ok&&ovrKey(p.name)===ok)||key(knownName(p.name,p.display,p.discord))===k)||key(t.user||"")===k||key(t.owner||"")===k); }
 function teamByName(n){ return VFG.teams.find(x=>x.name===n||x.abbr===n); }
 function tb(t,cls){ return t ? `<span class="tb${cls||""}" style="${badgeStyle(t)}" title="${esc(t.name)}">${esc(t.abbr)}</span>` : ""; }
 function tbName(n,cls){ const t=teamByName(n); return t ? tb(t,cls) : `<span class="tb${cls||""}" style="background:var(--line);color:var(--mute)" title="${esc(n)}">${esc(String(n).split(" ").pop().slice(0,3).toUpperCase())}</span>`; }
@@ -1769,6 +1810,9 @@ const QB_LIST = ["Ben", "Vajy", "Scalp", "Quinn", "Lord", "Konjure", "Thizzboy",
 function isQB(n){ const k = ovrKey(n)||String(n).toUpperCase(); return QB_LIST.some(q=>(ovrKey(q)||q.toUpperCase())===k) || [...QB_SB.won, ...QB_SB.none].some(([q])=>(ovrKey(q)||key(q))===(ovrKey(n)||key(n))); }
 function ovrOf(n){ const k=ovrKey(n); if (k) return FL_OVR[k]; const v=VFG_OVR[String(n).toUpperCase()]; return v!=null ? v : null; }
 const OVR_SHOW = {MUK:"Mukalcious",BENMOSETABLET:"Ben (Benmosetablet)",DR:"DrD5",MANY:"Manyouwell",RIZZV2:"Uzi (RizzV2)"};
+/* the name people know a player by: their OVR / alias name, else their Roblox display name, else the username */
+function knownName(n, disp, dc){ const u=String(n||""), k=ovrKey(u); if (k && k!==u.toUpperCase()) return ovrName(k); const c=canon(u); if (key(c)!==key(u)) return c;
+  for (const x of [dc, disp]) { const d=String(x||"").normalize("NFKC").replace(/[^\w .'\-]/g,"").trim(); if (d && key(d)!==key(u) && d.length>=2 && d.length<=20 && /[a-z]{2}/i.test(d)) return d; } return u; }
 function ovrName(k){ if (OVR_SHOW[k]) return OVR_SHOW[k]; return k.split(/([\/ _])/).map(w=>/^[\/ _]$/.test(w)?w:w.charAt(0)+w.slice(1).toLowerCase()).join(""); }
 
 const ALL_DECADE = [
