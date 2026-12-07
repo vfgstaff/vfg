@@ -598,6 +598,11 @@
      "role": "FO"
     },
     {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "GM"
+    },
+    {
      "name": "AGB_tfue",
      "user": "",
      "role": "HC"
@@ -609,11 +614,6 @@
     },
     {
      "name": "ThatBoyHoddie",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Tappzzzzzzz",
      "user": "",
      "role": ""
     },
@@ -971,6 +971,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796620309,
+   "date": "Dec 6",
+   "type": "Promotion",
+   "title": "Promotion: Tappzzzzzzz · San Francisco 49ers",
+   "body": "Tappzzzzzzz was named General Manager of the San Francisco 49ers."
+  },
   {
    "ts": 1796619696,
    "date": "Dec 6",
@@ -1383,14 +1390,7 @@
    "type": "Release",
    "title": "Release: Janix · Pittsburgh Steelers",
    "body": "Janix (janixtheone) was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1796500346,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: OOsamudiamen3 · Pittsburgh Steelers",
-   "body": "OOsamudiamen3 was released by the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-07T05:02:37+00:00"
+ "updated": "2026-12-07T05:12:06+00:00"
 }
