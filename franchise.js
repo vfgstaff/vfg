@@ -9,7 +9,9 @@ if (!window.VFGX) return;
 const FR_KEY = "vfgFranchise", FR_SLOTS = [["QB","QB"],["WR","WR1"],["WR","WR2"],["TE","TE"],["OL","OL"],["DB","DB"],["DB","DB2"],["DE","DE"]];
 let FR = null, FR_TAB = "play", FR_SEL = null, FR_TR = {mine:null, theirs:null, team:null, msg:""}, FR_LIVE = null;
 function frSave(){ try { localStorage.setItem(FR_KEY, JSON.stringify(FR)); } catch(e) {} }
-function frLoad(){ try { const s = JSON.parse(localStorage.getItem(FR_KEY)||"null"); if (s && s.v===1) FR = s; } catch(e) {} }
+function frLoad(){ try { const s = JSON.parse(localStorage.getItem(FR_KEY)||"null"); if (s && s.v===1) FR = s; } catch(e) {}
+  /* saved franchises pick up rating changes from the site (plus each player's offseason gains or losses) */
+  if (FR) FR.teams.forEach(t=>{ t.players.forEach(p=>{ if (/^FA /.test(p.n)) return; const b = frRate(p.n); p.r = Math.max(55, Math.min(99, b.r + (p.prog||0))); p.all = b.all; }); if (t.abbr!==FR.my) frAuto(t); }); }
 function frHash(s){ let h = 7; for (const c of String(s)) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; }
 let FR_VFG = null;
 function frRate(name, user){
@@ -34,7 +36,8 @@ function frAuto(t){
 }
 function frRoster(t){ const o = {}; for (const [sp,id] of FR_SLOTS) { const p = t.players.find(x=>x.id===t.depth[id]); if (p) o[id] = {n:p.n, eff:frEff(p,sp), all:p.all, pid:p.id}; } return o; }
 function frSide(t){ const roster = frRoster(t); return {roster, ...gTeamRatings(roster)}; }
-function frOvr(t){ return frSide(t).ovr; }
+/* team rating = the average OVR of everyone on the real roster */
+function frOvr(t){ const l = t.players || []; return l.length ? Math.round(l.reduce((s,p)=>s+(+p.r||0),0)/l.length) : 0; }
 function frRR(n){ const ids = [...Array(n).keys()], wk = [];
   for (let r=0; r<n-1; r++) { const g = []; for (let i=0;i<n/2;i++) { const a = ids[i], b = ids[n-1-i]; g.push((r+i)%2 ? [a,b] : [b,a]); } wk.push(g); ids.splice(1,0,ids.pop()); }
   return wk; }
@@ -89,7 +92,7 @@ function frFinish(){
 }
 function frNext(){
   /* offseason: players get a bit better or worse, CPU teams reset their depth charts */
-  FR.teams.forEach((t,i)=>{ t.players.forEach(p=>{ const d = Math.round((Math.random()*7)-3 + (p.r<72?1:p.r>92?-1:0)); p.r = Math.max(55, Math.min(99, p.r+d)); p.dr = d; }); if (t.abbr!==FR.my) frAuto(t); });
+  FR.teams.forEach((t,i)=>{ t.players.forEach(p=>{ const d = Math.round((Math.random()*7)-3 + (p.r<72?1:p.r>92?-1:0)); p.r = Math.max(55, Math.min(99, p.r+d)); p.dr = d; p.prog = (p.prog||0) + d; }); if (t.abbr!==FR.my) frAuto(t); });
   FR.season++; frSeason(); frSave();
 }
 /* trades: the computer takes a 1-for-1 deal if it gets at least as much rating back (and a bit more for its starters) */
