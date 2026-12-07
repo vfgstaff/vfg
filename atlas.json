@@ -262,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -313,6 +313,11 @@
     },
     {
      "name": "3kFlyShrimp",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "silentvetements",
      "user": "",
      "role": ""
     }
@@ -977,6 +982,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796641224,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: silentvetements · Jacksonville Jaguars",
+   "body": "silentvetements signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796626336,
    "date": "Dec 7",
    "type": "Release",
@@ -1388,14 +1400,7 @@
    "type": "Final",
    "title": "Final: Los Angeles Rams 1-0 Houston Texans",
    "body": "Week 2. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1796504749,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · San Francisco 49ers",
-   "body": "31M1RI signed with the San Francisco 49ers."
   }
  ],
- "updated": "2026-12-07T10:36:34+00:00"
+ "updated": "2026-12-07T11:00:34+00:00"
 }
