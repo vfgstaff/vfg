@@ -481,7 +481,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 7,
+   "roster": 8,
    "w": 2,
    "l": 1,
    "players": [
@@ -517,6 +517,11 @@
     },
     {
      "name": "Red123true",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "Astro3goat",
      "user": "",
      "role": ""
     }
@@ -972,6 +977,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796620653,
+   "date": "Dec 6",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · New England Patriots",
+   "body": "Astro3goat signed with the New England Patriots."
+  },
+  {
    "ts": 1796620309,
    "date": "Dec 6",
    "type": "Promotion",
@@ -1383,14 +1395,7 @@
    "type": "Signing",
    "title": "Signing: Acetocool671 · Tampa Bay Buccaneers",
    "body": "Acetocool671 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796500346,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: Janix · Pittsburgh Steelers",
-   "body": "Janix (janixtheone) was released by the Pittsburgh Steelers."
   }
  ],
- "updated": "2026-12-07T05:12:06+00:00"
+ "updated": "2026-12-07T05:18:06+00:00"
 }
