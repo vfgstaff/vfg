@@ -94,7 +94,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 2,
    "players": [
@@ -135,11 +135,6 @@
     },
     {
      "name": "zerofearzzz7",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Astro3goat",
      "user": "",
      "role": ""
     },
@@ -267,7 +262,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -288,11 +283,6 @@
     },
     {
      "name": "Zazbug59",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Red123true",
      "user": "",
      "role": ""
     },
@@ -987,6 +977,20 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796618253,
+   "date": "Dec 6",
+   "type": "Release",
+   "title": "Release: Astro3goat · Carolina Panthers",
+   "body": "Astro3goat was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796618232,
+   "date": "Dec 6",
+   "type": "Release",
+   "title": "Release: Red123true · Jacksonville Jaguars",
+   "body": "Red123true was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796614882,
    "date": "Dec 6",
    "type": "Signing",
@@ -1391,21 +1395,7 @@
    "type": "Promotion",
    "title": "Promotion: kamill08 · Miami Dolphins",
    "body": "kamill08 was named Assistant Coach of the Miami Dolphins."
-  },
-  {
-   "ts": 1796481999,
-   "date": "Dec 5",
-   "type": "Promotion",
-   "title": "Promotion: c · Miami Dolphins",
-   "body": "c was named General Manager of the Miami Dolphins."
-  },
-  {
-   "ts": 1796453609,
-   "date": "Dec 5",
-   "type": "Promotion",
-   "title": "Promotion: Alteriormotivve · Atlanta Falcons",
-   "body": "Alteriormotivve was named General Manager of the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T04:36:22+00:00"
+ "updated": "2026-12-07T04:38:22+00:00"
 }
