@@ -491,7 +491,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 7,
+   "roster": 8,
    "w": 2,
    "l": 1,
    "players": [
@@ -527,6 +527,11 @@
     },
     {
      "name": "Astro3goat",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "fwly",
      "user": "",
      "role": ""
     }
@@ -982,6 +987,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796655358,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: fwly · New England Patriots",
+   "body": "fwly signed with the New England Patriots."
+  },
+  {
    "ts": 1796641224,
    "date": "Dec 7",
    "type": "Signing",
@@ -1393,14 +1405,7 @@
    "type": "Final",
    "title": "Final: Atlanta Falcons 0-1 San Francisco 49ers",
    "body": "Week 2. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796504931,
-   "date": "Dec 5",
-   "type": "Final",
-   "title": "Final: Los Angeles Rams 1-0 Houston Texans",
-   "body": "Week 2. The Los Angeles Rams win."
   }
  ],
- "updated": "2026-12-07T14:44:34+00:00"
+ "updated": "2026-12-07T14:56:34+00:00"
 }
