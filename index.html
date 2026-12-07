@@ -774,6 +774,16 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
 .liveban i{width:10px;height:10px;border-radius:50%;background:#fff;animation:lvp 1.2s infinite}.liveban span{flex:1;font:600 14px Barlow;letter-spacing:0;opacity:.9}
 @keyframes lvp{50%{opacity:.25}}
 .allq h3{margin:22px 0 8px;font:800 20px "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase}.allq h3 small{font:600 13px Barlow;color:var(--mute);text-transform:none;margin-left:8px;letter-spacing:0}
+/* contracts & free agency page */
+.ctab{display:flex;gap:6px;margin:0 0 16px;flex-wrap:wrap}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.ccard{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 16px}
+.ccard h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:800 20px "Barlow Condensed"}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:8px 0;border-top:1px solid var(--line)}
+.crow b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.crow span{color:var(--mute);font-size:13px}.crow em{font-style:normal;font-weight:800;text-align:right}
+.farow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 4px;border-top:1px solid var(--line)}
+.farow .ov{font:800 22px "Barlow Condensed";min-width:34px;text-align:center}.farow small{color:var(--mute);display:block}
+.rules ol{margin:6px 0 0;padding-left:20px}.rules li{margin:6px 0}.rules h3{margin:18px 0 4px;font:800 20px "Barlow Condensed";text-transform:uppercase;letter-spacing:.03em}
 </style>
 </head>
 <body>
@@ -790,7 +800,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
      <div><p>Awards</p><a href="#stats" data-sc="awards">Award races</a><a href="#stats" data-sc="awards" data-go="allpro">All-Pro watch</a><p>Record book</p><a href="#stats" data-sc="all">All-time stats</a><a href="#stats" data-sc="fl">FL all-time</a><a href="#legacy">Records &amp; legacy</a></div>
      <div><p>Tools</p><a href="#franchise">Franchise mode</a><a href="#draft">Can you go 10–0?</a><a href="#build">Build a team</a><a href="#build" data-go="c1">Compare players</a></div>
     </div></div>
-   <a href="#franchise">franchise</a><a href="#legacy">legacy</a><a href="#gfx">gfx</a><a href="#news">news</a><a class="mj" href="#join">join</a>
+   <a href="#franchise">franchise</a><a href="#contracts">contracts</a><a href="#legacy">legacy</a><a href="#gfx">gfx</a><a href="#news">news</a><a class="mj" href="#join">join</a>
   </nav>
   <div class="hr">
    <button class="pill" id="signBtn" type="button"><span class="t">sign in</span></button>
@@ -966,6 +976,12 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
    <div class="box gboard" id="gBoard"></div>
   </div>
  </div>
+</div></section>
+<!-- CONTRACTS & FREE AGENCY -->
+<section class="page band" id="p-contracts"><div class="wrap">
+ <div class="head"><div><p class="kk">VFG &middot; SEASON 4</p><h2>Contracts &amp; free agency</h2><p>Every active contract in the league, every free agent looking for a team, and the contract rules. Live from ATLAS.</p></div></div>
+ <div class="filter ctab" id="cTab"><button data-c="con" aria-pressed="true">Contracts</button><button data-c="fa" aria-pressed="false">Free agents</button><button data-c="rules" aria-pressed="false">Rules &amp; punishments</button></div>
+ <div id="cBody"></div>
 </div></section>
 <!-- FRANCHISE -->
 <section class="page band" id="p-franchise"><div class="wrap">
@@ -1449,6 +1465,7 @@ const loadLive=async()=>{
          const mi=MON.indexOf(mo.slice(0,3).toLowerCase()), end=`${nowCT().getFullYear()}-${String(mi+1).padStart(2,"0")}-${String(dy).padStart(2,"0")}`, ev=VFG.events=VFG.events||[];
          if(mi>=0&&!ev.some(e=>String(e.name).startsWith(`Series ${sn} `))){const prev=ev.map(e=>e.end||e.start).sort().pop(); let st=end; if(prev){const d=new Date(prev+"T12:00:00"); d.setDate(d.getDate()+1); st=d.toISOString().slice(0,10);} if(st>end) st=end; ev.push({name:`Series ${sn} · Weeks ${lo} and ${hi}`,start:st,end});}
          changed=true}}
+      if(Array.isArray(A.contracts)) VFG.contracts=A.contracts; if(Array.isArray(A.free_agents)) VFG.free_agents=A.free_agents; drawContracts();
       VFG.totalTeams=VFG.teams.length; document.querySelectorAll(".nTeams").forEach(e=>e.textContent=VFG.teams.length);
       {const s=A.stream, lb=$("#liveBan"); if(lb){ const on=!!(s&&s.url&&(Date.now()/1000-(+s.at||0))<4*3600); lb.hidden=!on; if(on){ lb.href=s.url; $("#liveTxt").textContent=s.title||"Watch the stream"; const ll=$("#lvLink"); if(ll) ll.href=s.url; } }}
       if(Array.isArray(A.news)&&A.news.length){
@@ -1822,8 +1839,36 @@ function statOvr(n){ const m = statOvrMap(); let rp = null; for (const t of VFG.
 function ovrOf(n){ const k=ovrKey(n); if (k) return FL_OVR[k]; const u=String(n).toUpperCase(), v=VFG_OVR[u]; if (v==null) return null; if (VFG_RAND.has(u)) { const st=statOvr(n); if (st!=null) return st; } return v; }
 const OVR_SHOW = {MUK:"Mukalcious",BENMOSETABLET:"Ben (Benmosetablet)",DR:"DrD5",MANY:"Manyouwell",RIZZV2:"Uzi (RizzV2)"};
 /* the name people know a player by: their OVR / alias name, else their Roblox display name, else the username */
-function knownName(n, disp, dc){ const u=String(n||""), k=ovrKey(u); if (k && k!==u.toUpperCase()) return ovrName(k); const c=canon(u); if (key(c)!==key(u)) return c;
+function knownName(n, disp, dc){ const u=String(n||""), k=ovrKey(u); if (k) return k===u.toUpperCase() ? u : ovrName(k); const c=canon(u); if (key(c)!==key(u)) return c;
   for (const x of [dc, disp]) { const d=String(x||"").normalize("NFKC").replace(/[^\w .'\-]/g,"").trim(); if (d && key(d)!==key(u) && d.length>=2 && d.length<=20 && /[a-z]{2}/i.test(d)) return d; } return u; }
+/* ===================== CONTRACTS & FREE AGENCY =====================
+   Contracts are made with /contract in the Discord (Robux pay, weeks, a promised role, extra terms) and start when the player accepts.
+   Free agents: members with the Free Agent role who linked their Roblox account. Both come from ATLAS (atlas.json). */
+let cTabV = "con", cQ = "";
+function drawContracts(){
+  const el = document.getElementById("cBody"); if (!el) return;
+  document.querySelectorAll("#cTab button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.c===cTabV));
+  const C = VFG.contracts||[], F = VFG.free_agents||[];
+  if (cTabV==="con") {
+    if (!C.length) { el.innerHTML = `<div class="empty"><h3>No active contracts yet</h3>Teams offer one in the Discord with <code>/contract</code>: Robux pay, how many weeks, a promised role and any other terms. It starts when the player accepts, and shows up here.</div>`; return; }
+    const by = {}; C.forEach(c=>(by[c.team]=by[c.team]||[]).push(c));
+    el.innerHTML = `<p class="sm" style="margin:0 0 12px">${C.length} active contract${C.length>1?"s":""} · ${Object.keys(by).length} team${Object.keys(by).length>1?"s":""}</p><div class="cgrid">${Object.entries(by).sort((a,b)=>a[0].localeCompare(b[0])).map(([tn,l])=>{ const t = teamByName(tn);
+      return `<div class="ccard"><h3>${tb(t," sm")}${esc(tn)}</h3>${l.map(c=>`<div class="crow"><b><button type="button" class="rpn" data-n="${esc(c.player)}">${esc((()=>{ for (const t of VFG.teams) for (const p of (t.players||[])) if (key(p.name)===key(c.player)) return knownName(p.name,p.display,p.discord); return knownName(c.player); })())}</button></b><em>${c.pay?Number(c.pay).toLocaleString()+" R$":"no pay"}</em><span>${[c.weeks?c.weeks+" week"+(c.weeks>1?"s":""):"open-ended", c.role, c.ends?"ends "+c.ends:""].filter(Boolean).map(esc).join(" · ")}</span><span>by ${esc(c.by)}</span>${c.terms?`<span style="grid-column:1/-1">“${esc(c.terms)}”</span>`:""}</div>`).join("")}</div>`; }).join("")}</div>`;
+  } else if (cTabV==="fa") {
+    const rows = F.map(p=>{ const n = knownName(p.name,p.display,p.discord); return {p, n, o:ovrOf(p.name)}; }).filter(x=>!cQ || key(x.p.name).includes(cQ) || key(x.n).includes(cQ) || key(x.p.display||"").includes(cQ)).sort((a,b)=>((b.o||0)-(a.o||0)) || a.n.localeCompare(b.n));
+    el.innerHTML = `<input id="cQ" type="search" placeholder="Search free agents" autocomplete="off" value="${esc(cQ)}" style="margin-bottom:10px"><p class="sm" style="margin:0 0 6px">${F.length} free agent${F.length===1?"":"s"} with a linked Roblox account. Tap one for their profile.</p>
+      ${rows.length?rows.map(x=>`<div class="farow"><span class="ov">${x.o??"—"}</span><div><button type="button" class="rpn" data-n="${esc(x.p.name)}">${esc(x.n)}</button>${key(x.n)!==key(x.p.name)?`<small>@${esc(x.p.name)}</small>`:""}</div><small>${x.o?"OVR":"no OVR"}</small></div>`).join(""):`<div class="empty"><h3>No free agents found</h3></div>`}`;
+    const q = document.getElementById("cQ"); q.addEventListener("input", e=>{ cQ = e.target.value.trim().toLowerCase(); const pos = e.target.selectionStart; drawContracts(); const n = document.getElementById("cQ"); n.focus(); n.setSelectionRange(pos,pos); });
+  } else {
+    el.innerHTML = `<div class="box rules">
+      <h3>How contracts work</h3><ol><li>A team offers a contract with <code>/contract</code>: Robux pay, length in weeks, a promised role and any other terms. A plain <code>/offer</code> signs a player with no contract.</li><li>The contract starts when the player accepts, and both sides are held to it.</li><li>It ends when the weeks run out, when the player leaves the team, when the person who issued it leaves the team's management, or when the issuer or staff ends it with <code>/contracts end</code>.</li><li>Anyone can check a contract with <code>/contracts view</code>.</li></ol>
+      <h3>Player breaks a contract</h3><p class="sm" style="margin:0">Demanding out or leaving before the contract ends.</p><ol><li><b>1st time:</b> can't sign with another team until the contract would have ended, or for 2 weeks, whichever is shorter. Robux already paid for weeks they didn't play goes back to the team.</li><li><b>2nd time:</b> no contracts for the rest of the season (plain signings only), and a contract-breaker mark on their profile.</li><li><b>3rd time:</b> suspended for the rest of the season.</li></ol>
+      <h3>Team breaks a contract</h3><p class="sm" style="margin:0">Not paying, or cutting a player to dodge paying.</p><ol><li>The team owes the unpaid Robux, and the player becomes a free agent right away with no penalty.</li><li>The Franchise Owner gets a strike. Repeat offenses: no contract offers for the season, then a franchise review.</li></ol>
+      <h3>Ways out with no penalty</h3><ol><li>Both sides agree to a release.</li><li>A buyout: the player gives back what's left of the pay.</li><li>The player misses 2 or more games under contract: the team can end it.</li></ol>
+      <h3>Appeals</h3><ol><li>Open a ticket. Staff can lower or remove any punishment.</li></ol></div>`;
+  }
+}
+document.addEventListener("click", e => { const b = e.target.closest("#cTab button"); if (b) { cTabV = b.dataset.c; drawContracts(); return; } const p = e.target.closest("#cBody .rpn[data-n]"); if (p) openProfile(p.dataset.n); });
 function ovrName(k){ if (OVR_SHOW[k]) return OVR_SHOW[k]; return k.split(/([\/ _])/).map(w=>/^[\/ _]$/.test(w)?w:w.charAt(0)+w.slice(1).toLowerCase()).join(""); }
 
 const ALL_DECADE = [
@@ -2489,7 +2534,7 @@ if (VFG.xmas) (function(){
 /* dialogs live at the top level so they show from any page */
 ["#prof","#pickDlg"].forEach(id=>{ const d=$(id); if(d) document.body.appendChild(d); });
 /* routing */
-const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft","franchise"];
+const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft","franchise","contracts"];
 const nav = $("#nav"), menu = $("#menu");
 const route = () => {
   const h = location.hash.slice(1); const p = pages.includes(h) ? h : "home";
@@ -2525,9 +2570,9 @@ if (VFG.xmas) {
   }
 }
 /* shared with franchise.js */
-window.VFGX = {$, esc, key, VFG, ALLTIME, ptsOf, defPos, ovrOf, gEff, gTeamRatings, gPlayGame, gP, gPts, gLine, G_SHOW, CPU_NAMES, NFLC, badgeStyle, isQB};
+window.VFGX = {$, esc, key, VFG, ALLTIME, ptsOf, defPos, ovrOf, gEff, gTeamRatings, gPlayGame, gP, gPts, gLine, G_SHOW, CPU_NAMES, NFLC, badgeStyle, isQB, canon, knownName};
 }
 </script>
-<script src="franchise.js?v=4"></script>
+<script src="franchise.js?v=5"></script>
 </body>
 </html>
