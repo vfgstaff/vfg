@@ -460,7 +460,7 @@
      "role": "FO"
     },
     {
-     "name": "c",
+     "name": "Bomber",
      "user": "coincurrencyburner",
      "role": "GM"
     },
@@ -486,7 +486,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 1,
    "players": [
@@ -498,11 +498,6 @@
     {
      "name": "cte",
      "user": "",
-     "role": ""
-    },
-    {
-     "name": "oxy",
-     "user": "qzroy",
      "role": ""
     },
     {
@@ -1402,5 +1397,5 @@
    "body": "StBreeezy signed with the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T05:50:06+00:00"
+ "updated": "2026-12-07T06:22:06+00:00"
 }
