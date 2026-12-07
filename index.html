@@ -778,9 +778,9 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
     <div class="ddp" id="ddp">
      <div><p>Season 4</p><a href="#stats" data-sc="s4" data-ct="QBs">Passing</a><a href="#stats" data-sc="s4" data-ct="WRs">Receiving</a><a href="#stats" data-sc="s4" data-ct="TEs">Tight ends</a><a href="#stats" data-sc="s4" data-ct="OLs">Offensive line</a><a href="#stats" data-sc="s4" data-ct="DEFs">Defense</a><a href="#stats" data-sc="s4" data-ct="Kickers">Kicking</a></div>
      <div><p>Awards</p><a href="#stats" data-sc="awards">Award races</a><a href="#stats" data-sc="awards" data-go="allpro">All-Pro watch</a><p>Record book</p><a href="#stats" data-sc="all">All-time stats</a><a href="#stats" data-sc="fl">FL all-time</a><a href="#legacy">Records &amp; legacy</a></div>
-     <div><p>Tools</p><a href="#draft">Can you go 10–0?</a><a href="#build">Build a team</a><a href="#build" data-go="c1">Compare players</a></div>
+     <div><p>Tools</p><a href="#franchise">Franchise mode</a><a href="#draft">Can you go 10–0?</a><a href="#build">Build a team</a><a href="#build" data-go="c1">Compare players</a></div>
     </div></div>
-   <a href="#legacy">legacy</a><a href="#gfx">gfx</a><a href="#news">news</a><a class="mj" href="#join">join</a>
+   <a href="#franchise">franchise</a><a href="#legacy">legacy</a><a href="#gfx">gfx</a><a href="#news">news</a><a class="mj" href="#join">join</a>
   </nav>
   <div class="hr">
    <button class="pill" id="signBtn" type="button"><span class="t">sign in</span></button>
@@ -955,6 +955,11 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
    <div class="box gboard" id="gBoard"></div>
   </div>
  </div>
+</div></section>
+<!-- FRANCHISE -->
+<section class="page band" id="p-franchise"><div class="wrap">
+ <div class="head"><div><p class="kk">VFG &middot; FRANCHISE MODE</p><h2>Franchise mode</h2><p>Take over one of 8 real VFG franchises. Set the lineup, make trades, play the season and chase the VFG Bowl. Your franchise saves in this browser.</p></div></div>
+ <div id="frHead"></div><div id="frMain"></div>
 </div></section>
 </main>
 
@@ -2420,7 +2425,7 @@ if (VFG.xmas) (function(){
 /* dialogs live at the top level so they show from any page */
 ["#prof","#pickDlg"].forEach(id=>{ const d=$(id); if(d) document.body.appendChild(d); });
 /* routing */
-const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft"];
+const pages = ["home","teams","schedule","standings","stats","build","gfx","news","join","legacy","signin","draft","franchise"];
 const nav = $("#nav"), menu = $("#menu");
 const route = () => {
   const h = location.hash.slice(1); const p = pages.includes(h) ? h : "home";
@@ -2455,7 +2460,10 @@ if (VFG.xmas) {
     tick();
   }
 }
+/* shared with franchise.js */
+window.VFGX = {$, esc, key, VFG, ALLTIME, ptsOf, defPos, ovrOf, gEff, gTeamRatings, gPlayGame, gP, gPts, gLine, G_SHOW, CPU_NAMES, NFLC, badgeStyle};
 }
 </script>
+<script src="franchise.js?v=1"></script>
 </body>
 </html>
