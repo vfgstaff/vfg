@@ -94,7 +94,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 3,
    "players": [
@@ -145,11 +145,6 @@
     },
     {
      "name": "Binarytoucher",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "Ady_WRLD",
      "user": "",
      "role": ""
     }
@@ -982,6 +977,13 @@
  "hall_of_fame": [],
  "news": [
   {
+   "ts": 1796626336,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: Ady_WRLD · Carolina Panthers",
+   "body": "Ady_WRLD was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796626319,
    "date": "Dec 7",
    "type": "Signing",
@@ -1393,14 +1395,7 @@
    "type": "Signing",
    "title": "Signing: 31M1RI · San Francisco 49ers",
    "body": "31M1RI signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796504709,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: ailaissweet · Atlanta Falcons",
-   "body": "ailaissweet signed with the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T06:52:06+00:00"
+ "updated": "2026-12-07T06:54:06+00:00"
 }
