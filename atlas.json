@@ -267,7 +267,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -323,11 +323,6 @@
     },
     {
      "name": "Gumutic",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "IIYoFear",
      "user": "",
      "role": ""
     }
@@ -1417,5 +1412,5 @@
    "body": "Alteriormotivve was named General Manager of the Atlanta Falcons."
   }
  ],
- "updated": "2026-12-07T03:42:22+00:00"
+ "updated": "2026-12-07T03:46:22+00:00"
 }
