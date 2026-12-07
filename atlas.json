@@ -323,7 +323,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 4,
    "l": 0,
    "players": [
@@ -369,6 +369,11 @@
     },
     {
      "name": "flooduh",
+     "user": "",
+     "role": ""
+    },
+    {
+     "name": "snaples",
      "user": "",
      "role": ""
     }
@@ -1392,5 +1397,5 @@
    "body": "Idotsfrl signed with the New England Patriots."
   }
  ],
- "updated": "2026-12-06T23:44:30+00:00"
+ "updated": "2026-12-07T00:00:30+00:00"
 }
