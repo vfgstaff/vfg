@@ -1808,7 +1808,18 @@ const VFG_OVR = {"GUMUTIC":73,"TWENTYFOURDREAMS":70,"ALTERIORMOTIVVE":60,"S0WHAT
 /* the league's quarterbacks (from the owner); they can play QB in the 10–0 draft and franchise mode */
 const QB_LIST = ["Ben", "Vajy", "Scalp", "Quinn", "Lord", "Konjure", "Thizzboy", "Nicky", "Noka", "Sealio", "Twenty", "Sponge", "Slime", "Jalen", "Fashion", "Twizzy", "Mir"];
 function isQB(n){ const k = ovrKey(n)||String(n).toUpperCase(); return QB_LIST.some(q=>(ovrKey(q)||q.toUpperCase())===k) || [...QB_SB.won, ...QB_SB.none].some(([q])=>(ovrKey(q)||key(q))===(ovrKey(n)||key(n))); }
-function ovrOf(n){ const k=ovrKey(n); if (k) return FL_OVR[k]; const v=VFG_OVR[String(n).toUpperCase()]; return v!=null ? v : null; }
+/* VFG_RAND: placeholder ratings (no real OVR was given). If the player has VFG stats, their rating comes from those stats instead,
+   worked out the same way as the 10–0 game: best position, compared with the league leader there (62-99). */
+const VFG_RAND = new Set(["2222222222222222223S","31M1RI","3KFLYSHRIMP","5A1VS","7KTRASHIO","ACETOCOOL671","AGB_TFUE","AILAISSWEET","ALTERIORMOTIVVE","AMYISCOOL475","ARMAANINI","AWESOME635635","BINARYTOUCHER","BOMBER","BOMBIRD18","BREAKXU","CARTIERGRIEF","DESIREDBOTTEGA","DIMERGAMINGYT","DUDES_DAGOAT72","EVINBREAK666","GEEK_67676767","GORILLA9QUANQUAN","JAYJAY655778","JIGGLETRON05","KAMILL08","KAYD0H","KFWUOQGOQUG","LIGHTYAGEMI","LMXZC2","LOLPRINCEANDKING","MRBEASTBOY58383","MR_NOOBTOTW","NERFKUROTHREE3","OUTFULLYS","PLEDGIA","ROBLOX_USER_445792929","S0WHATIFFFFWE_DIED","SEALIO","SHINYBACON07907","SILENTVETEMENTS","SINSESSION","SNOWCUTIEE0","SPONGE","SUP27237","SUPERANIMA2012","SVD_Q","TANDON02","TEZSLAR","THATBOYHODDIE","THEBIGNOOBOFPVP","TRYME236","TWENTY","TWENTYFOURDREAMS","URCASUALPLAYER0","VIVIDEXPLORER3541","XXGAMINGWITAUSTINXX","YOBOICURRY1","YOUNGRELLI","ZEUS10610"]);
+let STAT_OVR = null, STAT_SIG = "";
+function statOvrMap(){ const sig = Object.values(ALLTIME).map(l=>l.length).join(",")+"|"+Object.values(VFG.leaders||{}).map(l=>l.length).join(",");
+  if (STAT_OVR && sig===STAT_SIG) return STAT_OVR; STAT_SIG = sig; const m = {};
+  for (const pos of ["QBs","WRs","TEs","OLs","DEFs"]) { const l = ALLTIME[pos]||[], mx = Math.max(1,...l.map(r=>ptsOf(pos,r)));
+    for (const r of l) { const p = ptsOf(pos,r); if (p<=0) continue; const v = Math.round(62+37*Math.pow(p/mx,.6)), k = key(r[0]); if (m[k]==null || v>m[k]) m[k] = v; } }
+  return STAT_OVR = m; }
+function statOvr(n){ const m = statOvrMap(); let rp = null; for (const t of VFG.teams) for (const p of (t.players||[])) if (key(p.name)===key(n)) rp = p;
+  for (const x of [n, canon(n), rp&&knownName(rp.name,rp.display,rp.discord), rp&&rp.display, rp&&rp.discord]) if (x && m[key(x)]!=null) return m[key(x)]; return null; }
+function ovrOf(n){ const k=ovrKey(n); if (k) return FL_OVR[k]; const u=String(n).toUpperCase(), v=VFG_OVR[u]; if (v==null) return null; if (VFG_RAND.has(u)) { const st=statOvr(n); if (st!=null) return st; } return v; }
 const OVR_SHOW = {MUK:"Mukalcious",BENMOSETABLET:"Ben (Benmosetablet)",DR:"DrD5",MANY:"Manyouwell",RIZZV2:"Uzi (RizzV2)"};
 /* the name people know a player by: their OVR / alias name, else their Roblox display name, else the username */
 function knownName(n, disp, dc){ const u=String(n||""), k=ovrKey(u); if (k && k!==u.toUpperCase()) return ovrName(k); const c=canon(u); if (key(c)!==key(u)) return c;
