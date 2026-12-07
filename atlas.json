@@ -588,7 +588,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -634,11 +634,6 @@
     },
     {
      "name": "fakez_2x",
-     "user": "",
-     "role": ""
-    },
-    {
-     "name": "3kFlyShrimp",
      "user": "",
      "role": ""
     },
@@ -976,6 +971,13 @@
  "playoffs": null,
  "hall_of_fame": [],
  "news": [
+  {
+   "ts": 1796618458,
+   "date": "Dec 6",
+   "type": "Demand",
+   "title": "Demand: 3kFlyShrimp · San Francisco 49ers",
+   "body": "3kFlyShrimp demanded out of the San Francisco 49ers."
+  },
   {
    "ts": 1796618375,
    "date": "Dec 6",
@@ -1388,14 +1390,7 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · Carolina Panthers",
    "body": "Astro3goat signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796492914,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: MicklePickle289 · Carolina Panthers",
-   "body": "MicklePickle289 was released by the Carolina Panthers."
   }
  ],
- "updated": "2026-12-07T04:39:35+00:00"
+ "updated": "2026-12-07T04:41:32+00:00"
 }
