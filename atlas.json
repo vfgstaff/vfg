@@ -226,7 +226,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -264,13 +264,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Trellypoo"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
     }
    ]
   },
@@ -1595,6 +1588,13 @@
  ],
  "news": [
   {
+   "ts": 1796690660,
+   "date": "Dec 7",
+   "type": "Demand",
+   "title": "Demand: Ahmed_Alt17 · Green Bay Packers",
+   "body": "Ahmed_Alt17 demanded out of the Green Bay Packers."
+  },
+  {
    "ts": 1796690481,
    "date": "Dec 7",
    "type": "Promotion",
@@ -2006,16 +2006,9 @@
    "type": "Suspension",
    "title": "Suspension: snaples",
    "body": "snaples was suspended indefinitely."
-  },
-  {
-   "ts": 1796518363,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: Megami_Sunyto",
-   "body": "Megami_Sunyto was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:41:56+00:00"
+ "updated": "2026-12-08T00:44:21+00:00"
 }
