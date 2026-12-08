@@ -819,7 +819,7 @@
    "owner": "DimerGamingYT",
    "user": "",
    "roster": 3,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -1105,8 +1105,8 @@
    "date": "By Dec 8",
    "away": "Houston Texans",
    "home": "Seattle Seahawks",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 33,
@@ -1570,6 +1570,13 @@
  ],
  "news": [
   {
+   "ts": 1796691333,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Houston Texans 0-1 Seattle Seahawks",
+   "body": "Week 4. The Seattle Seahawks win."
+  },
+  {
    "ts": 1796691331,
    "date": "Dec 7",
    "type": "Final",
@@ -1981,16 +1988,9 @@
    "type": "Demand",
    "title": "Demand: Deadgoofys9 · Jacksonville Jaguars",
    "body": "Deadgoofys9 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796532687,
-   "date": "Dec 5",
-   "type": "Final",
-   "title": "Final: Atlanta Falcons 58-29 Philadelphia Eagles",
-   "body": "Week 3. The Atlanta Falcons win."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:55:31+00:00"
+ "updated": "2026-12-08T00:55:33+00:00"
 }
