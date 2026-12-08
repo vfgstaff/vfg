@@ -70,6 +70,24 @@
    ]
   },
   {
+   "name": "Buffalo Bills",
+   "color": "#00338D",
+   "owner": "TheTrollageBoy",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "FO",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    }
+   ]
+  },
+  {
    "name": "Carolina Panthers",
    "color": "#0085CA",
    "owner": "zupmuk",
@@ -1529,11 +1547,6 @@
    "discord": "you jackin me rn?"
   },
   {
-   "name": "TheTrollageBoy",
-   "display": "Trollage",
-   "discord": "TheTrollage"
-  },
-  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1575,6 +1588,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796694284,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Buffalo Bills claimed",
+   "body": "TheTrollageBoy is the new Franchise Owner of the Buffalo Bills."
+  },
   {
    "ts": 1796693038,
    "date": "Dec 7",
@@ -1987,16 +2007,9 @@
    "type": "Signing",
    "title": "Signing: ThebignoobofPVP · Jacksonville Jaguars",
    "body": "ThebignoobofPVP signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796619255,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Red123true · New England Patriots",
-   "body": "Red123true signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T01:44:23+00:00"
+ "updated": "2026-12-08T01:46:23+00:00"
 }
