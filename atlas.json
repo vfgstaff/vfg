@@ -569,13 +569,6 @@
      "discord": "K3nneth"
     },
     {
-     "name": "850hitem",
-     "user": "",
-     "role": "HC",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
      "name": "yoboicurry1",
      "user": "",
      "role": "",
@@ -595,6 +588,13 @@
      "role": "",
      "display": "GTR_wraith",
      "discord": "Wraburger"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     },
     {
      "name": "LMXZC2",
@@ -2028,5 +2028,5 @@
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T17:30:12+00:00"
+ "updated": "2026-12-08T18:02:12+00:00"
 }
