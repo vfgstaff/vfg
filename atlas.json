@@ -201,7 +201,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 2,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -218,6 +218,20 @@
      "role": "GM",
      "display": "Marsh",
      "discord": "Marsh"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
+    },
+    {
+     "name": "kAi",
+     "user": "staticallylv1",
+     "role": "",
+     "display": "",
+     "discord": "kAi"
     }
    ]
   },
@@ -226,7 +240,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -243,13 +257,6 @@
      "role": "GM",
      "display": "7ktrashio",
      "discord": "7ktrashio"
-    },
-    {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": "",
-     "display": "",
-     "discord": "kAi"
     },
     {
      "name": "iinexistence",
@@ -1588,6 +1595,27 @@
  ],
  "news": [
   {
+   "ts": 1796690743,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: kAi · Cleveland Browns",
+   "body": "kAi (staticallylv1) signed with the Cleveland Browns."
+  },
+  {
+   "ts": 1796690724,
+   "date": "Dec 7",
+   "type": "Demand",
+   "title": "Demand: kAi · Green Bay Packers",
+   "body": "kAi (staticallylv1) demanded out of the Green Bay Packers."
+  },
+  {
+   "ts": 1796690713,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Cleveland Browns",
+   "body": "Ahmed_Alt17 signed with the Cleveland Browns."
+  },
+  {
    "ts": 1796690660,
    "date": "Dec 7",
    "type": "Demand",
@@ -1985,30 +2013,9 @@
    "type": "Signing",
    "title": "Signing: snowcutiee0 · Atlanta Falcons",
    "body": "snowcutiee0 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796519638,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: cja_u",
-   "body": "cja_u was suspended indefinitely."
-  },
-  {
-   "ts": 1796518512,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: Wifebxater",
-   "body": "Wifebxater was suspended indefinitely."
-  },
-  {
-   "ts": 1796518444,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: snaples",
-   "body": "snaples was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:44:21+00:00"
+ "updated": "2026-12-08T00:46:21+00:00"
 }
