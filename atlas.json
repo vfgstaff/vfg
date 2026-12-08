@@ -348,7 +348,7 @@
    "user": "",
    "roster": 11,
    "w": 2,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Awesome635635",
@@ -1138,8 +1138,8 @@
    "date": "Dec 5 · 9:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
+   "as": 55,
+   "hs": 26
   },
   {
    "id": 30,
@@ -1595,6 +1595,13 @@
  ],
  "news": [
   {
+   "ts": 1796690468,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Las Vegas Raiders 55-26 Jacksonville Jaguars",
+   "body": "Week 3. The Las Vegas Raiders win."
+  },
+  {
    "ts": 1796690404,
    "date": "Dec 7",
    "type": "Signing",
@@ -2006,16 +2013,9 @@
    "type": "Suspension",
    "title": "Suspension: Tankyfrfrf",
    "body": "Tankyfrfrf was suspended indefinitely."
-  },
-  {
-   "ts": 1796517863,
-   "date": "Dec 5",
-   "type": "Gametime",
-   "title": "Gametime: Las Vegas Raiders vs Jacksonville Jaguars",
-   "body": "Week 3 kicks off Dec 5 · 9:00 PM CT."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:40:21+00:00"
+ "updated": "2026-12-08T00:41:08+00:00"
 }
