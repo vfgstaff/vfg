@@ -652,7 +652,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -732,6 +732,13 @@
      "role": "",
      "display": "sinsession",
      "discord": "⃟"
+    },
+    {
+     "name": "shroioa",
+     "user": "",
+     "role": "",
+     "display": "shroioa",
+     "discord": "ida."
     }
    ]
   },
@@ -1590,6 +1597,13 @@
  ],
  "news": [
   {
+   "ts": 1796699495,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: shroioa · San Francisco 49ers",
+   "body": "shroioa signed with the San Francisco 49ers."
+  },
+  {
    "ts": 1796695676,
    "date": "Dec 7",
    "type": "Signing",
@@ -2001,16 +2015,9 @@
    "type": "Promotion",
    "title": "Promotion: Tappzzzzzzz · San Francisco 49ers",
    "body": "Tappzzzzzzz was named General Manager of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796619696,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: 3slasherjace · Jacksonville Jaguars",
-   "body": "3slasherjace was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T02:58:23+00:00"
+ "updated": "2026-12-08T03:12:23+00:00"
 }
