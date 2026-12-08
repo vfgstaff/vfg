@@ -10,7 +10,7 @@ if (!window.VFGX) return;
    End of season: the full VFG awards (MVP, OPOY, DPOY, position awards, HCOTY) and the All-Pro teams, from the season's stats.
    Contracts: every player has a contract (years and pay, in millions) under a salary cap. When contracts run out
    the player hits free agency unless he's re-signed. A team's QB must have played 3+ games at QB in VFG (passing stats). */
-const FR_CAP = 70, FR_MAX = 12, FR_MIN = 8, FR_KEY = "vfgFranchise", FR_WEEKS = 10, FR_DEADLINE = 7, FR_SLOTS = [["QB","QB"],["WR","WR1"],["WR","WR2"],["TE","TE"],["OL","OL"],["DB","DB"],["DB","DB2"],["DE","DE"]];
+const FR_CAPS = [90, 120, 150], FR_MAX = 12, FR_MIN = 8, FR_KEY = "vfgFranchise", FR_WEEKS = 10, FR_DEADLINE = 7, FR_SLOTS = [["QB","QB"],["WR","WR1"],["WR","WR2"],["TE","TE"],["OL","OL"],["DB","DB"],["DB","DB2"],["DE","DE"]];
 let FR_NEWMODE = "auto", FR_DPOS = "all", FR_NEWSET = null, FR_FAF = "all", FR_MSG = "", FR = null, FR_TAB = "play", FR_SEL = null, FR_TR = {mine:null, theirs:null, team:null, msg:""}, FR_LIVE = null;
 function frSave(){ try { localStorage.setItem(FR_KEY, JSON.stringify(FR)); } catch(e) {} }
 function frLoad(){ try { const s = JSON.parse(localStorage.getItem(FR_KEY)||"null"); if (s && (s.v===1||s.v===2)) FR = s; } catch(e) {}
@@ -49,10 +49,12 @@ function frContract(p, yrs){ p.sal = frSal(p.r); p.yrs = yrs || p.yrs || 1 + frH
 function frPay(t){ return t.players.reduce((s,p)=>s+(+p.sal||0),0) + ((FR&&FR.dead&&FR.dead[t.abbr])||0); }
 /* ---------- settings ---------- */
 const FR_DIFF = {easy:"Easy", normal:"Normal", hard:"Hard"};
-function frSettings(){ FR.set = Object.assign({cap:true, deadline:true, diff:"normal"}, FR.set||{}); if (!FR_DIFF[FR.set.diff]) FR.set.diff = "normal"; return FR.set; }
+/* cap size: $120M by default (a drafted 12-man roster of good players costs about $100M); $90M or $150M in Settings */
+function frSettings(){ FR.set = Object.assign({cap:true, deadline:true, diff:"normal", capSize:120}, FR.set||{}); if (!FR_DIFF[FR.set.diff]) FR.set.diff = "normal"; if (!FR_CAPS.includes(+FR.set.capSize)) FR.set.capSize = 120; return FR.set; }
+const frCap = () => +((FR && FR.set && FR.set.capSize) || 120);
 const frCapOn = () => !FR || !FR.set || FR.set.cap !== false;
-function frRoom(t){ return frCapOn() ? FR_CAP - frPay(t) : 999; }
-const frCapTxt = t => frCapOn() ? `cap $${frPay(t)}/$${FR_CAP}M` : "no salary cap";
+function frRoom(t){ return frCapOn() ? frCap() - frPay(t) : 999; }
+const frCapTxt = t => frCapOn() ? `cap $${frPay(t)}/$${frCap()}M` : "no salary cap";
 const frRoomTxt = t => frCapOn() ? `$${frRoom(t)}M` : "unlimited (no cap)";
 /* trades: always open in the regular season up to the deadline (after week 7); with the deadline off, open all year */
 function frTradeOpen(){ if (FR.phase==="draft") return false; if (FR.set && FR.set.deadline === false) return true; return FR.phase==="reg" && FR.week < FR_DEADLINE; }
@@ -345,8 +347,8 @@ function frPick(){
   const cards = src.map(t=>{ const ab = t.abbr || t.name.split(" ").pop().slice(0,3).toUpperCase(), ps = t.players.map(p=>({n:p.name, ...frRate(p.name,p.user)})).sort((a,b)=>b.r-a.r);
     const T = {abbr:ab, color:t.color||NFLC[ab], players:ps.map((p,i)=>({...p,id:"x"+i}))}; frAuto(T);
     return `<button class="frpk" type="button" data-fr="pick" data-ab="${esc(ab)}">${frBadge(T,true)}<b>${esc(t.name)}</b><span class="sm">${ps.length} players · real VFG record ${+t.w||0}-${+t.l||0}</span><span class="frtop">${ps.slice(0,3).map(p=>`${esc(p.n)} <i>${p.r}</i>`).join(" · ")}</span><em>${frOvr(T)}</em></button>`; }).join("");
-  const S = FR_NEWSET = Object.assign({cap:true, deadline:true, diff:"normal"}, FR_NEWSET||{});
-  return `<details class="box frbox" style="margin:0 0 14px"><summary>League settings · cap ${S.cap?"on":"off"} · deadline ${S.deadline?"on":"off"} · ${FR_DIFF[S.diff]} trades</summary><div style="margin-top:10px">${frSetHTML(S, true)}</div></details>
+  const S = FR_NEWSET = Object.assign({cap:true, deadline:true, diff:"normal", capSize:120}, FR_NEWSET||{});
+  return `<details class="box frbox" style="margin:0 0 14px"><summary>League settings · cap ${S.cap?`$${S.capSize}M`:"off"} · deadline ${S.deadline?"on":"off"} · ${FR_DIFF[S.diff]} trades</summary><div style="margin-top:10px">${frSetHTML(S, true)}</div></details>
    <p class="kk">HOW DO YOU WANT TO START?</p><div class="frmode">
      <button type="button" class="${FR_NEWMODE==="auto"?"on":""}" data-fr="mode" data-k="auto"><b>Real roster</b><span>Start the season with your franchise's real VFG players.</span></button>
      <button type="button" class="${FR_NEWMODE==="draft"?"on":""}" data-fr="mode" data-k="draft"><b>Fantasy draft</b><span>All 8 teams start empty. ${FR_ROUNDS} rounds, snake order, ${FR_ROUNDS}-man rosters. Draft your team from every player in the league.</span></button></div>
@@ -414,7 +416,7 @@ function frRosterTab(){
     return `<button type="button" class="frpl${sel?" sel":""}" data-fr="sel" data-k="${id||p.id}"><i>${id||(p.all[0]==="ATH"?"ATH":p.all[0])}</i><b>${esc(frNm(p))}${p.role?` <small>${esc(p.role)}</small>`:""}${sp==="QB"&&!frQBok(p)?` <small class=\"dn\">not a QB</small>`:""}</b><span class="sm">${s?esc(gLine(s.pos,s)):"no stats yet"}${p.dr?` · <span class="${p.dr>0?"up":"dn"}">${p.dr>0?"+":""}${p.dr}</span>`:""}</span><em>${sp?frEff(p,sp):p.r}</em></button>`; };
   return `<div class="frros"><div><p class="kk">STARTING EIGHT · TEAM RATING ${frOvr(M)}</p>${FR_SLOTS.map(([sp,id])=>{ const p = M.players.find(x=>x.id===M.depth[id]); return p ? row(p,sp,id) : ""; }).join("")}</div>
    <div><p class="kk">BENCH</p>${bench.map(p=>row(p)).join("")||`<p class="sm">Nobody on the bench.</p>`}<button class="gbtn2" type="button" data-fr="auto" style="margin-top:10px;width:100%">Auto-set best lineup</button></div></div>
-   <div class="box" style="margin-top:14px"><p class="kk">CONTRACTS · ${frCapOn()?`$${frPay(M)}M OF $${FR_CAP}M CAP${(FR.dead||{})[M.abbr]?` · $${FR.dead[M.abbr]}M DEAD MONEY`:""}`:`$${frPay(M)}M IN SALARY · NO CAP`}</p>${M.players.slice().sort((a,b)=>(b.sal||0)-(a.sal||0)).map(p=>`<p class="frld"><b>${esc(frNm(p))}${frQBok(p)?` <small>QB · ${frQBGames(p)} games</small>`:""}</b><span style="min-width:auto;font-weight:600">${p.yrs||1} yr${(p.yrs||1)>1?"s":""} · $${p.sal||1}M</span>${FR.phase==="reg"||FR.phase==="off"?`<button class="gbtn2" type="button" data-fr="rel" data-k="${p.id}" style="min-height:30px">Release</button>`:""}</p>`).join("")}</div>
+   <div class="box" style="margin-top:14px"><p class="kk">CONTRACTS · ${frCapOn()?`$${frPay(M)}M OF $${frCap()}M CAP${(FR.dead||{})[M.abbr]?` · $${FR.dead[M.abbr]}M DEAD MONEY`:""}`:`$${frPay(M)}M IN SALARY · NO CAP`}</p>${M.players.slice().sort((a,b)=>(b.sal||0)-(a.sal||0)).map(p=>`<p class="frld"><b>${esc(frNm(p))}${frQBok(p)?` <small>QB · ${frQBGames(p)} games</small>`:""}</b><span style="min-width:auto;font-weight:600">${p.yrs||1} yr${(p.yrs||1)>1?"s":""} · $${p.sal||1}M</span>${FR.phase==="reg"||FR.phase==="off"?`<button class="gbtn2" type="button" data-fr="rel" data-k="${p.id}" style="min-height:30px">Release</button>`:""}</p>`).join("")}</div>
    ${FR_MSG?`<p class="gmsg" style="margin-top:10px">${esc(FR_MSG)}</p>`:""}
    <p class="sm" style="margin-top:10px">Only a player with 3+ games at QB in VFG can start at QB. ${frCapOn()?"Released players still count against your cap until the season ends.":"The salary cap is off (Settings)."} Tap a starter, then tap anyone else to swap them. Players lose rating out of position (the number shown is their rating at that spot). ATH = no VFG stats yet, plays every spot about the same.</p>`;
 }
@@ -446,7 +448,8 @@ function frLeadTab(){
 function frSetHTML(S, pre){
   const opt = (k, v, lbl, on) => `<button type="button" class="${on?"on":""}" data-fr="set" data-sk="${k}" data-sv="${v}">${lbl}</button>`;
   return `<div class="frset">
-    <p class="frld"><b>Salary cap<small>${S.cap?`$${FR_CAP}M per team. Contracts, cap room and dead money all count.`:"Off: sign and trade for anyone. Contracts still run out each season."}</small></b><span class="frtabs sm2">${opt("cap",1,"On",S.cap)}${opt("cap",0,"Off",!S.cap)}</span></p>
+    <p class="frld"><b>Salary cap<small>${S.cap?`$${S.capSize||120}M per team. Contracts, cap room and dead money all count.`:"Off: sign and trade for anyone. Contracts still run out each season."}</small></b><span class="frtabs sm2">${opt("cap",1,"On",S.cap)}${opt("cap",0,"Off",!S.cap)}</span></p>
+    ${S.cap?`<p class="frld"><b>Cap size<small>How much each team can spend. A drafted roster of good players usually costs around $100M.</small></b><span class="frtabs sm2">${FR_CAPS.map(c=>opt("capSize",c,`$${c}M`,+S.capSize===c)).join("")}</span></p>`:""}
     <p class="frld"><b>Trade deadline<small>${S.deadline?`Trades close after week ${FR_DEADLINE} of ${FR_WEEKS}.`:"Off: trade any time, playoffs and offseason included."}</small></b><span class="frtabs sm2">${opt("deadline",1,"On",S.deadline)}${opt("deadline",0,"Off",!S.deadline)}</span></p>
     <p class="frld"><b>Trade difficulty<small>${({easy:"Teams take a slightly lower-rated player back.", normal:"Teams want a player rated at least as high back, more for starters, pickier the more you trade.", hard:"Teams want clearly better players back and get much pickier with every trade."})[S.diff]}</small></b><span class="frtabs sm2">${Object.entries(FR_DIFF).map(([v,l])=>opt("diff",v,l,S.diff===v)).join("")}</span></p>
   </div>${pre?"":`<p class="sm" style="margin-top:10px">Changes apply to this franchise right away. Season length: ${FR_WEEKS} games, then a 4-team playoff.</p>`}`;
@@ -491,8 +494,8 @@ document.addEventListener("click", e => {
   else if (a==="tt") { FR_TR = {mine:FR_TR.mine, theirs:null, team:k, msg:""}; }
   else if (a==="tp") { FR_TR[b.dataset.side] = FR_TR[b.dataset.side]===k ? null : k; FR_TR.msg = ""; }
   else if (a==="trade") frTrade();
-  else if (a==="set") { const sk = b.dataset.sk, sv = b.dataset.sv, val = sk==="diff" ? sv : sv==="1";
-    const S = FR ? frSettings() : (FR_NEWSET = Object.assign({cap:true, deadline:true, diff:"normal"}, FR_NEWSET||{})); S[sk] = val;
+  else if (a==="set") { const sk = b.dataset.sk, sv = b.dataset.sv, val = sk==="diff" ? sv : sk==="capSize" ? +sv : sv==="1";
+    const S = FR ? frSettings() : (FR_NEWSET = Object.assign({cap:true, deadline:true, diff:"normal", capSize:120}, FR_NEWSET||{})); S[sk] = val;
     if (FR) { if (sk==="cap" && val) FR.dead = FR.dead || {}; FR_TR.msg = ""; frSave(); }
     if (!FR) { const d = b.closest("details"); frDraw(); const nd = $("#frMain details"); if (d && nd) nd.open = true; return; } }
   else if (a==="party") { const M = FR.teams[frMyI()]; frConfetti(M && M.color); }
