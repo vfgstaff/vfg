@@ -74,7 +74,7 @@
    "color": "#00338D",
    "owner": "TheTrollageBoy",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -91,6 +91,13 @@
      "role": "",
      "display": "TyroneTHE3rd",
      "discord": "Don"
+    },
+    {
+     "name": "the_Flashkidr",
+     "user": "",
+     "role": "",
+     "display": "bently",
+     "discord": "Uzamaki😴"
     }
    ]
   },
@@ -1539,11 +1546,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "the_Flashkidr",
-   "display": "bently",
-   "discord": "Uzamaki😴"
-  },
-  {
    "name": "thefatalcena",
    "display": "thefatalcena",
    "discord": "you jackin me rn?"
@@ -1590,6 +1592,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796694591,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: the_Flashkidr · Buffalo Bills",
+   "body": "the_Flashkidr signed with the Buffalo Bills."
+  },
   {
    "ts": 1796694388,
    "date": "Dec 7",
@@ -2002,16 +2011,9 @@
    "type": "Release",
    "title": "Release: Limitless · Jacksonville Jaguars",
    "body": "Limitless was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796619450,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: 3slasherjace · Jacksonville Jaguars",
-   "body": "3slasherjace signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T01:48:23+00:00"
+ "updated": "2026-12-08T01:50:23+00:00"
 }
