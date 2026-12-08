@@ -1012,6 +1012,96 @@
    "home": "New England Patriots",
    "as": "",
    "hs": ""
+  },
+  {
+   "id": 39,
+   "week": 5,
+   "date": "By Dec 11",
+   "away": "Carolina Panthers",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 40,
+   "week": 5,
+   "date": "By Dec 11",
+   "away": "Jacksonville Jaguars",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 41,
+   "week": 5,
+   "date": "By Dec 11",
+   "away": "Philadelphia Eagles",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 42,
+   "week": 5,
+   "date": "By Dec 11",
+   "away": "Las Vegas Raiders",
+   "home": "Tampa Bay Buccaneers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 43,
+   "week": 5,
+   "date": "By Dec 11",
+   "away": "San Francisco 49ers",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 44,
+   "week": 6,
+   "date": "By Dec 11",
+   "away": "Cleveland Browns",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 45,
+   "week": 6,
+   "date": "By Dec 11",
+   "away": "Jacksonville Jaguars",
+   "home": "Philadelphia Eagles",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 46,
+   "week": 6,
+   "date": "By Dec 11",
+   "away": "San Francisco 49ers",
+   "home": "Las Vegas Raiders",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 47,
+   "week": 6,
+   "date": "By Dec 11",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Carolina Panthers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 48,
+   "week": 6,
+   "date": "By Dec 11",
+   "away": "New England Patriots",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -1908,5 +1998,5 @@
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:23:58+00:00"
+ "updated": "2026-12-08T01:26:21+00:00"
 }
