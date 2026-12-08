@@ -282,73 +282,6 @@
    ]
   },
   {
-   "name": "Houston Texans",
-   "color": "#03202F",
-   "owner": "tezslar",
-   "user": "",
-   "roster": 8,
-   "w": 0,
-   "l": 2,
-   "players": [
-    {
-     "name": "tezslar",
-     "user": "",
-     "role": "FO",
-     "display": "tezslar",
-     "discord": "tezslar"
-    },
-    {
-     "name": "sinsession",
-     "user": "",
-     "role": "",
-     "display": "sinsession",
-     "discord": "⃟"
-    },
-    {
-     "name": "gorilla9quanquan",
-     "user": "",
-     "role": "",
-     "display": "Cheerios",
-     "discord": "Taji"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
-    },
-    {
-     "name": "lightyagemi",
-     "user": "",
-     "role": "",
-     "display": "kira",
-     "discord": "⃟c"
-    },
-    {
-     "name": "outfullys",
-     "user": "",
-     "role": "",
-     "display": "yafioso",
-     "discord": "yafioso"
-    },
-    {
-     "name": "roblox_user_445792929",
-     "user": "",
-     "role": "",
-     "display": "roblox_user_445792929",
-     "discord": "wya"
-    },
-    {
-     "name": "2222222222222222223s",
-     "user": "",
-     "role": "",
-     "display": "BOXBOX",
-     "discord": "BOXBOX"
-    }
-   ]
-  },
-  {
    "name": "Jacksonville Jaguars",
    "color": "#006778",
    "owner": "Awesome635635",
@@ -1250,6 +1183,11 @@
    "discord": "VYNツ"
   },
   {
+   "name": "2222222222222222223s",
+   "display": "BOXBOX",
+   "discord": "BOXBOX"
+  },
+  {
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
@@ -1385,6 +1323,11 @@
    "discord": "Chainlux_splashy"
   },
   {
+   "name": "gorilla9quanquan",
+   "display": "Cheerios",
+   "discord": "Taji"
+  },
+  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -1433,6 +1376,11 @@
    "name": "LettuceDealer13",
    "display": "LettuceDealer13",
    "discord": "LazyLettuce🥬🚬"
+  },
+  {
+   "name": "lightyagemi",
+   "display": "kira",
+   "discord": "⃟c"
   },
   {
    "name": "Limitless",
@@ -1490,6 +1438,11 @@
    "discord": "koalaism"
   },
   {
+   "name": "outfullys",
+   "display": "yafioso",
+   "discord": "yafioso"
+  },
+  {
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
@@ -1498,6 +1451,11 @@
    "name": "PentUpSorrow",
    "display": "pack",
    "discord": "pack"
+  },
+  {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
   },
   {
    "name": "q3tic",
@@ -1515,6 +1473,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "roblox_user_445792929",
+   "display": "roblox_user_445792929",
+   "discord": "wya"
+  },
+  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1530,6 +1493,11 @@
    "discord": "7iinful"
   },
   {
+   "name": "sinsession",
+   "display": "sinsession",
+   "discord": "⃟"
+  },
+  {
    "name": "STAGED60",
    "display": "crowdomedu",
    "discord": "ronincrow"
@@ -1543,6 +1511,11 @@
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
+  },
+  {
+   "name": "tezslar",
+   "display": "tezslar",
+   "discord": "tezslar"
   },
   {
    "name": "the_Flashkidr",
@@ -1596,6 +1569,62 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: 2222222222222222223s · Houston Texans",
+   "body": "2222222222222222223s was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: roblox_user_445792929 · Houston Texans",
+   "body": "roblox_user_445792929 was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: outfullys · Houston Texans",
+   "body": "outfullys was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: lightyagemi · Houston Texans",
+   "body": "lightyagemi was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: Pledgia · Houston Texans",
+   "body": "Pledgia was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: gorilla9quanquan · Houston Texans",
+   "body": "gorilla9quanquan was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: sinsession · Houston Texans",
+   "body": "sinsession was released by the Houston Texans."
+  },
+  {
+   "ts": 1796691268,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Houston Texans disbanded",
+   "body": "The Houston Texans franchise was disbanded."
+  },
   {
    "ts": 1796691216,
    "date": "Dec 7",
@@ -1959,65 +1988,9 @@
    "type": "Signing",
    "title": "Signing: 123Dontmindme12 · Los Angeles Rams",
    "body": "123Dontmindme12 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796529876,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: tryme236 · Los Angeles Rams",
-   "body": "tryme236 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796528143,
-   "date": "Dec 5",
-   "type": "Demand",
-   "title": "Demand: TheTrollageBoy · Philadelphia Eagles",
-   "body": "TheTrollageBoy demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796528097,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: cja_u",
-   "body": "cja_u was suspended indefinitely."
-  },
-  {
-   "ts": 1796527539,
-   "date": "Dec 5",
-   "type": "Demand",
-   "title": "Demand: Ybxkame · Jacksonville Jaguars",
-   "body": "Ybxkame demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796527280,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: Broodmuh192 · Jacksonville Jaguars",
-   "body": "Broodmuh192 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796524996,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: cja_u",
-   "body": "cja_u was suspended indefinitely."
-  },
-  {
-   "ts": 1796523942,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: gorilla_operator",
-   "body": "gorilla_operator was suspended indefinitely."
-  },
-  {
-   "ts": 1796523253,
-   "date": "Dec 5",
-   "type": "Demand",
-   "title": "Demand: 123Dontmindme12 · Jacksonville Jaguars",
-   "body": "123Dontmindme12 demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:54:21+00:00"
+ "updated": "2026-12-08T00:54:49+00:00"
 }
