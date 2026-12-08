@@ -402,7 +402,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 1,
    "players": [
@@ -475,6 +475,13 @@
      "role": "",
      "display": "Dpt_Eli",
      "discord": "Dpt_eli"
+    },
+    {
+     "name": "kconight1",
+     "user": "",
+     "role": "",
+     "display": "Sin",
+     "discord": "FATYY"
     }
    ]
   },
@@ -1369,11 +1376,6 @@
    "discord": "heal my height"
   },
   {
-   "name": "kconight1",
-   "display": "Sin",
-   "discord": "FATYY"
-  },
-  {
    "name": "kill",
    "display": "kill",
    "discord": "portrayal."
@@ -1605,6 +1607,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796754845,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: kconight1 · Los Angeles Rams",
+   "body": "kconight1 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796750197,
    "date": "Dec 8",
@@ -2017,16 +2026,9 @@
    "type": "Demand",
    "title": "Demand: StickyRobertBanks · Green Bay Packers",
    "body": "StickyRobertBanks demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1796689694,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: Elijahfanspys2 · Los Angeles Rams",
-   "body": "Elijahfanspys2 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T18:02:12+00:00"
+ "updated": "2026-12-08T18:34:12+00:00"
 }
