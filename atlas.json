@@ -181,18 +181,18 @@
      "discord": "Marsh"
     },
     {
+     "name": "kAi",
+     "user": "staticallylv1",
+     "role": "HC",
+     "display": "",
+     "discord": "kAi"
+    },
+    {
      "name": "Ahmed_Alt17",
      "user": "",
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
-    },
-    {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": "",
-     "display": "",
-     "discord": "kAi"
     },
     {
      "name": "yunoo_geek",
@@ -1631,6 +1631,13 @@
  ],
  "news": [
   {
+   "ts": 1796771243,
+   "date": "Dec 8",
+   "type": "Promotion",
+   "title": "Promotion: kAi · Cleveland Browns",
+   "body": "kAi was named Head Coach of the Cleveland Browns."
+  },
+  {
    "ts": 1796770708,
    "date": "Dec 8",
    "type": "Signing",
@@ -2042,16 +2049,9 @@
    "type": "Demand",
    "title": "Demand: Ahmed_Alt17 · Green Bay Packers",
    "body": "Ahmed_Alt17 demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1796690481,
-   "date": "Dec 7",
-   "type": "Promotion",
-   "title": "Promotion: Marsh1180 · Cleveland Browns",
-   "body": "Marsh1180 was named General Manager of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T22:59:30+00:00"
+ "updated": "2026-12-08T23:07:30+00:00"
 }
