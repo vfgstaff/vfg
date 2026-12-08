@@ -74,7 +74,7 @@
    "color": "#00338D",
    "owner": "TheTrollageBoy",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -84,6 +84,13 @@
      "role": "FO",
      "display": "Trollage",
      "discord": "TheTrollage"
+    },
+    {
+     "name": "13400asriel",
+     "user": "",
+     "role": "",
+     "display": "TyroneTHE3rd",
+     "discord": "Don"
     }
    ]
   },
@@ -1132,11 +1139,6 @@
    "discord": "MsFully"
   },
   {
-   "name": "13400asriel",
-   "display": "TyroneTHE3rd",
-   "discord": "Don"
-  },
-  {
    "name": "13k_victor1",
    "display": "VLTOWNER_VYN",
    "discord": "VYNツ"
@@ -1589,6 +1591,13 @@
  ],
  "news": [
   {
+   "ts": 1796694388,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: 13400asriel · Buffalo Bills",
+   "body": "13400asriel signed with the Buffalo Bills."
+  },
+  {
    "ts": 1796694284,
    "date": "Dec 7",
    "type": "Franchise",
@@ -2000,16 +2009,9 @@
    "type": "Signing",
    "title": "Signing: 3slasherjace · Jacksonville Jaguars",
    "body": "3slasherjace signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796619328,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: ThebignoobofPVP · Jacksonville Jaguars",
-   "body": "ThebignoobofPVP signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T01:46:23+00:00"
+ "updated": "2026-12-08T01:48:23+00:00"
 }
