@@ -77,38 +77,6 @@
    ]
   },
   {
-   "name": "Buffalo Bills",
-   "color": "#00338D",
-   "owner": "TheTrollageBoy",
-   "user": "",
-   "roster": 3,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "FO",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "13400asriel",
-     "user": "",
-     "role": "",
-     "display": "TyroneTHE3rd",
-     "discord": "Don"
-    },
-    {
-     "name": "the_Flashkidr",
-     "user": "",
-     "role": "",
-     "display": "bently",
-     "discord": "Uzamaki😴"
-    }
-   ]
-  },
-  {
    "name": "Carolina Panthers",
    "color": "#0085CA",
    "owner": "zupmuk",
@@ -2047,5 +2015,5 @@
  ],
  "stream": null,
  "api": "https://tuner-bookmark-dash-monster.trycloudflare.com",
- "updated": "2026-12-08T12:06:06+00:00"
+ "updated": "2026-12-08T12:18:06+00:00"
 }
