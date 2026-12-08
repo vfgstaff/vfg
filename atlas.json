@@ -247,7 +247,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 1,
    "players": [
@@ -320,13 +320,6 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "cja_u"
     }
    ]
   },
@@ -1484,6 +1477,11 @@
    "discord": "youwhatbro3"
   },
   {
+   "name": "Ohdatsjj",
+   "display": "Ohdatsjj",
+   "discord": "JJ"
+  },
+  {
    "name": "onperc1",
    "display": "Perc",
    "discord": "perc"
@@ -2053,5 +2051,5 @@
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T23:07:30+00:00"
+ "updated": "2026-12-08T23:17:31+00:00"
 }
