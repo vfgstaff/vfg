@@ -1146,6 +1146,11 @@
    "discord": "MsFully"
   },
   {
+   "name": "13400asriel",
+   "display": "TyroneTHE3rd",
+   "discord": "Don"
+  },
+  {
    "name": "13k_victor1",
    "display": "VLTOWNER_VYN",
    "discord": "VYNツ"
@@ -1536,6 +1541,11 @@
    "discord": "Rxgret0"
   },
   {
+   "name": "the_Flashkidr",
+   "display": "bently",
+   "discord": "Uzamaki😴"
+  },
+  {
    "name": "thefatalcena",
    "display": "thefatalcena",
    "discord": "you jackin me rn?"
@@ -1592,6 +1602,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796738850,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: the_Flashkidr · Buffalo Bills",
+   "body": "the_Flashkidr was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1796738850,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: 13400asriel · Buffalo Bills",
+   "body": "13400asriel was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1796738850,
+   "date": "Dec 8",
+   "type": "Franchise",
+   "title": "Buffalo Bills disbanded",
+   "body": "The Buffalo Bills franchise was disbanded."
+  },
   {
    "ts": 1796713209,
    "date": "Dec 8",
@@ -1990,30 +2021,9 @@
    "type": "Release",
    "title": "Release: Ady_WRLD · Carolina Panthers",
    "body": "Ady_WRLD was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796626319,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: Ady_WRLD · Carolina Panthers",
-   "body": "Ady_WRLD signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796626298,
-   "date": "Dec 7",
-   "type": "Promotion",
-   "title": "Promotion: wasoofs · Carolina Panthers",
-   "body": "wasoofs was named Assistant Coach of the Carolina Panthers."
-  },
-  {
-   "ts": 1796622496,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: 3kFlyShrimp · Jacksonville Jaguars",
-   "body": "3kFlyShrimp signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://tuner-bookmark-dash-monster.trycloudflare.com",
- "updated": "2026-12-08T13:54:06+00:00"
+ "updated": "2026-12-08T14:07:34+00:00"
 }
