@@ -651,7 +651,7 @@
    "user": "thizzinfu",
    "roster": 8,
    "w": 2,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "THE Fl Hero",
@@ -2017,5 +2017,5 @@
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:41:31+00:00"
+ "updated": "2026-12-08T00:41:56+00:00"
 }
