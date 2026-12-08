@@ -162,7 +162,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -207,13 +207,6 @@
      "role": "",
      "display": "pack",
      "discord": "pack"
-    },
-    {
-     "name": "mueranger21",
-     "user": "",
-     "role": "",
-     "display": "mueranger21",
-     "discord": "Crado"
     },
     {
      "name": "BigGbossMoney543",
@@ -1462,6 +1455,11 @@
    "discord": "younghoekoolover"
   },
   {
+   "name": "mueranger21",
+   "display": "mueranger21",
+   "discord": "Crado"
+  },
+  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -1628,6 +1626,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796773104,
+   "date": "Dec 8",
+   "type": "Demand",
+   "title": "Demand: mueranger21 · Cleveland Browns",
+   "body": "mueranger21 demanded out of the Cleveland Browns."
+  },
   {
    "ts": 1796771243,
    "date": "Dec 8",
@@ -2040,16 +2045,9 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Cleveland Browns",
    "body": "Ahmed_Alt17 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796690660,
-   "date": "Dec 7",
-   "type": "Demand",
-   "title": "Demand: Ahmed_Alt17 · Green Bay Packers",
-   "body": "Ahmed_Alt17 demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T23:17:31+00:00"
+ "updated": "2026-12-08T23:39:31+00:00"
 }
