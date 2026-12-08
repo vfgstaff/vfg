@@ -131,20 +131,31 @@ function frDraftStart(){
 }
 /* who picks at overall pick n (0-based): snake order */
 function frOnClock(n){ const D = FR.draft, k = D.order.length, r = Math.floor(n/k), i = n%k; return D.order[r%2 ? k-1-i : i]; }
+/* what a team still needs: a starting spot is filled when someone on the roster plays it near his full rating
+   (anyone can play anywhere in 8v8, just worse out of position). QB needs a real QB. */
+const FR_FIT = .9;   /* WR at TE (92%) counts; a DB at DE (80%) does not */
 function frNeeds(t){
-  const have = {QB:0, WR:0, TE:0, OL:0, DB:0, DE:0}, want = {QB:1, WR:2, TE:1, OL:1, DB:2, DE:1};
-  t.players.forEach(p=>{ const ps = frDPos(p); if (have[ps]!==undefined) have[ps]++; });
-  const need = {}; for (const k in want) need[k] = Math.max(0, want[k]-have[k]); return need;
+  const need = {QB:0, WR:0, TE:0, OL:0, DB:0, DE:0}, used = new Set();
+  if (!t.players.some(frQBok)) need.QB = 1; else used.add(t.players.filter(frQBok).sort((a,b)=>b.r-a.r)[0].id);
+  for (const [sp] of FR_SLOTS) { if (sp==="QB") continue;
+    const c = t.players.filter(p=>!used.has(p.id) && frEff(p,sp) >= p.r*FR_FIT).sort((a,b)=>frEff(b,sp)-frEff(a,sp))[0];
+    if (c) used.add(c.id); else need[sp]++; }
+  return need;
 }
+/* a player's rating at a spot; QB only counts for real QBs */
+const frAt = (p, sp) => sp==="QB" ? (frQBok(p) ? frEff(p,"QB") : 0) : frEff(p, sp);
 function frCPUPick(ti){
   const D = FR.draft, t = FR.teams[ti], need = frNeeds(t), left = FR_ROUNDS - t.players.length, starters = Object.values(need).reduce((s,v)=>s+v,0);
   let best = null;
   for (const p of D.pool) { const ps = frDPos(p); let v = p.r + Math.random()*3;
+    /* filling a need: value him at the needed spot he plays best */
+    let fit = null; for (const sp in need) if (need[sp] && sp!=="QB") { const e = frAt(p,sp); if (e >= p.r*FR_FIT && (!fit || e > fit.e)) fit = {sp, e}; }
     /* QBs: one real QB each, early. Don't hoard a second one while another team still has none */
     const qbLeft = D.pool.filter(x=>frDPos(x)==="QB").length, qbNeed = FR.teams.filter(x=>x!==t && !x.players.some(frQBok)).length;
     if (ps==="QB") v += need.QB ? (D.pick < D.order.length*2 ? 10 : 25) : (qbLeft <= qbNeed ? -200 : -40);
-    else if (ps==="ATH") v -= 4 - (starters ? 2 : 0);
-    else if (need[ps]) v += 6; else if (starters >= left) v -= 30;   /* last picks must fill the starting eight */
+    else if (fit) v = fit.e + 6 + Math.random()*3;
+    else if (starters >= left) v -= 30;                                 /* last picks must fill the starting eight */
+    else if (ps==="ATH") v -= 2;
     if (need.QB && left <= 2 && ps!=="QB") v -= 100;                    /* never finish without a real QB */
     if (!best || v > best.v) best = {p, v}; }
   return best && best.p;
@@ -171,18 +182,21 @@ function frDraftTab(){
   const D = FR.draft, me = frMyI(), M = FR.teams[me], ti = frOnClock(D.pick), mine = ti===me, k = D.order.length;
   const rd = Math.floor(D.pick/k)+1, inRd = D.pick%k+1, next = (()=>{ for (let n=D.pick; n<D.total; n++) if (frOnClock(n)===me) return n; return -1; })();
   const need = frNeeds(M), POS = ["all","QB","WR","TE","OL","DB","DE","ATH"];
-  const list = D.pool.filter(p=>FR_DPOS==="all" || frDPos(p)===FR_DPOS).slice(0, 50);
+  /* All: by overall. A position: everyone, ranked by how well he plays that spot (QB: real QBs only). ATH: no VFG position yet. */
+  const spot = !["all","ATH"].includes(FR_DPOS) ? FR_DPOS : null;
+  const list = (spot ? D.pool.filter(p=>frAt(p,spot)>0).sort((a,b)=>frAt(b,spot)-frAt(a,spot)) : D.pool.filter(p=>FR_DPOS==="all" || frDPos(p)==="ATH")).slice(0, 50);
   const recent = D.picks.slice(-10).reverse();
   return `<div class="box frnext"><p class="kk">FANTASY DRAFT · ROUND ${rd} OF ${FR_ROUNDS} · PICK ${inRd} OF ${k} · ${D.pick+1} OVERALL</p>
     <div class="frclock">${frBadge(FR.teams[ti],true)}<div><small>${mine?"YOU'RE ON THE CLOCK":"ON THE CLOCK"}</small><b>${esc(FR.teams[ti].name)}</b><span class="sm">${mine?`Still need: ${Object.entries(need).filter(([,v])=>v).map(([p,v])=>v>1?`${v} ${p}`:p).join(", ")||"nothing, take the best player left"}${need.QB?" · you need a QB with 3+ VFG games":""}`:`Your next pick: #${next+1}`}</span></div></div>
     <div class="frbtns"><button class="gbtn2" type="button" data-fr="dauto1" ${mine?"":"disabled"}>Auto-pick for me</button><button class="gbtn2" type="button" data-fr="dautoall">Auto-draft the rest</button></div></div>
-   <div class="frros" style="margin-top:14px"><div><p class="kk">BEST AVAILABLE · ${D.pool.length} LEFT</p>
+   <div class="frros" style="margin-top:14px"><div><p class="kk">BEST AVAILABLE${spot?` AT ${esc(spot)}`:""} · ${D.pool.length} LEFT</p>
      <div class="frtabs sm2" style="margin:6px 0 10px">${POS.map(x=>`<button type="button" class="${FR_DPOS===x?"on":""}" data-fr="dpos" data-k="${x}">${x==="all"?"All":x}</button>`).join("")}</div>
-     ${list.map(p=>{ const ps = frDPos(p); return `<p class="frld"><span style="min-width:34px">${esc(ps)}</span><b>${esc(frNm(p))}${frQBok(p)?` <small>· ${frQBGames(p)} QB games</small>`:""}${need[ps]?` <small class="up">need</small>`:""}</b><em>${p.r}</em><button class="gbtn2" type="button" data-fr="dpick" data-k="${p.id}" style="min-height:30px" ${mine?"":"disabled"}>Draft</button></p>`; }).join("")||`<p class="sm">Nobody left at that spot.</p>`}</div>
+     ${list.map(p=>{ const ps = frDPos(p), at = spot ? frAt(p,spot) : p.r, off = spot && spot!==ps;
+       return `<p class="frld"><span style="min-width:34px">${esc(ps)}</span><b>${esc(frNm(p))}${frQBok(p)?` <small>· ${frQBGames(p)} QB games</small>`:""}${(spot?need[spot]:need[ps])?` <small class="up">need</small>`:""}${off?` <small>· ${p.r} at ${esc(ps)}</small>`:""}</b><em>${at}</em><button class="gbtn2" type="button" data-fr="dpick" data-k="${p.id}" style="min-height:30px" ${mine?"":"disabled"}>Draft</button></p>`; }).join("")||`<p class="sm">Nobody left at that spot.</p>`}</div>
     <div><p class="kk">YOUR TEAM · ${M.players.length}/${FR_ROUNDS}</p>${M.players.length?M.players.map(p=>`<p class="frld"><span style="min-width:34px">${esc(frDPos(p))}</span><b>${esc(frNm(p))}</b><em>${p.r}</em></p>`).join(""):`<p class="sm">No picks yet.</p>`}
      <p class="kk" style="margin-top:16px">LATEST PICKS</p>${recent.length?recent.map(x=>`<p class="frld${x.t===FR.my?" my":""}"><span>${x.n}</span>${frBadge(FR.teams.find(t=>t.abbr===x.t))}<b>${esc(x.name)} <small>${esc(x.pos)}</small></b><em>${x.ovr}</em></p>`).join(""):`<p class="sm">The draft is about to start.</p>`}</div></div>
    ${frDraftBoard(D.picks)}
-   <p class="sm" style="margin-top:10px">${k} teams, ${FR_ROUNDS} rounds, snake order: the order flips every round, so the last pick of a round also gets the first pick of the next. Every team ends with ${FR_ROUNDS} players (the roster cap). The pool is every player on the league's rosters plus the free agents. You need a QB with 3+ VFG games at QB to play.</p>`;
+   <p class="sm" style="margin-top:10px">${k} teams, ${FR_ROUNDS} rounds, snake order: the order flips every round, so the last pick of a round also gets the first pick of the next. Every team ends with ${FR_ROUNDS} players (the roster cap). The pool is every player on the league's rosters plus the free agents. Anyone can play any spot: picking a position shows everyone ranked by their rating there (players lose some rating out of position). You need a QB with 3+ VFG games at QB to play.</p>`;
 }
 function frDraftBoard(picks){
   if (!picks || !picks.length) return "";
