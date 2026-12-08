@@ -201,7 +201,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -239,6 +239,13 @@
      "role": "",
      "display": "geek",
      "discord": "⃟"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
     }
    ]
   },
@@ -1448,11 +1455,6 @@
    "discord": "bobo"
   },
   {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "pack"
-  },
-  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -1569,6 +1571,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796692688,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: PentUpSorrow · Cleveland Browns",
+   "body": "PentUpSorrow signed with the Cleveland Browns."
+  },
   {
    "ts": 1796691333,
    "date": "Dec 7",
@@ -1981,16 +1990,9 @@
    "type": "Signing",
    "title": "Signing: Deadgoofys9 · Carolina Panthers",
    "body": "Deadgoofys9 signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796532956,
-   "date": "Dec 5",
-   "type": "Demand",
-   "title": "Demand: Deadgoofys9 · Jacksonville Jaguars",
-   "body": "Deadgoofys9 demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:58:21+00:00"
+ "updated": "2026-12-08T01:18:21+00:00"
 }
