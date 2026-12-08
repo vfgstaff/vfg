@@ -70,52 +70,6 @@
    ]
   },
   {
-   "name": "Baltimore Ravens",
-   "color": "#241773",
-   "owner": "nerfkurothree3",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "nerfkurothree3",
-     "user": "",
-     "role": "FO",
-     "display": "nerfkurothree3",
-     "discord": "Halioux"
-    },
-    {
-     "name": "anti_warp",
-     "user": "",
-     "role": "HC",
-     "display": "anti",
-     "discord": "rahbizzy 2.0"
-    },
-    {
-     "name": "sup27237",
-     "user": "",
-     "role": "AC",
-     "display": "V2k",
-     "discord": "v"
-    },
-    {
-     "name": "AmyIsCool475",
-     "user": "",
-     "role": "",
-     "display": "Tay",
-     "discord": "timmy"
-    },
-    {
-     "name": "MrBeastBoy58383",
-     "user": "",
-     "role": "",
-     "display": "MrBeastBoy58383",
-     "discord": "younghoekoolover"
-    }
-   ]
-  },
-  {
    "name": "Carolina Panthers",
    "color": "#0085CA",
    "owner": "zupmuk",
@@ -1120,9 +1074,19 @@
    "discord": "maoW"
   },
   {
+   "name": "AmyIsCool475",
+   "display": "Tay",
+   "discord": "timmy"
+  },
+  {
    "name": "Ant101yaknowytX2",
    "display": "DtB",
    "discord": "DtB"
+  },
+  {
+   "name": "anti_warp",
+   "display": "anti",
+   "discord": "rahbizzy 2.0"
   },
   {
    "name": "aro_real3",
@@ -1350,9 +1314,19 @@
    "discord": "kam"
   },
   {
+   "name": "MrBeastBoy58383",
+   "display": "MrBeastBoy58383",
+   "discord": "younghoekoolover"
+  },
+  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
+  },
+  {
+   "name": "nerfkurothree3",
+   "display": "nerfkurothree3",
+   "discord": "Halioux"
   },
   {
    "name": "noka",
@@ -1435,6 +1409,11 @@
    "discord": "coitus"
   },
   {
+   "name": "sup27237",
+   "display": "V2k",
+   "discord": "v"
+  },
+  {
    "name": "svd_q",
    "display": "sav1or",
    "discord": "captain savior"
@@ -1506,6 +1485,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796692944,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: MrBeastBoy58383 · Baltimore Ravens",
+   "body": "MrBeastBoy58383 was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1796692944,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: AmyIsCool475 · Baltimore Ravens",
+   "body": "AmyIsCool475 was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1796692944,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: sup27237 · Baltimore Ravens",
+   "body": "sup27237 was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1796692944,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: anti_warp · Baltimore Ravens",
+   "body": "anti_warp was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1796692944,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Baltimore Ravens disbanded",
+   "body": "The Baltimore Ravens franchise was disbanded."
+  },
   {
    "ts": 1796692895,
    "date": "Dec 7",
@@ -1890,44 +1904,9 @@
    "type": "Demand",
    "title": "Demand: 3kFlyShrimp · San Francisco 49ers",
    "body": "3kFlyShrimp demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796618375,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: Red123true · New England Patriots",
-   "body": "Red123true was released by the New England Patriots."
-  },
-  {
-   "ts": 1796618374,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Red123true · New England Patriots",
-   "body": "Red123true signed with the New England Patriots."
-  },
-  {
-   "ts": 1796618253,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: Astro3goat · Carolina Panthers",
-   "body": "Astro3goat was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796618232,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: Red123true · Jacksonville Jaguars",
-   "body": "Red123true was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796614882,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: IIYoFear · Jacksonville Jaguars",
-   "body": "IIYoFear signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:21:54+00:00"
+ "updated": "2026-12-08T01:22:39+00:00"
 }
