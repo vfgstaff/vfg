@@ -851,7 +851,7 @@
    "owner": "tryempathy",
    "user": "",
    "roster": 10,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -1069,8 +1069,8 @@
    "date": "By Dec 8",
    "away": "Tampa Bay Buccaneers",
    "home": "Houston Texans",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 29,
@@ -1570,6 +1570,13 @@
  ],
  "news": [
   {
+   "ts": 1796691331,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Tampa Bay Buccaneers 1-0 Houston Texans",
+   "body": "Week 3. The Tampa Bay Buccaneers win."
+  },
+  {
    "ts": 1796691268,
    "date": "Dec 7",
    "type": "Release",
@@ -1981,16 +1988,9 @@
    "type": "Final",
    "title": "Final: Atlanta Falcons 58-29 Philadelphia Eagles",
    "body": "Week 3. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1796530529,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: 123Dontmindme12 · Los Angeles Rams",
-   "body": "123Dontmindme12 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:54:49+00:00"
+ "updated": "2026-12-08T00:55:31+00:00"
 }
