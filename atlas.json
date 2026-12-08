@@ -936,8 +936,8 @@
    "date": "By Dec 8",
    "away": "Miami Dolphins",
    "home": "Green Bay Packers",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 21
   },
   {
    "id": 28,
@@ -1606,6 +1606,13 @@
  ],
  "news": [
   {
+   "ts": 1796749811,
+   "date": "Dec 8",
+   "type": "Final",
+   "title": "Final: Miami Dolphins 0-21 Green Bay Packers",
+   "body": "Week 3. The Green Bay Packers win."
+  },
+  {
    "ts": 1796749540,
    "date": "Dec 8",
    "type": "Release",
@@ -2017,16 +2024,9 @@
    "type": "Signing",
    "title": "Signing: fwly · New England Patriots",
    "body": "fwly signed with the New England Patriots."
-  },
-  {
-   "ts": 1796641224,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: silentvetements · Jacksonville Jaguars",
-   "body": "silentvetements signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T17:06:12+00:00"
+ "updated": "2026-12-08T17:10:12+00:00"
 }
