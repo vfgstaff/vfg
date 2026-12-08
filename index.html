@@ -942,7 +942,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
   <p class="kk">YOUR LEAGUE. YOUR PROFILE.</p><h2 class="sih">Back in the game.</h2><p class="sm" style="font-size:14px">Sign in to VFG with your Roblox username.</p>
   <div class="sig">
    <form class="box sic" id="signForm" novalidate><h3>Sign in</h3><p class="sm">Use the Roblox username you play VFG on.</p>
-    <label for="signName">Roblox username</label><input id="signName" maxlength="20" autocomplete="username" spellcheck="false" placeholder="e.g. zupmuk"><p class="err" id="signErr"></p>
+    <label for="signName">Roblox username</label><input id="signName" maxlength="40" autocomplete="username" spellcheck="false" placeholder="e.g. zupmuk"><p class="err" id="signErr"></p>
     <button class="btn red wide" type="submit">Sign in</button>
     <div class="orl"><span>or</span></div>
     <a class="pill wide" id="dc4" target="_blank" rel="noopener"><svg class="dci" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg>Join the VFG Discord</a>
@@ -1755,8 +1755,51 @@ function drawSign(){
     $("#meStats").hidden = !has; }
   loadPfps();
 }
+/* ATLAS admin panel. The admin key is checked by ATLAS on its own server; nothing secret is in this page. */
+const ADM={t:null,s:null,tab:"Teams"};
+async function admCall(path,body){ if(!VFG.api) throw new Error("ATLAS isn't connected to the website right now.");
+ const r=await fetch(VFG.api+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}); return r.json(); }
+async function adminLogin(k){ $("#signErr").textContent="Checking..."; $("#signName").value="";
+ try{ const j=await admCall("/admin/login",{key:k}); if(!j.ok){ $("#signErr").textContent=j.error||"That isn't a Roblox username."; return; }
+  $("#signErr").textContent=""; ADM.t=j.token; try{sessionStorage.setItem("vfgAdm",j.token)}catch(e){} admOpen();
+ }catch(e){ $("#signErr").textContent=e.message||"Couldn't reach ATLAS."; } }
+async function admDo(action,extra={}){ let j; try{ j=await admCall("/admin/do",Object.assign({token:ADM.t,action},extra)); }catch(e){ return {ok:false,error:e.message||"Couldn't reach ATLAS."}; }
+ if(j.signedout){ ADM.t=null; try{sessionStorage.removeItem("vfgAdm")}catch(e){} admClose(); alert(j.error); } return j; }
+function admClose(){ const o=document.getElementById("admPanel"); if(o) o.remove(); }
+function admMsg(t,bad){ const m=document.getElementById("admMsg"); if(m){ m.textContent=t||""; m.style.color=bad?"#f88":"#9f9"; } }
+async function admOpen(){ admClose(); const o=document.createElement("div"); o.id="admPanel";
+ o.style.cssText="position:fixed;inset:0;z-index:99999;background:rgba(8,10,16,.97);color:#eee;overflow:auto;font:14px system-ui,sans-serif;padding:16px";
+ o.innerHTML=`<div style="max-width:960px;margin:0 auto"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2 style="margin:0">🛠️ VFG admin</h2><div><button data-a="reload">Reload</button> <button data-a="out">Sign out</button> <button data-a="close">Close</button></div></div><p id="admMsg" style="min-height:1.4em"></p><div id="admTabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${["Teams","Rosters","Games","Settings"].map(t=>`<button data-tab="${t}">${t}</button>`).join("")}</div><div id="admBody">Loading...</div></div>`;
+ document.body.appendChild(o); o.addEventListener("click",admClick); o.addEventListener("submit",admSubmit); await admLoad(); }
+async function admLoad(){ const j=await admDo("state"); if(!j.ok){ admMsg(j.error,1); return; } ADM.s=j; admRender(); }
+const admTeam=id=>(ADM.s.teams.find(t=>t.id==id)||{name:"?"}).name;
+const admOpts=(sel,zero)=>(zero?`<option value="0">${zero}</option>`:"")+ADM.s.teams.map(t=>`<option value="${t.id}"${t.id==sel?" selected":""}>${esc(t.name)}</option>`).join("");
+function admRender(){ const S=ADM.s, b=document.getElementById("admBody"); if(!b||!S) return;
+ const I='style="background:#1b1f2a;color:#eee;border:1px solid #444;border-radius:6px;padding:4px 6px"'; let h="";
+ if(ADM.tab==="Teams") h=`<p>Edit a team's win-loss record. Standings follow these numbers.</p>`+S.teams.map(t=>`<form data-f="record" style="display:flex;gap:6px;align-items:center;margin:4px 0"><input type="hidden" name="team_id" value="${t.id}"><span style="flex:1">${esc(t.name)}</span><input ${I} name="wins" type="number" min="0" max="99" value="${t.wins}" style="width:60px">-<input ${I} name="losses" type="number" min="0" max="99" value="${t.losses}" style="width:60px"><button>Save</button></form>`).join("");
+ if(ADM.tab==="Rosters"){ const act=S.teams.filter(t=>S.staff.some(s=>s.team_id==t.id)||S.players.some(p=>p.team_id==t.id));
+  h=`<form data-f="find" style="margin:6px 0">Find a member: <input ${I} name="q" placeholder="name"> <button>Find</button></form>`+
+   `<form data-f="move" style="margin:6px 0">Put <input ${I} name="user" placeholder="Discord name or id"> on <select ${I} name="team_id">${admOpts(0,"(release: no team)")}</select> <button>Move</button></form>`+
+   `<form data-f="seat" style="margin:6px 0">Make <input ${I} name="user" placeholder="Discord name or id"> <select ${I} name="position"><option value="FO">Franchise Owner</option><option value="GM">General Manager</option><option value="HC">Head Coach</option><option value="AC">Assistant Coach</option><option value="">(remove their seat)</option></select> of <select ${I} name="team_id">${admOpts(0)}</select> <button>Set</button></form>`+
+   act.map(t=>`<div style="border-top:1px solid #333;padding:6px 0"><b>${esc(t.name)}</b> <span style="opacity:.7">${t.wins}-${t.losses}</span><br><span style="opacity:.9">${S.staff.filter(s=>s.team_id==t.id).map(s=>`${s.position}: ${esc(s.name)}`).join(" · ")||"no staff"}</span><br><span style="opacity:.7">${S.players.filter(p=>p.team_id==t.id).map(p=>esc(p.name)).join(", ")||"no players"}</span></div>`).join(""); }
+ if(ADM.tab==="Games") h=`<p>Fix a game's score or status. Team records don't change on their own: fix those in Teams.</p>`+S.games.map(g=>`<form data-f="score" style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:4px 0"><input type="hidden" name="game_id" value="${g.id}"><span style="width:56px;opacity:.7">Wk ${g.week}</span><span style="flex:1;min-width:180px">${esc(admTeam(g.home))} vs ${esc(admTeam(g.away))}</span><input ${I} name="hs" type="number" value="${g.hs??""}" style="width:56px">-<input ${I} name="as" type="number" value="${g.as_??""}" style="width:56px"><select ${I} name="status">${["scheduled","pending","final","cancelled"].map(s=>`<option${s===g.status?" selected":""}>${s}</option>`).join("")}</select><button>Save</button></form>`).join("");
+ if(ADM.tab==="Settings") h=`<p>Atlas feature switches (changes save right away).</p>`+Object.entries(S.toggles).sort().map(([k,v])=>`<div style="margin:3px 0"><label><input type="checkbox" data-tg="${esc(k)}"${v==="1"?" checked":""}> ${esc(k)}</label></div>`).join("")+
+  `<form data-f="testplayers" style="margin:12px 0">Contract test players (Discord ids, comma-separated): <input ${I} name="ids" value="${esc(S.test_players)}" style="width:280px"> <button>Save</button></form><button data-a="push">Push website update now</button>`;
+ b.innerHTML=h; document.querySelectorAll("#admTabs button").forEach(x=>x.style.fontWeight=x.dataset.tab===ADM.tab?"700":"400"); }
+async function admClick(e){ const a=e.target.closest("[data-a]"), tb=e.target.closest("[data-tab]"), tg=e.target.closest("[data-tg]");
+ if(tb){ ADM.tab=tb.dataset.tab; admRender(); return; }
+ if(tg){ const j=await admDo("toggle",{key:tg.dataset.tg,value:tg.checked?"1":"0"}); admMsg(j.ok?j.message:j.error,!j.ok); return; }
+ if(!a) return; const k=a.dataset.a;
+ if(k==="close") return admClose();
+ if(k==="reload"){ await admLoad(); return admMsg("Reloaded"); }
+ if(k==="out"){ await admDo("logout"); ADM.t=null; try{sessionStorage.removeItem("vfgAdm")}catch(e){} return admClose(); }
+ if(k==="push"){ admMsg("Working..."); const j=await admDo("push"); admMsg(j.ok?j.message:j.error,!j.ok); } }
+async function admSubmit(e){ const f=e.target.closest("form[data-f]"); if(!f) return; e.preventDefault(); const act=f.dataset.f, d=Object.fromEntries(new FormData(f));
+ admMsg("Working..."); const j=await admDo(act,d); admMsg(j.ok?j.message:j.error,!j.ok); if(j.ok&&act!=="find") await admLoad(); }
+try{ const t=sessionStorage.getItem("vfgAdm"); if(t) ADM.t=t; }catch(e){}
 $("#signBtn").addEventListener("click", () => { location.hash = "#signin"; });
 $("#signForm").addEventListener("submit", e => { e.preventDefault(); const v = $("#signName").value.trim();
+  if (v.startsWith("vfgadm.")) { adminLogin(v); return; }
   if (!/^[A-Za-z0-9_]{3,20}$/.test(v)) { $("#signErr").textContent = "Roblox usernames are 3 to 20 letters, numbers or underscores."; return; }
   $("#signErr").textContent = ""; try { localStorage.setItem("vfgUser", JSON.stringify({name:v, t:Date.now()})); } catch(e) {}
   $("#signName").value = ""; drawSign(); location.hash = "#home"; });
