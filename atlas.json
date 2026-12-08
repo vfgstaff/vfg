@@ -385,7 +385,7 @@
    "owner": "benmosetablet",
    "user": "",
    "roster": 10,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -938,8 +938,8 @@
    "date": "By Dec 8",
    "away": "Seattle Seahawks",
    "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 31,
@@ -1486,6 +1486,13 @@
  ],
  "news": [
   {
+   "ts": 1796693026,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Seattle Seahawks 0-1 Los Angeles Rams",
+   "body": "Week 3. The Los Angeles Rams win."
+  },
+  {
    "ts": 1796692944,
    "date": "Dec 7",
    "type": "Release",
@@ -1897,16 +1904,9 @@
    "type": "Final",
    "title": "Final: New England Patriots 52-50 Carolina Panthers",
    "body": "Week 3. The New England Patriots win."
-  },
-  {
-   "ts": 1796618458,
-   "date": "Dec 6",
-   "type": "Demand",
-   "title": "Demand: 3kFlyShrimp · San Francisco 49ers",
-   "body": "3kFlyShrimp demanded out of the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:22:39+00:00"
+ "updated": "2026-12-08T01:23:46+00:00"
 }
