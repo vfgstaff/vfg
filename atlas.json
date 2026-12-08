@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 3,
    "l": 1,
    "players": [
@@ -66,6 +66,13 @@
      "role": "",
      "display": "snow",
      "discord": "snow"
+    },
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "",
+     "display": "Pledgia",
+     "discord": "pledgia"
     }
    ]
   },
@@ -1476,11 +1483,6 @@
    "discord": "bobo"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1592,6 +1594,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796695676,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: Pledgia · Atlanta Falcons",
+   "body": "Pledgia signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796694591,
    "date": "Dec 7",
@@ -2004,16 +2013,9 @@
    "type": "Release",
    "title": "Release: 3slasherjace · Jacksonville Jaguars",
    "body": "3slasherjace was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796619467,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: Limitless · Jacksonville Jaguars",
-   "body": "Limitless was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T01:50:23+00:00"
+ "updated": "2026-12-08T02:08:23+00:00"
 }
