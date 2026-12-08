@@ -1,7 +1,96 @@
 {
  "season": 1,
  "series_note": "Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.",
- "teams": [],
+ "teams": [
+  {
+   "name": "Jacksonville Jaguars",
+   "color": "#006778",
+   "owner": "Awesome635635",
+   "user": "",
+   "roster": 11,
+   "w": 2,
+   "l": 1,
+   "players": [
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "FO",
+     "display": "sealio",
+     "discord": "sealio"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "",
+     "display": "tinu",
+     "discord": "Tinu"
+    },
+    {
+     "name": "bIassic",
+     "user": "",
+     "role": "",
+     "display": "bIassic",
+     "discord": "bossupppp"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Void"
+    },
+    {
+     "name": "starboycreed123",
+     "user": "",
+     "role": "",
+     "display": "elx",
+     "discord": "starboycreed"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "SoloWarrior"
+    },
+    {
+     "name": "Desiredbottega",
+     "user": "",
+     "role": "",
+     "display": "cjj",
+     "discord": "vant"
+    },
+    {
+     "name": "Gumutic",
+     "user": "",
+     "role": "",
+     "display": "Findsxiix",
+     "discord": "/𝘴𝘪𝘹𝘹𝘹𝘪"
+    },
+    {
+     "name": "ThebignoobofPVP",
+     "user": "",
+     "role": "",
+     "display": "isellyourpasses",
+     "discord": "wbubby."
+    },
+    {
+     "name": "3kFlyShrimp",
+     "user": "",
+     "role": "",
+     "display": "Tyzo",
+     "discord": "Tyzo"
+    },
+    {
+     "name": "silentvetements",
+     "user": "",
+     "role": "",
+     "display": "072",
+     "discord": "reapwatusow072"
+    }
+   ]
+  }
+ ],
  "games": [
   {
    "id": 1,
@@ -835,6 +924,13 @@
  ],
  "news": [
   {
+   "ts": 1796713209,
+   "date": "Dec 8",
+   "type": "Franchise",
+   "title": "Jacksonville Jaguars claimed",
+   "body": "Awesome635635 is the new Franchise Owner of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1796701692,
    "date": "Dec 7",
    "type": "Franchise",
@@ -1246,16 +1342,9 @@
    "type": "Signing",
    "title": "Signing: 3kFlyShrimp · Jacksonville Jaguars",
    "body": "3kFlyShrimp signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796620653,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · New England Patriots",
-   "body": "Astro3goat signed with the New England Patriots."
   }
  ],
  "stream": null,
- "api": "https://batteries-periodic-inline-any.trycloudflare.com",
- "updated": "2026-12-08T06:56:55+00:00"
+ "api": "",
+ "updated": "2026-12-08T07:00:10+00:00"
 }
