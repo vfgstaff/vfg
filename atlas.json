@@ -1258,11 +1258,6 @@
    "discord": "draco"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BigGbossMoney543",
    "display": "toney",
    "discord": "toney"
@@ -1301,11 +1296,6 @@
    "name": "Canadapower8",
    "display": "WX88",
    "discord": "⊰W⊱ ⊰X⊱"
-  },
-  {
-   "name": "cangruadkaiTik",
-   "display": "ihyxyris",
-   "discord": "5o5"
   },
   {
    "name": "cartiergrief",
@@ -1356,11 +1346,6 @@
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
-  },
-  {
-   "name": "EpiclyBaconHair1",
-   "display": "epicl",
-   "discord": "epiclylovesallraces"
   },
   {
    "name": "EthanwitIce",
@@ -1493,11 +1478,6 @@
    "discord": "Halioux"
   },
   {
-   "name": "Nicholas_isback",
-   "display": "nicky",
-   "discord": "Lefupajames"
-  },
-  {
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
@@ -1563,11 +1543,6 @@
    "discord": "ronincrow"
   },
   {
-   "name": "StickyRobertBanks",
-   "display": "sticky",
-   "discord": "sticky"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1598,19 +1573,9 @@
    "discord": "greatpower"
   },
   {
-   "name": "TheTrollageBoy",
-   "display": "Trollage",
-   "discord": "TheTrollage"
-  },
-  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
-  },
-  {
-   "name": "tryempathy",
-   "display": "Zou Pierce",
-   "discord": "zouhz_"
   },
   {
    "name": "tuvulia",
@@ -1618,19 +1583,9 @@
    "discord": "monclair"
   },
   {
-   "name": "twentyfourdreams",
-   "display": "twentyfourdreams",
-   "discord": "twenty"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
-  },
-  {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
   },
   {
    "name": "V1vuk",
@@ -1648,11 +1603,6 @@
    "discord": "zxch"
   },
   {
-   "name": "xcalliussss",
-   "display": "surge",
-   "discord": "mxy"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1666,11 +1616,6 @@
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
-  },
-  {
-   "name": "zupmuk",
-   "display": "alam",
-   "discord": "ali"
   }
  ],
  "news": [
@@ -2096,6 +2041,6 @@
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-08T07:14:29+00:00"
+ "api": "https://becoming-alignment-treat-glen.trycloudflare.com",
+ "updated": "2026-12-08T07:16:29+00:00"
 }
