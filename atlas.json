@@ -533,7 +533,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 10,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -1001,8 +1001,8 @@
    "date": "By Dec 8",
    "away": "Philadelphia Eagles",
    "home": "Miami Dolphins",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 38,
@@ -1486,6 +1486,13 @@
  ],
  "news": [
   {
+   "ts": 1796693032,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Philadelphia Eagles 1-0 Miami Dolphins",
+   "body": "Week 4. The Philadelphia Eagles win."
+  },
+  {
    "ts": 1796693030,
    "date": "Dec 7",
    "type": "Final",
@@ -1897,16 +1904,9 @@
    "type": "Signing",
    "title": "Signing: Binarytoucher · Carolina Panthers",
    "body": "Binarytoucher signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796618939,
-   "date": "Dec 6",
-   "type": "Demand",
-   "title": "Demand: Binarytoucher · Green Bay Packers",
-   "body": "Binarytoucher demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:23:50+00:00"
+ "updated": "2026-12-08T01:23:52+00:00"
 }
