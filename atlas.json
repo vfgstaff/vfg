@@ -733,7 +733,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -806,6 +806,13 @@
      "role": "",
      "display": "Ace",
      "discord": "Ace"
+    },
+    {
+     "name": "Qd_zUUe",
+     "user": "",
+     "role": "",
+     "display": "neo",
+     "discord": "neo"
     }
    ]
   }
@@ -1491,11 +1498,6 @@
    "discord": "q3"
   },
   {
-   "name": "Qd_zUUe",
-   "display": "neo",
-   "discord": "neo"
-  },
-  {
    "name": "Qpka61",
    "display": "meonster",
    "discord": "⃟"
@@ -1612,6 +1614,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796762077,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: Qd_zUUe · Tampa Bay Buccaneers",
+   "body": "Qd_zUUe signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796754845,
    "date": "Dec 8",
@@ -2024,16 +2033,9 @@
    "type": "Demand",
    "title": "Demand: Marsh1180 · Green Bay Packers",
    "body": "Marsh1180 demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1796690290,
-   "date": "Dec 7",
-   "type": "Demand",
-   "title": "Demand: StickyRobertBanks · Green Bay Packers",
-   "body": "StickyRobertBanks demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T20:06:12+00:00"
+ "updated": "2026-12-08T20:36:12+00:00"
 }
