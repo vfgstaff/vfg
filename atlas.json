@@ -713,13 +713,6 @@
      "discord": "veryproandyes"
     },
     {
-     "name": "VividExplorer3541",
-     "user": "",
-     "role": "",
-     "display": "Lost",
-     "discord": "Løst"
-    },
-    {
      "name": "fakez_2x",
      "user": "",
      "role": "",
@@ -746,6 +739,13 @@
      "role": "",
      "display": "shroioa",
      "discord": "ida."
+    },
+    {
+     "name": "V1vuk",
+     "user": "",
+     "role": "",
+     "display": "JUMPPOWER",
+     "discord": "Tyrone💢"
     }
    ]
   },
@@ -1599,9 +1599,9 @@
    "discord": "X2Jay"
   },
   {
-   "name": "V1vuk",
-   "display": "JUMPPOWER",
-   "discord": "Tyrone💢"
+   "name": "VividExplorer3541",
+   "display": "Lost",
+   "discord": "Løst"
   },
   {
    "name": "we_lovebaconzz",
@@ -1630,6 +1630,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796770708,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: V1vuk · San Francisco 49ers",
+   "body": "V1vuk signed with the San Francisco 49ers."
+  },
+  {
+   "ts": 1796770697,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: VividExplorer3541 · San Francisco 49ers",
+   "body": "VividExplorer3541 was released by the San Francisco 49ers."
+  },
   {
    "ts": 1796770530,
    "date": "Dec 8",
@@ -2035,23 +2049,9 @@
    "type": "Promotion",
    "title": "Promotion: Marsh1180 · Cleveland Browns",
    "body": "Marsh1180 was named General Manager of the Cleveland Browns."
-  },
-  {
-   "ts": 1796690468,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Las Vegas Raiders 55-26 Jacksonville Jaguars",
-   "body": "Week 3. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1796690404,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: Marsh1180 · Cleveland Browns",
-   "body": "Marsh1180 signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T22:55:31+00:00"
+ "updated": "2026-12-08T22:59:30+00:00"
 }
