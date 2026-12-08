@@ -3,6 +3,264 @@
  "series_note": "Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.",
  "teams": [
   {
+   "name": "Atlanta Falcons",
+   "color": "#A71930",
+   "owner": "twentyfourdreams",
+   "user": "",
+   "roster": 9,
+   "w": 3,
+   "l": 1,
+   "players": [
+    {
+     "name": "twentyfourdreams",
+     "user": "",
+     "role": "FO",
+     "display": "twentyfourdreams",
+     "discord": "twenty"
+    },
+    {
+     "name": "Alteriormotivve",
+     "user": "",
+     "role": "GM",
+     "display": "joel",
+     "discord": "Joel"
+    },
+    {
+     "name": "s0whatiffffwe_died",
+     "user": "",
+     "role": "",
+     "display": "rita",
+     "discord": "ritas"
+    },
+    {
+     "name": "5A1vS",
+     "user": "",
+     "role": "",
+     "display": "Fylnnlee",
+     "discord": "Flynn"
+    },
+    {
+     "name": "StBreeezy",
+     "user": "",
+     "role": "",
+     "display": "St Breezy",
+     "discord": "St Breezy"
+    },
+    {
+     "name": "ailaissweet",
+     "user": "",
+     "role": "",
+     "display": "rose",
+     "discord": "rose"
+    },
+    {
+     "name": "Missingspray",
+     "user": "",
+     "role": "",
+     "display": "spray",
+     "discord": "†"
+    },
+    {
+     "name": "snowcutiee0",
+     "user": "",
+     "role": "",
+     "display": "snow",
+     "discord": "snow"
+    },
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "",
+     "display": "Pledgia",
+     "discord": "pledgia"
+    }
+   ]
+  },
+  {
+   "name": "Buffalo Bills",
+   "color": "#00338D",
+   "owner": "TheTrollageBoy",
+   "user": "",
+   "roster": 3,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "FO",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    },
+    {
+     "name": "13400asriel",
+     "user": "",
+     "role": "",
+     "display": "TyroneTHE3rd",
+     "discord": "Don"
+    },
+    {
+     "name": "the_Flashkidr",
+     "user": "",
+     "role": "",
+     "display": "bently",
+     "discord": "Uzamaki😴"
+    }
+   ]
+  },
+  {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "zupmuk",
+   "user": "",
+   "roster": 10,
+   "w": 1,
+   "l": 3,
+   "players": [
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "FO",
+     "display": "alam",
+     "discord": "ali"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "HC",
+     "display": "mirmir",
+     "discord": "mirmir"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "AC",
+     "display": "wasef",
+     "discord": "wasef"
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": "",
+     "display": "mega",
+     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+    },
+    {
+     "name": "XenLorex",
+     "user": "",
+     "role": "",
+     "display": "SK Xen",
+     "discord": "xen"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "",
+     "display": "the booler",
+     "discord": "barney"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
+     "role": "",
+     "display": "jgkdfapwpqzz",
+     "discord": "apolo do Bronx"
+    },
+    {
+     "name": "Deadgoofys9",
+     "user": "",
+     "role": "",
+     "display": "chucky",
+     "discord": "chucky"
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": "",
+     "display": "Binarytoucher",
+     "discord": "Robert"
+    }
+   ]
+  },
+  {
+   "name": "Cleveland Browns",
+   "color": "#FF3C00",
+   "owner": "StickyRobertBanks",
+   "user": "",
+   "roster": 6,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "StickyRobertBanks",
+     "user": "",
+     "role": "FO",
+     "display": "sticky",
+     "discord": "sticky"
+    },
+    {
+     "name": "Marsh1180",
+     "user": "",
+     "role": "GM",
+     "display": "Marsh",
+     "discord": "Marsh"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
+    },
+    {
+     "name": "kAi",
+     "user": "staticallylv1",
+     "role": "",
+     "display": "",
+     "discord": "kAi"
+    },
+    {
+     "name": "yunoo_geek",
+     "user": "",
+     "role": "",
+     "display": "geek",
+     "discord": "⃟"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
+    }
+   ]
+  },
+  {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "cangruadkaiTik",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cangruadkaiTik",
+     "user": "",
+     "role": "FO",
+     "display": "ihyxyris",
+     "discord": "5o5"
+    }
+   ]
+  },
+  {
    "name": "Jacksonville Jaguars",
    "color": "#006778",
    "owner": "Awesome635635",
@@ -87,6 +345,499 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
+    }
+   ]
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "color": "#A5ACAF",
+   "owner": "Nicholas_isback",
+   "user": "",
+   "roster": 11,
+   "w": 4,
+   "l": 0,
+   "players": [
+    {
+     "name": "Nicholas_isback",
+     "user": "",
+     "role": "FO",
+     "display": "nicky",
+     "discord": "Lefupajames"
+    },
+    {
+     "name": "MundoAlex08",
+     "user": "",
+     "role": "HC",
+     "display": "Breezy",
+     "discord": "DeezyBreezyStillBrazy"
+    },
+    {
+     "name": "rook",
+     "user": "rookvq",
+     "role": "",
+     "display": "",
+     "discord": "⃟"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "Bestwillwillpebblerwebblerbubuh"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
+    },
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "",
+     "display": "warstar",
+     "discord": "warstar"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "LФCҜ ✞"
+    },
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "",
+     "display": "will",
+     "discord": "flood"
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": "",
+     "display": "snaples",
+     "discord": "vajy"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
+    }
+   ]
+  },
+  {
+   "name": "Los Angeles Rams",
+   "color": "#003594",
+   "owner": "benmosetablet",
+   "user": "",
+   "roster": 10,
+   "w": 2,
+   "l": 1,
+   "players": [
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "FO",
+     "display": "Benmose",
+     "discord": "Benmose"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "GM",
+     "display": "Glo DK",
+     "discord": "DK"
+    },
+    {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "",
+     "display": "silver",
+     "discord": "silver"
+    },
+    {
+     "name": "AdoIescenes",
+     "user": "",
+     "role": "",
+     "display": "Mek",
+     "discord": "ｍｅｋ"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
+    },
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "",
+     "display": "raskal",
+     "discord": "raskal"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
+    },
+    {
+     "name": "tryme236",
+     "user": "",
+     "role": "",
+     "display": "FartGB",
+     "discord": "Toss Fart And Pray"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
+    },
+    {
+     "name": "Elijahfanspys2",
+     "user": "",
+     "role": "",
+     "display": "Dpt_Eli",
+     "discord": "Dpt_eli"
+    }
+   ]
+  },
+  {
+   "name": "New England Patriots",
+   "color": "#002244",
+   "owner": "THE Fl Hero",
+   "user": "thizzinfu",
+   "roster": 8,
+   "w": 2,
+   "l": 2,
+   "players": [
+    {
+     "name": "THE Fl Hero",
+     "user": "thizzinfu",
+     "role": "FO",
+     "display": "",
+     "discord": "Thizzyboi"
+    },
+    {
+     "name": "cte",
+     "user": "",
+     "role": "",
+     "display": "cte",
+     "discord": "Static"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "pepper"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
+    },
+    {
+     "name": "Red123true",
+     "user": "",
+     "role": "",
+     "display": "RED",
+     "discord": "buzzball"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Yh"
+    },
+    {
+     "name": "fwly",
+     "user": "",
+     "role": "",
+     "display": "zenko",
+     "discord": "zenko"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
+    }
+   ]
+  },
+  {
+   "name": "Philadelphia Eagles",
+   "color": "#004C54",
+   "owner": "xcalliussss",
+   "user": "",
+   "roster": 10,
+   "w": 3,
+   "l": 1,
+   "players": [
+    {
+     "name": "xcalliussss",
+     "user": "",
+     "role": "FO",
+     "display": "surge",
+     "discord": "mxy"
+    },
+    {
+     "name": "kennethyodiel",
+     "user": "",
+     "role": "GM",
+     "display": "K3NNETH",
+     "discord": "K3nneth"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "HC",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
+     "name": "yoboicurry1",
+     "user": "",
+     "role": "",
+     "display": "GTR_matt",
+     "discord": "gtr_matt"
+    },
+    {
+     "name": "Kingkrusher06",
+     "user": "",
+     "role": "",
+     "display": "XO_Kingkrusher06",
+     "discord": "Kingkrusher"
+    },
+    {
+     "name": "Lolprinceandking",
+     "user": "",
+     "role": "",
+     "display": "GTR_wraith",
+     "discord": "Wraburger"
+    },
+    {
+     "name": "LMXZC2",
+     "user": "",
+     "role": "",
+     "display": "CertifiedZona",
+     "discord": "†𝓩𝓸𝓷𝓮𝓧†"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": "",
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
+    },
+    {
+     "name": "Mrcolor33",
+     "user": "",
+     "role": "",
+     "display": "Tappz",
+     "discord": "Mrcolor-3"
+    }
+   ]
+  },
+  {
+   "name": "San Francisco 49ers",
+   "color": "#AA0000",
+   "owner": "urcasualplayer0",
+   "user": "",
+   "roster": 12,
+   "w": 3,
+   "l": 1,
+   "players": [
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "FO",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
+    },
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "GM",
+     "display": "Mrcolor3",
+     "discord": "Tappz"
+    },
+    {
+     "name": "AGB_tfue",
+     "user": "",
+     "role": "HC",
+     "display": "AGB_tfue",
+     "discord": "🇨🇱ャ"
+    },
+    {
+     "name": "Dudes_DaGoat72",
+     "user": "",
+     "role": "",
+     "display": "Dudes_DaGoat72",
+     "discord": "dudes_the_goat72"
+    },
+    {
+     "name": "ThatBoyHoddie",
+     "user": "",
+     "role": "",
+     "display": "GTR_Hoodie",
+     "discord": "GTR_Hoodie"
+    },
+    {
+     "name": "evinbreak666",
+     "user": "",
+     "role": "",
+     "display": "SaidRSPN",
+     "discord": "said"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "VividExplorer3541",
+     "user": "",
+     "role": "",
+     "display": "Lost",
+     "discord": "Løst"
+    },
+    {
+     "name": "fakez_2x",
+     "user": "",
+     "role": "",
+     "display": "fakez",
+     "discord": "fakez"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
+    },
+    {
+     "name": "sinsession",
+     "user": "",
+     "role": "",
+     "display": "sinsession",
+     "discord": "⃟"
+    },
+    {
+     "name": "shroioa",
+     "user": "",
+     "role": "",
+     "display": "shroioa",
+     "discord": "ida."
+    }
+   ]
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "color": "#D50A0A",
+   "owner": "tryempathy",
+   "user": "",
+   "roster": 10,
+   "w": 3,
+   "l": 1,
+   "players": [
+    {
+     "name": "tryempathy",
+     "user": "",
+     "role": "FO",
+     "display": "Zou Pierce",
+     "discord": "zouhz_"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "HC",
+     "display": "creed",
+     "discord": "tee"
+    },
+    {
+     "name": "Zeus10610",
+     "user": "",
+     "role": "",
+     "display": "Noble_spook",
+     "discord": "GTR_Spook"
+    },
+    {
+     "name": "Jiggletron05",
+     "user": "",
+     "role": "",
+     "display": "Zxy",
+     "discord": "Zxy"
+    },
+    {
+     "name": "bombird18",
+     "user": "",
+     "role": "",
+     "display": "bombird18",
+     "discord": "bombird18"
+    },
+    {
+     "name": "superanima2012",
+     "user": "",
+     "role": "",
+     "display": "Desire",
+     "discord": "Desire 🎸"
+    },
+    {
+     "name": "kfwuoqgoqug",
+     "user": "",
+     "role": "",
+     "display": "The answer",
+     "discord": "SupaDupaTroopa"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "Dirty"
+    },
+    {
+     "name": "Jayjay655778",
+     "user": "",
+     "role": "",
+     "display": "Sub2_whyjayyydemon",
+     "discord": "LuhTayISO"
+    },
+    {
+     "name": "Acetocool671",
+     "user": "",
+     "role": "",
+     "display": "Ace",
+     "discord": "Ace"
     }
    ]
   }
@@ -1346,5 +2097,5 @@
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-08T07:12:51+00:00"
+ "updated": "2026-12-08T07:14:29+00:00"
 }
