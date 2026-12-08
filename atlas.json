@@ -240,7 +240,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 1,
    "players": [
@@ -313,6 +313,13 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "cja_u"
     }
    ]
   },
@@ -2039,5 +2046,5 @@
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T21:40:12+00:00"
+ "updated": "2026-12-08T21:56:12+00:00"
 }
