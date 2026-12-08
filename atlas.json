@@ -201,7 +201,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -232,6 +232,13 @@
      "role": "",
      "display": "",
      "discord": "kAi"
+    },
+    {
+     "name": "yunoo_geek",
+     "user": "",
+     "role": "",
+     "display": "geek",
+     "discord": "⃟"
     }
    ]
   },
@@ -1586,14 +1593,16 @@
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
-  },
-  {
-   "name": "yunoo_geek",
-   "display": "geek",
-   "discord": "⃟"
   }
  ],
  "news": [
+  {
+   "ts": 1796691216,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: yunoo_geek · Cleveland Browns",
+   "body": "yunoo_geek signed with the Cleveland Browns."
+  },
   {
    "ts": 1796690743,
    "date": "Dec 7",
@@ -2006,16 +2015,9 @@
    "type": "Demand",
    "title": "Demand: 123Dontmindme12 · Jacksonville Jaguars",
    "body": "123Dontmindme12 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796520242,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: snowcutiee0 · Atlanta Falcons",
-   "body": "snowcutiee0 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:46:21+00:00"
+ "updated": "2026-12-08T00:54:21+00:00"
 }
