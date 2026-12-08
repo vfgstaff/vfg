@@ -511,7 +511,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -577,6 +577,13 @@
      "role": "",
      "display": "Looping",
      "discord": "Looping"
+    },
+    {
+     "name": "Elijahfanspys2",
+     "user": "",
+     "role": "",
+     "display": "Dpt_Eli",
+     "discord": "Dpt_eli"
     }
    ]
   },
@@ -1345,11 +1352,6 @@
    "discord": "Ego"
   },
   {
-   "name": "Elijahfanspys2",
-   "display": "Dpt_Eli",
-   "discord": "Dpt_eli"
-  },
-  {
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
@@ -1571,6 +1573,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796689694,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: Elijahfanspys2 · Los Angeles Rams",
+   "body": "Elijahfanspys2 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1796665222,
    "date": "Dec 7",
@@ -1983,16 +1992,9 @@
    "type": "Demand",
    "title": "Demand: fwly · Philadelphia Eagles",
    "body": "fwly demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796509020,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: Missingspray · Atlanta Falcons",
-   "body": "Missingspray signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:26:21+00:00"
+ "updated": "2026-12-08T00:28:21+00:00"
 }
