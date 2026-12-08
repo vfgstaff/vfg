@@ -201,7 +201,7 @@
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -246,13 +246,6 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
-    },
-    {
-     "name": "StickyRobertBanks",
-     "user": "",
-     "role": "",
-     "display": "sticky",
-     "discord": "sticky"
     },
     {
      "name": "Marsh1180",
@@ -1297,6 +1290,11 @@
    "discord": "Lynx"
   },
   {
+   "name": "Boostpadsonuf",
+   "display": "boost",
+   "discord": "boost"
+  },
+  {
    "name": "BrokenFaucet812",
    "display": "BrokenFaucet812",
    "discord": "RED"
@@ -1512,6 +1510,11 @@
    "discord": "ronincrow"
   },
   {
+   "name": "StickyRobertBanks",
+   "display": "sticky",
+   "discord": "sticky"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1578,6 +1581,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796690290,
+   "date": "Dec 7",
+   "type": "Demand",
+   "title": "Demand: StickyRobertBanks · Green Bay Packers",
+   "body": "StickyRobertBanks demanded out of the Green Bay Packers."
+  },
   {
    "ts": 1796689694,
    "date": "Dec 7",
@@ -1990,16 +2000,9 @@
    "type": "Signing",
    "title": "Signing: fwly · Jacksonville Jaguars",
    "body": "fwly signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796513064,
-   "date": "Dec 5",
-   "type": "Demand",
-   "title": "Demand: fwly · Philadelphia Eagles",
-   "body": "fwly demanded out of the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:32:21+00:00"
+ "updated": "2026-12-08T00:38:21+00:00"
 }
