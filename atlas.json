@@ -1215,7 +1215,7 @@
   {
    "name": "anti_warp",
    "display": "anti",
-   "discord": "rahbizzy 2.0"
+   "discord": "anti"
   },
   {
    "name": "aro_real3",
@@ -2037,5 +2037,5 @@
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T20:36:12+00:00"
+ "updated": "2026-12-08T21:04:12+00:00"
 }
