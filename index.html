@@ -1459,6 +1459,11 @@ const loadLive=async()=>{
   /* ATLAS: the league bot saves atlas.json here every couple of minutes (franchises, W-L, schedule, scores, news). */
   try{const r=await fetch("atlas.json?t="+Date.now(),{cache:"no-store"});
     if(r.ok){const A=await r.json();
+      /* safety net: if ATLAS sends a broken update (it once pushed 0-1 teams after a restart, before Discord roles loaded),
+         keep the last good franchises and rosters from atlas-good.json and lay any fresh team data from ATLAS on top. */
+      if(Array.isArray(A.teams)&&A.teams.length<8){try{const gr=await fetch("atlas-good.json?t="+Date.now(),{cache:"no-store"});
+        if(gr.ok){const G=await gr.json();if(G&&Array.isArray(G.teams)&&G.teams.length>A.teams.length){const fresh=new Map(A.teams.filter(t=>(t.players||[]).length).map(t=>[t.name,t]));
+          A.teams=G.teams.map(t=>fresh.get(t.name)||t);if(Array.isArray(G.free_agents))A.free_agents=G.free_agents;if(!(A.contracts||[]).length&&Array.isArray(G.contracts))A.contracts=G.contracts;}}}catch(e){}}
       if(Array.isArray(A.teams)&&A.teams.length){const ab=Object.fromEntries(VFG.teams.map(t=>[t.name,t.abbr]));
         VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||({"Arizona Cardinals":"ARI","Atlanta Falcons":"ATL","Baltimore Ravens":"BAL","Buffalo Bills":"BUF","Carolina Panthers":"CAR","Chicago Bears":"CHI","Cincinnati Bengals":"CIN","Cleveland Browns":"CLE","Dallas Cowboys":"DAL","Denver Broncos":"DEN","Detroit Lions":"DET","Green Bay Packers":"GB","Houston Texans":"HOU","Indianapolis Colts":"IND","Jacksonville Jaguars":"JAX","Kansas City Chiefs":"KC","Las Vegas Raiders":"LV","Los Angeles Chargers":"LAC","Los Angeles Rams":"LAR","Miami Dolphins":"MIA","Minnesota Vikings":"MIN","New England Patriots":"NE","New Orleans Saints":"NO","New York Giants":"NYG","New York Jets":"NYJ","Philadelphia Eagles":"PHI","Pittsburgh Steelers":"PIT","San Francisco 49ers":"SF","Seattle Seahawks":"SEA","Tampa Bay Buccaneers":"TB","Tennessee Titans":"TEN","Washington Commanders":"WAS"})[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
       if(Array.isArray(A.games)){const RN=VFG.renames||{},have=new Set(VFG.teams.map(t=>t.name));A.games.forEach(g=>["away","home"].forEach(sd=>{const o=g[sd];if(!RN[o]||have.has(o))return;g[sd]=RN[o];if(g.hs===""||g.hs==null||g.as===""||g.as==null)return;const t=VFG.teams.find(x=>x.name===RN[o]);if(!t)return;const me=sd==="away"?+g.as:+g.hs,op=sd==="away"?+g.hs:+g.as;if(me>op)t.w=(+t.w||0)+1;else t.l=(+t.l||0)+1;}));const live=new Set(VFG.teams.map(t=>t.name));
@@ -2158,7 +2163,7 @@ function gMakeOpp(i){
     const pick = c[Math.floor(Math.random()*c.length)]; if (pick) { taken.add(key(pick.p.n)); roster[id] = {...pick.p, eff:pick.e}; } }
   return { name: CPU_NAMES[(i*5+Math.floor(Math.random()*3))%CPU_NAMES.length], roster, ...gTeamRatings(roster) };
 }
-function gPlayGame(me, opp, rnd){
+function gPlayGame(me, opp, rnd, opt){
   /* every drive is played out pass by pass. Who gets the ball and how it goes comes from each player's profile (gProf):
      VFG career stats (completion %, yards per catch, INT rate, sacks and picks per game) blended with their rating.
      Each drive keeps its plays (catches, incompletions, sacks, picks, runs) so the mini field can replay them. */
@@ -2175,6 +2180,9 @@ function gPlayGame(me, opp, rnd){
     const pTD = Math.max(.14 + Math.max(0,guard-30)*.03, Math.min(.82, .42 + (O.off - D.def)/32)), r = rnd(); /* long games: defenses tire, so it always ends */
     let pts = 0, txt, yds = 0;
     const so = S[o], sd = S[d], PL = [];
+    /* franchise mode (opt.sacks): the pass rush can also get home in the middle of a drive, not only on 4th down.
+       Off by default so 10–0 runs and shared 1v1 replays play out exactly as before. */
+    const midSack = gCl(.05*(1+((P[d].DE||{}).skpg||0)*.25) + (D.def-O.off)/400, .03, .11);
     const caught = (id, y, td) => { const s = so[id]; s.rec++; s.yds+=y; so.QB.cmp++; so.QB.att++; so.QB.yds+=y; yds+=y; let tk = null;
       if (td) { s.td++; so.QB.td++; } else { tk = rnd()<.62 ? cov(id) : "DE"; sd[tk].tkl++; } if (rnd()<.2) so.OL.pb++; PL.push({k:td?"td":"c", id, y, tk}); };
     const miss = id => { so.QB.att++; let dd = null; if (rnd()<.4) { dd = cov(id); sd[dd].pd++; } PL.push({k:"inc", id, d:dd}); };
@@ -2182,7 +2190,8 @@ function gPlayGame(me, opp, rnd){
     const drive = (n, total, tdLast) => { let last = null; if (!n) return last;
       const ids = [], ws = []; for (let i=0;i<n;i++) { const id = pickTgt(o); ids.push(id); ws.push(((P[o][id]||{}).rypc||10)*(.5+rnd())); }
       const sw = ws.reduce((s,v)=>s+v,0) || 1; let left = total;
-      for (let i=0;i<n;i++) { if (rnd() > qb.cmp) miss(ids[i]); const rest = n-1-i;
+      for (let i=0;i<n;i++) { if (opt && opt.sacks && rnd() < midSack) { sd.DE.sk++; sd.DE.tkl++; so.QB.sk++; so.OL.sa++; PL.push({k:"sack"}); }
+        if (rnd() > qb.cmp) miss(ids[i]); const rest = n-1-i;
         const y = rest ? gCl(Math.round(total*ws[i]/sw), 2, Math.max(2, left-2*rest)) : Math.max(2, left); left -= y; caught(ids[i], y, tdLast && !rest); last = {id:ids[i], y}; }
       return last; };
     if (r < pTD) { pts = 7;
@@ -2612,6 +2621,6 @@ if (VFG.xmas) {
 window.VFGX = {$, esc, key, VFG, ALLTIME, ptsOf, defPos, ovrOf, gEff, gTeamRatings, gPlayGame, gP, gPts, gLine, G_SHOW, CPU_NAMES, NFLC, badgeStyle, isQB, canon, knownName};
 }
 </script>
-<script src="franchise.js?v=5"></script>
+<script src="franchise.js?v=6"></script>
 </body>
 </html>
