@@ -614,7 +614,7 @@
    "owner": "urcasualplayer0",
    "user": "",
    "roster": 11,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -893,8 +893,8 @@
    "date": "By Dec 8",
    "away": "San Francisco 49ers",
    "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 26,
@@ -1486,6 +1486,13 @@
  ],
  "news": [
   {
+   "ts": 1796693035,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: San Francisco 49ers 1-0 Baltimore Ravens",
+   "body": "Week 3. The San Francisco 49ers win."
+  },
+  {
    "ts": 1796693032,
    "date": "Dec 7",
    "type": "Final",
@@ -1897,16 +1904,9 @@
    "type": "Release",
    "title": "Release: fwly · Jacksonville Jaguars",
    "body": "fwly was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796618953,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Binarytoucher · Carolina Panthers",
-   "body": "Binarytoucher signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:23:52+00:00"
+ "updated": "2026-12-08T01:23:55+00:00"
 }
