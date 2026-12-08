@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 8,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -215,7 +215,7 @@
     {
      "name": "Marsh1180",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "Marsh",
      "discord": "Marsh"
     }
@@ -1595,6 +1595,13 @@
  ],
  "news": [
   {
+   "ts": 1796690481,
+   "date": "Dec 7",
+   "type": "Promotion",
+   "title": "Promotion: Marsh1180 · Cleveland Browns",
+   "body": "Marsh1180 was named General Manager of the Cleveland Browns."
+  },
+  {
    "ts": 1796690468,
    "date": "Dec 7",
    "type": "Final",
@@ -2006,16 +2013,9 @@
    "type": "Suspension",
    "title": "Suspension: Megami_Sunyto",
    "body": "Megami_Sunyto was suspended indefinitely."
-  },
-  {
-   "ts": 1796518026,
-   "date": "Dec 5",
-   "type": "Suspension",
-   "title": "Suspension: Tankyfrfrf",
-   "body": "Tankyfrfrf was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:41:08+00:00"
+ "updated": "2026-12-08T00:41:31+00:00"
 }
