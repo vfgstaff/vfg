@@ -702,7 +702,7 @@
    "owner": "tryempathy",
    "user": "",
    "roster": 10,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -992,8 +992,8 @@
    "date": "By Dec 8",
    "away": "Baltimore Ravens",
    "home": "Tampa Bay Buccaneers",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 37,
@@ -1486,6 +1486,13 @@
  ],
  "news": [
   {
+   "ts": 1796693038,
+   "date": "Dec 7",
+   "type": "Final",
+   "title": "Final: Baltimore Ravens 0-1 Tampa Bay Buccaneers",
+   "body": "Week 4. The Tampa Bay Buccaneers win."
+  },
+  {
    "ts": 1796693035,
    "date": "Dec 7",
    "type": "Final",
@@ -1897,16 +1904,9 @@
    "type": "Signing",
    "title": "Signing: Red123true · New England Patriots",
    "body": "Red123true signed with the New England Patriots."
-  },
-  {
-   "ts": 1796619049,
-   "date": "Dec 6",
-   "type": "Release",
-   "title": "Release: fwly · Jacksonville Jaguars",
-   "body": "fwly was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:23:55+00:00"
+ "updated": "2026-12-08T01:23:58+00:00"
 }
