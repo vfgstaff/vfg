@@ -744,7 +744,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -817,38 +817,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
-    }
-   ]
-  },
-  {
-   "name": "Seattle Seahawks",
-   "color": "#69BE28",
-   "owner": "DimerGamingYT",
-   "user": "",
-   "roster": 3,
-   "w": 1,
-   "l": 0,
-   "players": [
-    {
-     "name": "DimerGamingYT",
-     "user": "",
-     "role": "FO",
-     "display": "DimerGamingYT",
-     "discord": "XxSniffaxX"
     },
     {
-     "name": "kayd0h",
+     "name": "sinsession",
      "user": "",
      "role": "",
-     "display": "kaydih",
-     "discord": "heal my height"
-    },
-    {
-     "name": "Tandon02",
-     "user": "",
-     "role": "",
-     "display": "Tandon",
-     "discord": "Rxgret0"
+     "display": "sinsession",
+     "discord": "⃟"
     }
    ]
   },
@@ -1310,6 +1285,11 @@
    "discord": "doubled"
   },
   {
+   "name": "DimerGamingYT",
+   "display": "DimerGamingYT",
+   "discord": "XxSniffaxX"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1358,6 +1338,11 @@
    "name": "Jeremiahn202",
    "display": "Heartsforza",
    "discord": "аіﱞmеr"
+  },
+  {
+   "name": "kayd0h",
+   "display": "kaydih",
+   "discord": "heal my height"
   },
   {
    "name": "kconight1",
@@ -1495,11 +1480,6 @@
    "discord": "7iinful"
   },
   {
-   "name": "sinsession",
-   "display": "sinsession",
-   "discord": "⃟"
-  },
-  {
    "name": "STAGED60",
    "display": "crowdomedu",
    "discord": "ronincrow"
@@ -1513,6 +1493,11 @@
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
+  },
+  {
+   "name": "Tandon02",
+   "display": "Tandon",
+   "discord": "Rxgret0"
   },
   {
    "name": "tezslar",
@@ -1571,6 +1556,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796692863,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: sinsession · San Francisco 49ers",
+   "body": "sinsession signed with the San Francisco 49ers."
+  },
+  {
+   "ts": 1796692861,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: Tandon02 · Seattle Seahawks",
+   "body": "Tandon02 was released by the Seattle Seahawks."
+  },
+  {
+   "ts": 1796692861,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: kayd0h · Seattle Seahawks",
+   "body": "kayd0h was released by the Seattle Seahawks."
+  },
+  {
+   "ts": 1796692861,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Seattle Seahawks disbanded",
+   "body": "The Seattle Seahawks franchise was disbanded."
+  },
   {
    "ts": 1796692688,
    "date": "Dec 7",
@@ -1962,37 +1975,9 @@
    "type": "Signing",
    "title": "Signing: destrxyrxd · New England Patriots",
    "body": "destrxyrxd signed with the New England Patriots."
-  },
-  {
-   "ts": 1796573663,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: YoungRelli · Miami Dolphins",
-   "body": "YoungRelli (zachballa) signed with the Miami Dolphins."
-  },
-  {
-   "ts": 1796541959,
-   "date": "Dec 6",
-   "type": "Demand",
-   "title": "Demand: destrxyrxd · Jacksonville Jaguars",
-   "body": "destrxyrxd demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796535601,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: Rob_thundercat · Los Angeles Rams",
-   "body": "Rob_thundercat was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796533966,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Carolina Panthers",
-   "body": "Deadgoofys9 signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:18:21+00:00"
+ "updated": "2026-12-08T01:21:13+00:00"
 }
