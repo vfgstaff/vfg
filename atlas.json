@@ -197,11 +197,36 @@
    ]
   },
   {
+   "name": "Cleveland Browns",
+   "color": "#FF3C00",
+   "owner": "StickyRobertBanks",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "StickyRobertBanks",
+     "user": "",
+     "role": "FO",
+     "display": "sticky",
+     "discord": "sticky"
+    },
+    {
+     "name": "Marsh1180",
+     "user": "",
+     "role": "",
+     "display": "Marsh",
+     "discord": "Marsh"
+    }
+   ]
+  },
+  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "svd_q",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -246,13 +271,6 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
-    },
-    {
-     "name": "Marsh1180",
-     "user": "",
-     "role": "",
-     "display": "Marsh",
-     "discord": "Marsh"
     }
    ]
   },
@@ -1510,11 +1528,6 @@
    "discord": "ronincrow"
   },
   {
-   "name": "StickyRobertBanks",
-   "display": "sticky",
-   "discord": "sticky"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1581,6 +1594,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796690404,
+   "date": "Dec 7",
+   "type": "Signing",
+   "title": "Signing: Marsh1180 · Cleveland Browns",
+   "body": "Marsh1180 signed with the Cleveland Browns."
+  },
+  {
+   "ts": 1796690310,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Cleveland Browns claimed",
+   "body": "StickyRobertBanks is the new Franchise Owner of the Cleveland Browns."
+  },
+  {
+   "ts": 1796690307,
+   "date": "Dec 7",
+   "type": "Demand",
+   "title": "Demand: Marsh1180 · Green Bay Packers",
+   "body": "Marsh1180 demanded out of the Green Bay Packers."
+  },
   {
    "ts": 1796690290,
    "date": "Dec 7",
@@ -1979,30 +2013,9 @@
    "type": "Gametime",
    "title": "Gametime: Las Vegas Raiders vs Jacksonville Jaguars",
    "body": "Week 3 kicks off Dec 5 · 9:00 PM CT."
-  },
-  {
-   "ts": 1796513759,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: Diztancedd · Los Angeles Rams",
-   "body": "Diztancedd signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1796513617,
-   "date": "Dec 5",
-   "type": "Release",
-   "title": "Release: Diztanced · Los Angeles Rams",
-   "body": "Diztanced was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796513188,
-   "date": "Dec 5",
-   "type": "Signing",
-   "title": "Signing: fwly · Jacksonville Jaguars",
-   "body": "fwly signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T00:38:21+00:00"
+ "updated": "2026-12-08T00:40:21+00:00"
 }
