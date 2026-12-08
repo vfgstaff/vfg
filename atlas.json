@@ -233,7 +233,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 1,
    "players": [
@@ -243,13 +243,6 @@
      "role": "FO",
      "display": "sealio",
      "discord": "sealio"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
     },
     {
      "name": "bIassic",
@@ -1561,6 +1554,11 @@
    "discord": "greatpower"
   },
   {
+   "name": "tinu",
+   "display": "tinu",
+   "discord": "Tinu"
+  },
+  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1607,6 +1605,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796749540,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: tinu · Jacksonville Jaguars",
+   "body": "tinu was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1796738850,
    "date": "Dec 8",
@@ -2019,16 +2024,9 @@
    "type": "Signing",
    "title": "Signing: silentvetements · Jacksonville Jaguars",
    "body": "silentvetements signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796626336,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: Ady_WRLD · Carolina Panthers",
-   "body": "Ady_WRLD was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T17:00:12+00:00"
+ "updated": "2026-12-08T17:06:12+00:00"
 }
