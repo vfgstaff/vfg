@@ -233,7 +233,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 1,
    "players": [
@@ -306,6 +306,13 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
+    },
+    {
+     "name": "the_Flashkidr",
+     "user": "",
+     "role": "",
+     "display": "bently",
+     "discord": "Uzamaki😴"
     }
    ]
   },
@@ -1539,11 +1546,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "the_Flashkidr",
-   "display": "bently",
-   "discord": "Uzamaki😴"
-  },
-  {
    "name": "thefatalcena",
    "display": "thefatalcena",
    "discord": "you jackin me rn?"
@@ -1605,6 +1607,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796750063,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: the_Flashkidr · Jacksonville Jaguars",
+   "body": "the_Flashkidr signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1796749811,
    "date": "Dec 8",
@@ -2017,16 +2026,9 @@
    "type": "Demand",
    "title": "Demand: NervousHeartt · Houston Texans",
    "body": "NervousHeartt demanded out of the Houston Texans."
-  },
-  {
-   "ts": 1796655358,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: fwly · New England Patriots",
-   "body": "fwly signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://baseball-half-pam-semester.trycloudflare.com",
- "updated": "2026-12-08T17:10:12+00:00"
+ "updated": "2026-12-08T17:16:12+00:00"
 }
