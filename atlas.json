@@ -250,45 +250,6 @@
    ]
   },
   {
-   "name": "Green Bay Packers",
-   "color": "#203731",
-   "owner": "svd_q",
-   "user": "",
-   "roster": 4,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "svd_q",
-     "user": "",
-     "role": "FO",
-     "display": "sav1or",
-     "discord": "captain savior"
-    },
-    {
-     "name": "7ktrashio",
-     "user": "",
-     "role": "GM",
-     "display": "7ktrashio",
-     "discord": "7ktrashio"
-    },
-    {
-     "name": "iinexistence",
-     "user": "",
-     "role": "",
-     "display": "iinexistence",
-     "discord": "warywase424"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Trellypoo"
-    }
-   ]
-  },
-  {
    "name": "Jacksonville Jaguars",
    "color": "#006778",
    "owner": "Awesome635635",
@@ -542,52 +503,6 @@
      "role": "",
      "display": "Dpt_Eli",
      "discord": "Dpt_eli"
-    }
-   ]
-  },
-  {
-   "name": "Miami Dolphins",
-   "color": "#008E97",
-   "owner": "cartiergrief",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "cartiergrief",
-     "user": "",
-     "role": "FO",
-     "display": "zay balla",
-     "discord": "C A R T I E R"
-    },
-    {
-     "name": "They hate me cuz I’m smart wtf",
-     "user": "coincurrencyburner",
-     "role": "GM",
-     "display": "",
-     "discord": "They hate me cuz I’m smart wtf"
-    },
-    {
-     "name": "kamill08",
-     "user": "",
-     "role": "AC",
-     "display": "kamill08",
-     "discord": "Kamill08"
-    },
-    {
-     "name": "breakxu",
-     "user": "",
-     "role": "",
-     "display": "UFFHIGHRANK_UFB",
-     "discord": "slr"
-    },
-    {
-     "name": "YoungRelli",
-     "user": "zachballa",
-     "role": "",
-     "display": "",
-     "discord": "YoungRelli"
     }
    ]
   },
@@ -1185,6 +1100,11 @@
    "discord": "Jace"
   },
   {
+   "name": "7ktrashio",
+   "display": "7ktrashio",
+   "discord": "7ktrashio"
+  },
+  {
    "name": "Ady_WRLD",
    "display": "adyy",
    "discord": "adyy"
@@ -1240,6 +1160,11 @@
    "discord": "boost"
   },
   {
+   "name": "breakxu",
+   "display": "UFFHIGHRANK_UFB",
+   "discord": "slr"
+  },
+  {
    "name": "BrokenFaucet812",
    "display": "BrokenFaucet812",
    "discord": "RED"
@@ -1260,6 +1185,11 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
+   "name": "cartiergrief",
+   "display": "zay balla",
+   "discord": "C A R T I E R"
+  },
+  {
    "name": "cheese_idk2",
    "display": "cheese_idk2",
    "discord": "ky"
@@ -1278,6 +1208,11 @@
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
+  },
+  {
+   "name": "deadlywombat4",
+   "display": "Trellypoo",
+   "discord": "Trellypoo"
   },
   {
    "name": "despairdom",
@@ -1325,6 +1260,11 @@
    "discord": "hrzu"
   },
   {
+   "name": "iinexistence",
+   "display": "iinexistence",
+   "discord": "warywase424"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "ryukcapalot"
@@ -1338,6 +1278,11 @@
    "name": "Jeremiahn202",
    "display": "Heartsforza",
    "discord": "аіﱞmеr"
+  },
+  {
+   "name": "kamill08",
+   "display": "kamill08",
+   "discord": "Kamill08"
   },
   {
    "name": "kayd0h",
@@ -1490,6 +1435,11 @@
    "discord": "coitus"
   },
   {
+   "name": "svd_q",
+   "display": "sav1or",
+   "discord": "captain savior"
+  },
+  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -1556,6 +1506,69 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796692895,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: deadlywombat4 · Green Bay Packers",
+   "body": "deadlywombat4 was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1796692895,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: iinexistence · Green Bay Packers",
+   "body": "iinexistence was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1796692895,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: 7ktrashio · Green Bay Packers",
+   "body": "7ktrashio was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1796692895,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Green Bay Packers disbanded",
+   "body": "The Green Bay Packers franchise was disbanded."
+  },
+  {
+   "ts": 1796692894,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: YoungRelli · Miami Dolphins",
+   "body": "YoungRelli (zachballa) was released by the Miami Dolphins."
+  },
+  {
+   "ts": 1796692894,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: kamill08 · Miami Dolphins",
+   "body": "kamill08 was released by the Miami Dolphins."
+  },
+  {
+   "ts": 1796692894,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: They hate me cuz I’m smart wtf · Miami Dolphins",
+   "body": "They hate me cuz I’m smart wtf (coincurrencyburner) was released by the Miami Dolphins."
+  },
+  {
+   "ts": 1796692894,
+   "date": "Dec 7",
+   "type": "Release",
+   "title": "Release: breakxu · Miami Dolphins",
+   "body": "breakxu was released by the Miami Dolphins."
+  },
+  {
+   "ts": 1796692894,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Miami Dolphins disbanded",
+   "body": "The Miami Dolphins franchise was disbanded."
+  },
   {
    "ts": 1796692863,
    "date": "Dec 7",
@@ -1912,72 +1925,9 @@
    "type": "Signing",
    "title": "Signing: IIYoFear · Jacksonville Jaguars",
    "body": "IIYoFear signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796613564,
-   "date": "Dec 6",
-   "type": "Suspension",
-   "title": "Suspension: Megami_Sunyto",
-   "body": "Megami_Sunyto was suspended indefinitely."
-  },
-  {
-   "ts": 1796603059,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Gumutic · Jacksonville Jaguars",
-   "body": "Gumutic signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796602861,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Limitless · Jacksonville Jaguars",
-   "body": "Limitless signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796598750,
-   "date": "Dec 6",
-   "type": "Gametime",
-   "title": "Gametime: Atlanta Falcons vs New England Patriots",
-   "body": "Week 4 kicks off Dec 6 · 8:00 PM CT."
-  },
-  {
-   "ts": 1796596262,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Desiredbottega · Jacksonville Jaguars",
-   "body": "Desiredbottega signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796584549,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Binarytoucher · Green Bay Packers",
-   "body": "Binarytoucher signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1796579855,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Jacksonville Jaguars",
-   "body": "Mr_noobtotw signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796579651,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: starboycreed123 · Jacksonville Jaguars",
-   "body": "starboycreed123 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796576110,
-   "date": "Dec 6",
-   "type": "Signing",
-   "title": "Signing: destrxyrxd · New England Patriots",
-   "body": "destrxyrxd signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-08T01:21:13+00:00"
+ "updated": "2026-12-08T01:21:52+00:00"
 }
