@@ -511,7 +511,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -528,13 +528,6 @@
      "role": "GM",
      "display": "Glo DK",
      "discord": "DK"
-    },
-    {
-     "name": "0nistic",
-     "user": "",
-     "role": "",
-     "display": "remy",
-     "discord": "⃟"
     },
     {
      "name": "realaimbxtter",
@@ -2001,5 +1994,5 @@
  ],
  "stream": null,
  "api": "https://car-holly-geography-raise.trycloudflare.com",
- "updated": "2026-12-07T23:50:21+00:00"
+ "updated": "2026-12-08T00:18:21+00:00"
 }
