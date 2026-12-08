@@ -1183,6 +1183,11 @@
    "discord": "BOXBOX"
   },
   {
+   "name": "2gsoftren",
+   "display": "thebignoobofpvp",
+   "discord": "alamsurbantrees"
+  },
+  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -1253,14 +1258,39 @@
    "discord": "Trellypoo"
   },
   {
+   "name": "despairdom",
+   "display": "despairdom",
+   "discord": "doubled"
+  },
+  {
+   "name": "DiscoverSoul",
+   "display": "JAMALTHEFOURTH",
+   "discord": "MiamiMadd"
+  },
+  {
+   "name": "Diztanced",
+   "display": "Diztanced",
+   "discord": "Nova"
+  },
+  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
   },
   {
+   "name": "h2ba",
+   "display": "h2ba",
+   "discord": "durpioo"
+  },
+  {
    "name": "hrzu",
    "display": "ready rightnauh",
    "discord": "hrzu"
+  },
+  {
+   "name": "iinexistence",
+   "display": "iinexistence",
+   "discord": "warywase424"
   },
   {
    "name": "ineed_comp5",
@@ -1291,6 +1321,11 @@
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Kit"
+  },
+  {
+   "name": "LethalHasJoined",
+   "display": "amr",
+   "discord": "amr"
   },
   {
    "name": "LettuceDealer13",
@@ -1326,6 +1361,11 @@
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
+  },
+  {
+   "name": "onperc1",
+   "display": "Perc",
+   "discord": "perc"
   },
   {
    "name": "OOsamudiamen3",
@@ -1401,6 +1441,16 @@
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
+  },
+  {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
+   "name": "Ybxkame",
+   "display": "Che",
+   "discord": "Khaos"
   }
  ],
  "news": [
@@ -1826,6 +1876,6 @@
   }
  ],
  "stream": null,
- "api": "https://niagara-andrews-locks-avoid.trycloudflare.com",
- "updated": "2026-12-08T06:35:08+00:00"
+ "api": "",
+ "updated": "2026-12-08T06:35:48+00:00"
 }
