@@ -162,7 +162,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -214,6 +214,13 @@
      "role": "",
      "display": "mueranger21",
      "discord": "Crado"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
     }
    ]
   },
@@ -1262,11 +1269,6 @@
    "discord": "^"
   },
   {
-   "name": "BigGbossMoney543",
-   "display": "toney",
-   "discord": "toney"
-  },
-  {
    "name": "Boogiedownjayy",
    "display": "Lynx",
    "discord": "Lynx"
@@ -1628,6 +1630,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796770530,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: BigGbossMoney543 · Cleveland Browns",
+   "body": "BigGbossMoney543 signed with the Cleveland Browns."
+  },
   {
    "ts": 1796765986,
    "date": "Dec 8",
@@ -2040,16 +2049,9 @@
    "type": "Signing",
    "title": "Signing: Marsh1180 · Cleveland Browns",
    "body": "Marsh1180 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796690310,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Cleveland Browns claimed",
-   "body": "StickyRobertBanks is the new Franchise Owner of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T22:47:31+00:00"
+ "updated": "2026-12-08T22:55:31+00:00"
 }
