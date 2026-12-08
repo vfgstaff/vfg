@@ -243,6 +243,24 @@
    ]
   },
   {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "cangruadkaiTik",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cangruadkaiTik",
+     "user": "",
+     "role": "FO",
+     "display": "ihyxyris",
+     "discord": "5o5"
+    }
+   ]
+  },
+  {
    "name": "Jacksonville Jaguars",
    "color": "#006778",
    "owner": "Awesome635635",
@@ -1280,11 +1298,6 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
-   "name": "cangruadkaiTik",
-   "display": "ihyxyris",
-   "discord": "5o5"
-  },
-  {
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
@@ -1596,6 +1609,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796701692,
+   "date": "Dec 7",
+   "type": "Franchise",
+   "title": "Detroit Lions claimed",
+   "body": "cangruadkaiTik is the new Franchise Owner of the Detroit Lions."
+  },
   {
    "ts": 1796699495,
    "date": "Dec 7",
@@ -2008,16 +2028,9 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · New England Patriots",
    "body": "Astro3goat signed with the New England Patriots."
-  },
-  {
-   "ts": 1796620309,
-   "date": "Dec 6",
-   "type": "Promotion",
-   "title": "Promotion: Tappzzzzzzz · San Francisco 49ers",
-   "body": "Tappzzzzzzz was named General Manager of the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T03:46:23+00:00"
+ "updated": "2026-12-08T03:48:23+00:00"
 }
