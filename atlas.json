@@ -1578,6 +1578,11 @@
    "discord": "denim"
   },
   {
+   "name": "tuvulia",
+   "display": "tuvulia",
+   "discord": "monclair"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2037,5 +2042,5 @@
  ],
  "stream": null,
  "api": "https://photo-patches-murphy-con.trycloudflare.com",
- "updated": "2026-12-08T03:58:22+00:00"
+ "updated": "2026-12-08T04:00:22+00:00"
 }
