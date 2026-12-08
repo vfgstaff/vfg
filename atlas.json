@@ -1300,11 +1300,6 @@
    "discord": "ky"
   },
   {
-   "name": "Chickensjp",
-   "display": "Chickensjp",
-   "discord": "Praise."
-  },
-  {
    "name": "chnuia",
    "display": "Chinchilla",
    "discord": "𝓜ᥫ᭡."
@@ -2049,5 +2044,5 @@
  ],
  "stream": null,
  "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T23:39:31+00:00"
+ "updated": "2026-12-08T23:57:31+00:00"
 }
