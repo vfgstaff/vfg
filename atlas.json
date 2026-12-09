@@ -409,7 +409,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 11,
+   "roster": 9,
    "w": 3,
    "l": 1,
    "players": [
@@ -419,13 +419,6 @@
      "role": "FO",
      "display": "Benmose",
      "discord": "Benmose"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "GM",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "realaimbxtter",
@@ -447,13 +440,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "",
-     "display": "raskal",
-     "discord": "raskal"
     },
     {
      "name": "Diztancedd",
@@ -1190,6 +1176,11 @@
    "discord": "Jace"
   },
   {
+   "name": "47stars",
+   "display": "raskal",
+   "discord": "raskal"
+  },
+  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -1363,6 +1354,11 @@
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
+  },
+  {
+   "name": "hiiiii074",
+   "display": "Glo DK",
+   "discord": "DK"
   },
   {
    "name": "iinexistence",
@@ -1626,6 +1622,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796849632,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: hiiiii074 · Los Angeles Rams",
+   "body": "hiiiii074 demanded out of the Los Angeles Rams."
+  },
+  {
+   "ts": 1796849623,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: 47stars · Los Angeles Rams",
+   "body": "47stars was released by the Los Angeles Rams."
+  },
   {
    "ts": 1796837197,
    "date": "Dec 9",
@@ -2031,23 +2041,9 @@
    "type": "Signing",
    "title": "Signing: 13400asriel · Buffalo Bills",
    "body": "13400asriel signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1796694284,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Buffalo Bills claimed",
-   "body": "TheTrollageBoy is the new Franchise Owner of the Buffalo Bills."
-  },
-  {
-   "ts": 1796693038,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Baltimore Ravens 0-1 Tampa Bay Buccaneers",
-   "body": "Week 4. The Tampa Bay Buccaneers win."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T20:24:30+00:00"
+ "updated": "2026-12-09T20:54:30+00:00"
 }
