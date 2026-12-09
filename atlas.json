@@ -1062,7 +1062,7 @@
   {
    "id": 49,
    "week": 5,
-   "date": "By Dec 11",
+   "date": "Dec 9 · 8:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Atlanta Falcons",
    "as": "",
@@ -1627,6 +1627,13 @@
  ],
  "news": [
   {
+   "ts": 1796855549,
+   "date": "Dec 9",
+   "type": "Gametime",
+   "title": "Gametime: Las Vegas Raiders vs Atlanta Falcons",
+   "body": "Week 5 kicks off Dec 9 · 8:00 PM CT."
+  },
+  {
    "ts": 1796854429,
    "date": "Dec 9",
    "type": "Signing",
@@ -2038,16 +2045,9 @@
    "type": "Franchise",
    "title": "Buffalo Bills disbanded",
    "body": "The Buffalo Bills franchise was disbanded."
-  },
-  {
-   "ts": 1796713209,
-   "date": "Dec 8",
-   "type": "Franchise",
-   "title": "Jacksonville Jaguars claimed",
-   "body": "Awesome635635 is the new Franchise Owner of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T22:14:30+00:00"
+ "updated": "2026-12-09T22:32:30+00:00"
 }
