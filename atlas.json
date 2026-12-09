@@ -708,7 +708,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
@@ -788,6 +788,13 @@
      "role": "",
      "display": "Ace",
      "discord": "Ace"
+    },
+    {
+     "name": "Limitless",
+     "user": "",
+     "role": "",
+     "display": "Limitless",
+     "discord": "limltlesswheredyougo🕊"
     }
    ]
   }
@@ -1388,11 +1395,6 @@
    "discord": "LazyLettuce🥬🚬"
   },
   {
-   "name": "Limitless",
-   "display": "Limitless",
-   "discord": "limltlesswheredyougo🕊"
-  },
-  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1609,6 +1611,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796782693,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: Limitless · Tampa Bay Buccaneers",
+   "body": "Limitless signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796779139,
    "date": "Dec 8",
@@ -2021,16 +2030,9 @@
    "type": "Release",
    "title": "Release: Ty balla the highest iq human · Miami Dolphins",
    "body": "Ty balla the highest iq human (coincurrencyburner) was released by the Miami Dolphins."
-  },
-  {
-   "ts": 1796692894,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: breakxu · Miami Dolphins",
-   "body": "breakxu was released by the Miami Dolphins."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T01:52:10+00:00"
+ "updated": "2026-12-09T02:20:10+00:00"
 }
