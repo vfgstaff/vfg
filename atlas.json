@@ -740,7 +740,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 4,
    "l": 1,
    "players": [
@@ -799,13 +799,6 @@
      "role": "",
      "display": "Epicly",
      "discord": "Dirty"
-    },
-    {
-     "name": "Limitless",
-     "user": "",
-     "role": "",
-     "display": "Limitless",
-     "discord": "limltlesswheredyougo🕊"
     },
     {
      "name": "deadlywombat4",
@@ -1418,6 +1411,11 @@
    "discord": "LazyLettuce🥬🚬"
   },
   {
+   "name": "Limitless",
+   "display": "Limitless",
+   "discord": "limltlesswheredyougo🕊"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1619,6 +1617,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796820852,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Limitless · Tampa Bay Buccaneers",
+   "body": "Limitless was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796820810,
    "date": "Dec 9",
@@ -2031,16 +2036,9 @@
    "type": "Final",
    "title": "Final: Seattle Seahawks 0-1 Los Angeles Rams",
    "body": "Week 3. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1796692944,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: MrBeastBoy58383 · Baltimore Ravens",
-   "body": "MrBeastBoy58383 was released by the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T12:54:10+00:00"
+ "updated": "2026-12-09T12:56:10+00:00"
 }
