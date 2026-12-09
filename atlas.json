@@ -452,7 +452,7 @@
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
    "roster": 8,
-   "w": 2,
+   "w": 3,
    "l": 2,
    "players": [
     {
@@ -1082,8 +1082,8 @@
    "date": "By Dec 11",
    "away": "Jacksonville Jaguars",
    "home": "New England Patriots",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 57,
@@ -1606,6 +1606,13 @@
  ],
  "news": [
   {
+   "ts": 1796775097,
+   "date": "Dec 8",
+   "type": "Final",
+   "title": "Final: Jacksonville Jaguars 0-1 New England Patriots",
+   "body": "Week 6. The New England Patriots win."
+  },
+  {
    "ts": 1796775096,
    "date": "Dec 8",
    "type": "Final",
@@ -2017,16 +2024,9 @@
    "type": "Release",
    "title": "Release: 2222222222222222223s · Houston Texans",
    "body": "2222222222222222223s was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: roblox_user_445792929 · Houston Texans",
-   "body": "roblox_user_445792929 was released by the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:11:36+00:00"
+ "updated": "2026-12-09T00:11:37+00:00"
 }
