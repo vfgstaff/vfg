@@ -1025,7 +1025,7 @@
   {
    "id": 50,
    "week": 5,
-   "date": "By Dec 11",
+   "date": "Dec 8 · 7:00 PM CT",
    "away": "San Francisco 49ers",
    "home": "Carolina Panthers",
    "as": "",
@@ -1606,6 +1606,13 @@
  ],
  "news": [
   {
+   "ts": 1796775729,
+   "date": "Dec 8",
+   "type": "Gametime",
+   "title": "Gametime: San Francisco 49ers vs Carolina Panthers",
+   "body": "Week 5 kicks off Dec 8 · 7:00 PM CT."
+  },
+  {
    "ts": 1796775097,
    "date": "Dec 8",
    "type": "Final",
@@ -2017,16 +2024,9 @@
    "type": "Final",
    "title": "Final: Tampa Bay Buccaneers 1-0 Houston Texans",
    "body": "Week 3. The Tampa Bay Buccaneers win."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: 2222222222222222223s · Houston Texans",
-   "body": "2222222222222222223s was released by the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:11:37+00:00"
+ "updated": "2026-12-09T00:22:10+00:00"
 }
