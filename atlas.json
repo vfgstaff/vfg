@@ -564,7 +564,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -644,13 +644,6 @@
      "role": "",
      "display": "thebignoobofpvp",
      "discord": "alamsurbantrees"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
     }
    ]
   },
@@ -1599,6 +1592,11 @@
    "discord": "greatpower"
   },
   {
+   "name": "tinu",
+   "display": "tinu",
+   "discord": "Tinu"
+  },
+  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1630,6 +1628,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796794235,
+   "date": "Dec 8",
+   "type": "Demand",
+   "title": "Demand: tinu · Philadelphia Eagles",
+   "body": "tinu demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1796793925,
    "date": "Dec 8",
@@ -2042,16 +2047,9 @@
    "type": "Franchise",
    "title": "Baltimore Ravens disbanded",
    "body": "The Baltimore Ravens franchise was disbanded."
-  },
-  {
-   "ts": 1796692895,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: deadlywombat4 · Green Bay Packers",
-   "body": "deadlywombat4 was released by the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T05:26:10+00:00"
+ "updated": "2026-12-09T05:32:10+00:00"
 }
