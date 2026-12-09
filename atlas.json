@@ -599,7 +599,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -623,13 +623,6 @@
      "role": "HC",
      "display": "AGB_tfue",
      "discord": "🇨🇱ャ"
-    },
-    {
-     "name": "Dudes_DaGoat72",
-     "user": "",
-     "role": "",
-     "display": "Dudes_DaGoat72",
-     "discord": "dudes_the_goat72"
     },
     {
      "name": "ThatBoyHoddie",
@@ -706,6 +699,13 @@
      "discord": "ChinnyBin"
     },
     {
+     "name": "Qd_zUUe",
+     "user": "",
+     "role": "GM",
+     "display": "neo",
+     "discord": "neo"
+    },
+    {
      "name": "FreezeMud",
      "user": "",
      "role": "HC",
@@ -767,13 +767,6 @@
      "role": "",
      "display": "Ace",
      "discord": "Ace"
-    },
-    {
-     "name": "Qd_zUUe",
-     "user": "",
-     "role": "",
-     "display": "neo",
-     "discord": "neo"
     }
    ]
   }
@@ -1299,6 +1292,11 @@
    "discord": "Nova"
   },
   {
+   "name": "Dudes_DaGoat72",
+   "display": "Dudes_DaGoat72",
+   "discord": "dudes_the_goat72"
+  },
+  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -1605,6 +1603,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796776182,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: Dudes_DaGoat72 · San Francisco 49ers",
+   "body": "Dudes_DaGoat72 was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1796776167,
+   "date": "Dec 8",
+   "type": "Promotion",
+   "title": "Promotion: Qd_zUUe · Tampa Bay Buccaneers",
+   "body": "Qd_zUUe was named General Manager of the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796775823,
    "date": "Dec 8",
@@ -2010,23 +2022,9 @@
    "type": "Release",
    "title": "Release: Tandon02 · Seattle Seahawks",
    "body": "Tandon02 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1796692861,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: kayd0h · Seattle Seahawks",
-   "body": "kayd0h was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1796692861,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Seattle Seahawks disbanded",
-   "body": "The Seattle Seahawks franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:24:10+00:00"
+ "updated": "2026-12-09T00:30:10+00:00"
 }
