@@ -240,7 +240,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 1,
    "players": [
@@ -313,13 +313,6 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
-    },
-    {
-     "name": "we_lovebaconzz",
-     "user": "",
-     "role": "",
-     "display": "lazar",
-     "discord": "lazar"
     }
    ]
   },
@@ -1602,6 +1595,11 @@
    "discord": "Løst"
   },
   {
+   "name": "we_lovebaconzz",
+   "display": "lazar",
+   "discord": "lazar"
+  },
+  {
    "name": "Wifebxater",
    "display": "heavenly",
    "discord": "zxch"
@@ -1623,6 +1621,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796774737,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: we_lovebaconzz · Jacksonville Jaguars",
+   "body": "we_lovebaconzz was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1796774500,
    "date": "Dec 8",
@@ -2035,16 +2040,9 @@
    "type": "Signing",
    "title": "Signing: kAi · Cleveland Browns",
    "body": "kAi (staticallylv1) signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796690724,
-   "date": "Dec 7",
-   "type": "Demand",
-   "title": "Demand: kAi · Green Bay Packers",
-   "body": "kAi (staticallylv1) demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://decide-feat-bibliography-offline.trycloudflare.com",
- "updated": "2026-12-09T00:04:31+00:00"
+ "updated": "2026-12-09T00:06:31+00:00"
 }
