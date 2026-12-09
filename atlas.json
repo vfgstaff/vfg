@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "Series 2 (Weeks 3 and 4) must be played by December 8, 11:59 PM CT.",
+ "series_note": "Series 3 (Weeks 5 and 6) must be played by December 11, 11:59 PM CT.",
  "teams": [
   {
    "name": "Atlanta Falcons",
@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 9,
-   "w": 3,
+   "w": 4,
    "l": 1,
    "players": [
     {
@@ -499,7 +499,7 @@
    "user": "thizzinfu",
    "roster": 8,
    "w": 3,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "THE Fl Hero",
@@ -1063,8 +1063,8 @@
    "date": "Dec 6 · 8:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "New England Patriots",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 49,
@@ -1629,6 +1629,13 @@
  ],
  "news": [
   {
+   "ts": 1796796292,
+   "date": "Dec 9",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 1-0 New England Patriots",
+   "body": "Week 4. The Atlanta Falcons win."
+  },
+  {
    "ts": 1796794235,
    "date": "Dec 8",
    "type": "Demand",
@@ -2040,16 +2047,9 @@
    "type": "Release",
    "title": "Release: anti_warp · Baltimore Ravens",
    "body": "anti_warp was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1796692944,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Baltimore Ravens disbanded",
-   "body": "The Baltimore Ravens franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T06:04:10+00:00"
+ "updated": "2026-12-09T06:04:52+00:00"
 }
