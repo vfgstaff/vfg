@@ -1109,7 +1109,7 @@
   {
    "id": 55,
    "week": 6,
-   "date": "By Dec 11",
+   "date": "Dec 9 · 8:00 PM CT",
    "away": "Carolina Panthers",
    "home": "Philadelphia Eagles",
    "as": "",
@@ -1625,6 +1625,13 @@
  ],
  "news": [
   {
+   "ts": 1796853629,
+   "date": "Dec 9",
+   "type": "Gametime",
+   "title": "Gametime: Carolina Panthers vs Philadelphia Eagles",
+   "body": "Week 6 kicks off Dec 9 · 8:00 PM CT."
+  },
+  {
    "ts": 1796851621,
    "date": "Dec 9",
    "type": "Signing",
@@ -2036,16 +2043,9 @@
    "type": "Franchise",
    "title": "Detroit Lions claimed",
    "body": "cangruadkaiTik is the new Franchise Owner of the Detroit Lions."
-  },
-  {
-   "ts": 1796699495,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: shroioa · San Francisco 49ers",
-   "body": "shroioa signed with the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T21:28:30+00:00"
+ "updated": "2026-12-09T22:00:30+00:00"
 }
