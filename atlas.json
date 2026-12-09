@@ -734,7 +734,7 @@
    "owner": "Tranxction",
    "user": "",
    "roster": 10,
-   "w": 4,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -2040,5 +2040,5 @@
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T15:42:49+00:00"
+ "updated": "2026-12-09T15:48:03+00:00"
 }
