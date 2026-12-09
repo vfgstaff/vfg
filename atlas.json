@@ -747,7 +747,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -813,13 +813,6 @@
      "role": "",
      "display": "Epicly",
      "discord": "Dirty"
-    },
-    {
-     "name": "Jayjay655778",
-     "user": "",
-     "role": "",
-     "display": "Sub2_whyjayyydemon",
-     "discord": "LuhTayISO"
     },
     {
      "name": "Acetocool671",
@@ -1394,6 +1387,11 @@
    "discord": "skyler"
   },
   {
+   "name": "Jayjay655778",
+   "display": "Sub2_whyjayyydemon",
+   "discord": "LuhTayISO"
+  },
+  {
    "name": "Jeremiahn202",
    "display": "Heartsforza",
    "discord": "аіﱞmеr"
@@ -1630,6 +1628,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796792290,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
+   "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796787157,
    "date": "Dec 8",
@@ -2042,16 +2047,9 @@
    "type": "Release",
    "title": "Release: iinexistence · Green Bay Packers",
    "body": "iinexistence was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1796692895,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: 7ktrashio · Green Bay Packers",
-   "body": "7ktrashio was released by the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T04:50:10+00:00"
+ "updated": "2026-12-09T05:00:10+00:00"
 }
