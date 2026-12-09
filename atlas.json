@@ -174,25 +174,18 @@
      "discord": "sticky"
     },
     {
-     "name": "Marsh1180",
-     "user": "",
-     "role": "GM",
-     "display": "Marsh",
-     "discord": "Marsh"
-    },
-    {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": "HC",
-     "display": "",
-     "discord": "kAi"
-    },
-    {
      "name": "Awesome635635",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "sealio",
      "discord": "sealio"
+    },
+    {
+     "name": "Marsh1180",
+     "user": "",
+     "role": "HC",
+     "display": "Marsh",
+     "discord": "Marsh"
     },
     {
      "name": "bIassic",
@@ -228,6 +221,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "kAi",
+     "user": "staticallylv1",
+     "role": "",
+     "display": "",
+     "discord": "kAi"
     },
     {
      "name": "yunoo_geek",
@@ -1606,6 +1606,27 @@
  ],
  "news": [
   {
+   "ts": 1796775823,
+   "date": "Dec 8",
+   "type": "Promotion",
+   "title": "Promotion: Awesome635635 · Cleveland Browns",
+   "body": "Awesome635635 was named General Manager of the Cleveland Browns."
+  },
+  {
+   "ts": 1796775817,
+   "date": "Dec 8",
+   "type": "Promotion",
+   "title": "Promotion: Marsh1180 · Cleveland Browns",
+   "body": "Marsh1180 was named Head Coach of the Cleveland Browns."
+  },
+  {
+   "ts": 1796775771,
+   "date": "Dec 8",
+   "type": "Promotion",
+   "title": "Promotion: Marsh1180 · Cleveland Browns",
+   "body": "Marsh1180 was named General Manager of the Cleveland Browns."
+  },
+  {
    "ts": 1796775729,
    "date": "Dec 8",
    "type": "Gametime",
@@ -2003,30 +2024,9 @@
    "type": "Franchise",
    "title": "Seattle Seahawks disbanded",
    "body": "The Seattle Seahawks franchise was disbanded."
-  },
-  {
-   "ts": 1796692688,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: PentUpSorrow · Cleveland Browns",
-   "body": "PentUpSorrow signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796691333,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Houston Texans 0-1 Seattle Seahawks",
-   "body": "Week 4. The Seattle Seahawks win."
-  },
-  {
-   "ts": 1796691331,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 1-0 Houston Texans",
-   "body": "Week 3. The Tampa Bay Buccaneers win."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:22:10+00:00"
+ "updated": "2026-12-09T00:24:10+00:00"
 }
