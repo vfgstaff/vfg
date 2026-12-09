@@ -740,7 +740,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 1,
    "players": [
@@ -813,13 +813,6 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
-    },
-    {
-     "name": "STAGED60",
-     "user": "",
-     "role": "",
-     "display": "crowdomedu",
-     "discord": "ronincrow"
     }
    ]
   }
@@ -2049,5 +2042,5 @@
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T22:32:30+00:00"
+ "updated": "2026-12-09T22:42:30+00:00"
 }
