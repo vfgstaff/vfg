@@ -645,7 +645,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -697,13 +697,6 @@
      "role": "",
      "display": "fakez",
      "discord": "fakez"
-    },
-    {
-     "name": "31M1RI",
-     "user": "",
-     "role": "",
-     "display": "rem",
-     "discord": "rem"
     },
     {
      "name": "sinsession",
@@ -1166,6 +1159,11 @@
    "discord": "konjure"
   },
   {
+   "name": "31M1RI",
+   "display": "rem",
+   "discord": "rem"
+  },
+  {
    "name": "3kFlyShrimp",
    "display": "Tyzo",
    "discord": "Tyzo"
@@ -1618,6 +1616,13 @@
  ],
  "news": [
   {
+   "ts": 1796822512,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: 31M1RI · San Francisco 49ers",
+   "body": "31M1RI demanded out of the San Francisco 49ers."
+  },
+  {
    "ts": 1796820852,
    "date": "Dec 9",
    "type": "Release",
@@ -2029,16 +2034,9 @@
    "type": "Final",
    "title": "Final: Green Bay Packers 0-1 San Francisco 49ers",
    "body": "Week 4. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796693026,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Seattle Seahawks 0-1 Los Angeles Rams",
-   "body": "Week 3. The Los Angeles Rams win."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T12:56:10+00:00"
+ "updated": "2026-12-09T13:22:10+00:00"
 }
