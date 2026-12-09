@@ -81,7 +81,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 3,
    "players": [
@@ -161,6 +161,13 @@
      "role": "",
      "display": "tuvulia",
      "discord": "monclair"
+    },
+    {
+     "name": "hrzu",
+     "user": "",
+     "role": "",
+     "display": "ready rightnauh",
+     "discord": "hrzu"
     }
    ]
   },
@@ -1331,11 +1338,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hrzu",
-   "display": "ready rightnauh",
-   "discord": "hrzu"
-  },
-  {
    "name": "iinexistence",
    "display": "iinexistence",
    "discord": "warywase424"
@@ -1607,6 +1609,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796779139,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: hrzu · Carolina Panthers",
+   "body": "hrzu signed with the Carolina Panthers."
+  },
   {
    "ts": 1796778641,
    "date": "Dec 8",
@@ -2019,16 +2028,9 @@
    "type": "Release",
    "title": "Release: breakxu · Miami Dolphins",
    "body": "breakxu was released by the Miami Dolphins."
-  },
-  {
-   "ts": 1796692894,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Miami Dolphins disbanded",
-   "body": "The Miami Dolphins franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T01:12:10+00:00"
+ "updated": "2026-12-09T01:20:10+00:00"
 }
