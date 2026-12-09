@@ -490,7 +490,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 8,
+   "roster": 9,
    "w": 3,
    "l": 2,
    "players": [
@@ -549,6 +549,13 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "",
+     "display": "tinu",
+     "discord": "Tinu"
     }
    ]
   },
@@ -1581,11 +1588,6 @@
    "discord": "greatpower"
   },
   {
-   "name": "tinu",
-   "display": "tinu",
-   "discord": "Tinu"
-  },
-  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1617,6 +1619,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796835701,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: tinu · New England Patriots",
+   "body": "tinu signed with the New England Patriots."
+  },
   {
    "ts": 1796822577,
    "date": "Dec 9",
@@ -2029,16 +2038,9 @@
    "type": "Final",
    "title": "Final: San Francisco 49ers 1-0 Baltimore Ravens",
    "body": "Week 3. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796693032,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: Philadelphia Eagles 1-0 Miami Dolphins",
-   "body": "Week 4. The Philadelphia Eagles win."
   }
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T16:34:49+00:00"
+ "updated": "2026-12-09T17:02:49+00:00"
 }
