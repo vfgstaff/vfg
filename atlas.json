@@ -476,7 +476,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 2,
    "players": [
@@ -549,6 +549,13 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
+    },
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "",
+     "display": "raskal",
+     "discord": "raskal"
     }
    ]
   },
@@ -1176,11 +1183,6 @@
    "discord": "Jace"
   },
   {
-   "name": "47stars",
-   "display": "raskal",
-   "discord": "raskal"
-  },
-  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -1623,6 +1625,13 @@
  ],
  "news": [
   {
+   "ts": 1796851621,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: 47stars · New England Patriots",
+   "body": "47stars signed with the New England Patriots."
+  },
+  {
    "ts": 1796851125,
    "date": "Dec 9",
    "type": "Demand",
@@ -2034,16 +2043,9 @@
    "type": "Signing",
    "title": "Signing: shroioa · San Francisco 49ers",
    "body": "shroioa signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796695676,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Atlanta Falcons",
-   "body": "Pledgia signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T21:20:30+00:00"
+ "updated": "2026-12-09T21:28:30+00:00"
 }
