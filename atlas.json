@@ -532,7 +532,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -605,6 +605,13 @@
      "role": "",
      "display": "Tappz",
      "discord": "Mrcolor-3"
+    },
+    {
+     "name": "2gsoftren",
+     "user": "",
+     "role": "",
+     "display": "thebignoobofpvp",
+     "discord": "alamsurbantrees"
     }
    ]
   },
@@ -1155,11 +1162,6 @@
    "discord": "konjure"
   },
   {
-   "name": "2gsoftren",
-   "display": "thebignoobofpvp",
-   "discord": "alamsurbantrees"
-  },
-  {
    "name": "3kFlyShrimp",
    "display": "Tyzo",
    "discord": "Tyzo"
@@ -1612,6 +1614,13 @@
  ],
  "news": [
   {
+   "ts": 1796784057,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: 2gsoftren · Philadelphia Eagles",
+   "body": "2gsoftren signed with the Philadelphia Eagles."
+  },
+  {
    "ts": 1796782693,
    "date": "Dec 8",
    "type": "Signing",
@@ -2023,16 +2032,9 @@
    "type": "Release",
    "title": "Release: kamill08 · Miami Dolphins",
    "body": "kamill08 was released by the Miami Dolphins."
-  },
-  {
-   "ts": 1796692894,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: Ty balla the highest iq human · Miami Dolphins",
-   "body": "Ty balla the highest iq human (coincurrencyburner) was released by the Miami Dolphins."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T02:20:14+00:00"
+ "updated": "2026-12-09T02:42:10+00:00"
 }
