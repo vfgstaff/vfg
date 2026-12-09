@@ -740,7 +740,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -813,6 +813,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
+    },
+    {
+     "name": "STAGED60",
+     "user": "",
+     "role": "",
+     "display": "crowdomedu",
+     "discord": "ronincrow"
     }
    ]
   }
@@ -1553,11 +1560,6 @@
    "discord": "7iinful"
   },
   {
-   "name": "STAGED60",
-   "display": "crowdomedu",
-   "discord": "ronincrow"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1624,6 +1626,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796854429,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: STAGED60 · Tampa Bay Buccaneers",
+   "body": "STAGED60 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796853629,
    "date": "Dec 9",
@@ -2036,16 +2045,9 @@
    "type": "Franchise",
    "title": "Jacksonville Jaguars claimed",
    "body": "Awesome635635 is the new Franchise Owner of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796701692,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Detroit Lions claimed",
-   "body": "cangruadkaiTik is the new Franchise Owner of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T22:00:30+00:00"
+ "updated": "2026-12-09T22:14:30+00:00"
 }
