@@ -162,7 +162,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -202,13 +202,6 @@
      "discord": "⃟"
     },
     {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
      "name": "BigGbossMoney543",
      "user": "",
      "role": "",
@@ -240,7 +233,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 8,
+   "roster": 5,
    "w": 2,
    "l": 1,
    "players": [
@@ -273,32 +266,11 @@
      "discord": "starboycreed"
     },
     {
-     "name": "Desiredbottega",
-     "user": "",
-     "role": "",
-     "display": "cjj",
-     "discord": "vant"
-    },
-    {
      "name": "Gumutic",
      "user": "",
      "role": "",
      "display": "Findsxiix",
      "discord": "/𝘴𝘪𝘹𝘹𝘹𝘪"
-    },
-    {
-     "name": "3kFlyShrimp",
-     "user": "",
-     "role": "",
-     "display": "Tyzo",
-     "discord": "Tyzo"
-    },
-    {
-     "name": "silentvetements",
-     "user": "",
-     "role": "",
-     "display": "072",
-     "discord": "reapwatusow072"
     }
    ]
   },
@@ -1171,6 +1143,11 @@
    "discord": "alamsurbantrees"
   },
   {
+   "name": "3kFlyShrimp",
+   "display": "Tyzo",
+   "discord": "Tyzo"
+  },
+  {
    "name": "3slasherjace",
    "display": "xzq",
    "discord": "Jace"
@@ -1304,6 +1281,11 @@
    "name": "deadlywombat4",
    "display": "Trellypoo",
    "discord": "Trellypoo"
+  },
+  {
+   "name": "Desiredbottega",
+   "display": "cjj",
+   "discord": "vant"
   },
   {
    "name": "despairdom",
@@ -1491,6 +1473,11 @@
    "discord": "bobo"
   },
   {
+   "name": "PentUpSorrow",
+   "display": "pack",
+   "discord": "pack"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1514,6 +1501,11 @@
    "name": "sfwpjfojfoejofje",
    "display": "bugg",
    "discord": "†BUGG†"
+  },
+  {
+   "name": "silentvetements",
+   "display": "072",
+   "discord": "reapwatusow072"
   },
   {
    "name": "sinful",
@@ -1617,6 +1609,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796774964,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: Desiredbottega · Jacksonville Jaguars",
+   "body": "Desiredbottega was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796774938,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: 3kFlyShrimp · Jacksonville Jaguars",
+   "body": "3kFlyShrimp was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796774930,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: silentvetements · Jacksonville Jaguars",
+   "body": "silentvetements was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796774892,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: PentUpSorrow · Cleveland Browns",
+   "body": "PentUpSorrow was released by the Cleveland Browns."
+  },
   {
    "ts": 1796774877,
    "date": "Dec 8",
@@ -2008,37 +2028,9 @@
    "type": "Release",
    "title": "Release: lightyagemi · Houston Texans",
    "body": "lightyagemi was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: Pledgia · Houston Texans",
-   "body": "Pledgia was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: gorilla9quanquan · Houston Texans",
-   "body": "gorilla9quanquan was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: sinsession · Houston Texans",
-   "body": "sinsession was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Houston Texans disbanded",
-   "body": "The Houston Texans franchise was disbanded."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-09T00:08:10+00:00"
+ "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
+ "updated": "2026-12-09T00:10:10+00:00"
 }
