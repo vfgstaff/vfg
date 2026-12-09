@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 9,
-   "w": 4,
+   "w": 5,
    "l": 0,
    "players": [
     {
@@ -646,8 +646,8 @@
    "owner": "urcasualplayer0",
    "user": "",
    "roster": 11,
-   "w": 3,
-   "l": 1,
+   "w": 2,
+   "l": 2,
    "players": [
     {
      "name": "urcasualplayer0",
@@ -889,8 +889,8 @@
    "date": "By Dec 4",
    "away": "Atlanta Falcons",
    "home": "San Francisco 49ers",
-   "as": 0,
-   "hs": 1
+   "as": 21,
+   "hs": 0
   },
   {
    "id": 10,
@@ -2040,5 +2040,5 @@
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T15:48:16+00:00"
+ "updated": "2026-12-09T15:56:49+00:00"
 }
