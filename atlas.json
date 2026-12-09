@@ -81,7 +81,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 3,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Robert"
+    },
+    {
+     "name": "tuvulia",
+     "user": "",
+     "role": "",
+     "display": "tuvulia",
+     "discord": "monclair"
     }
    ]
   },
@@ -1569,11 +1576,6 @@
    "discord": "denim"
   },
   {
-   "name": "tuvulia",
-   "display": "tuvulia",
-   "discord": "monclair"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1605,6 +1607,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796778641,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: tuvulia · Carolina Panthers",
+   "body": "tuvulia signed with the Carolina Panthers."
+  },
   {
    "ts": 1796776248,
    "date": "Dec 8",
@@ -2017,16 +2026,9 @@
    "type": "Franchise",
    "title": "Miami Dolphins disbanded",
    "body": "The Miami Dolphins franchise was disbanded."
-  },
-  {
-   "ts": 1796692863,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: sinsession · San Francisco 49ers",
-   "body": "sinsession signed with the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T01:04:10+00:00"
+ "updated": "2026-12-09T01:12:10+00:00"
 }
