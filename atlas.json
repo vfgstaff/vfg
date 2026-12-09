@@ -377,7 +377,7 @@
    "color": "#0080C6",
    "owner": "we_lovebaconzz",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -387,13 +387,6 @@
      "role": "FO",
      "display": "lazar",
      "discord": "lazar"
-    },
-    {
-     "name": "mueranger21",
-     "user": "",
-     "role": "",
-     "display": "mueranger21",
-     "discord": "Crado"
     },
     {
      "name": "the_Flashkidr",
@@ -2051,5 +2044,5 @@
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T06:36:10+00:00"
+ "updated": "2026-12-09T07:06:10+00:00"
 }
