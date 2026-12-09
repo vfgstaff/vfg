@@ -373,6 +373,24 @@
    ]
   },
   {
+   "name": "Los Angeles Chargers",
+   "color": "#0080C6",
+   "owner": "we_lovebaconzz",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "we_lovebaconzz",
+     "user": "",
+     "role": "FO",
+     "display": "lazar",
+     "discord": "lazar"
+    }
+   ]
+  },
+  {
    "name": "Los Angeles Rams",
    "color": "#003594",
    "owner": "benmosetablet",
@@ -1592,11 +1610,6 @@
    "discord": "Løst"
   },
   {
-   "name": "we_lovebaconzz",
-   "display": "lazar",
-   "discord": "lazar"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1613,6 +1626,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796787041,
+   "date": "Dec 8",
+   "type": "Franchise",
+   "title": "Los Angeles Chargers claimed",
+   "body": "we_lovebaconzz is the new Franchise Owner of the Los Angeles Chargers."
+  },
   {
    "ts": 1796784057,
    "date": "Dec 8",
@@ -2025,16 +2045,9 @@
    "type": "Release",
    "title": "Release: zb · Miami Dolphins",
    "body": "zb (zachballa) was released by the Miami Dolphins."
-  },
-  {
-   "ts": 1796692894,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: kamill08 · Miami Dolphins",
-   "body": "kamill08 was released by the Miami Dolphins."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T03:14:10+00:00"
+ "updated": "2026-12-09T03:32:10+00:00"
 }
