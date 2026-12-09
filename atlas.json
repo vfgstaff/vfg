@@ -377,7 +377,7 @@
    "color": "#0080C6",
    "owner": "we_lovebaconzz",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -394,6 +394,13 @@
      "role": "",
      "display": "bently",
      "discord": "Uzamaki😴"
+    },
+    {
+     "name": "mueranger21",
+     "user": "",
+     "role": "",
+     "display": "mueranger21",
+     "discord": "Crado"
     }
    ]
   },
@@ -2042,5 +2049,5 @@
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T17:58:49+00:00"
+ "updated": "2026-12-09T18:02:49+00:00"
 }
