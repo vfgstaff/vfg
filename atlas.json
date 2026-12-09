@@ -162,7 +162,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 6,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -188,59 +188,9 @@
      "discord": "kAi"
     },
     {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "yunoo_geek",
-     "user": "",
-     "role": "",
-     "display": "geek",
-     "discord": "⃟"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "",
-     "display": "toney",
-     "discord": "toney"
-    }
-   ]
-  },
-  {
-   "name": "Detroit Lions",
-   "color": "#0076B6",
-   "owner": "cangruadkaiTik",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "cangruadkaiTik",
-     "user": "",
-     "role": "FO",
-     "display": "ihyxyris",
-     "discord": "5o5"
-    }
-   ]
-  },
-  {
-   "name": "Jacksonville Jaguars",
-   "color": "#006778",
-   "owner": "Awesome635635",
-   "user": "",
-   "roster": 5,
-   "w": 2,
-   "l": 1,
-   "players": [
-    {
      "name": "Awesome635635",
      "user": "",
-     "role": "FO",
+     "role": "",
      "display": "sealio",
      "discord": "sealio"
     },
@@ -271,6 +221,52 @@
      "role": "",
      "display": "Findsxiix",
      "discord": "/𝘴𝘪𝘹𝘹𝘹𝘪"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
+    },
+    {
+     "name": "yunoo_geek",
+     "user": "",
+     "role": "",
+     "display": "geek",
+     "discord": "⃟"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
+    },
+    {
+     "name": "EpiclyBaconHair1",
+     "user": "",
+     "role": "",
+     "display": "epicl",
+     "discord": "epiclylovesallraces"
+    }
+   ]
+  },
+  {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "cangruadkaiTik",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "cangruadkaiTik",
+     "user": "",
+     "role": "FO",
+     "display": "ihyxyris",
+     "discord": "5o5"
     }
    ]
   },
@@ -368,7 +364,7 @@
    "owner": "benmosetablet",
    "user": "",
    "roster": 11,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -987,8 +983,8 @@
    "date": "By Dec 8",
    "away": "Los Angeles Rams",
    "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 36,
@@ -1610,6 +1606,13 @@
  ],
  "news": [
   {
+   "ts": 1796775094,
+   "date": "Dec 8",
+   "type": "Final",
+   "title": "Final: Los Angeles Rams 1-0 Jacksonville Jaguars",
+   "body": "Week 4. The Los Angeles Rams win."
+  },
+  {
    "ts": 1796774964,
    "date": "Dec 8",
    "type": "Release",
@@ -2021,16 +2024,9 @@
    "type": "Release",
    "title": "Release: outfullys · Houston Texans",
    "body": "outfullys was released by the Houston Texans."
-  },
-  {
-   "ts": 1796691268,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: lightyagemi · Houston Texans",
-   "body": "lightyagemi was released by the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:10:10+00:00"
+ "updated": "2026-12-09T00:11:34+00:00"
 }
