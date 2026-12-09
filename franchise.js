@@ -9,15 +9,20 @@ if (!window.VFGX) return;
    Settings (per franchise): salary cap on/off, trade deadline on/off (trades close after week 7), trade difficulty.
    End of season: the full VFG awards (MVP, OPOY, DPOY, position awards, HCOTY) and the All-Pro teams, from the season's stats.
    Contracts: every player has a contract (years and pay, in millions) under a salary cap. When contracts run out
-   the player hits free agency unless he's re-signed. A team's QB must have played 3+ games at QB in VFG (passing stats). */
-const FR_CAPS = [90, 120, 150], FR_MAX = 12, FR_MIN = 8, FR_KEY = "vfgFranchise", FR_WEEKS = 10, FR_DEADLINE = 7, FR_SLOTS = [["QB","QB"],["WR","WR1"],["WR","WR2"],["TE","TE"],["OL","OL"],["DB","DB"],["DB","DB2"],["DE","DE"]];
+   the player hits free agency unless he's re-signed. A team's QB must have played 3+ games at QB in VFG (passing stats).
+   Careers: players have ages, get better young and worse old, and retire. Retired players are reborn as 18-year-old rookies,
+   and new rookies with random usernames join free agency every offseason. Awards, All-Pro picks and rings build each player's
+   legacy; the best retire into the Hall of Fame. A franchise lasts 20 seasons, then you start a new one.
+   Your depth chart is yours: it only changes when a starter leaves (retires, released, unsigned), and only that spot gets filled. */
+const FR_CAPS = [90, 120, 150], FR_MAX = 12, FR_MIN = 8, FR_KEY = "vfgFranchise", FR_WEEKS = 10, FR_DEADLINE = 7, FR_END = 20, FR_HOF = 32, FR_SLOTS = [["QB","QB"],["WR","WR1"],["WR","WR2"],["TE","TE"],["OL","OL"],["DB","DB"],["DB","DB2"],["DE","DE"]];
 let FR_NEWMODE = "auto", FR_DPOS = "all", FR_NEWSET = null, FR_FAF = "all", FR_MSG = "", FR = null, FR_TAB = "play", FR_SEL = null, FR_TR = {mine:null, theirs:null, team:null, msg:""}, FR_LIVE = null;
 function frSave(){ try { localStorage.setItem(FR_KEY, JSON.stringify(FR)); } catch(e) {} }
 function frLoad(){ try { const s = JSON.parse(localStorage.getItem(FR_KEY)||"null"); if (s && (s.v===1||s.v===2)) FR = s; } catch(e) {}
   if (FR && FR.v===1) frMigrate();
   if (FR) frSettings();
   /* saved franchises pick up rating changes from the site (plus each player's offseason gains or losses) */
-  if (FR) FR.teams.forEach(t=>{ t.players.forEach(p=>{ if (/^FA /.test(p.n)) return; const b = frRate(p.n); p.r = Math.max(55, Math.min(99, b.r + (p.prog||0))); p.all = b.all; }); if (t.abbr!==FR.my) frAuto(t); else { const q = t.players.find(x=>x.id===t.depth.QB); t.noQB = !(q && frQBok(q)); } }); }
+  if (FR) FR.ret = FR.ret || [];
+  if (FR) FR.teams.forEach(t=>{ t.players.forEach(p=>{ if (!p.age) frContract(p); if (/^FA /.test(p.n) || p.own) return; const b = frRate(p.n); p.r = Math.max(55, Math.min(99, b.r + (p.prog||0))); p.all = b.all; }); if (t.abbr!==FR.my) frAuto(t); else { const q = t.players.find(x=>x.id===t.depth.QB); t.noQB = !(q && frQBok(q)); } }); }
 /* saves from before contracts: give everyone a contract and build the free agent pool */
 function frMigrate(){ FR.teams.forEach(t=>t.players.forEach(p=>frContract(p))); FR.fa = frBuildFA(FR.teams); FR.dead = {}; FR.v = 2; }
 function frHash(s){ let h = 7; for (const c of String(s)) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; }
@@ -41,11 +46,12 @@ function frQBGames(p){
   const l = (ALLTIME && ALLTIME.QBs) || [], sig = l.length + ":" + l.reduce((s,r)=>s+(+r[2]||0),0);
   if (!FR_QBG || sig!==FR_QBSIG) { FR_QBSIG = sig; FR_QBG = {}; for (const r of l) { const k = key(r[0]); FR_QBG[k] = (FR_QBG[k]||0) + (+r[2]||0); } }
   let g = 0; for (const n of [p.n, canon && canon(p.n), knownName && knownName(p.n, p.disp, p.dc), p.disp, p.dc]) if (n) g = Math.max(g, FR_QBG[key(n)]||0);
-  return g; }
-const frQBok = p => frQBGames(p) >= 3;
+  return g + (p.cq||0); }
+const frQBok = p => !!p && (!!p.qb || frQBGames(p) >= 3);
 /* ---------- contracts: pay (millions a season) comes from OVR; 1-3 years ---------- */
 const frSal = r => Math.max(1, Math.round((r-58)/3));
-function frContract(p, yrs){ p.sal = frSal(p.r); p.yrs = yrs || p.yrs || 1 + frHash(p.n)%3; return p; }
+const frAge0 = p => 18 + frHash(p.n+"age")%12;
+function frContract(p, yrs){ if (!p.age) p.age = frAge0(p); p.sal = frSal(p.r); p.yrs = yrs || p.yrs || 1 + frHash(p.n)%3; return p; }
 function frPay(t){ return t.players.reduce((s,p)=>s+(+p.sal||0),0) + ((FR&&FR.dead&&FR.dead[t.abbr])||0); }
 /* ---------- settings ---------- */
 const FR_DIFF = {easy:"Easy", normal:"Normal", hard:"Hard"};
@@ -73,7 +79,9 @@ function frBuildFA(teams){
 function frCPUFill(t){
   const fa = FR.fa, pick = ok => { const i = fa.map((p,j)=>[p,j]).filter(([p])=>ok(p)).sort((a,b)=>b[0].r-a[0].r)[0]; if (!i) return false; fa.splice(i[1],1); t.players.push(i[0]); return true; };
   if (!t.players.some(frQBok)) pick(p=>frQBok(p) && (p.sal<=frRoom(t) || p.sal<=6));
-  while (t.players.length < 10 && pick(p=>p.sal<=frRoom(t))) {}
+  /* one real QB is enough: leave the other QBs in free agency for teams that need one */
+  const hasQB = () => t.players.some(frQBok);
+  while (t.players.length < 10 && pick(p=>p.sal<=frRoom(t) && !(frQBok(p) && hasQB()))) {}
   while (t.players.length < FR_MIN && pick(()=>true)) {}
   frAuto(t); }
 function frTeamAb(t){ return t.abbr || t.name.split(" ").pop().slice(0,3).toUpperCase(); }
@@ -94,6 +102,20 @@ function frAuto(t){
     d[best.id] = best.p.id; open.delete(best.id); left.delete(best.p.id); }
   t.depth = d;
   const q = t.players.find(p=>p.id===d.QB); t.noQB = !(q && frQBok(q));
+}
+/* keep the depth chart: only empty spots (or a spot whose player left) get filled with the best player not already starting */
+function frFill(t){
+  const ids = new Set(t.players.map(p=>p.id)), d = {...(t.depth||{})}, used = new Set();
+  for (const k in d) { if (!ids.has(d[k]) || used.has(d[k])) delete d[k]; else used.add(d[k]); }
+  /* the QB spot always goes to a real QB if you have one; if he was starting somewhere else, the two swap */
+  const P = id => t.players.find(p=>p.id===id), qbs = t.players.filter(frQBok).sort((a,b)=>frEff(b,"QB")-frEff(a,"QB"));
+  if (qbs.length && !frQBok(P(d.QB))) { const q = qbs.find(p=>!used.has(p.id)) || qbs[0], from = Object.keys(d).find(k=>d[k]===q.id), old = d.QB;
+    if (from) { if (old) d[from] = old; else delete d[from]; } else if (old) used.delete(old);
+    d.QB = q.id; used.add(q.id); }
+  for (const [sp,id] of FR_SLOTS) if (!d[id]) { let best = null; const anyQB = t.players.some(p=>!used.has(p.id) && frQBok(p));
+    for (const p of t.players) if (!used.has(p.id)) { if (sp==="QB" && anyQB && !frQBok(p)) continue; const e = frEff(p,sp) + (sp==="QB"&&frQBok(p)?40:0); if (!best || e>best.e) best = {e,p}; }
+    if (best) { d[id] = best.p.id; used.add(best.p.id); } }
+  t.depth = d; const q = t.players.find(p=>p.id===d.QB); t.noQB = !(q && frQBok(q));
 }
 function frRoster(t){ const o = {}; for (const [sp,id] of FR_SLOTS) { const p = t.players.find(x=>x.id===t.depth[id]); if (p) o[id] = {n:frNm(p), eff:frEff(p,sp), all:p.all, pid:p.id}; } return o; }
 function frSide(t){ const roster = frRoster(t); return {roster, ...gTeamRatings(roster)}; }
@@ -194,7 +216,7 @@ function frDraftTab(){
    <div class="frros" style="margin-top:14px"><div><p class="kk">BEST AVAILABLE${spot?` AT ${esc(spot)}`:""} · ${D.pool.length} LEFT</p>
      <div class="frtabs sm2" style="margin:6px 0 10px">${POS.map(x=>`<button type="button" class="${FR_DPOS===x?"on":""}" data-fr="dpos" data-k="${x}">${x==="all"?"All":x}</button>`).join("")}</div>
      ${list.map(p=>{ const ps = frDPos(p), at = spot ? frAt(p,spot) : p.r, off = spot && spot!==ps;
-       return `<p class="frld"><span style="min-width:34px">${esc(ps)}</span><b>${esc(frNm(p))}${frQBok(p)?` <small>· ${frQBGames(p)} QB games</small>`:""}${(spot?need[spot]:need[ps])?` <small class="up">need</small>`:""}${off?` <small>· ${p.r} at ${esc(ps)}</small>`:""}</b><em>${at}</em><button class="gbtn2" type="button" data-fr="dpick" data-k="${p.id}" style="min-height:30px" ${mine?"":"disabled"}>Draft</button></p>`; }).join("")||`<p class="sm">Nobody left at that spot.</p>`}</div>
+       return `<p class="frld"><span style="min-width:34px">${esc(ps)}</span><b>${esc(frNm(p))}${frQBok(p)?` <small>· ${frQBGames(p)?frQBGames(p)+" QB games":"rookie QB"}</small>`:""}${(spot?need[spot]:need[ps])?` <small class="up">need</small>`:""}${off?` <small>· ${p.r} at ${esc(ps)}</small>`:""}</b><em>${at}</em><button class="gbtn2" type="button" data-fr="dpick" data-k="${p.id}" style="min-height:30px" ${mine?"":"disabled"}>Draft</button></p>`; }).join("")||`<p class="sm">Nobody left at that spot.</p>`}</div>
     <div><p class="kk">YOUR TEAM · ${M.players.length}/${FR_ROUNDS}</p>${M.players.length?M.players.map(p=>`<p class="frld"><span style="min-width:34px">${esc(frDPos(p))}</span><b>${esc(frNm(p))}</b><em>${p.r}</em></p>`).join(""):`<p class="sm">No picks yet.</p>`}
      <p class="kk" style="margin-top:16px">LATEST PICKS</p>${recent.length?recent.map(x=>`<p class="frld${x.t===FR.my?" my":""}"><span>${x.n}</span>${frBadge(FR.teams.find(t=>t.abbr===x.t))}<b>${esc(x.name)} <small>${esc(x.pos)}</small></b><em>${x.ovr}</em></p>`).join(""):`<p class="sm">The draft is about to start.</p>`}</div></div>
    ${frDraftBoard(D.picks)}
@@ -208,17 +230,22 @@ function frDraftBoard(picks){
 /* end of the offseason: your unsigned players hit free agency, computer teams sign theirs, the new season starts */
 function frStartSeason(){
   const me = FR.teams[frMyI()]; me.players = me.players.filter(p=>{ if (p.yrs>0) return true; FR.fa.push(p); return false; });
-  FR.fa.sort((a,b)=>b.r-a.r); FR.teams.forEach(t=>{ if (t.abbr!==FR.my) frCPUFill(t); }); frAuto(me); frSeason(); frSave(); }
+  FR.fa.sort((a,b)=>b.r-a.r); FR.teams.forEach(t=>{ if (t.abbr!==FR.my) frCPUFill(t); });
+  /* short of a starting eight (retirements, unsigned players): the best free agents you can afford fill in, a QB first if you have none */
+  const added = []; const take = ok => { const i = FR.fa.findIndex(p=>ok(p) && (p.sal<=frRoom(me) || !frCapOn())), j = i>=0 ? i : FR.fa.findIndex(ok); if (j<0) return false; const p = FR.fa.splice(j,1)[0]; me.players.push(p); added.push(frNm(p)); return true; };
+  if (!me.players.some(frQBok)) take(frQBok);
+  while (me.players.length < FR_MIN && take(()=>true)) {}
+  frFill(me); frSeason(); if (added.length) FR_MSG = `You were short on players, so ${added.join(", ")} signed to fill your roster.`; frSave(); }
 function frSign(id){
   const me = FR.teams[frMyI()], i = FR.fa.findIndex(p=>p.id===id), p = FR.fa[i]; if (!p) return;
   if (me.players.length >= FR_MAX) { FR_MSG = `Your roster is full (${FR_MAX}). Release someone first.`; return; }
   if (frCapOn() && p.sal > frRoom(me)) { FR_MSG = `Not enough cap room: ${knownName(p.n,p.disp,p.dc)} wants $${p.sal}M, you have $${frRoom(me)}M.`; return; }
-  FR.fa.splice(i,1); me.players.push(p); frAuto(me); FR_MSG = `Signed ${knownName(p.n,p.disp,p.dc)}: ${p.yrs} year${p.yrs>1?"s":""}, $${p.sal}M a season.`; frSave(); }
+  FR.fa.splice(i,1); me.players.push(p); frFill(me); FR_MSG = `Signed ${knownName(p.n,p.disp,p.dc)}: ${p.yrs} year${p.yrs>1?"s":""}, $${p.sal}M a season.`; frSave(); }
 function frRelease(id){
   const me = FR.teams[frMyI()], p = me.players.find(x=>x.id===id); if (!p) return;
   if (me.players.length <= FR_MIN) { FR_MSG = `You need at least ${FR_MIN} players.`; return; }
   me.players = me.players.filter(x=>x!==p); if (frCapOn()) FR.dead[me.abbr] = (FR.dead[me.abbr]||0) + (p.sal||0); const was = p.sal; frContract(p, 1); FR.fa.push(p); FR.fa.sort((a,b)=>b.r-a.r);
-  frAuto(me); FR_MSG = frCapOn() ? `Released ${knownName(p.n,p.disp,p.dc)}. His $${was}M still counts against your cap this season.` : `Released ${knownName(p.n,p.disp,p.dc)}.`; frSave(); }
+  frFill(me); FR_MSG = frCapOn() ? `Released ${knownName(p.n,p.disp,p.dc)}. His $${was}M still counts against your cap this season.` : `Released ${knownName(p.n,p.disp,p.dc)}.`; frSave(); }
 function frResign(id, yes){
   const me = FR.teams[frMyI()], p = me.players.find(x=>x.id===id); if (!p) return;
   if (yes) { const ask = frSal(p.r); if (frCapOn() && ask - (p.sal||0) > frRoom(me)) { FR_MSG = `Not enough cap room to re-sign ${knownName(p.n,p.disp,p.dc)} ($${ask}M).`; return; } p.sal = ask; p.yrs = 1 + frHash(p.n+FR.season)%3; FR_MSG = `Re-signed ${knownName(p.n,p.disp,p.dc)}: ${p.yrs} year${p.yrs>1?"s":""}, $${p.sal}M.`; }
@@ -306,7 +333,7 @@ const FR_AP = [["QB","QB"],["WR","WR"],["WR","WR"],["TE","TE"],["OL","OL"],["DB"
 function frAwards(){
   const games = (FR.sched||[]).length || FR_WEEKS, min = Math.max(1, Math.ceil(games*.4));
   const L = frLeaders().filter(x=>x.s.gp>=min), tot = x => gPts(x.s.pos, x.s), win = x => x.t.w;
-  const nm = x => x ? {n:frNm(x.p), t:x.t.abbr, line:gLine(x.s.pos, x.s), pos:x.s.pos} : null;
+  const nm = x => x ? {n:frNm(x.p), t:x.t.abbr, line:gLine(x.s.pos, x.s), pos:x.s.pos, pid:x.p.id} : null;
   const top = (flt, val) => L.filter(flt).sort((a,b)=>val(b)-val(a));
   const of = p => x => x.s.pos===p, off = x => ["WR","TE"].includes(x.s.pos), def = x => ["DB","DE"].includes(x.s.pos);
   /* MVP: the best QB/WR/TE season, with a bonus for winning; WRs and TEs need a little more */
@@ -328,7 +355,7 @@ function frAwards(){
 }
 function frFinish(){
   const f = FR.po.final, champ = f.r.hs>f.r.as ? f.h : f.a, me = frMyI();
-  FR.awards = frAwards(); FR.phase = "done";
+  FR.awards = frAwards(); FR.phase = "done"; frCareers(champ);
   const my = FR.teams[me];
   FR.hist.push({s:FR.season, champ:frT(champ).abbr, rec:`${my.w}-${my.l}`, po: FR.po.seeds.includes(me) ? (champ===me ? "Won VFG Bowl" : (f.h===me||f.a===me) ? "Lost VFG Bowl" : "Lost semifinal") : "Missed playoffs", mvp:FR.awards.list.MVP, aw:FR.awards});
   if (champ===me) FR_PARTY = true;   /* confetti when you win it all */
@@ -351,11 +378,72 @@ function frConfetti(color){
     if (alive && t < 6500) requestAnimationFrame(tick); else { removeEventListener("resize", size); cv.remove(); } };
   requestAnimationFrame(tick);
 }
+/* ---------- careers and legacy ---------- */
+const FR_ACCW = {MVP:12, OPOY:7, DPOY:7, QBOTY:5, WROTY:5, TEOTY:5, OLOTY:5, DBOTY:5, DEOTY:5, AP1:3, AP2:1.5, ring:4};
+const frCar = p => (p.car = p.car || {sn:0, tm:{}, st:{}});
+const frScore = p => Math.round(Object.entries(p.acc||{}).reduce((s,[k,v])=>s+(FR_ACCW[k]||0)*v, 0) + frCar(p).sn);
+function frMainPos(p){ const st = frCar(p).st; return Object.keys(st).sort((a,b)=>(st[b].gp||0)-(st[a].gp||0))[0] || null; }
+/* end of a season: add the season to every rostered player's career, then hand out the awards, All-Pro picks and rings */
+function frCareers(champ){
+  const byId = new Map(); FR.teams.forEach(t=>t.players.forEach(p=>byId.set(p.id, p)));
+  FR.teams.forEach(t=>t.players.forEach(p=>{ const c = frCar(p); c.sn++; c.tm[t.abbr] = (c.tm[t.abbr]||0) + 1;
+    const s = FR.stats[p.id]; if (!s || !s.gp) return; const o = c.st[s.pos] = c.st[s.pos] || {};
+    for (const k in s) if (typeof s[k]==="number") o[k] = (o[k]||0) + s[k];
+    if (s.pos==="QB") p.cq = (p.cq||0) + s.gp; }));
+  const give = (pid, k) => { const p = byId.get(pid); if (p) { p.acc = p.acc || {}; p.acc[k] = (p.acc[k]||0) + 1; } };
+  const A = FR.awards; for (const [k] of FR_AWARDS) { const w = A.list[k]; if (w && w.pid) give(w.pid, k); }
+  A.allpro.first.forEach(([,w])=>w && give(w.pid, "AP1")); A.allpro.second.forEach(([,w])=>w && give(w.pid, "AP2"));
+  frT(champ).players.forEach(p=>give(p.id, "ring"));
+}
+function frAccTxt(acc){
+  const a = acc || {}, aw = ["OPOY","DPOY","QBOTY","WROTY","TEOTY","OLOTY","DBOTY","DEOTY"].reduce((s,k)=>s+(a[k]||0),0), out = [];
+  if (a.ring) out.push(`🏆${a.ring>1?"×"+a.ring:""}`); if (a.MVP) out.push(`${a.MVP>1?a.MVP+"× ":""}MVP`);
+  if (aw) out.push(`${aw} award${aw>1?"s":""}`); if (a.AP1||a.AP2) out.push(`${(a.AP1||0)+(a.AP2||0)}× All-Pro`);
+  return out.join(" · ");
+}
+/* a player's legacy card (kept when he retires) */
+function frLegacy(p, team){
+  const pos = frMainPos(p), sc = frScore(p);
+  return {n:frNm(p), pos:pos || frDPos(p), age:p.age, sn:frCar(p).sn, tm:{...frCar(p).tm}, acc:{...(p.acc||{})}, score:sc,
+    line: pos ? gLine(pos, frCar(p).st[pos]) : "", reb:p.reb||0, s:FR.season, last:team ? team.abbr : "", hof: sc >= FR_HOF};
+}
+/* rookies with random usernames */
+const FR_UA = ["slime","drip","goat","ice","nova","shadow","blaze","lil","big","sauce","frost","toxic","clutch","swift","rizz","juke","turbo","ghost","neon","savage","crypt","vibe","astro","zero","pixel","hyper","venom","storm","lucky","flash","onyx","milo","kai","jet","rico","tank","sly","zay","dex","koa"];
+const FR_UB = ["king","god","boy","yt","ttv","dawg","lord","man","wr","qb","baller","official","alt","hd","fn","zz","pro","goat","szn","x"];
+const FR_RPOS = ["QB","WR","WR","WR","TE","OL","DB","DB","DB","DE"];
+function frTakenNames(){ const s = new Set(); FR.teams.forEach(t=>t.players.forEach(p=>s.add(key(p.n)))); (FR.fa||[]).forEach(p=>s.add(key(p.n))); (FR.ret||[]).forEach(x=>s.add(key(x.n))); return s; }
+function frRandName(taken){
+  for (let i=0; i<50; i++) { const r = Math.random; let n = frAny(FR_UA) + (r()<.55 ? (r()<.3?"_":"") + frAny(FR_UB) : "") + (r()<.7 ? String(Math.floor(r()*(r()<.5?99:9999))+1) : "");
+    if (r()<.25) n = n[0].toUpperCase() + n.slice(1); if (r()<.08) n = "xX" + n + "Xx"; if (!taken.has(key(n))) { taken.add(key(n)); return n; } }
+  return "rookie" + Date.now()%100000; }
+const frNewId = tag => tag + FR.season + "_" + Math.random().toString(36).slice(2,9);
+function frRookies(n){
+  const taken = frTakenNames(), out = [];
+  for (let i=0; i<n; i++) { const pos = i<2 ? "QB" : frAny(FR_RPOS),   /* every class has at least 2 QBs */ p = {id:frNewId("rk"), n:frRandName(taken), disp:"", dc:"", role:"", all:[pos], r:58+Math.floor(Math.random()*13), age:18+Math.floor(Math.random()*4), own:true, gen:true, rookie:FR.season};
+    if (pos==="QB") p.qb = true; out.push(frContract(p, 1+Math.floor(Math.random()*3))); }
+  return out; }
+/* rebirth: a retired player comes back as an 18-year-old rookie; every rebirth starts him a little higher */
+function frReborn(p){
+  const reb = (p.reb||0) + 1, np = {id:frNewId("rb"), n:p.n, disp:p.disp||"", dc:p.dc||"", role:"", all:(p.all||["ATH"]).slice(), age:18, reb, own:true, rookie:FR.season,
+    r: Math.min(80, 58 + Math.floor(Math.random()*9) + reb*2)};
+  if (frQBok(p)) np.qb = true; return frContract(np, 1+Math.floor(Math.random()*3)); }
 function frNext(){
-  /* offseason: players get a bit better or worse, CPU teams reset their depth charts */
-  const prog = p => { const d = Math.round((Math.random()*7)-3 + (p.r<72?1:p.r>92?-1:0)); p.r = Math.max(55, Math.min(99, p.r+d)); p.dr = d; p.prog = (p.prog||0) + d; };
-  FR.teams.forEach(t=>t.players.forEach(p=>{ prog(p); p.yrs = (p.yrs||1) - 1; }));
-  (FR.fa||[]).forEach(p=>{ prog(p); frContract(p, 1 + frHash(p.n+FR.season)%3); });
+  /* offseason: everyone gets a year older. Young players improve, players past 30 decline, and old players retire.
+     Retired players are reborn as rookies, and a class of new rookies with random usernames hits free agency. */
+  const grow = p => { p.age = (p.age||frAge0(p)) + 1; const a = p.age, [lo,hi] = a<=22?[1,5]:a<=26?[-1,4]:a<=29?[-2,2]:a<=32?[-4,1]:[-6,0];
+    const d = lo + Math.floor(Math.random()*(hi-lo+1)); const was = p.r; p.r = Math.max(50, Math.min(99, p.r+d)); p.dr = p.r - was; p.prog = (p.prog||0) + p.dr; };
+  const quits = p => { const a = p.age; if (a>=38) return true; const ch = a>=36?.8:a>=35?.55:a>=34?.4:a>=33?.25:a>=32?.1:0; return Math.random() < ch + (a>=30 && p.r<62 ? .4 : 0); };
+  const born = [], gone = [];
+  const retire = (p, t) => { const L = frLegacy(p, t); gone.push(L); born.push(frReborn(p));
+    if (L.hof) frNews(`🏛️ ${L.n} retires at ${p.age} and goes into the Hall of Fame${L.acc.ring?` with ${L.acc.ring} ring${L.acc.ring>1?"s":""}`:""}.`);
+    else if (t && t.abbr===FR.my) frNews(`👋 ${L.n} retired at ${p.age} after ${L.sn} season${L.sn===1?"":"s"}.`); };
+  FR.news = [];
+  FR.teams.forEach(t=>{ t.players = t.players.filter(p=>{ grow(p); if (quits(p)) { retire(p, t); return false; } p.yrs = (p.yrs||1) - 1; return true; }); });
+  FR.fa = (FR.fa||[]).filter(p=>{ grow(p); if (quits(p)) { retire(p, null); return false; } frContract(p, 1 + frHash(p.n+FR.season)%3); p.sal = frSal(p.r); return true; });
+  FR.ret = (FR.ret||[]).concat(gone);
+  const rookies = frRookies(6); FR.fa.push(...born, ...rookies); FR.fa.sort((a,b)=>b.r-a.r); if (FR.fa.length > 200) FR.fa.length = 200;
+  if (born.length) frNews(`♻️ Reborn as rookies: ${born.map(p=>p.n).join(", ")}.`);
+  frNews(`🆕 New rookie class in free agency: ${rookies.map(p=>`${p.n} (${p.all[0]})`).join(", ")}.`);
   FR.dead = {}; FR.season++;
   /* computer teams keep good players (new deal at their new rating), the rest hit free agency */
   FR.teams.forEach(t=>{ if (t.abbr===FR.my) return; t.players = t.players.filter(p=>{ if (p.yrs>0) return true; if (p.r>=72 && frSal(p.r)<=frRoom(t)+(p.sal||0)) { frContract(p, 1+frHash(p.n+FR.season)%3); p.sal = frSal(p.r); return true; } FR.fa.push(p); return false; }); });
@@ -391,7 +479,7 @@ function frPick(){
    <p class="kk">HOW DO YOU WANT TO START?</p><div class="frmode">
      <button type="button" class="${FR_NEWMODE==="auto"?"on":""}" data-fr="mode" data-k="auto"><b>Real roster</b><span>Start the season with your franchise's real VFG players.</span></button>
      <button type="button" class="${FR_NEWMODE==="draft"?"on":""}" data-fr="mode" data-k="draft"><b>Fantasy draft</b><span>All 8 teams start empty. ${FR_ROUNDS} rounds, snake order, ${FR_ROUNDS}-man rosters. Draft your team from every player in the league.</span></button></div>
-   <p class="kk">STEP 1 · CHOOSE YOUR FRANCHISE${FR_NEWMODE==="draft"?" (YOU KEEP THE NAME AND COLORS, NOT THE ROSTER)":""}</p><div class="frgrid">${cards}</div><p class="sm" style="margin-top:12px">Every VFG franchise, with its real roster. The number in the corner is the team's average OVR. You play an 8-team league: your team plus 7 others, a ${FR_WEEKS}-game season, then a 4-team playoff. Short rosters get free agents to fill out a starting eight.</p>`;
+   <p class="kk">STEP 1 · CHOOSE YOUR FRANCHISE${FR_NEWMODE==="draft"?" (YOU KEEP THE NAME AND COLORS, NOT THE ROSTER)":""}</p><div class="frgrid">${cards}</div><p class="sm" style="margin-top:12px">Every VFG franchise, with its real roster. The number in the corner is the team's average OVR. You play an 8-team league: your team plus 7 others, a ${FR_WEEKS}-game season, then a 4-team playoff, for ${FR_END} seasons. Players age, retire and get reborn as rookies, and the legends make your franchise's Hall of Fame. Short rosters get free agents to fill out a starting eight.</p>`;
 }
 function frGameHTML(g, full){
   const H = frT(g.h), A = frT(g.a), hw = g.hs>g.as;
@@ -405,9 +493,9 @@ function frPlayTab(){
   if (FR_MSG && FR.phase==="reg" && FR.week===0) h += `<p class="gmsg" style="margin:0 0 12px">${esc(FR_MSG)}</p>`;
   if (FR.phase==="off") { const ex = M.players.filter(p=>(FR.offer||[]).includes(p.id));
     return `<div class="box frnext"><p class="kk">OFFSEASON · SEASON ${FR.season}</p><p class="gmsg">${ex.length?"These contracts are up. Re-sign who you want to keep; the rest hit free agency.":"Every expiring contract is handled."}</p>
-     ${ex.map(p=>`<p class="frld"><b>${esc(frNm(p))}<br><small>${p.r} OVR${frQBok(p)?" · QB":""}</small></b><span style="min-width:auto;font-weight:600">asks $${frSal(p.r)}M</span><button class="gbtn2" type="button" data-fr="resign" data-k="${p.id}" style="min-height:30px">Re-sign</button><button class="gbtn2" type="button" data-fr="letgo" data-k="${p.id}" style="min-height:30px">Let go</button></p>`).join("")}
+     ${ex.map(p=>`<p class="frld"><b>${esc(frNm(p))}<br><small>${p.r} OVR · age ${p.age||"?"}${frQBok(p)?" · QB":""}</small></b><span style="min-width:auto;font-weight:600">asks $${frSal(p.r)}M</span><button class="gbtn2" type="button" data-fr="resign" data-k="${p.id}" style="min-height:30px">Re-sign</button><button class="gbtn2" type="button" data-fr="letgo" data-k="${p.id}" style="min-height:30px">Let go</button></p>`).join("")}
      ${FR_MSG?`<p class="gmsg" style="margin-top:10px">${esc(FR_MSG)}</p>`:""}<p class="sm" style="margin:10px 0">Cap room ${frRoomTxt(M)}. You can also sign free agents now, before the other teams do.</p>
-     <div class="frbtns"><button class="gbtn" type="button" data-fr="startss">Start season ${FR.season} &rarr;</button><button class="gbtn2" type="button" data-fr="tab" data-k="fa">Free agency</button></div></div>`; }
+     <div class="frbtns"><button class="gbtn" type="button" data-fr="startss">Start season ${FR.season} &rarr;</button><button class="gbtn2" type="button" data-fr="tab" data-k="fa">Free agency</button></div></div>${frNewsHTML()}`; }
   h += frBailHTML();
   if (FR.phase==="reg" && M.noQB) { h += `<div class="box frnext" style="border-color:#d2414b"><p class="kk">YOU NEED A QB</p><p class="gmsg">Nobody on your roster has played 3+ games at QB in VFG, so you can't play. Sign one in free agency or trade for one.</p><div class="frbtns"><button class="gbtn" type="button" data-fr="tab" data-k="fa">Find a QB</button></div></div>`; }
   else if (FR.phase==="reg") { const m = FR.sched[FR.week].find(x=>x.h===me||x.a===me), opp = frT(m.h===me?m.a:m.h);
@@ -421,11 +509,40 @@ function frPlayTab(){
     h += `<div class="box frnext${won?" frwon":""}"><p class="kk">SEASON ${FR.season} IS OVER</p><div class="frchamp">${frBadge(ct,true)}<div><small>VFG BOWL CHAMPIONS</small><b>${esc(ct.name)}</b></div></div>
      <p class="gmsg">${won?"&#127942; You won it all. VFG Bowl champions.":esc(`You went ${c.rec}. ${c.po}.`)}</p>
      ${won?`<button class="gbtn2" type="button" data-fr="party" style="margin:0 0 6px">&#127881; Celebrate again</button>`:""}${frBracket()}
-     <div class="frbtns"><button class="gbtn" type="button" data-fr="next">Go to the offseason &rarr;</button></div><p class="sm">In the offseason every player's rating moves a little up or down, contracts run down, and you re-sign players or sign free agents.</p></div>
-     ${frAwardsHTML(FR.awards)}`; }
+     ${FR.season>=FR_END ? "" : `<div class="frbtns"><button class="gbtn" type="button" data-fr="next">Go to the offseason &rarr;</button></div><p class="sm">In the offseason everyone gets a year older: young players improve, older ones decline and some retire. Retired players are reborn as rookies, new rookies join free agency, and you re-sign players or sign free agents. ${FR_END-FR.season} season${FR_END-FR.season===1?"":"s"} left in this franchise.</p>`}</div>
+     ${FR.season>=FR_END ? frEndHTML() : ""}${frAwardsHTML(FR.awards)}`; }
   if (FR.last) h += `<div class="box" style="margin-top:14px"><p class="kk">LAST GAME · ${esc(FR.last.label.toUpperCase())}</p>${frGameHTML(FR.last, true)}</div>`;
   h += frNewsHTML();
   return h;
+}
+/* after season 20: the franchise is over. Recap, then start a new one */
+function frEndHTML(){
+  const M = FR.teams[frMyI()], titles = FR.hist.filter(h=>h.champ===FR.my).length;
+  const rec = FR.hist.reduce((s,h)=>{ const [w,l] = String(h.rec).split("-").map(Number); return [s[0]+(w||0), s[1]+(l||0)]; }, [0,0]);
+  const po = FR.hist.filter(h=>h.po!=="Missed playoffs").length, fhof = (FR.ret||[]).filter(x=>x.hof && (x.tm[FR.my]||0)>=2);
+  return `<div class="box frnext frwon" style="margin-top:14px"><p class="kk">FRANCHISE COMPLETE · ${FR_END} SEASONS</p><div class="frchamp">${frBadge(M,true)}<div><small>THE ${esc(M.name.toUpperCase())} ERA</small><b>${titles} VFG Bowl${titles===1?"":"s"}</b></div></div>
+    <p class="gmsg">${rec[0]}-${rec[1]} in the regular season · ${po} playoff trip${po===1?"":"s"} · ${fhof.length} franchise Hall of Famer${fhof.length===1?"":"s"}.</p>
+    <div class="frbtns"><button class="gbtn" type="button" data-fr="tab" data-k="hof">See your Hall of Fame</button><button class="gbtn2" type="button" data-fr="reset">Start a new franchise</button></div>
+    <p class="sm">Every franchise runs ${FR_END} seasons. Starting a new one erases this save.</p></div>`;
+}
+/* Hall of Fame / legacy: opens after 3 seasons */
+function frHofCard(x, my){
+  const yrs = my ? (x.tm[FR.my]||0) : x.sn;
+  return `<div class="frawd${(x.tm[FR.my]||0)>=2?" my":""}"><small>${esc(x.pos)} · ${my?`${yrs} SEASON${yrs===1?"":"S"} WITH YOU`:`${x.sn} SEASONS`}${x.s?` · RETIRED S${x.s}`:" · ACTIVE"}</small><span class="frb">${x.score}</span><b>${esc(x.n)}${x.reb?` <small>♻${x.reb}</small>`:""}</b><span>${esc(frAccTxt(x.acc)||"no awards")}${x.line?` · ${esc(x.line)}`:""}</span></div>`;
+}
+function frHofTab(){
+  const my = FR.my, hof = (FR.ret||[]).filter(x=>x.hof).sort((a,b)=>b.score-a.score), fhof = hof.filter(x=>(x.tm[my]||0)>=2);
+  const active = []; FR.teams.forEach(t=>t.players.forEach(p=>{ if ((frCar(p).tm[my]||0)>=1) active.push({...frLegacy(p,t), s:0}); }));
+  (FR.fa||[]).forEach(p=>{ if ((frCar(p).tm[my]||0)>=1) active.push({...frLegacy(p,null), s:0}); });
+  const legends = active.concat((FR.ret||[]).filter(x=>(x.tm[my]||0)>=1)).sort((a,b)=>b.score-a.score || (b.tm[my]||0)-(a.tm[my]||0)).slice(0,10);
+  const banners = FR.hist.filter(h=>h.champ===my), last = (FR.ret||[]).filter(x=>x.s===FR.season-1 || (FR.phase==="done" && x.s===FR.season));
+  return `<div class="box"><p class="kk">${esc(FR.teams[frMyI()].name.toUpperCase())} HALL OF FAME</p>
+    ${fhof.length?`<div class="frawg">${fhof.map(x=>frHofCard(x,true)).join("")}</div>`:`<p class="sm">Nobody yet. A player gets in when he retires with a big enough legacy (awards, All-Pro picks, rings and seasons) and spent 2+ seasons with you.</p>`}</div>
+   <div class="box" style="margin-top:14px"><p class="kk">CHAMPIONSHIP BANNERS</p>${banners.length?`<div class="fraw">${banners.map(h=>`<span><i>S${h.s}</i>VFG Bowl champions <small>${esc(h.rec)}</small></span>`).join("")}</div>`:`<p class="sm">No VFG Bowls yet.</p>`}</div>
+   <div class="box" style="margin-top:14px"><p class="kk">FRANCHISE LEGENDS · TOP 10 LEGACY SCORES</p>${legends.length?`<div class="frawg">${legends.map(x=>frHofCard(x,true)).join("")}</div>`:`<p class="sm">Play a season first.</p>`}</div>
+   <div class="box" style="margin-top:14px"><p class="kk">LEAGUE HALL OF FAME · ${hof.length}</p>${hof.length?hof.map(x=>`<p class="frld${(x.tm[my]||0)>=2?" my":""}"><span>S${x.s}</span><b>${esc(x.n)} <small>${esc(x.pos)} · ${x.sn} seasons · ${esc(Object.keys(x.tm).join("/"))}${x.acc&&frAccTxt(x.acc)?" · "+esc(frAccTxt(x.acc)):""}</small></b><em>${x.score}</em></p>`).join(""):`<p class="sm">No one has retired into the Hall yet.</p>`}</div>
+   ${last.length?`<div class="box" style="margin-top:14px"><p class="kk">LATEST RETIREMENTS</p>${last.map(x=>`<p class="frld"><span>${x.age}</span><b>${esc(x.n)} <small>${esc(x.pos)} · ${x.sn} seasons${x.hof?" · 🏛️ Hall of Fame":""}</small></b><em>${x.score}</em></p>`).join("")}</div>`:""}
+   <p class="sm" style="margin-top:10px">Legacy score: MVP 12, OPOY/DPOY 7, position award 5, All-Pro 1st team 3, 2nd team 1.5, ring 4, plus 1 a season. ${FR_HOF}+ when he retires = Hall of Fame. Retired players are reborn as rookies (♻ = how many times), and their old career stays here.</p>`;
 }
 /* the awards ceremony: every award with the winner's season line, then the All-Pro teams. Older saves only had MVP / OPOY / DPOY. */
 function frAwardsHTML(A, title){
@@ -454,17 +571,17 @@ function frSched(){
 function frRosterTab(){
   const M = FR.teams[frMyI()], inD = new Set(Object.values(M.depth)), bench = M.players.filter(p=>!inD.has(p.id)).sort((a,b)=>b.r-a.r);
   const row = (p, sp, id) => { const sel = FR_SEL===(id||p.id), s = FR.stats[p.id];
-    return `<button type="button" class="frpl${sel?" sel":""}" data-fr="sel" data-k="${id||p.id}"><i>${id||(p.all[0]==="ATH"?"ATH":p.all[0])}</i><b>${esc(frNm(p))}${p.role?` <small>${esc(p.role)}</small>`:""}${sp==="QB"&&!frQBok(p)?` <small class=\"dn\">not a QB</small>`:""}${p.sus>0?` <small class=\"dn\">🚨 suspended ${p.sus}</small>`:""}</b><span class="sm">${s?esc(gLine(s.pos,s)):"no stats yet"}${p.dr?` · <span class="${p.dr>0?"up":"dn"}">${p.dr>0?"+":""}${p.dr}</span>`:""}</span><em>${sp?frEff(p,sp):p.r}</em></button>`; };
+    return `<button type="button" class="frpl${sel?" sel":""}" data-fr="sel" data-k="${id||p.id}"><i>${id||(p.all[0]==="ATH"?"ATH":p.all[0])}</i><b>${esc(frNm(p))}${p.role?` <small>${esc(p.role)}</small>`:""}${sp==="QB"&&!frQBok(p)?` <small class=\"dn\">not a QB</small>`:""}${p.sus>0?` <small class=\"dn\">🚨 suspended ${p.sus}</small>`:""}${p.reb?` <small>♻${p.reb}</small>`:""}${frAccTxt(p.acc)?` <small>${esc(frAccTxt(p.acc))}</small>`:""}</b><span class="sm">age ${p.age||"?"} · ${s?esc(gLine(s.pos,s)):"no stats yet"}${p.dr?` · <span class="${p.dr>0?"up":"dn"}">${p.dr>0?"+":""}${p.dr}</span>`:""}</span><em>${sp?frEff(p,sp):p.r}</em></button>`; };
   return `<div class="frros"><div><p class="kk">STARTING EIGHT · TEAM RATING ${frOvr(M)}</p>${FR_SLOTS.map(([sp,id])=>{ const p = M.players.find(x=>x.id===M.depth[id]); return p ? row(p,sp,id) : ""; }).join("")}</div>
    <div><p class="kk">BENCH</p>${bench.map(p=>row(p)).join("")||`<p class="sm">Nobody on the bench.</p>`}<button class="gbtn2" type="button" data-fr="auto" style="margin-top:10px;width:100%">Auto-set best lineup</button></div></div>
-   <div class="box" style="margin-top:14px"><p class="kk">CONTRACTS · ${frCapOn()?`$${frPay(M)}M OF $${frCap()}M CAP${(FR.dead||{})[M.abbr]?` · $${FR.dead[M.abbr]}M DEAD MONEY`:""}`:`$${frPay(M)}M IN SALARY · NO CAP`}</p>${M.players.slice().sort((a,b)=>(b.sal||0)-(a.sal||0)).map(p=>`<p class="frld"><b>${esc(frNm(p))}${frQBok(p)?` <small>QB · ${frQBGames(p)} games</small>`:""}</b><span style="min-width:auto;font-weight:600">${p.yrs||1} yr${(p.yrs||1)>1?"s":""} · $${p.sal||1}M</span>${FR.phase==="reg"||FR.phase==="off"?`<button class="gbtn2" type="button" data-fr="rel" data-k="${p.id}" style="min-height:30px">Release</button>`:""}</p>`).join("")}</div>
+   <div class="box" style="margin-top:14px"><p class="kk">CONTRACTS · ${frCapOn()?`$${frPay(M)}M OF $${frCap()}M CAP${(FR.dead||{})[M.abbr]?` · $${FR.dead[M.abbr]}M DEAD MONEY`:""}`:`$${frPay(M)}M IN SALARY · NO CAP`}</p>${M.players.slice().sort((a,b)=>(b.sal||0)-(a.sal||0)).map(p=>`<p class="frld"><b>${esc(frNm(p))}${frQBok(p)?` <small>${frQBGames(p)?"QB · "+frQBGames(p)+" games":"rookie QB"}</small>`:""}</b><span style="min-width:auto;font-weight:600">${p.yrs||1} yr${(p.yrs||1)>1?"s":""} · $${p.sal||1}M</span>${FR.phase==="reg"||FR.phase==="off"?`<button class="gbtn2" type="button" data-fr="rel" data-k="${p.id}" style="min-height:30px">Release</button>`:""}</p>`).join("")}</div>
    ${FR_MSG?`<p class="gmsg" style="margin-top:10px">${esc(FR_MSG)}</p>`:""}
    <p class="sm" style="margin-top:10px">Only a player with 3+ games at QB in VFG can start at QB. ${frCapOn()?"Released players still count against your cap until the season ends.":"The salary cap is off (Settings)."} Tap a starter, then tap anyone else to swap them. Players lose rating out of position (the number shown is their rating at that spot). ATH = no VFG stats yet, plays every spot about the same.</p>`;
 }
 function frTradeTab(){
   const M = FR.teams[frMyI()], T = FR_TR, others = FR.teams.filter(t=>t.abbr!==FR.my); if (!T.team) T.team = others[0].abbr; const th = FR.teams.find(t=>t.abbr===T.team);
   if (!frTradeOpen()) return `<div class="empty"><h3>${FR.phase==="reg"?"The trade deadline has passed":"Trades are closed"}</h3>${FR.phase==="reg"?`Trades close after week ${FR_DEADLINE}. They open again next season.`:"Trades open again when the next season starts."} You can turn the trade deadline off in Settings.</div>`;
-  const list = (t, side) => t.players.slice().sort((a,b)=>b.r-a.r).map(p=>`<button type="button" class="frpl${T[side]===p.id?" sel":""}" data-fr="tp" data-side="${side}" data-k="${p.id}"><i>${frQBok(p)?"QB":p.all[0]}</i><b>${esc(frNm(p))}</b><span class="sm">${Object.values(t.depth).includes(p.id)?"starter":"bench"} · ${p.yrs||1}y · $${p.sal||1}M</span><em>${p.r}</em></button>`).join("");
+  const list = (t, side) => t.players.slice().sort((a,b)=>b.r-a.r).map(p=>`<button type="button" class="frpl${T[side]===p.id?" sel":""}" data-fr="tp" data-side="${side}" data-k="${p.id}"><i>${frQBok(p)?"QB":p.all[0]}</i><b>${esc(frNm(p))}</b><span class="sm">${Object.values(t.depth).includes(p.id)?"starter":"bench"} · age ${p.age||"?"} · ${p.yrs||1}y · $${p.sal||1}M</span><em>${p.r}</em></button>`).join("");
   return `<div class="frtabs sm2">${others.map(t=>`<button type="button" class="${t.abbr===T.team?"on":""}" data-fr="tt" data-k="${t.abbr}">${esc(t.abbr)}</button>`).join("")}</div>
    <div class="frros"><div><p class="kk">YOU GIVE</p>${list(M,"mine")}</div><div><p class="kk">YOU GET · ${esc(th.name.toUpperCase())}</p>${list(th,"theirs")}</div></div>
    <div class="frbtns"><button class="gbtn" type="button" data-fr="trade" ${T.mine&&T.theirs?"":"disabled"}>Propose trade</button></div>${T.msg?`<p class="gmsg" style="margin-top:10px">${esc(T.msg)}</p>`:""}
@@ -476,8 +593,8 @@ function frFATab(){
   return `<div class="box"><p class="kk">FREE AGENCY · CAP ROOM ${frRoomTxt(M).toUpperCase()} · ROSTER ${M.players.length}/${FR_MAX}</p>
     <div class="frtabs sm2" style="margin:6px 0 10px"><button type="button" class="${FR_FAF!=="qb"?"on":""}" data-fr="faf" data-k="all">Everyone</button><button type="button" class="${FR_FAF==="qb"?"on":""}" data-fr="faf" data-k="qb">QBs (3+ games)</button></div>
     ${FR_MSG?`<p class="gmsg" style="margin:0 0 10px">${esc(FR_MSG)}</p>`:""}
-    ${list.length?list.map(p=>`<p class="frld"><b>${esc(frNm(p))}${frNm(p)!==p.n?` <small>@${esc(p.n)}</small>`:""}<br><small>${frQBok(p)?`QB · ${frQBGames(p)} games`:esc((p.all||[])[0]||"ATH")}${p.prev?" · from "+esc(p.prev.split(" ").pop()):""}</small></b><span style="min-width:auto;font-weight:800">${p.r}</span><span style="min-width:auto;font-weight:600">${p.yrs}y · $${p.sal}M</span>${open?`<button class="gbtn2" type="button" data-fr="sign" data-k="${p.id}" style="min-height:30px" ${p.sal>frRoom(M)||M.players.length>=FR_MAX?"disabled":""}>Sign</button>`:""}</p>`).join(""):`<p class="sm">No free agents here.</p>`}</div>
-    <p class="sm" style="margin-top:10px">Free agents are real VFG players: free agents in the league, players on VFG teams outside your 8-team league, and VFG QBs with 3+ games. They sign for what they ask (shown)${frCapOn()?" if you have the cap room":""}. ${open?"":"Free agency opens again in the offseason."}</p>`;
+    ${list.length?list.map(p=>`<p class="frld"><b>${esc(frNm(p))}${frNm(p)!==p.n?` <small>@${esc(p.n)}</small>`:""}<br><small>${frQBok(p)?`${frQBGames(p)?"QB · "+frQBGames(p)+" games":"rookie QB"}`:esc((p.all||[])[0]||"ATH")} · age ${p.age||"?"}${p.reb?` · ♻ reborn ×${p.reb}`:p.gen?" · rookie":""}${p.prev?" · from "+esc(p.prev.split(" ").pop()):""}${frAccTxt(p.acc)?" · "+esc(frAccTxt(p.acc)):""}</small></b><span style="min-width:auto;font-weight:800">${p.r}</span><span style="min-width:auto;font-weight:600">${p.yrs}y · $${p.sal}M</span>${open?`<button class="gbtn2" type="button" data-fr="sign" data-k="${p.id}" style="min-height:30px" ${p.sal>frRoom(M)||M.players.length>=FR_MAX?"disabled":""}>Sign</button>`:""}</p>`).join(""):`<p class="sm">No free agents here.</p>`}</div>
+    <p class="sm" style="margin-top:10px">Free agents are real VFG players (free agents in the league, players on VFG teams outside your 8-team league, VFG QBs with 3+ games), plus each offseason's rookies: retired players reborn at 18 and new players with random usernames. Rookie QBs can start at QB. They sign for what they ask (shown)${frCapOn()?" if you have the cap room":""}. ${open?"":"Free agency opens again in the offseason."}</p>`;
 }
 function frLeadTab(){
   const L = frLeaders(), cat = (title, flt, val, fmt) => { const l = L.filter(flt).sort((a,b)=>val(b)-val(a)).slice(0,5);
@@ -502,9 +619,9 @@ function frDraw(){
   if (FR && FR.teams.findIndex(t=>t.abbr===FR.my) < 0) FR = null;
   if (!FR) { $("#frHead").innerHTML = ""; el.innerHTML = frPick(); return; }
   const M = FR.teams[frMyI()];
-  $("#frHead").innerHTML = `<div class="frhd">${frBadge(M,true)}<div><b>${esc(M.name)}</b><span class="sm">Season ${FR.season} · ${M.w}-${M.l} · team rating ${frOvr(M)} · ${frCapTxt(M)}${FR.hist.filter(h=>h.champ===FR.my).length?` · &#127942; ×${FR.hist.filter(h=>h.champ===FR.my).length}`:""}</span></div><button class="gbtn2" type="button" data-fr="reset">New franchise</button></div>
-   <div class="frtabs">${[["play","Play"],["table","Standings"],["sched","Schedule"],["roster","Roster"],["fa","Free agency"],["trade","Trades"],["lead","Leaders"],["set","Settings"]].map(([k,l])=>`<button type="button" class="${FR_TAB===k?"on":""}" data-fr="tab" data-k="${k}">${l}</button>`).join("")}</div>`;
-  el.innerHTML = ({play:frPlayTab, table:frTable, sched:frSched, roster:frRosterTab, fa:frFATab, trade:frTradeTab, lead:frLeadTab, set:frSetTab}[FR_TAB]||frPlayTab)();
+  $("#frHead").innerHTML = `<div class="frhd">${frBadge(M,true)}<div><b>${esc(M.name)}</b><span class="sm">Season ${FR.season} of ${FR_END} · ${M.w}-${M.l} · team rating ${frOvr(M)} · ${frCapTxt(M)}${FR.hist.filter(h=>h.champ===FR.my).length?` · &#127942; ×${FR.hist.filter(h=>h.champ===FR.my).length}`:""}</span></div><button class="gbtn2" type="button" data-fr="reset">New franchise</button></div>
+   <div class="frtabs">${[["play","Play"],["table","Standings"],["sched","Schedule"],["roster","Roster"],["fa","Free agency"],["trade","Trades"],["lead","Leaders"],...(FR.hist.length>=3?[["hof","Hall of Fame"]]:[]),["set","Settings"]].map(([k,l])=>`<button type="button" class="${FR_TAB===k?"on":""}" data-fr="tab" data-k="${k}">${l}</button>`).join("")}</div>`;
+  el.innerHTML = ({play:frPlayTab, table:frTable, sched:frSched, roster:frRosterTab, fa:frFATab, trade:frTradeTab, lead:frLeadTab, hof:frHofTab, set:frSetTab}[FR_TAB]||frPlayTab)();
 }
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-fr]"); if (!b || !b.closest("#p-franchise")) return; const a = b.dataset.fr, k = b.dataset.k;
@@ -525,7 +642,7 @@ document.addEventListener("click", e => {
   else if (a==="po") { frPORound(); frSave(); }
   else if (a==="bail") { const p = FR.teams[frMyI()].players.find(x=>x.id===k); if (p && p.sus>0) { p.sus = 0; frNews(`💸 You posted bail for ${frNm(p)}. You had to ${p.bail}. He's back.`); frSave(); } }
   else if (a==="rebail") { const p = FR.teams[frMyI()].players.find(x=>x.id===k); if (p && p.sus>0) { let n = p.bail; while (n===p.bail) n = frAny(FR_BAIL); p.bail = n; frSave(); } }
-  else if (a==="next") { frNext(); FR_TAB = "play"; }
+  else if (a==="next") { if (FR.season>=FR_END) return; frNext(); FR_TAB = "play"; }
   else if (a==="reset") { if (!confirmReset(b)) return; FR = null; try { localStorage.removeItem(FR_KEY); } catch(err) {} }
   else if (a==="auto") { frAuto(FR.teams[frMyI()]); frSave(); }
   else if (a==="sel") { const M = FR.teams[frMyI()];
