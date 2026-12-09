@@ -740,7 +740,7 @@
    "color": "#D50A0A",
    "owner": "tryempathy",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
@@ -820,6 +820,13 @@
      "role": "",
      "display": "Limitless",
      "discord": "limltlesswheredyougo🕊"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Trellypoo"
     }
    ]
   }
@@ -1315,11 +1322,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "deadlywombat4",
-   "display": "Trellypoo",
-   "discord": "Trellypoo"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1621,6 +1623,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796809014,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Tampa Bay Buccaneers",
+   "body": "deadlywombat4 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796796292,
    "date": "Dec 9",
@@ -2033,16 +2042,9 @@
    "type": "Release",
    "title": "Release: sup27237 · Baltimore Ravens",
    "body": "sup27237 was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1796692944,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: anti_warp · Baltimore Ravens",
-   "body": "anti_warp was released by the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T09:14:10+00:00"
+ "updated": "2026-12-09T09:38:10+00:00"
 }
