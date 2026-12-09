@@ -1620,6 +1620,13 @@
  ],
  "news": [
   {
+   "ts": 1796837197,
+   "date": "Dec 9",
+   "type": "Suspension",
+   "title": "Suspension: fakez_2x",
+   "body": "fakez_2x was suspended indefinitely."
+  },
+  {
    "ts": 1796835701,
    "date": "Dec 9",
    "type": "Signing",
@@ -2031,16 +2038,9 @@
    "type": "Final",
    "title": "Final: Baltimore Ravens 0-1 Tampa Bay Buccaneers",
    "body": "Week 4. The Tampa Bay Buccaneers win."
-  },
-  {
-   "ts": 1796693035,
-   "date": "Dec 7",
-   "type": "Final",
-   "title": "Final: San Francisco 49ers 1-0 Baltimore Ravens",
-   "body": "Week 3. The San Francisco 49ers win."
   }
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T17:08:49+00:00"
+ "updated": "2026-12-09T17:26:49+00:00"
 }
