@@ -738,17 +738,17 @@
   {
    "name": "Tampa Bay Buccaneers",
    "color": "#D50A0A",
-   "owner": "tryempathy",
+   "owner": "Tranxction",
    "user": "",
    "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
     {
-     "name": "tryempathy",
+     "name": "Tranxction",
      "user": "",
      "role": "FO",
-     "display": "Zou Pierce",
+     "display": "WhyMe",
      "discord": "ChinnyBin"
     },
     {
@@ -2046,5 +2046,5 @@
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T12:18:10+00:00"
+ "updated": "2026-12-09T12:28:10+00:00"
 }
