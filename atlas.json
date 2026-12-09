@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 9,
-   "w": 5,
+   "w": 4,
    "l": 0,
    "players": [
     {
@@ -2040,5 +2040,5 @@
  ],
  "stream": null,
  "api": "https://processors-possibilities-solaris-casey.trycloudflare.com",
- "updated": "2026-12-09T15:56:49+00:00"
+ "updated": "2026-12-09T15:56:54+00:00"
 }
