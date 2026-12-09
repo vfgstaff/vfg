@@ -240,7 +240,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 8,
    "w": 2,
    "l": 1,
    "players": [
@@ -273,13 +273,6 @@
      "discord": "starboycreed"
     },
     {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "SoloWarrior"
-    },
-    {
      "name": "Desiredbottega",
      "user": "",
      "role": "",
@@ -292,13 +285,6 @@
      "role": "",
      "display": "Findsxiix",
      "discord": "/𝘴𝘪𝘹𝘹𝘹𝘪"
-    },
-    {
-     "name": "ThebignoobofPVP",
-     "user": "",
-     "role": "",
-     "display": "isellyourpasses",
-     "discord": "wbubby."
     },
     {
      "name": "3kFlyShrimp",
@@ -1445,6 +1431,11 @@
    "discord": "kam"
   },
   {
+   "name": "Mr_noobtotw",
+   "display": "Gl0ck",
+   "discord": "SoloWarrior"
+  },
+  {
    "name": "MrBeastBoy58383",
    "display": "MrBeastBoy58383",
    "discord": "younghoekoolover"
@@ -1560,6 +1551,11 @@
    "discord": "Uzamaki😴"
   },
   {
+   "name": "ThebignoobofPVP",
+   "display": "isellyourpasses",
+   "discord": "wbubby."
+  },
+  {
    "name": "thefatalcena",
    "display": "thefatalcena",
    "discord": "you jackin me rn?"
@@ -1621,6 +1617,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796774877,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: ThebignoobofPVP · Jacksonville Jaguars",
+   "body": "ThebignoobofPVP was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1796774856,
+   "date": "Dec 8",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
+   "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1796774737,
    "date": "Dec 8",
@@ -2026,23 +2036,9 @@
    "type": "Franchise",
    "title": "Houston Texans disbanded",
    "body": "The Houston Texans franchise was disbanded."
-  },
-  {
-   "ts": 1796691216,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: yunoo_geek · Cleveland Browns",
-   "body": "yunoo_geek signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796690743,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: kAi · Cleveland Browns",
-   "body": "kAi (staticallylv1) signed with the Cleveland Browns."
   }
  ],
  "stream": null,
- "api": "https://decide-feat-bibliography-offline.trycloudflare.com",
- "updated": "2026-12-09T00:06:31+00:00"
+ "api": "",
+ "updated": "2026-12-09T00:08:10+00:00"
 }
