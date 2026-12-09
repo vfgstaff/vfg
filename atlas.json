@@ -740,7 +740,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 4,
    "l": 1,
    "players": [
@@ -794,25 +794,11 @@
      "discord": "Desire 🎸"
     },
     {
-     "name": "kfwuoqgoqug",
-     "user": "",
-     "role": "",
-     "display": "The answer",
-     "discord": "SupaDupaTroopa"
-    },
-    {
      "name": "Shinybacon07907",
      "user": "",
      "role": "",
      "display": "Epicly",
      "discord": "Dirty"
-    },
-    {
-     "name": "Acetocool671",
-     "user": "",
-     "role": "",
-     "display": "Ace",
-     "discord": "Ace"
     },
     {
      "name": "Limitless",
@@ -1202,6 +1188,11 @@
    "discord": "7ktrashio"
   },
   {
+   "name": "Acetocool671",
+   "display": "Ace",
+   "discord": "Ace"
+  },
+  {
    "name": "Ady_WRLD",
    "display": "adyy",
    "discord": "adyy"
@@ -1400,6 +1391,11 @@
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "heal my height"
+  },
+  {
+   "name": "kfwuoqgoqug",
+   "display": "The answer",
+   "discord": "SupaDupaTroopa"
   },
   {
    "name": "kill",
@@ -1623,6 +1619,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796820810,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Acetocool671 · Tampa Bay Buccaneers",
+   "body": "Acetocool671 was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796820779,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: kfwuoqgoqug · Tampa Bay Buccaneers",
+   "body": "kfwuoqgoqug was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796809014,
    "date": "Dec 9",
@@ -2028,23 +2038,9 @@
    "type": "Release",
    "title": "Release: MrBeastBoy58383 · Baltimore Ravens",
    "body": "MrBeastBoy58383 was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1796692944,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: AmyIsCool475 · Baltimore Ravens",
-   "body": "AmyIsCool475 was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1796692944,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: sup27237 · Baltimore Ravens",
-   "body": "sup27237 was released by the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T12:30:10+00:00"
+ "updated": "2026-12-09T12:54:10+00:00"
 }
