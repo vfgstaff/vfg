@@ -483,7 +483,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 10,
    "w": 3,
    "l": 2,
    "players": [
@@ -549,6 +549,13 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
     }
    ]
   },
@@ -1356,11 +1363,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hiiiii074",
-   "display": "Glo DK",
-   "discord": "DK"
-  },
-  {
    "name": "iinexistence",
    "display": "iinexistence",
    "discord": "warywase424"
@@ -1622,6 +1624,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796849917,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: hiiiii074 · New England Patriots",
+   "body": "hiiiii074 signed with the New England Patriots."
+  },
   {
    "ts": 1796849632,
    "date": "Dec 9",
@@ -2034,16 +2043,9 @@
    "type": "Signing",
    "title": "Signing: the_Flashkidr · Buffalo Bills",
    "body": "the_Flashkidr signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1796694388,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: 13400asriel · Buffalo Bills",
-   "body": "13400asriel signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T20:54:30+00:00"
+ "updated": "2026-12-09T21:00:30+00:00"
 }
