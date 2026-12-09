@@ -240,7 +240,7 @@
    "color": "#006778",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 1,
    "players": [
@@ -313,6 +313,13 @@
      "role": "",
      "display": "072",
      "discord": "reapwatusow072"
+    },
+    {
+     "name": "we_lovebaconzz",
+     "user": "",
+     "role": "",
+     "display": "lazar",
+     "discord": "lazar"
     }
    ]
   },
@@ -1595,11 +1602,6 @@
    "discord": "Løst"
   },
   {
-   "name": "we_lovebaconzz",
-   "display": "lazar",
-   "discord": "lazar"
-  },
-  {
    "name": "Wifebxater",
    "display": "heavenly",
    "discord": "zxch"
@@ -1621,6 +1623,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796774500,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: we_lovebaconzz · Jacksonville Jaguars",
+   "body": "we_lovebaconzz signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1796773104,
    "date": "Dec 8",
@@ -2033,16 +2042,9 @@
    "type": "Demand",
    "title": "Demand: kAi · Green Bay Packers",
    "body": "kAi (staticallylv1) demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1796690713,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Cleveland Browns",
-   "body": "Ahmed_Alt17 signed with the Cleveland Browns."
   }
  ],
  "stream": null,
- "api": "https://performed-nyc-msgid-pan.trycloudflare.com",
- "updated": "2026-12-08T23:57:31+00:00"
+ "api": "",
+ "updated": "2026-12-09T00:02:31+00:00"
 }
