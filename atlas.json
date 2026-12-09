@@ -377,7 +377,7 @@
    "color": "#0080C6",
    "owner": "we_lovebaconzz",
    "user": "",
-   "roster": 1,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -387,6 +387,20 @@
      "role": "FO",
      "display": "lazar",
      "discord": "lazar"
+    },
+    {
+     "name": "mueranger21",
+     "user": "",
+     "role": "",
+     "display": "mueranger21",
+     "discord": "Crado"
+    },
+    {
+     "name": "the_Flashkidr",
+     "user": "",
+     "role": "",
+     "display": "bently",
+     "discord": "Uzamaki😴"
     }
    ]
   },
@@ -1455,11 +1469,6 @@
    "discord": "younghoekoolover"
   },
   {
-   "name": "mueranger21",
-   "display": "mueranger21",
-   "discord": "Crado"
-  },
-  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -1570,11 +1579,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "the_Flashkidr",
-   "display": "bently",
-   "discord": "Uzamaki😴"
-  },
-  {
    "name": "ThebignoobofPVP",
    "display": "isellyourpasses",
    "discord": "wbubby."
@@ -1626,6 +1630,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796787157,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: the_Flashkidr · Los Angeles Chargers",
+   "body": "the_Flashkidr signed with the Los Angeles Chargers."
+  },
+  {
+   "ts": 1796787140,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: mueranger21 · Los Angeles Chargers",
+   "body": "mueranger21 signed with the Los Angeles Chargers."
+  },
   {
    "ts": 1796787041,
    "date": "Dec 8",
@@ -2031,23 +2049,9 @@
    "type": "Release",
    "title": "Release: 7ktrashio · Green Bay Packers",
    "body": "7ktrashio was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1796692895,
-   "date": "Dec 7",
-   "type": "Franchise",
-   "title": "Green Bay Packers disbanded",
-   "body": "The Green Bay Packers franchise was disbanded."
-  },
-  {
-   "ts": 1796692894,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: zb · Miami Dolphins",
-   "body": "zb (zachballa) was released by the Miami Dolphins."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T03:32:10+00:00"
+ "updated": "2026-12-09T03:34:10+00:00"
 }
