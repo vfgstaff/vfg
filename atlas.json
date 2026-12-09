@@ -599,7 +599,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -679,6 +679,13 @@
      "role": "",
      "display": "JUMPPOWER",
      "discord": "Tyrone💢"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1582,11 +1589,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1603,6 +1605,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796776248,
+   "date": "Dec 8",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · San Francisco 49ers",
+   "body": "Wifebxater signed with the San Francisco 49ers."
+  },
   {
    "ts": 1796776182,
    "date": "Dec 8",
@@ -2015,16 +2024,9 @@
    "type": "Signing",
    "title": "Signing: sinsession · San Francisco 49ers",
    "body": "sinsession signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796692861,
-   "date": "Dec 7",
-   "type": "Release",
-   "title": "Release: Tandon02 · Seattle Seahawks",
-   "body": "Tandon02 was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://demo-embedded-wednesday-apparel.trycloudflare.com",
- "updated": "2026-12-09T00:30:10+00:00"
+ "updated": "2026-12-09T00:32:10+00:00"
 }
