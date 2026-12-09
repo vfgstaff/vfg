@@ -228,11 +228,49 @@ function frSeason(){
   /* 10 weeks: everyone plays everyone once (7 weeks with 8 teams), then rematches of the first weeks with home and away swapped */
   const rr = frRR(FR.teams.length), wk = [...rr]; for (let i=0; wk.length<FR_WEEKS && i<rr.length; i++) wk.push(rr[i].map(([h,a])=>[a,h]));
   FR.sched = wk.map(g=>g.map(([h,a])=>({h,a,r:null})));
-  FR.week = 0; FR.phase = "reg"; FR.po = null; FR.stats = {}; FR.last = null; FR.awards = null; FR.trades = 0;
+  FR.week = 0; FR.phase = "reg"; FR.po = null; FR.stats = {}; FR.last = null; FR.awards = null; FR.trades = 0; FR.news = [];
+  FR.teams.forEach(t=>t.players.forEach(p=>{ p.sus = 0; })); (FR.fa||[]).forEach(p=>{ p.sus = 0; });
 }
 const frT = i => FR.teams[i], frMyI = () => FR.teams.findIndex(t=>t.abbr===FR.my);
+/* ---------- random suspensions (on by default, Settings). Each regular-season week a team might lose a player for 1-3 games.
+   Bail is free, you just have to do something stupid. Computer teams sometimes post bail; otherwise the backup starts. ---------- */
+const FR_SUS_WHY = ["got caught stealing Gatorade from the sideline cooler", "got into a fist fight with the team mascot", "tried to pay the ref in Robux", "showed up to the game in Crocs (not even sport mode)", "got caught exploiting (swears he's on console)", "tweeted the whole playbook", "fell asleep in the huddle", "stole the commish's lunch out of the fridge", "hit the griddy on the ref's forehead", "got jumped in a Waffle House parking lot", "ate the playbook. like actually ate it", "called the ref \"bro\" eleven times", "brought his little brother to play QB", "got caught in another league's Discord", "showed up three days late with no explanation", "lag switched (allegedly)", "did the worm on the 50 yard line mid-play", "started beef with a goose that wandered onto the field", "spiked the ball directly into the commish", "stole a golf cart and did donuts on the field", "trash talked a 9 year old and lost", "wore the other team's jersey to practice", "dropped his phone in the toilet and missed practice", "sold the team's Gatorade on Facebook Marketplace", "said \"ratio\" to the league owner", "DM'd the ref a Shrek meme at 3am", "got arrested at Chuck E. Cheese", "started a food fight at the team dinner", "changed his Discord name to \"the real commish\"", "would not stop saying skibidi in the huddle", "tried to trade himself to a better team", "bit the ref's whistle in half", "left at halftime to get Taco Bell", "is banned from every Walmart in the state", "got caught by his mom gaming past bedtime", "ran onto the field pushing a shopping cart", "argued with Siri during a timeout", "unplugged the other team's router", "told the refs his OVR is 99", "stole the game ball and wouldn't give it back", "fumbled on purpose to win a bet", "brought a Roomba onto the field as a blocker", "got caught doing his taxes during the game", "flexed on the ref with a fake Rolex", "faked an injury to go to his cousin's quinceañera"];
+const FR_BAIL = ["slap your mom (she knows what she did)", "eat a whole stick of butter on a livestream", "call your ex and sing happy birthday (it's not her birthday)", "walk into Walmart and yell \"WHO ORDERED THE DUCK\"", "hit the griddy in the middle of a job interview", "change your Discord pfp to a Minion for a week", "lick a shopping cart handle", "tell your dad you're dropping out to go pro in Fortnite", "moonwalk through the McDonald's drive-thru", "challenge a toddler to a 1v1 and lose", "fight a goose at the park", "put ketchup on your cereal and say it's fire", "ask the Waffle House cook for a Robux top-up", "name your firstborn Atlas", "rap your whole stat line in VC", "let the commish pick your Roblox fit for a month", "call Domino's and order in a Shrek voice", "do 100 pushups in a Pikachu onesie", "hug a stranger at Target and say \"it's been so long\"", "eat cereal with orange juice", "get a tattoo of your OVR", "kidnap the neighbor's garden gnome and send it on vacation", "pay the rival FO's phone bill", "ride a Lime scooter straight into the ocean", "arm wrestle your grandma (and lose)", "start beef with a Roomba", "propose to a vending machine", "bark at the mailman for a week", "write a 3 page apology letter to the football", "ask your crush's mom for a 1v1", "rename your WiFi \"FBI Surveillance Van 7\"", "go to church in a full Spider-Man suit", "fill the coach's car with packing peanuts", "leave a 1 star review on your own mixtape", "scream \"I'M BATMAN\" inside a Chuck E. Cheese", "drink pickle juice like it's Prime", "sell lemonade for 1 Robux a cup", "delete your Fortnite account on camera", "wear Crocs in sport mode to prom", "rob a Build-A-Bear", "give a TED talk on how the Falcons blew a 28-3 lead", "raid Area 51 with three guys named Kevin", "steal a goat from the petting zoo", "win a hot dog eating contest against a golden retriever", "teach your grandpa the griddy", "let your little sister do your makeup for media day", "do the Macarena in line at the DMV", "pay the bail in Chuck E. Cheese tokens", "get rejected by Siri", "narrate your whole day like a nature documentary", "start a GoFundMe for your OVR", "take your Roomba on a date", "wear a traffic cone as a hat for a whole day", "lose to your mom in Madden", "speak only in emojis for 24 hours", "wear a Raiders jersey to a church picnic", "ask a cop for a 1v1 in Roblox", "sing the national anthem in a Minion voice at your cousin's game", "get a haircut from a blindfolded barber", "change your Roblox name to IOweTheLeagueMoney", "do your taxes in Comic Sans", "let the GM read your search history out loud", "text your mom \"who is this\"", "dance in the Apple Store until they kick you out", "feed a seagull your whole paycheck", "bench press your grandma (with her permission)", "hand out business cards that just say \"Atlas\"", "pay the bail entirely in pennies", "ask Siri for legal advice and actually follow it", "wrestle a mall Santa", "regift your mom's birthday present back to her", "make your little brother your agent", "eat a Lunchable at a five star restaurant", "climb the Waffle House sign and claim it for VFG", "wear sunglasses to bed for a week", "sing karaoke at Chick-fil-A", "beatbox in the library", "cry during the Pixar lamp intro, on purpose", "order a Krabby Patty at McDonald's and argue when they don't have it", "go to the gym, take one selfie, leave", "lose a staring contest to a cat", "tell your boss \"I'm built different\" and walk out", "get your mom to hit the griddy", "race a shopping cart down a hill", "put your OVR on a billboard", "do every Fortnite dance at a wedding", "ask a horse for directions", "survive a week without your phone", "fly to Ohio for no reason", "call your teacher \"mom\" on purpose", "eat soup with a fork", "start a podcast with your dog as the co-host", "challenge the ref to a dance battle", "wear socks with sandals to the club", "send \"we need to talk\" to the group chat and log off", "play the kazoo at a library", "give your car a name and introduce it to people", "bring a lawn chair to Walmart and set up camp", "say \"thank you\" to the self checkout every time", "propose to your crush with a Ring Pop in front of the whole cafeteria", "let the other team's FO pick your haircut"];
+function frSusOn(){ return !FR.set || FR.set.sus !== false; }
+function frHis(t){ return String(t).replace(/\byou're\b/g,"he's").replace(/\byour\b/g,"his").replace(/\byou\b/g,"him"); }
+function frAny(a){ return a[Math.floor(Math.random()*a.length)]; }
+function frNews(t){ FR.news = [t, ...(FR.news||[])].slice(0, 15); }
+/* suspended players sit; the depth chart stays, and the best player left fills each empty spot for that game */
+function frSideFor(t){
+  const out = new Set(t.players.filter(p=>p.sus>0).map(p=>p.id)); if (!out.size) return frSide(t);
+  const d = {...t.depth}, used = new Set(); for (const id in d) { if (out.has(d[id])) delete d[id]; else used.add(d[id]); }
+  for (const [sp,id] of FR_SLOTS) if (!d[id]) { let best = null; const free = p => !out.has(p.id) && !used.has(p.id), anyQB = t.players.some(q=>free(q) && frQBok(q));
+    for (const p of t.players) if (free(p)) { if (sp==="QB" && anyQB && !frQBok(p)) continue; const e = frEff(p,sp); if (!best || e>best.e) best = {e,p}; }
+    if (best) { d[id] = best.p.id; used.add(best.p.id); } }
+  return frSide({...t, depth:d});
+}
+function frServe(){ FR.teams.forEach(t=>t.players.forEach(p=>{ if (p.sus>0) { p.sus--; if (!p.sus && t.abbr===FR.my) frNews(`✅ ${frNm(p)} served his suspension and is back.`); } })); }
+function frRollSus(){
+  if (!frSusOn() || FR.phase!=="reg") return;
+  FR.teams.forEach(t=>{ if (Math.random() >= .12) return;
+    const avail = t.players.filter(p=>!(p.sus>0)); if (avail.length <= FR_SLOTS.length) return;
+    const qbs = avail.filter(frQBok), pool = avail.filter(p=>!(qbs.length===1 && qbs[0]===p)); if (!pool.length) return;
+    const p = frAny(pool), r = Math.random(), g = r<.5 ? 1 : r<.85 ? 2 : 3;
+    p.sus = g; p.susWhy = frAny(FR_SUS_WHY); p.bail = frAny(FR_BAIL);
+    frNews(`🚨 ${t.abbr}: ${frNm(p)} is suspended ${g} game${g>1?"s":""}. He ${p.susWhy}.`);
+    if (t.abbr!==FR.my && Math.random() < .4) { p.sus = 0; frNews(`💸 ${t.abbr} posted bail. ${frNm(p)} had to ${frHis(p.bail)}. He's back.`); } });
+}
+function frBailHTML(){
+  if (FR.phase!=="reg" && FR.phase!=="po") return ""; const M = FR.teams[frMyI()], out = M.players.filter(p=>p.sus>0);
+  return out.map(p=>`<div class="box frnext" style="border-color:#d2414b;margin-bottom:14px"><p class="kk">🚨 SUSPENDED · ${p.sus} GAME${p.sus>1?"S":""} LEFT</p>
+    <p class="gmsg"><b>${esc(frNm(p))}</b> ${esc(p.susWhy||"did something dumb")}.</p>
+    <p class="gmsg" style="margin-top:6px">Bail: <b>${esc(p.bail||frAny(FR_BAIL))}</b></p>
+    <div class="frbtns"><button class="gbtn" type="button" data-fr="bail" data-k="${p.id}">I did it. Post bail</button><button class="gbtn2" type="button" data-fr="rebail" data-k="${p.id}">Different bail</button></div>
+    <p class="sm">Don't want to? He sits, and the best player left takes his spot.</p></div>`).join("");
+}
+function frNewsHTML(){ return (FR.news||[]).length ? `<div class="box" style="margin-top:14px"><p class="kk">LEAGUE NEWS</p>${FR.news.map(n=>`<p class="frld" style="display:block">${esc(n)}</p>`).join("")}</div>` : ""; }
 function frPlay(hi, ai, po){
-  const H = frT(hi), A = frT(ai), sh = frSide(H), sa = frSide(A), res = gPlayGame(sh, sa, undefined, {sacks:true});
+  const H = frT(hi), A = frT(ai), sh = frSideFor(H), sa = frSideFor(A), res = gPlayGame(sh, sa, undefined, {sacks:true});
   [[H,sh,0],[A,sa,1]].forEach(([T,S,i])=>{ for (const id in S.roster) { const s = res.stats[i][id]; if (!s) continue; const pid = S.roster[id].pid;
     const o = FR.stats[pid] = FR.stats[pid] || {gp:0, pos:gP(id), team:T.abbr}; o.gp++; o.team = T.abbr; o.pos = gP(id); for (const k in s) o[k] = (o[k]||0) + s[k]; } });
   if (!po) { H.pf+=res.a; H.pa+=res.b; A.pf+=res.b; A.pa+=res.a; if (res.a>res.b) { H.w++; A.l++; } else { A.w++; H.l++; } }
@@ -242,7 +280,7 @@ function frKeep(g, mine){ const o = {h:g.h, a:g.a, hs:g.hs, as:g.as}; if (mine) 
 function frWeek(){
   if (FR.phase!=="reg") return null; const me = frMyI(); let mine = null;
   FR.sched[FR.week].forEach(m=>{ const g = frPlay(m.h, m.a); const my = m.h===me || m.a===me; m.r = frKeep(g, my); if (my) mine = m.r; });
-  FR.week++; if (FR.week>=FR.sched.length) frStartPO();
+  FR.week++; frServe(); if (FR.week>=FR.sched.length) frStartPO(); else frRollSus();
   if (mine) FR.last = {...mine, label:`Week ${FR.week}`}; return mine;
 }
 function frSeeds(){ return FR.teams.map((t,i)=>i).sort((x,y)=>{ const a = frT(x), b = frT(y); return (b.w-a.w) || ((b.pf-b.pa)-(a.pf-a.pa)) || (b.pf-a.pf); }); }
@@ -252,6 +290,7 @@ function frPORound(){
   const run = (m, lbl) => { const g = frPlay(m.h, m.a, true); const my = m.h===me||m.a===me; m.r = frKeep(g, my); if (my) { mine = m.r; FR.last = {...m.r, label:lbl}; } };
   if (!P.final) { P.semis.forEach(m=>run(m,"Semifinal")); const w = m => m.r.hs>m.r.as ? m.h : m.a; P.final = {h:w(P.semis[0]), a:w(P.semis[1]), r:null}; }
   else if (!P.final.r) { run(P.final, "VFG Bowl"); frFinish(); }
+  frServe();
   return mine;
 }
 function frLeaders(){
@@ -369,6 +408,7 @@ function frPlayTab(){
      ${ex.map(p=>`<p class="frld"><b>${esc(frNm(p))}<br><small>${p.r} OVR${frQBok(p)?" · QB":""}</small></b><span style="min-width:auto;font-weight:600">asks $${frSal(p.r)}M</span><button class="gbtn2" type="button" data-fr="resign" data-k="${p.id}" style="min-height:30px">Re-sign</button><button class="gbtn2" type="button" data-fr="letgo" data-k="${p.id}" style="min-height:30px">Let go</button></p>`).join("")}
      ${FR_MSG?`<p class="gmsg" style="margin-top:10px">${esc(FR_MSG)}</p>`:""}<p class="sm" style="margin:10px 0">Cap room ${frRoomTxt(M)}. You can also sign free agents now, before the other teams do.</p>
      <div class="frbtns"><button class="gbtn" type="button" data-fr="startss">Start season ${FR.season} &rarr;</button><button class="gbtn2" type="button" data-fr="tab" data-k="fa">Free agency</button></div></div>`; }
+  h += frBailHTML();
   if (FR.phase==="reg" && M.noQB) { h += `<div class="box frnext" style="border-color:#d2414b"><p class="kk">YOU NEED A QB</p><p class="gmsg">Nobody on your roster has played 3+ games at QB in VFG, so you can't play. Sign one in free agency or trade for one.</p><div class="frbtns"><button class="gbtn" type="button" data-fr="tab" data-k="fa">Find a QB</button></div></div>`; }
   else if (FR.phase==="reg") { const m = FR.sched[FR.week].find(x=>x.h===me||x.a===me), opp = frT(m.h===me?m.a:m.h);
     h += `<div class="box frnext"><p class="kk">WEEK ${FR.week+1} OF ${FR.sched.length} · ${m.h===me?"HOME":"AWAY"}</p><div class="frvs"><div>${frBadge(M,true)}<b>${esc(M.name)}</b><span class="sm">${M.w}-${M.l} · rating ${frOvr(M)}</span></div><i>VS</i><div>${frBadge(opp,true)}<b>${esc(opp.name)}</b><span class="sm">${opp.w}-${opp.l} · rating ${frOvr(opp)}</span></div></div>
@@ -384,6 +424,7 @@ function frPlayTab(){
      <div class="frbtns"><button class="gbtn" type="button" data-fr="next">Go to the offseason &rarr;</button></div><p class="sm">In the offseason every player's rating moves a little up or down, contracts run down, and you re-sign players or sign free agents.</p></div>
      ${frAwardsHTML(FR.awards)}`; }
   if (FR.last) h += `<div class="box" style="margin-top:14px"><p class="kk">LAST GAME · ${esc(FR.last.label.toUpperCase())}</p>${frGameHTML(FR.last, true)}</div>`;
+  h += frNewsHTML();
   return h;
 }
 /* the awards ceremony: every award with the winner's season line, then the All-Pro teams. Older saves only had MVP / OPOY / DPOY. */
@@ -413,7 +454,7 @@ function frSched(){
 function frRosterTab(){
   const M = FR.teams[frMyI()], inD = new Set(Object.values(M.depth)), bench = M.players.filter(p=>!inD.has(p.id)).sort((a,b)=>b.r-a.r);
   const row = (p, sp, id) => { const sel = FR_SEL===(id||p.id), s = FR.stats[p.id];
-    return `<button type="button" class="frpl${sel?" sel":""}" data-fr="sel" data-k="${id||p.id}"><i>${id||(p.all[0]==="ATH"?"ATH":p.all[0])}</i><b>${esc(frNm(p))}${p.role?` <small>${esc(p.role)}</small>`:""}${sp==="QB"&&!frQBok(p)?` <small class=\"dn\">not a QB</small>`:""}</b><span class="sm">${s?esc(gLine(s.pos,s)):"no stats yet"}${p.dr?` · <span class="${p.dr>0?"up":"dn"}">${p.dr>0?"+":""}${p.dr}</span>`:""}</span><em>${sp?frEff(p,sp):p.r}</em></button>`; };
+    return `<button type="button" class="frpl${sel?" sel":""}" data-fr="sel" data-k="${id||p.id}"><i>${id||(p.all[0]==="ATH"?"ATH":p.all[0])}</i><b>${esc(frNm(p))}${p.role?` <small>${esc(p.role)}</small>`:""}${sp==="QB"&&!frQBok(p)?` <small class=\"dn\">not a QB</small>`:""}${p.sus>0?` <small class=\"dn\">🚨 suspended ${p.sus}</small>`:""}</b><span class="sm">${s?esc(gLine(s.pos,s)):"no stats yet"}${p.dr?` · <span class="${p.dr>0?"up":"dn"}">${p.dr>0?"+":""}${p.dr}</span>`:""}</span><em>${sp?frEff(p,sp):p.r}</em></button>`; };
   return `<div class="frros"><div><p class="kk">STARTING EIGHT · TEAM RATING ${frOvr(M)}</p>${FR_SLOTS.map(([sp,id])=>{ const p = M.players.find(x=>x.id===M.depth[id]); return p ? row(p,sp,id) : ""; }).join("")}</div>
    <div><p class="kk">BENCH</p>${bench.map(p=>row(p)).join("")||`<p class="sm">Nobody on the bench.</p>`}<button class="gbtn2" type="button" data-fr="auto" style="margin-top:10px;width:100%">Auto-set best lineup</button></div></div>
    <div class="box" style="margin-top:14px"><p class="kk">CONTRACTS · ${frCapOn()?`$${frPay(M)}M OF $${frCap()}M CAP${(FR.dead||{})[M.abbr]?` · $${FR.dead[M.abbr]}M DEAD MONEY`:""}`:`$${frPay(M)}M IN SALARY · NO CAP`}</p>${M.players.slice().sort((a,b)=>(b.sal||0)-(a.sal||0)).map(p=>`<p class="frld"><b>${esc(frNm(p))}${frQBok(p)?` <small>QB · ${frQBGames(p)} games</small>`:""}</b><span style="min-width:auto;font-weight:600">${p.yrs||1} yr${(p.yrs||1)>1?"s":""} · $${p.sal||1}M</span>${FR.phase==="reg"||FR.phase==="off"?`<button class="gbtn2" type="button" data-fr="rel" data-k="${p.id}" style="min-height:30px">Release</button>`:""}</p>`).join("")}</div>
@@ -451,6 +492,7 @@ function frSetHTML(S, pre){
     <p class="frld"><b>Salary cap<small>${S.cap?`$${S.capSize||120}M per team. Contracts, cap room and dead money all count.`:"Off: sign and trade for anyone. Contracts still run out each season."}</small></b><span class="frtabs sm2">${opt("cap",1,"On",S.cap)}${opt("cap",0,"Off",!S.cap)}</span></p>
     ${S.cap?`<p class="frld"><b>Cap size<small>How much each team can spend. A drafted roster of good players usually costs around $100M.</small></b><span class="frtabs sm2">${FR_CAPS.map(c=>opt("capSize",c,`$${c}M`,+S.capSize===c)).join("")}</span></p>`:""}
     <p class="frld"><b>Trade deadline<small>${S.deadline?`Trades close after week ${FR_DEADLINE} of ${FR_WEEKS}.`:"Off: trade any time, playoffs and offseason included."}</small></b><span class="frtabs sm2">${opt("deadline",1,"On",S.deadline)}${opt("deadline",0,"Off",!S.deadline)}</span></p>
+    <p class="frld"><b>Random suspensions<small>${S.sus!==false?"Players sometimes get suspended for dumb stuff. Post bail by doing something even dumber.":"Off: nobody gets suspended."}</small></b><span class="frtabs sm2">${opt("sus",1,"On",S.sus!==false)}${opt("sus",0,"Off",S.sus===false)}</span></p>
     <p class="frld"><b>Trade difficulty<small>${({easy:"Teams take a slightly lower-rated player back.", normal:"Teams want a player rated at least as high back, more for starters, pickier the more you trade.", hard:"Teams want clearly better players back and get much pickier with every trade."})[S.diff]}</small></b><span class="frtabs sm2">${Object.entries(FR_DIFF).map(([v,l])=>opt("diff",v,l,S.diff===v)).join("")}</span></p>
   </div>${pre?"":`<p class="sm" style="margin-top:10px">Changes apply to this franchise right away. Season length: ${FR_WEEKS} games, then a 4-team playoff.</p>`}`;
 }
@@ -481,6 +523,8 @@ document.addEventListener("click", e => {
   else if (a==="play") { if (FR.teams[frMyI()].noQB) return; frWeek(); frSave(); }
   else if (a==="simall") { if (FR.teams[frMyI()].noQB) return; while (FR.phase==="reg") frWeek(); frSave(); }
   else if (a==="po") { frPORound(); frSave(); }
+  else if (a==="bail") { const p = FR.teams[frMyI()].players.find(x=>x.id===k); if (p && p.sus>0) { p.sus = 0; frNews(`💸 You posted bail for ${frNm(p)}. You had to ${p.bail}. He's back.`); frSave(); } }
+  else if (a==="rebail") { const p = FR.teams[frMyI()].players.find(x=>x.id===k); if (p && p.sus>0) { let n = p.bail; while (n===p.bail) n = frAny(FR_BAIL); p.bail = n; frSave(); } }
   else if (a==="next") { frNext(); FR_TAB = "play"; }
   else if (a==="reset") { if (!confirmReset(b)) return; FR = null; try { localStorage.removeItem(FR_KEY); } catch(err) {} }
   else if (a==="auto") { frAuto(FR.teams[frMyI()]); frSave(); }
