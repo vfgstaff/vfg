@@ -409,7 +409,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 3,
    "l": 1,
    "players": [
@@ -440,13 +440,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "Diztancedd",
-     "user": "",
-     "role": "",
-     "display": "NOVA",
-     "discord": "ᴰᶻ"
     },
     {
      "name": "tryme236",
@@ -1338,6 +1331,11 @@
    "discord": "Nova"
   },
   {
+   "name": "Diztancedd",
+   "display": "NOVA",
+   "discord": "ᴰᶻ"
+  },
+  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -1624,6 +1622,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796851125,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: Diztancedd · Los Angeles Rams",
+   "body": "Diztancedd demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1796849917,
    "date": "Dec 9",
@@ -2036,16 +2041,9 @@
    "type": "Signing",
    "title": "Signing: Pledgia · Atlanta Falcons",
    "body": "Pledgia signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796694591,
-   "date": "Dec 7",
-   "type": "Signing",
-   "title": "Signing: the_Flashkidr · Buffalo Bills",
-   "body": "the_Flashkidr signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://stayed-organizer-disclaimer-plenty.trycloudflare.com",
- "updated": "2026-12-09T21:00:30+00:00"
+ "updated": "2026-12-09T21:20:30+00:00"
 }
