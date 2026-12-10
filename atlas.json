@@ -416,7 +416,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 2,
    "players": [
@@ -496,6 +496,13 @@
      "role": "",
      "display": "raskal",
      "discord": "raskal"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -1193,11 +1200,6 @@
    "discord": "draco"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
@@ -1594,6 +1596,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796871179,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · New England Patriots",
+   "body": "benmosetablet signed with the New England Patriots."
+  },
   {
    "ts": 1796868481,
    "date": "Dec 9",
@@ -2006,16 +2015,9 @@
    "type": "Signing",
    "title": "Signing: we_lovebaconzz · Jacksonville Jaguars",
    "body": "we_lovebaconzz signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796773104,
-   "date": "Dec 8",
-   "type": "Demand",
-   "title": "Demand: mueranger21 · Cleveland Browns",
-   "body": "mueranger21 demanded out of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T02:46:57+00:00"
+ "updated": "2026-12-10T02:54:57+00:00"
 }
