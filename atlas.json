@@ -583,18 +583,18 @@
   {
    "name": "Tampa Bay Buccaneers",
    "color": "#D50A0A",
-   "owner": "Tranxction",
+   "owner": "Qd_zUUe",
    "user": "",
    "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
     {
-     "name": "Tranxction",
+     "name": "Qd_zUUe",
      "user": "",
      "role": "FO",
-     "display": "WhyMe",
-     "discord": "WhyMe"
+     "display": "neo",
+     "discord": "neojure"
     },
     {
      "name": "FreezeMud",
@@ -1547,6 +1547,13 @@
  ],
  "news": [
   {
+   "ts": 1796943957,
+   "date": "Dec 10",
+   "type": "Franchise",
+   "title": "Tampa Bay Buccaneers claimed",
+   "body": "Qd_zUUe is the new Franchise Owner of the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1796943925,
    "date": "Dec 10",
    "type": "Gametime",
@@ -1958,16 +1965,9 @@
    "type": "Release",
    "title": "Release: tryme236 · Los Angeles Rams",
    "body": "tryme236 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796861352,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Elijahfanspys2 · Los Angeles Rams",
-   "body": "Elijahfanspys2 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
- "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T23:05:25+00:00"
+ "api": "",
+ "updated": "2026-12-10T23:05:58+00:00"
 }
