@@ -275,7 +275,7 @@
    "color": "#0080C6",
    "owner": "we_lovebaconzz",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -285,13 +285,6 @@
      "role": "FO",
      "display": "lazar",
      "discord": "lazar"
-    },
-    {
-     "name": "mueranger21",
-     "user": "",
-     "role": "GM",
-     "display": "mueranger21",
-     "discord": "Crado"
     },
     {
      "name": "the_Flashkidr",
@@ -1994,5 +1987,5 @@
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T17:55:25+00:00"
+ "updated": "2026-12-10T18:11:25+00:00"
 }
