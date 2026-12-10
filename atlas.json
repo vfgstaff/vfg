@@ -705,7 +705,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -778,6 +778,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
     }
    ]
   }
@@ -1116,11 +1123,6 @@
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
    "discord": "MsFully"
-  },
-  {
-   "name": "123Dontmindme12",
-   "display": "Looping",
-   "discord": "Looping"
   },
   {
    "name": "13400asriel",
@@ -1610,6 +1612,13 @@
  ],
  "news": [
   {
+   "ts": 1796863781,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: 123Dontmindme12 · Tampa Bay Buccaneers",
+   "body": "123Dontmindme12 signed with the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1796861461,
    "date": "Dec 9",
    "type": "Release",
@@ -2021,16 +2030,9 @@
    "type": "Release",
    "title": "Release: the_Flashkidr · Jacksonville Jaguars",
    "body": "the_Flashkidr was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796750063,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: the_Flashkidr · Jacksonville Jaguars",
-   "body": "the_Flashkidr signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T00:44:57+00:00"
+ "updated": "2026-12-10T00:50:57+00:00"
 }
