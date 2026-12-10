@@ -9,7 +9,7 @@
    "user": "",
    "roster": 10,
    "w": 4,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "twentyfourdreams",
@@ -297,7 +297,7 @@
    "owner": "Nicholas_isback",
    "user": "",
    "roster": 11,
-   "w": 4,
+   "w": 5,
    "l": 0,
    "players": [
     {
@@ -1005,8 +1005,8 @@
    "date": "Dec 9 · 8:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 44,
+   "hs": 42
   },
   {
    "id": 50,
@@ -1597,6 +1597,13 @@
  ],
  "news": [
   {
+   "ts": 1796868296,
+   "date": "Dec 9",
+   "type": "Final",
+   "title": "Final: Las Vegas Raiders 44-42 Atlanta Falcons",
+   "body": "Week 5. The Las Vegas Raiders win."
+  },
+  {
    "ts": 1796867509,
    "date": "Dec 9",
    "type": "Demand",
@@ -1679,13 +1686,6 @@
    "type": "Release",
    "title": "Release: kconight1 · Los Angeles Rams",
    "body": "kconight1 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796855549,
-   "date": "Dec 9",
-   "type": "Gametime",
-   "title": "Gametime: Las Vegas Raiders vs Atlanta Falcons",
-   "body": "Week 5 kicks off Dec 9 · 8:00 PM CT."
   },
   {
    "ts": 1796854429,
@@ -2019,5 +2019,5 @@
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T01:52:57+00:00"
+ "updated": "2026-12-10T02:04:57+00:00"
 }
