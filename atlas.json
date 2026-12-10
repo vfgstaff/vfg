@@ -578,7 +578,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
@@ -658,6 +658,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "Dirty"
     }
    ]
   }
@@ -1433,11 +1440,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "Dirty"
-  },
-  {
    "name": "silentvetements",
    "display": "072",
    "discord": "reapwatusow072"
@@ -1574,6 +1576,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796907182,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Tampa Bay Buccaneers",
+   "body": "Shinybacon07907 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796906945,
    "date": "Dec 10",
@@ -1986,16 +1995,9 @@
    "type": "Signing",
    "title": "Signing: tinu · New England Patriots",
    "body": "tinu signed with the New England Patriots."
-  },
-  {
-   "ts": 1796822577,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · Tampa Bay Buccaneers",
-   "body": "31M1RI signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T12:49:25+00:00"
+ "updated": "2026-12-10T12:53:25+00:00"
 }
