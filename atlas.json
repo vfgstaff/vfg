@@ -81,7 +81,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -161,6 +161,13 @@
      "role": "",
      "display": "epicl",
      "discord": "epiclylovesallraces"
+    },
+    {
+     "name": "3kFlyShrimp",
+     "user": "",
+     "role": "",
+     "display": "Tyzo",
+     "discord": "Tyzo"
     }
    ]
   },
@@ -1018,11 +1025,6 @@
    "discord": "konjure"
   },
   {
-   "name": "3kFlyShrimp",
-   "display": "Tyzo",
-   "discord": "Tyzo"
-  },
-  {
    "name": "3slasherjace",
    "display": "xzq",
    "discord": "Jace"
@@ -1545,6 +1547,13 @@
  ],
  "news": [
   {
+   "ts": 1796937845,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: 3kFlyShrimp · Cleveland Browns",
+   "body": "3kFlyShrimp signed with the Cleveland Browns."
+  },
+  {
    "ts": 1796935974,
    "date": "Dec 10",
    "type": "Signing",
@@ -1956,16 +1965,9 @@
    "type": "Release",
    "title": "Release: kconight1 · Los Angeles Rams",
    "body": "kconight1 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796854429,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: STAGED60 · Tampa Bay Buccaneers",
-   "body": "STAGED60 signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T21:09:25+00:00"
+ "updated": "2026-12-10T21:25:25+00:00"
 }
