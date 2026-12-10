@@ -625,13 +625,6 @@
      "discord": "bombird18"
     },
     {
-     "name": "superanima2012",
-     "user": "",
-     "role": "",
-     "display": "Desire",
-     "discord": "Desire 🎸"
-    },
-    {
      "name": "Shinybacon07907",
      "user": "",
      "role": "",
@@ -665,6 +658,13 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   }
@@ -1465,6 +1465,11 @@
    "discord": "v"
   },
   {
+   "name": "superanima2012",
+   "display": "Desire",
+   "discord": "Desire 🎸"
+  },
+  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -1566,6 +1571,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796895664,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Tampa Bay Buccaneers",
+   "body": "Tripgeekkee signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796895644,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: superanima2012 · Tampa Bay Buccaneers",
+   "body": "superanima2012 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796882010,
    "date": "Dec 9",
@@ -1971,23 +1990,9 @@
    "type": "Demand",
    "title": "Demand: 31M1RI · San Francisco 49ers",
    "body": "31M1RI demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1796820852,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Limitless · Tampa Bay Buccaneers",
-   "body": "Limitless was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796820810,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Acetocool671 · Tampa Bay Buccaneers",
-   "body": "Acetocool671 was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T09:39:25+00:00"
+ "updated": "2026-12-10T09:41:25+00:00"
 }
