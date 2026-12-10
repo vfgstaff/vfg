@@ -293,7 +293,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 2,
    "players": [
@@ -373,6 +373,13 @@
      "role": "",
      "display": "Bestwill",
      "discord": "Bestwillwillpebblerwebblerbubuh"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "",
+     "display": "mirmir",
+     "discord": "mirmir"
     }
    ]
   },
@@ -1494,11 +1501,6 @@
    "discord": "X2Jay"
   },
   {
-   "name": "veMir",
-   "display": "mirmir",
-   "discord": "mirmir"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1545,6 +1547,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796935148,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: veMir · New England Patriots",
+   "body": "veMir signed with the New England Patriots."
+  },
   {
    "ts": 1796934820,
    "date": "Dec 10",
@@ -1957,16 +1966,9 @@
    "type": "Signing",
    "title": "Signing: 47stars · New England Patriots",
    "body": "47stars signed with the New England Patriots."
-  },
-  {
-   "ts": 1796851125,
-   "date": "Dec 9",
-   "type": "Demand",
-   "title": "Demand: Diztancedd · Los Angeles Rams",
-   "body": "Diztancedd demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T20:35:25+00:00"
+ "updated": "2026-12-10T20:39:25+00:00"
 }
