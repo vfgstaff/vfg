@@ -268,7 +268,7 @@
    "color": "#0080C6",
    "owner": "we_lovebaconzz",
    "user": "",
-   "roster": 2,
+   "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
@@ -278,13 +278,6 @@
      "role": "FO",
      "display": "lazar",
      "discord": "lazar"
-    },
-    {
-     "name": "the_Flashkidr",
-     "user": "",
-     "role": "HC",
-     "display": "bently",
-     "discord": "Uzamaki😴"
     }
    ]
   },
@@ -1980,5 +1973,5 @@
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T19:05:25+00:00"
+ "updated": "2026-12-10T19:21:25+00:00"
 }
