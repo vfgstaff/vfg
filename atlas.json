@@ -296,7 +296,7 @@
     {
      "name": "the_Flashkidr",
      "user": "",
-     "role": "",
+     "role": "HC",
      "display": "bently",
      "discord": "Uzamaki😴"
     }
@@ -1562,6 +1562,13 @@
  ],
  "news": [
   {
+   "ts": 1796875899,
+   "date": "Dec 9",
+   "type": "Promotion",
+   "title": "Promotion: the_Flashkidr · Los Angeles Chargers",
+   "body": "the_Flashkidr was named Head Coach of the Los Angeles Chargers."
+  },
+  {
    "ts": 1796875835,
    "date": "Dec 9",
    "type": "Promotion",
@@ -1973,16 +1980,9 @@
    "type": "Release",
    "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
    "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796787157,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: the_Flashkidr · Los Angeles Chargers",
-   "body": "the_Flashkidr signed with the Los Angeles Chargers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:11:25+00:00"
+ "updated": "2026-12-10T04:13:25+00:00"
 }
