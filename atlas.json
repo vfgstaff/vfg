@@ -307,7 +307,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 2,
    "players": [
@@ -387,13 +387,6 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "",
-     "display": "mirmir",
-     "discord": "mirmir"
     }
    ]
   },
@@ -1527,6 +1520,11 @@
    "discord": "Bestwillwillpebblerwebblerbubuh"
   },
   {
+   "name": "veMir",
+   "display": "mirmir",
+   "discord": "mirmir"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1568,6 +1566,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796882010,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: veMir · New England Patriots",
+   "body": "veMir demanded out of the New England Patriots."
+  },
   {
    "ts": 1796877358,
    "date": "Dec 9",
@@ -1980,16 +1985,9 @@
    "type": "Release",
    "title": "Release: Acetocool671 · Tampa Bay Buccaneers",
    "body": "Acetocool671 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796820779,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: kfwuoqgoqug · Tampa Bay Buccaneers",
-   "body": "kfwuoqgoqug was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T05:37:25+00:00"
+ "updated": "2026-12-10T05:55:25+00:00"
 }
