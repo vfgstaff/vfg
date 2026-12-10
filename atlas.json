@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 0,
    "players": [
@@ -24,13 +24,6 @@
      "role": "GM",
      "display": "joel",
      "discord": "Joel"
-    },
-    {
-     "name": "s0whatiffffwe_died",
-     "user": "",
-     "role": "",
-     "display": "rita",
-     "discord": "ritas"
     },
     {
      "name": "5A1vS",
@@ -1507,6 +1500,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "s0whatiffffwe_died",
+   "display": "rita",
+   "discord": "ritas"
+  },
+  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1598,6 +1596,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796867509,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: s0whatiffffwe_died · Atlanta Falcons",
+   "body": "s0whatiffffwe_died demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1796867085,
    "date": "Dec 9",
@@ -2010,16 +2015,9 @@
    "type": "Signing",
    "title": "Signing: V1vuk · San Francisco 49ers",
    "body": "V1vuk signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796770697,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: VividExplorer3541 · San Francisco 49ers",
-   "body": "VividExplorer3541 was released by the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T01:44:57+00:00"
+ "updated": "2026-12-10T01:52:57+00:00"
 }
