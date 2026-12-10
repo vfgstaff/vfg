@@ -927,7 +927,7 @@
   {
    "id": 52,
    "week": 5,
-   "date": "By Dec 11",
+   "date": "Dec 10 · 8:00 PM CT",
    "away": "New England Patriots",
    "home": "Cleveland Browns",
    "as": "",
@@ -1545,6 +1545,13 @@
  ],
  "news": [
   {
+   "ts": 1796945997,
+   "date": "Dec 10",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Cleveland Browns",
+   "body": "Week 5 kicks off Dec 10 · 8:00 PM CT."
+  },
+  {
    "ts": 1796945588,
    "date": "Dec 10",
    "type": "Release",
@@ -1956,16 +1963,9 @@
    "type": "Release",
    "title": "Release: realaimbxtter · Los Angeles Rams",
    "body": "realaimbxtter was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796864604,
-   "date": "Dec 9",
-   "type": "Franchise",
-   "title": "Los Angeles Rams disbanded",
-   "body": "The Los Angeles Rams franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-10T23:33:58+00:00"
+ "updated": "2026-12-10T23:39:58+00:00"
 }
