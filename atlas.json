@@ -979,7 +979,7 @@
   {
    "id": 57,
    "week": 6,
-   "date": "By Dec 11",
+   "date": "Dec 10 · 8:30 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Las Vegas Raiders",
    "as": "",
@@ -1547,6 +1547,13 @@
  ],
  "news": [
   {
+   "ts": 1796943925,
+   "date": "Dec 10",
+   "type": "Gametime",
+   "title": "Gametime: Tampa Bay Buccaneers vs Las Vegas Raiders",
+   "body": "Week 6 kicks off Dec 10 · 8:30 PM CT."
+  },
+  {
    "ts": 1796937845,
    "date": "Dec 10",
    "type": "Signing",
@@ -1958,16 +1965,9 @@
    "type": "Release",
    "title": "Release: Elijahfanspys2 · Los Angeles Rams",
    "body": "Elijahfanspys2 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796861329,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: kconight1 · Los Angeles Rams",
-   "body": "kconight1 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T22:59:25+00:00"
+ "updated": "2026-12-10T23:05:25+00:00"
 }
