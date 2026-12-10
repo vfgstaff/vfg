@@ -88,7 +88,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 4,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": "",
-     "display": "mega",
-     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     },
     {
      "name": "XenLorex",
@@ -1365,6 +1358,11 @@
    "discord": "portrayal."
   },
   {
+   "name": "Kindfaze12",
+   "display": "mega",
+   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1596,6 +1594,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796872602,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Kindfaze12 · Carolina Panthers",
+   "body": "Kindfaze12 was released by the Carolina Panthers."
+  },
   {
    "ts": 1796872491,
    "date": "Dec 9",
@@ -2008,16 +2013,9 @@
    "type": "Release",
    "title": "Release: ThebignoobofPVP · Jacksonville Jaguars",
    "body": "ThebignoobofPVP was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774856,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
-   "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T03:14:57+00:00"
+ "updated": "2026-12-10T03:16:57+00:00"
 }
