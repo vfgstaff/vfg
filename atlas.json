@@ -412,38 +412,6 @@
    ]
   },
   {
-   "name": "Los Angeles Rams",
-   "color": "#003594",
-   "owner": "benmosetablet",
-   "user": "",
-   "roster": 3,
-   "w": 3,
-   "l": 1,
-   "players": [
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "FO",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "realaimbxtter",
-     "user": "",
-     "role": "",
-     "display": "silver",
-     "discord": "silver"
-    },
-    {
-     "name": "AdoIescenes",
-     "user": "",
-     "role": "",
-     "display": "Mek",
-     "discord": "ｍｅｋ"
-    }
-   ]
-  },
-  {
    "name": "New England Patriots",
    "color": "#002244",
    "owner": "THE Fl Hero",
@@ -1172,6 +1140,11 @@
    "discord": "Ace"
   },
   {
+   "name": "AdoIescenes",
+   "display": "Mek",
+   "discord": "ｍｅｋ"
+  },
+  {
    "name": "Ady_WRLD",
    "display": "adyy",
    "discord": "adyy"
@@ -1225,6 +1198,11 @@
    "name": "Bdawg4lifee10",
    "display": "draco",
    "discord": "draco"
+  },
+  {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
   },
   {
    "name": "BepdidntTan",
@@ -1517,6 +1495,11 @@
    "discord": "⃟"
   },
   {
+   "name": "realaimbxtter",
+   "display": "silver",
+   "discord": "silver"
+  },
+  {
    "name": "Rob_thundercat",
    "display": "wsper",
    "discord": "wsper (2015 is not when i born)"
@@ -1613,6 +1596,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796864604,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: AdoIescenes · Los Angeles Rams",
+   "body": "AdoIescenes was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1796864604,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: realaimbxtter · Los Angeles Rams",
+   "body": "realaimbxtter was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1796864604,
+   "date": "Dec 9",
+   "type": "Franchise",
+   "title": "Los Angeles Rams disbanded",
+   "body": "The Los Angeles Rams franchise was disbanded."
+  },
   {
    "ts": 1796863927,
    "date": "Dec 9",
@@ -2011,30 +2015,9 @@
    "type": "Signing",
    "title": "Signing: BigGbossMoney543 · Cleveland Browns",
    "body": "BigGbossMoney543 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796765986,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: mueranger21 · Cleveland Browns",
-   "body": "mueranger21 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796762077,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: Qd_zUUe · Tampa Bay Buccaneers",
-   "body": "Qd_zUUe signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796754845,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: kconight1 · Los Angeles Rams",
-   "body": "kconight1 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T00:52:57+00:00"
+ "updated": "2026-12-10T01:03:33+00:00"
 }
