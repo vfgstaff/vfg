@@ -354,13 +354,6 @@
      "discord": "Yh"
     },
     {
-     "name": "fwly",
-     "user": "",
-     "role": "",
-     "display": "zenko",
-     "discord": "zenko"
-    },
-    {
      "name": "armaanini",
      "user": "",
      "role": "",
@@ -394,6 +387,13 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
     }
    ]
   },
@@ -1195,11 +1195,6 @@
    "discord": "Nova"
   },
   {
-   "name": "Diztancedd",
-   "display": "NOVA",
-   "discord": "ᴰᶻ"
-  },
-  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -1218,6 +1213,11 @@
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
+  },
+  {
+   "name": "fwly",
+   "display": "zenko",
+   "discord": "zenko"
   },
   {
    "name": "gorilla9quanquan",
@@ -1561,6 +1561,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796876406,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: Diztancedd · New England Patriots",
+   "body": "Diztancedd signed with the New England Patriots."
+  },
+  {
+   "ts": 1796876386,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: fwly · New England Patriots",
+   "body": "fwly was released by the New England Patriots."
+  },
   {
    "ts": 1796875899,
    "date": "Dec 9",
@@ -1966,23 +1980,9 @@
    "type": "Demand",
    "title": "Demand: tinu · Philadelphia Eagles",
    "body": "tinu demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796793925,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: tinu · Philadelphia Eagles",
-   "body": "tinu signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796792290,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: Jayjay655778 · Tampa Bay Buccaneers",
-   "body": "Jayjay655778 was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:13:25+00:00"
+ "updated": "2026-12-10T04:21:25+00:00"
 }
