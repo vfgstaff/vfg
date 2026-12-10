@@ -402,7 +402,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 1,
    "players": [
@@ -482,13 +482,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   },
@@ -608,7 +601,7 @@
      "user": "",
      "role": "",
      "display": "Noble_spook",
-     "discord": "GTR_Spook"
+     "discord": "Spook"
     },
     {
      "name": "Jiggletron05",
@@ -1410,6 +1403,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1546,6 +1544,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796945588,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: rxhlurx · Philadelphia Eagles",
+   "body": "rxhlurx was released by the Philadelphia Eagles."
+  },
   {
    "ts": 1796944587,
    "date": "Dec 10",
@@ -1958,16 +1963,9 @@
    "type": "Franchise",
    "title": "Los Angeles Rams disbanded",
    "body": "The Los Angeles Rams franchise was disbanded."
-  },
-  {
-   "ts": 1796863927,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Atlanta Falcons",
-   "body": "xXGamingwitAustinXx signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-10T23:17:58+00:00"
+ "updated": "2026-12-10T23:33:58+00:00"
 }
