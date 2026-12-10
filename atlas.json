@@ -409,7 +409,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 1,
    "players": [
@@ -461,13 +461,6 @@
      "role": "",
      "display": "Dpt_Eli",
      "discord": "Dpt_eli"
-    },
-    {
-     "name": "kconight1",
-     "user": "",
-     "role": "",
-     "display": "Sin",
-     "discord": "FATYY"
     }
    ]
   },
@@ -1398,6 +1391,11 @@
    "discord": "heal my height"
   },
   {
+   "name": "kconight1",
+   "display": "Sin",
+   "discord": "FATYY"
+  },
+  {
    "name": "kfwuoqgoqug",
    "display": "The answer",
    "discord": "SupaDupaTroopa"
@@ -1619,6 +1617,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796861329,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: kconight1 · Los Angeles Rams",
+   "body": "kconight1 was released by the Los Angeles Rams."
+  },
   {
    "ts": 1796855549,
    "date": "Dec 9",
@@ -2031,16 +2036,9 @@
    "type": "Release",
    "title": "Release: 13400asriel · Buffalo Bills",
    "body": "13400asriel was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1796738850,
-   "date": "Dec 8",
-   "type": "Franchise",
-   "title": "Buffalo Bills disbanded",
-   "body": "The Buffalo Bills franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-09T23:58:57+00:00"
+ "updated": "2026-12-10T00:08:57+00:00"
 }
