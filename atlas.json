@@ -194,7 +194,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -267,13 +267,6 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "Kindfaze12",
@@ -1385,11 +1378,6 @@
    "discord": "q3"
   },
   {
-   "name": "Qd_zUUe",
-   "display": "neo",
-   "discord": "neojure"
-  },
-  {
    "name": "Qpka61",
    "display": "meonster",
    "discord": "⃟"
@@ -1485,6 +1473,11 @@
    "discord": "denim"
   },
   {
+   "name": "Tranxction",
+   "display": "WhyMe",
+   "discord": "WhyMe"
+  },
+  {
    "name": "tuvulia",
    "display": "tuvulia",
    "discord": "monclair"
@@ -1508,6 +1501,11 @@
    "name": "vTether",
    "display": "drk",
    "discord": "Sorryforyourloss"
+  },
+  {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
   },
   {
    "name": "XenLorex",
@@ -1546,6 +1544,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796944040,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: wasoofs · Las Vegas Raiders",
+   "body": "wasoofs was released by the Las Vegas Raiders."
+  },
   {
    "ts": 1796943957,
    "date": "Dec 10",
@@ -1958,16 +1963,9 @@
    "type": "Release",
    "title": "Release: 123Dontmindme12 · Los Angeles Rams",
    "body": "123Dontmindme12 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796861375,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: tryme236 · Los Angeles Rams",
-   "body": "tryme236 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-10T23:05:58+00:00"
+ "api": "https://holes-paragraph-release-finding.trycloudflare.com",
+ "updated": "2026-12-10T23:07:58+00:00"
 }
