@@ -357,18 +357,18 @@
      "discord": "vajy"
     },
     {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB"
-    },
-    {
      "name": "Eli6is",
      "user": "",
      "role": "",
      "display": "the booler",
      "discord": "barney"
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": "",
+     "display": "mega",
+     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     }
    ]
   },
@@ -1358,11 +1358,6 @@
    "discord": "portrayal."
   },
   {
-   "name": "Kindfaze12",
-   "display": "mega",
-   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1568,6 +1563,11 @@
    "discord": "Toss Fart And Pray"
   },
   {
+   "name": "Txulps",
+   "display": "Zonexrevamp",
+   "discord": "zonexGB"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1594,6 +1594,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796872724,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: Kindfaze12 · Las Vegas Raiders",
+   "body": "Kindfaze12 signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796872696,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Txulps · Las Vegas Raiders",
+   "body": "Txulps was released by the Las Vegas Raiders."
+  },
   {
    "ts": 1796872602,
    "date": "Dec 9",
@@ -1999,23 +2013,9 @@
    "type": "Release",
    "title": "Release: silentvetements · Jacksonville Jaguars",
    "body": "silentvetements was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774892,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: PentUpSorrow · Cleveland Browns",
-   "body": "PentUpSorrow was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1796774877,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: ThebignoobofPVP · Jacksonville Jaguars",
-   "body": "ThebignoobofPVP was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T03:16:57+00:00"
+ "updated": "2026-12-10T03:18:57+00:00"
 }
