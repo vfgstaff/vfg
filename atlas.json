@@ -206,6 +206,13 @@
      "discord": "Lefupajames"
     },
     {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "GM",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
+    },
+    {
      "name": "MundoAlex08",
      "user": "",
      "role": "HC",
@@ -232,13 +239,6 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
     },
     {
      "name": "prevested",
@@ -1562,6 +1562,13 @@
  ],
  "news": [
   {
+   "ts": 1796873655,
+   "date": "Dec 9",
+   "type": "Promotion",
+   "title": "Promotion: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 was named General Manager of the Las Vegas Raiders."
+  },
+  {
    "ts": 1796873097,
    "date": "Dec 9",
    "type": "Demand",
@@ -1973,16 +1980,9 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · San Francisco 49ers",
    "body": "Wifebxater signed with the San Francisco 49ers."
-  },
-  {
-   "ts": 1796776182,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: Dudes_DaGoat72 · San Francisco 49ers",
-   "body": "Dudes_DaGoat72 was released by the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T03:31:25+00:00"
+ "updated": "2026-12-10T03:35:25+00:00"
 }
