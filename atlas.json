@@ -409,7 +409,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 4,
+   "roster": 3,
    "w": 3,
    "l": 1,
    "players": [
@@ -433,13 +433,6 @@
      "role": "",
      "display": "Mek",
      "discord": "ｍｅｋ"
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
     }
    ]
   },
@@ -1595,6 +1588,11 @@
    "discord": "Løst"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1611,6 +1609,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796861461,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: xXGamingwitAustinXx · Los Angeles Rams",
+   "body": "xXGamingwitAustinXx was released by the Los Angeles Rams."
+  },
   {
    "ts": 1796861407,
    "date": "Dec 9",
@@ -2023,16 +2028,9 @@
    "type": "Signing",
    "title": "Signing: the_Flashkidr · Jacksonville Jaguars",
    "body": "the_Flashkidr signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796749811,
-   "date": "Dec 8",
-   "type": "Final",
-   "title": "Final: Miami Dolphins 0-21 Green Bay Packers",
-   "body": "Week 3. The Green Bay Packers win."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T00:10:57+00:00"
+ "updated": "2026-12-10T00:12:57+00:00"
 }
