@@ -81,7 +81,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "bIassic",
      "discord": "bossupppp"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Void"
     },
     {
      "name": "starboycreed123",
@@ -1550,6 +1543,11 @@
    "discord": "rhory dingleberry"
   },
   {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Void"
+  },
+  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -1561,6 +1559,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796875010,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Zazbug59 · Cleveland Browns",
+   "body": "Zazbug59 was released by the Cleveland Browns."
+  },
   {
    "ts": 1796874535,
    "date": "Dec 9",
@@ -1973,16 +1978,9 @@
    "type": "Signing",
    "title": "Signing: Limitless · Tampa Bay Buccaneers",
    "body": "Limitless signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796779139,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: hrzu · Carolina Panthers",
-   "body": "hrzu signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T03:49:25+00:00"
+ "updated": "2026-12-10T03:57:25+00:00"
 }
