@@ -307,7 +307,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 2,
    "players": [
@@ -387,6 +387,13 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "Bestwillwillpebblerwebblerbubuh"
     }
    ]
   },
@@ -1518,11 +1525,6 @@
    "discord": "X2Jay"
   },
   {
-   "name": "vBestwill",
-   "display": "Bestwill",
-   "discord": "Bestwillwillpebblerwebblerbubuh"
-  },
-  {
    "name": "veMir",
    "display": "mirmir",
    "discord": "mirmir"
@@ -1574,6 +1576,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796918669,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: vBestwill · New England Patriots",
+   "body": "vBestwill signed with the New England Patriots."
+  },
   {
    "ts": 1796917757,
    "date": "Dec 10",
@@ -1986,16 +1995,9 @@
    "type": "Release",
    "title": "Release: 47stars · Los Angeles Rams",
    "body": "47stars was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796837197,
-   "date": "Dec 9",
-   "type": "Suspension",
-   "title": "Suspension: fakez_2x",
-   "body": "fakez_2x was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T15:49:25+00:00"
+ "updated": "2026-12-10T16:05:27+00:00"
 }
