@@ -578,7 +578,7 @@
    "color": "#D50A0A",
    "owner": "Tranxction",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -588,13 +588,6 @@
      "role": "FO",
      "display": "WhyMe",
      "discord": "WhyMe"
-    },
-    {
-     "name": "Qd_zUUe",
-     "user": "",
-     "role": "GM",
-     "display": "neo",
-     "discord": "neo"
     },
     {
      "name": "FreezeMud",
@@ -1405,6 +1398,11 @@
    "discord": "q3"
   },
   {
+   "name": "Qd_zUUe",
+   "display": "neo",
+   "discord": "neo"
+  },
+  {
    "name": "Qpka61",
    "display": "meonster",
    "discord": "⃟"
@@ -1576,6 +1574,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796917757,
+   "date": "Dec 10",
+   "type": "Demand",
+   "title": "Demand: Qd_zUUe · Tampa Bay Buccaneers",
+   "body": "Qd_zUUe demanded out of the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796907182,
    "date": "Dec 10",
@@ -1988,16 +1993,9 @@
    "type": "Suspension",
    "title": "Suspension: fakez_2x",
    "body": "fakez_2x was suspended indefinitely."
-  },
-  {
-   "ts": 1796835701,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: tinu · New England Patriots",
-   "body": "tinu signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T15:33:25+00:00"
+ "updated": "2026-12-10T15:49:25+00:00"
 }
