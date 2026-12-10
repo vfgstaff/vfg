@@ -84,87 +84,6 @@
    ]
   },
   {
-   "name": "Carolina Panthers",
-   "color": "#0085CA",
-   "owner": "zupmuk",
-   "user": "",
-   "roster": 10,
-   "w": 2,
-   "l": 4,
-   "players": [
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "FO",
-     "display": "alam",
-     "discord": "ali"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "HC",
-     "display": "mirmir",
-     "discord": "mirmir"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
-    },
-    {
-     "name": "zerofearzzz7",
-     "user": "",
-     "role": "",
-     "display": "jgkdfapwpqzz",
-     "discord": "apolo"
-    },
-    {
-     "name": "Deadgoofys9",
-     "user": "",
-     "role": "",
-     "display": "chucky",
-     "discord": "chucky"
-    },
-    {
-     "name": "Binarytoucher",
-     "user": "",
-     "role": "",
-     "display": "Binarytoucher",
-     "discord": "Robert"
-    },
-    {
-     "name": "tuvulia",
-     "user": "",
-     "role": "",
-     "display": "tuvulia",
-     "discord": "monclair"
-    },
-    {
-     "name": "hrzu",
-     "user": "",
-     "role": "",
-     "display": "ready rightnauh",
-     "discord": "hrzu"
-    }
-   ]
-  },
-  {
    "name": "Cleveland Browns",
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
@@ -1198,6 +1117,11 @@
    "discord": "^"
   },
   {
+   "name": "Binarytoucher",
+   "display": "Binarytoucher",
+   "discord": "Robert"
+  },
+  {
    "name": "Boogiedownjayy",
    "display": "Lynx",
    "discord": "Lynx"
@@ -1258,6 +1182,11 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
+   "name": "Deadgoofys9",
+   "display": "chucky",
+   "discord": "chucky"
+  },
+  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1306,6 +1235,11 @@
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
+  },
+  {
+   "name": "hrzu",
+   "display": "ready rightnauh",
+   "discord": "hrzu"
   },
   {
    "name": "iinexistence",
@@ -1493,6 +1427,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1563,6 +1502,11 @@
    "discord": "Toss Fart And Pray"
   },
   {
+   "name": "tuvulia",
+   "display": "tuvulia",
+   "discord": "monclair"
+  },
+  {
    "name": "Txulps",
    "display": "Zonexrevamp",
    "discord": "zonexGB"
@@ -1573,9 +1517,24 @@
    "discord": "X2Jay"
   },
   {
+   "name": "veMir",
+   "display": "mirmir",
+   "discord": "mirmir"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
+  },
+  {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
+   "name": "XenLorex",
+   "display": "SK Xen",
+   "discord": "xen"
   },
   {
    "name": "Ybxkame",
@@ -1591,9 +1550,89 @@
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
+  },
+  {
+   "name": "zerofearzzz7",
+   "display": "jgkdfapwpqzz",
+   "discord": "apolo"
+  },
+  {
+   "name": "zupmuk",
+   "display": "alam",
+   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: hrzu · Carolina Panthers",
+   "body": "hrzu was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: tuvulia · Carolina Panthers",
+   "body": "tuvulia was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Binarytoucher · Carolina Panthers",
+   "body": "Binarytoucher was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Deadgoofys9 · Carolina Panthers",
+   "body": "Deadgoofys9 was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: zerofearzzz7 · Carolina Panthers",
+   "body": "zerofearzzz7 was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: rxhlurx · Carolina Panthers",
+   "body": "rxhlurx was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: XenLorex · Carolina Panthers",
+   "body": "XenLorex was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: veMir · Carolina Panthers",
+   "body": "veMir was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: wasoofs · Carolina Panthers",
+   "body": "wasoofs was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1796872831,
+   "date": "Dec 9",
+   "type": "Franchise",
+   "title": "Carolina Panthers disbanded",
+   "body": "The Carolina Panthers franchise was disbanded."
+  },
   {
    "ts": 1796872724,
    "date": "Dec 9",
@@ -1943,79 +1982,9 @@
    "type": "Promotion",
    "title": "Promotion: Qd_zUUe · Tampa Bay Buccaneers",
    "body": "Qd_zUUe was named General Manager of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796775823,
-   "date": "Dec 8",
-   "type": "Promotion",
-   "title": "Promotion: Awesome635635 · Cleveland Browns",
-   "body": "Awesome635635 was named General Manager of the Cleveland Browns."
-  },
-  {
-   "ts": 1796775817,
-   "date": "Dec 8",
-   "type": "Promotion",
-   "title": "Promotion: Marsh1180 · Cleveland Browns",
-   "body": "Marsh1180 was named Head Coach of the Cleveland Browns."
-  },
-  {
-   "ts": 1796775771,
-   "date": "Dec 8",
-   "type": "Promotion",
-   "title": "Promotion: Marsh1180 · Cleveland Browns",
-   "body": "Marsh1180 was named General Manager of the Cleveland Browns."
-  },
-  {
-   "ts": 1796775729,
-   "date": "Dec 8",
-   "type": "Gametime",
-   "title": "Gametime: San Francisco 49ers vs Carolina Panthers",
-   "body": "Week 5 kicks off Dec 8 · 7:00 PM CT."
-  },
-  {
-   "ts": 1796775097,
-   "date": "Dec 8",
-   "type": "Final",
-   "title": "Final: Jacksonville Jaguars 0-1 New England Patriots",
-   "body": "Week 6. The New England Patriots win."
-  },
-  {
-   "ts": 1796775096,
-   "date": "Dec 8",
-   "type": "Final",
-   "title": "Final: Jacksonville Jaguars 0-1 Tampa Bay Buccaneers",
-   "body": "Week 5. The Tampa Bay Buccaneers win."
-  },
-  {
-   "ts": 1796775094,
-   "date": "Dec 8",
-   "type": "Final",
-   "title": "Final: Los Angeles Rams 1-0 Jacksonville Jaguars",
-   "body": "Week 4. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1796774964,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: Desiredbottega · Jacksonville Jaguars",
-   "body": "Desiredbottega was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774938,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: 3kFlyShrimp · Jacksonville Jaguars",
-   "body": "3kFlyShrimp was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774930,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: silentvetements · Jacksonville Jaguars",
-   "body": "silentvetements was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T03:18:57+00:00"
+ "updated": "2026-12-10T03:20:57+00:00"
 }
