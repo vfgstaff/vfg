@@ -90,7 +90,7 @@
    "user": "",
    "roster": 12,
    "w": 2,
-   "l": 3,
+   "l": 4,
    "players": [
     {
      "name": "zupmuk",
@@ -512,7 +512,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 10,
-   "w": 4,
+   "w": 5,
    "l": 1,
    "players": [
     {
@@ -1059,8 +1059,8 @@
    "date": "Dec 9 · 8:00 PM CT",
    "away": "Carolina Panthers",
    "home": "Philadelphia Eagles",
-   "as": "",
-   "hs": ""
+   "as": 57,
+   "hs": 60
   },
   {
    "id": 56,
@@ -1597,6 +1597,13 @@
  ],
  "news": [
   {
+   "ts": 1796872256,
+   "date": "Dec 9",
+   "type": "Final",
+   "title": "Final: Carolina Panthers 57-60 Philadelphia Eagles",
+   "body": "Week 6. The Philadelphia Eagles win."
+  },
+  {
    "ts": 1796871179,
    "date": "Dec 9",
    "type": "Signing",
@@ -1714,13 +1721,6 @@
    "type": "Signing",
    "title": "Signing: STAGED60 · Tampa Bay Buccaneers",
    "body": "STAGED60 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796853629,
-   "date": "Dec 9",
-   "type": "Gametime",
-   "title": "Gametime: Carolina Panthers vs Philadelphia Eagles",
-   "body": "Week 6 kicks off Dec 9 · 8:00 PM CT."
   },
   {
    "ts": 1796851621,
@@ -2019,5 +2019,5 @@
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T02:54:57+00:00"
+ "updated": "2026-12-10T03:10:57+00:00"
 }
