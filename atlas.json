@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 4,
    "l": 1,
    "players": [
@@ -66,13 +66,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "Diztancedd",
-     "user": "",
-     "role": "",
-     "display": "NOVA",
-     "discord": "ᴰᶻ"
     }
    ]
   },
@@ -1193,6 +1186,11 @@
    "discord": "Nova"
   },
   {
+   "name": "Diztancedd",
+   "display": "NOVA",
+   "discord": "ᴰᶻ"
+  },
+  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -1559,6 +1557,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796875287,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1796875010,
    "date": "Dec 9",
@@ -1971,16 +1976,9 @@
    "type": "Signing",
    "title": "Signing: 2gsoftren · Philadelphia Eagles",
    "body": "2gsoftren signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796782693,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: Limitless · Tampa Bay Buccaneers",
-   "body": "Limitless signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T03:57:25+00:00"
+ "updated": "2026-12-10T04:03:25+00:00"
 }
