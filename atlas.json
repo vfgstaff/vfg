@@ -88,7 +88,7 @@
    "color": "#0085CA",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 4,
    "players": [
@@ -126,13 +126,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     },
     {
      "name": "rxhlurx",
@@ -296,7 +289,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -376,6 +369,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "",
+     "display": "the booler",
+     "discord": "barney"
     }
    ]
   },
@@ -1597,6 +1597,20 @@
  ],
  "news": [
   {
+   "ts": 1796872491,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Las Vegas Raiders",
+   "body": "Eli6is signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796872434,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Eli6is · Carolina Panthers",
+   "body": "Eli6is was released by the Carolina Panthers."
+  },
+  {
    "ts": 1796872256,
    "date": "Dec 9",
    "type": "Final",
@@ -2001,23 +2015,9 @@
    "type": "Release",
    "title": "Release: Mr_noobtotw · Jacksonville Jaguars",
    "body": "Mr_noobtotw was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774737,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: we_lovebaconzz · Jacksonville Jaguars",
-   "body": "we_lovebaconzz was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796774500,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: we_lovebaconzz · Jacksonville Jaguars",
-   "body": "we_lovebaconzz signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T03:10:57+00:00"
+ "updated": "2026-12-10T03:14:57+00:00"
 }
