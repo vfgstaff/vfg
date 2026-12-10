@@ -361,13 +361,6 @@
      "discord": "armaanini"
     },
     {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
-    },
-    {
      "name": "hiiiii074",
      "user": "",
      "role": "",
@@ -394,6 +387,13 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "",
+     "display": "mirmir",
+     "discord": "mirmir"
     }
    ]
   },
@@ -1485,6 +1485,11 @@
    "discord": "greatpower"
   },
   {
+   "name": "tinu",
+   "display": "tinu",
+   "discord": "Tinu"
+  },
+  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1513,11 +1518,6 @@
    "name": "vBestwill",
    "display": "Bestwill",
    "discord": "Bestwillwillpebblerwebblerbubuh"
-  },
-  {
-   "name": "veMir",
-   "display": "mirmir",
-   "discord": "mirmir"
   },
   {
    "name": "VividExplorer3541",
@@ -1561,6 +1561,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796876708,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: veMir · New England Patriots",
+   "body": "veMir signed with the New England Patriots."
+  },
+  {
+   "ts": 1796876621,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: tinu · New England Patriots",
+   "body": "tinu was released by the New England Patriots."
+  },
   {
    "ts": 1796876406,
    "date": "Dec 9",
@@ -1966,23 +1980,9 @@
    "type": "Signing",
    "title": "Signing: deadlywombat4 · Tampa Bay Buccaneers",
    "body": "deadlywombat4 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796796292,
-   "date": "Dec 9",
-   "type": "Final",
-   "title": "Final: Atlanta Falcons 1-0 New England Patriots",
-   "body": "Week 4. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1796794235,
-   "date": "Dec 8",
-   "type": "Demand",
-   "title": "Demand: tinu · Philadelphia Eagles",
-   "body": "tinu demanded out of the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:23:25+00:00"
+ "updated": "2026-12-10T04:25:25+00:00"
 }
