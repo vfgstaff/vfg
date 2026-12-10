@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 4,
    "l": 1,
    "players": [
@@ -59,6 +59,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "fwly",
+     "user": "",
+     "role": "",
+     "display": "zenko",
+     "discord": "zenko"
     }
    ]
   },
@@ -931,7 +938,7 @@
   {
    "id": 54,
    "week": 6,
-   "date": "By Dec 11",
+   "date": "Dec 10 · 9:00 PM CT",
    "away": "Cleveland Browns",
    "home": "Atlanta Falcons",
    "as": "",
@@ -1192,11 +1199,6 @@
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
-  },
-  {
-   "name": "fwly",
-   "display": "zenko",
-   "discord": "zenko"
   },
   {
    "name": "gorilla9quanquan",
@@ -1545,6 +1547,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796932885,
+   "date": "Dec 10",
+   "type": "Gametime",
+   "title": "Gametime: Cleveland Browns vs Atlanta Falcons",
+   "body": "Week 6 kicks off Dec 10 · 9:00 PM CT."
+  },
+  {
+   "ts": 1796932850,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: fwly · Atlanta Falcons",
+   "body": "fwly signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796918669,
    "date": "Dec 10",
@@ -1950,23 +1966,9 @@
    "type": "Signing",
    "title": "Signing: hiiiii074 · New England Patriots",
    "body": "hiiiii074 signed with the New England Patriots."
-  },
-  {
-   "ts": 1796849632,
-   "date": "Dec 9",
-   "type": "Demand",
-   "title": "Demand: hiiiii074 · Los Angeles Rams",
-   "body": "hiiiii074 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1796849623,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: 47stars · Los Angeles Rams",
-   "body": "47stars was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T19:51:25+00:00"
+ "updated": "2026-12-10T20:01:26+00:00"
 }
