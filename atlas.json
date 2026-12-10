@@ -504,7 +504,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 1,
    "players": [
@@ -542,13 +542,6 @@
      "role": "",
      "display": "GTR_wraith",
      "discord": "Wraburger"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "LMXZC2",
@@ -2019,5 +2012,5 @@
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T02:26:57+00:00"
+ "updated": "2026-12-10T02:40:57+00:00"
 }
