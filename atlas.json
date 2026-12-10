@@ -287,18 +287,18 @@
      "discord": "lazar"
     },
     {
+     "name": "mueranger21",
+     "user": "",
+     "role": "GM",
+     "display": "mueranger21",
+     "discord": "Crado"
+    },
+    {
      "name": "the_Flashkidr",
      "user": "",
      "role": "",
      "display": "bently",
      "discord": "Uzamaki😴"
-    },
-    {
-     "name": "mueranger21",
-     "user": "",
-     "role": "",
-     "display": "mueranger21",
-     "discord": "Crado"
     }
    ]
   },
@@ -1562,6 +1562,13 @@
  ],
  "news": [
   {
+   "ts": 1796875835,
+   "date": "Dec 9",
+   "type": "Promotion",
+   "title": "Promotion: mueranger21 · Los Angeles Chargers",
+   "body": "mueranger21 was named General Manager of the Los Angeles Chargers."
+  },
+  {
    "ts": 1796875759,
    "date": "Dec 9",
    "type": "Signing",
@@ -1973,16 +1980,9 @@
    "type": "Signing",
    "title": "Signing: the_Flashkidr · Los Angeles Chargers",
    "body": "the_Flashkidr signed with the Los Angeles Chargers."
-  },
-  {
-   "ts": 1796787140,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: mueranger21 · Los Angeles Chargers",
-   "body": "mueranger21 signed with the Los Angeles Chargers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:09:25+00:00"
+ "updated": "2026-12-10T04:11:25+00:00"
 }
