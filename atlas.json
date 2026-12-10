@@ -505,7 +505,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 3,
+   "w": 4,
    "l": 1,
    "players": [
     {
@@ -593,7 +593,7 @@
    "owner": "urcasualplayer0",
    "user": "",
    "roster": 11,
-   "w": 2,
+   "w": 3,
    "l": 2,
    "players": [
     {
@@ -1041,8 +1041,8 @@
    "date": "By Dec 11",
    "away": "Philadelphia Eagles",
    "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 54,
@@ -1086,8 +1086,8 @@
    "date": "By Dec 11",
    "away": "San Francisco 49ers",
    "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   }
  ],
  "playoffs": null,
@@ -1597,6 +1597,20 @@
  ],
  "news": [
   {
+   "ts": 1796868481,
+   "date": "Dec 9",
+   "type": "Final",
+   "title": "Final: San Francisco 49ers 1-0 Los Angeles Rams",
+   "body": "Week 6. The San Francisco 49ers win."
+  },
+  {
+   "ts": 1796868481,
+   "date": "Dec 9",
+   "type": "Final",
+   "title": "Final: Philadelphia Eagles 1-0 Los Angeles Rams",
+   "body": "Week 5. The Philadelphia Eagles win."
+  },
+  {
    "ts": 1796868296,
    "date": "Dec 9",
    "type": "Final",
@@ -2001,23 +2015,9 @@
    "type": "Demand",
    "title": "Demand: mueranger21 · Cleveland Browns",
    "body": "mueranger21 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1796771243,
-   "date": "Dec 8",
-   "type": "Promotion",
-   "title": "Promotion: kAi · Cleveland Browns",
-   "body": "kAi was named Head Coach of the Cleveland Browns."
-  },
-  {
-   "ts": 1796770708,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: V1vuk · San Francisco 49ers",
-   "body": "V1vuk signed with the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T02:04:57+00:00"
+ "updated": "2026-12-10T02:08:01+00:00"
 }
