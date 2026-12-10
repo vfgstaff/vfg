@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 4,
    "l": 1,
    "players": [
@@ -52,13 +52,6 @@
      "role": "",
      "display": "spray",
      "discord": "†"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
     },
     {
      "name": "xXGamingwitAustinXx",
@@ -1987,5 +1980,5 @@
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T18:43:25+00:00"
+ "updated": "2026-12-10T19:05:25+00:00"
 }
