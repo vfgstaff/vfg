@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 4,
    "l": 1,
    "players": [
@@ -52,13 +52,6 @@
      "role": "",
      "display": "spray",
      "discord": "†"
-    },
-    {
-     "name": "snowcutiee0",
-     "user": "",
-     "role": "",
-     "display": "snow",
-     "discord": "snow"
     },
     {
      "name": "Pledgia",
@@ -1457,6 +1450,11 @@
    "discord": "7iinful"
   },
   {
+   "name": "snowcutiee0",
+   "display": "snow",
+   "discord": "snow"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1563,6 +1561,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796873097,
+   "date": "Dec 9",
+   "type": "Demand",
+   "title": "Demand: snowcutiee0 · Atlanta Falcons",
+   "body": "snowcutiee0 demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1796872831,
    "date": "Dec 9",
@@ -1975,16 +1980,9 @@
    "type": "Release",
    "title": "Release: Dudes_DaGoat72 · San Francisco 49ers",
    "body": "Dudes_DaGoat72 was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1796776167,
-   "date": "Dec 8",
-   "type": "Promotion",
-   "title": "Promotion: Qd_zUUe · Tampa Bay Buccaneers",
-   "body": "Qd_zUUe was named General Manager of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
- "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T03:20:57+00:00"
+ "api": "",
+ "updated": "2026-12-10T03:26:28+00:00"
 }
