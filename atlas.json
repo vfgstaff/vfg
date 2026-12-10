@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 0,
    "players": [
@@ -80,6 +80,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
     }
    ]
   },
@@ -1290,11 +1297,6 @@
    "discord": "Nova"
   },
   {
-   "name": "Diztancedd",
-   "display": "NOVA",
-   "discord": "ᴰᶻ"
-  },
-  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -1596,6 +1598,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796867085,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796864604,
    "date": "Dec 9",
@@ -2008,16 +2017,9 @@
    "type": "Release",
    "title": "Release: VividExplorer3541 · San Francisco 49ers",
    "body": "VividExplorer3541 was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1796770530,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Cleveland Browns",
-   "body": "BigGbossMoney543 signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T01:34:57+00:00"
+ "updated": "2026-12-10T01:44:57+00:00"
 }
