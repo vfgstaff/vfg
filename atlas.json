@@ -180,7 +180,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -253,13 +253,6 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": "",
-     "display": "mega",
-     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     },
     {
      "name": "wasoofs",
@@ -1986,5 +1979,5 @@
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:37:26+00:00"
+ "updated": "2026-12-10T05:01:26+00:00"
 }
