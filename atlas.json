@@ -293,7 +293,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 2,
    "players": [
@@ -338,13 +338,6 @@
      "role": "",
      "display": "Miles",
      "discord": "Yh"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "hiiiii074",
@@ -1071,6 +1064,11 @@
    "discord": "anti"
   },
   {
+   "name": "armaanini",
+   "display": "armaanini",
+   "discord": "armaanini"
+  },
+  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -1548,6 +1546,13 @@
  ],
  "news": [
   {
+   "ts": 1796934820,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: armaanini · New England Patriots",
+   "body": "armaanini was released by the New England Patriots."
+  },
+  {
    "ts": 1796932885,
    "date": "Dec 10",
    "type": "Gametime",
@@ -1959,16 +1964,9 @@
    "type": "Demand",
    "title": "Demand: Diztancedd · Los Angeles Rams",
    "body": "Diztancedd demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1796849917,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: hiiiii074 · New England Patriots",
-   "body": "hiiiii074 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T20:33:25+00:00"
+ "updated": "2026-12-10T20:35:25+00:00"
 }
