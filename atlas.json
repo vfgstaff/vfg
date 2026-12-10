@@ -1268,11 +1268,6 @@
    "discord": "SupaDupaTroopa"
   },
   {
-   "name": "kill",
-   "display": "kill",
-   "discord": "portrayal."
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1972,5 +1967,5 @@
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T20:53:25+00:00"
+ "updated": "2026-12-10T21:09:25+00:00"
 }
