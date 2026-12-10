@@ -194,7 +194,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -267,13 +267,6 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": "",
-     "display": "mega",
-     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     },
     {
      "name": "XenLorex",
@@ -1270,6 +1263,11 @@
    "discord": "SupaDupaTroopa"
   },
   {
+   "name": "Kindfaze12",
+   "display": "mega",
+   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1546,6 +1544,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796944495,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: Kindfaze12 · Las Vegas Raiders",
+   "body": "Kindfaze12 was released by the Las Vegas Raiders."
+  },
   {
    "ts": 1796944139,
    "date": "Dec 10",
@@ -1958,16 +1963,9 @@
    "type": "Signing",
    "title": "Signing: 123Dontmindme12 · Tampa Bay Buccaneers",
    "body": "123Dontmindme12 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796861461,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: xXGamingwitAustinXx · Los Angeles Rams",
-   "body": "xXGamingwitAustinXx was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-10T23:09:58+00:00"
+ "updated": "2026-12-10T23:15:58+00:00"
 }
