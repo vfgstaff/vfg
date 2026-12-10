@@ -227,13 +227,6 @@
      "discord": "⃟"
     },
     {
-     "name": "vBestwill",
-     "user": "",
-     "role": "",
-     "display": "Bestwill",
-     "discord": "Bestwillwillpebblerwebblerbubuh"
-    },
-    {
      "name": "Tayyy0009",
      "user": "",
      "role": "",
@@ -281,6 +274,13 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -1515,6 +1515,11 @@
    "discord": "X2Jay"
   },
   {
+   "name": "vBestwill",
+   "display": "Bestwill",
+   "discord": "Bestwillwillpebblerwebblerbubuh"
+  },
+  {
    "name": "veMir",
    "display": "mirmir",
    "discord": "mirmir"
@@ -1523,11 +1528,6 @@
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
-  },
-  {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
   },
   {
    "name": "XenLorex",
@@ -1561,6 +1561,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796874535,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Las Vegas Raiders",
+   "body": "wasoofs signed with the Las Vegas Raiders."
+  },
+  {
+   "ts": 1796874518,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: vBestwill · Las Vegas Raiders",
+   "body": "vBestwill was released by the Las Vegas Raiders."
+  },
   {
    "ts": 1796873655,
    "date": "Dec 9",
@@ -1966,23 +1980,9 @@
    "type": "Signing",
    "title": "Signing: hrzu · Carolina Panthers",
    "body": "hrzu signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796778641,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: tuvulia · Carolina Panthers",
-   "body": "tuvulia signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1796776248,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · San Francisco 49ers",
-   "body": "Wifebxater signed with the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T03:35:25+00:00"
+ "updated": "2026-12-10T03:49:25+00:00"
 }
