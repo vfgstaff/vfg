@@ -402,7 +402,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 12,
    "w": 5,
    "l": 1,
    "players": [
@@ -475,6 +475,20 @@
      "role": "",
      "display": "thebignoobofpvp",
      "discord": "alamsurbantrees"
+    },
+    {
+     "name": "Deadgoofys9",
+     "user": "",
+     "role": "",
+     "display": "chucky",
+     "discord": "chucky"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -1161,11 +1175,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "Deadgoofys9",
-   "display": "chucky",
-   "discord": "chucky"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1411,11 +1420,6 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
-   "name": "rxhlurx",
-   "display": "wisn",
-   "discord": "rahbizzy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1557,6 +1561,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796875759,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · Philadelphia Eagles",
+   "body": "rxhlurx signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796875710,
+   "date": "Dec 9",
+   "type": "Signing",
+   "title": "Signing: Deadgoofys9 · Philadelphia Eagles",
+   "body": "Deadgoofys9 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1796875287,
    "date": "Dec 9",
@@ -1962,23 +1980,9 @@
    "type": "Signing",
    "title": "Signing: mueranger21 · Los Angeles Chargers",
    "body": "mueranger21 signed with the Los Angeles Chargers."
-  },
-  {
-   "ts": 1796787041,
-   "date": "Dec 8",
-   "type": "Franchise",
-   "title": "Los Angeles Chargers claimed",
-   "body": "we_lovebaconzz is the new Franchise Owner of the Los Angeles Chargers."
-  },
-  {
-   "ts": 1796784057,
-   "date": "Dec 8",
-   "type": "Signing",
-   "title": "Signing: 2gsoftren · Philadelphia Eagles",
-   "body": "2gsoftren signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T04:03:25+00:00"
+ "updated": "2026-12-10T04:09:25+00:00"
 }
