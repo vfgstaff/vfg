@@ -194,7 +194,7 @@
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -274,6 +274,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
     }
    ]
   },
@@ -1488,11 +1495,6 @@
    "discord": "monclair"
   },
   {
-   "name": "Txulps",
-   "display": "Zonexrevamp",
-   "discord": "zonexGB"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1544,6 +1546,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796944587,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Txulps · Las Vegas Raiders",
+   "body": "Txulps signed with the Las Vegas Raiders."
+  },
   {
    "ts": 1796944495,
    "date": "Dec 10",
@@ -1956,16 +1965,9 @@
    "type": "Signing",
    "title": "Signing: xXGamingwitAustinXx · Atlanta Falcons",
    "body": "xXGamingwitAustinXx signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796863781,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: 123Dontmindme12 · Tampa Bay Buccaneers",
-   "body": "123Dontmindme12 signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-10T23:15:58+00:00"
+ "updated": "2026-12-10T23:17:58+00:00"
 }
