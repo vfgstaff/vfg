@@ -409,7 +409,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 7,
+   "roster": 4,
    "w": 3,
    "l": 1,
    "players": [
@@ -440,27 +440,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "tryme236",
-     "user": "",
-     "role": "",
-     "display": "FartGB",
-     "discord": "Toss Fart And Pray"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "Elijahfanspys2",
-     "user": "",
-     "role": "",
-     "display": "Dpt_Eli",
-     "discord": "Dpt_eli"
     }
    ]
   },
@@ -1146,6 +1125,11 @@
    "discord": "MsFully"
   },
   {
+   "name": "123Dontmindme12",
+   "display": "Looping",
+   "discord": "Looping"
+  },
+  {
    "name": "13400asriel",
    "display": "TyroneTHE3rd",
    "discord": "Don"
@@ -1339,6 +1323,11 @@
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
+  },
+  {
+   "name": "Elijahfanspys2",
+   "display": "Dpt_Eli",
+   "discord": "Dpt_eli"
   },
   {
    "name": "EthanwitIce",
@@ -1591,6 +1580,11 @@
    "discord": "denim"
   },
   {
+   "name": "tryme236",
+   "display": "FartGB",
+   "discord": "Toss Fart And Pray"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1617,6 +1611,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796861407,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: 123Dontmindme12 · Los Angeles Rams",
+   "body": "123Dontmindme12 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1796861375,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: tryme236 · Los Angeles Rams",
+   "body": "tryme236 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1796861352,
+   "date": "Dec 9",
+   "type": "Release",
+   "title": "Release: Elijahfanspys2 · Los Angeles Rams",
+   "body": "Elijahfanspys2 was released by the Los Angeles Rams."
+  },
   {
    "ts": 1796861329,
    "date": "Dec 9",
@@ -2015,30 +2030,9 @@
    "type": "Final",
    "title": "Final: Miami Dolphins 0-21 Green Bay Packers",
    "body": "Week 3. The Green Bay Packers win."
-  },
-  {
-   "ts": 1796749540,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: tinu · Jacksonville Jaguars",
-   "body": "tinu was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1796738850,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: the_Flashkidr · Buffalo Bills",
-   "body": "the_Flashkidr was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1796738850,
-   "date": "Dec 8",
-   "type": "Release",
-   "title": "Release: 13400asriel · Buffalo Bills",
-   "body": "13400asriel was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://promotion-quote-hall-ready.trycloudflare.com",
- "updated": "2026-12-10T00:08:57+00:00"
+ "updated": "2026-12-10T00:10:57+00:00"
 }
