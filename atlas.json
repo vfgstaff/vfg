@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 4,
    "l": 1,
    "players": [
@@ -66,6 +66,13 @@
      "role": "",
      "display": "zenko",
      "discord": "zenko"
+    },
+    {
+     "name": "iinexistence",
+     "user": "",
+     "role": "",
+     "display": "iinexistence",
+     "discord": "warywase424"
     }
    ]
   },
@@ -1221,11 +1228,6 @@
    "discord": "hrzu"
   },
   {
-   "name": "iinexistence",
-   "display": "iinexistence",
-   "discord": "warywase424"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "leryuk"
@@ -1547,6 +1549,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796935974,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: iinexistence · Atlanta Falcons",
+   "body": "iinexistence signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796935148,
    "date": "Dec 10",
@@ -1959,16 +1968,9 @@
    "type": "Signing",
    "title": "Signing: STAGED60 · Tampa Bay Buccaneers",
    "body": "STAGED60 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796851621,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: 47stars · New England Patriots",
-   "body": "47stars signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://cities-mas-dairy-bristol.trycloudflare.com",
- "updated": "2026-12-10T20:39:25+00:00"
+ "updated": "2026-12-10T20:53:25+00:00"
 }
