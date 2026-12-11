@@ -1252,7 +1252,7 @@
   {
    "name": "Fenterentz",
    "display": "Fenterentz",
-   "discord": "fent"
+   "discord": "pack"
   },
   {
    "name": "FreezeMud",
@@ -1999,5 +1999,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T20:21:05+00:00"
+ "updated": "2026-12-11T20:29:05+00:00"
 }
