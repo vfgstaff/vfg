@@ -300,7 +300,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 2,
    "players": [
@@ -345,13 +345,6 @@
      "role": "",
      "display": "Miles",
      "discord": "Yh"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "47stars",
@@ -1206,6 +1199,11 @@
    "discord": "durpioo"
   },
   {
+   "name": "hiiiii074",
+   "display": "Glo DK",
+   "discord": "DK"
+  },
+  {
    "name": "hrzu",
    "display": "ready rightnauh",
    "discord": "hrzu"
@@ -1542,6 +1540,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796953916,
+   "date": "Dec 10",
+   "type": "Demand",
+   "title": "Demand: hiiiii074 · New England Patriots",
+   "body": "hiiiii074 demanded out of the New England Patriots."
+  },
   {
    "ts": 1796953585,
    "date": "Dec 10",
@@ -1954,13 +1959,6 @@
    "type": "Signing",
    "title": "Signing: benmosetablet · New England Patriots",
    "body": "benmosetablet signed with the New England Patriots."
-  },
-  {
-   "ts": 1796868481,
-   "date": "Dec 9",
-   "type": "Final",
-   "title": "Final: San Francisco 49ers 1-0 Los Angeles Rams",
-   "body": "Week 6. The San Francisco 49ers win."
   }
  ],
  "stream": {
@@ -1969,5 +1967,5 @@
   "at": 1796953604
  },
  "api": "https://winners-monster-resistance-hamilton.trycloudflare.com",
- "updated": "2026-12-11T01:49:43+00:00"
+ "updated": "2026-12-11T01:53:43+00:00"
 }
