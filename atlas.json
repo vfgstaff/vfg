@@ -920,7 +920,7 @@
   {
    "id": 52,
    "week": 5,
-   "date": "Dec 10 · 8:00 PM CT",
+   "date": "Dec 10 · 7:30 PM CT",
    "away": "New England Patriots",
    "home": "Cleveland Browns",
    "as": "",
@@ -1543,6 +1543,13 @@
  ],
  "news": [
   {
+   "ts": 1796952357,
+   "date": "Dec 10",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Cleveland Browns",
+   "body": "Week 5 kicks off Dec 10 · 7:30 PM CT."
+  },
+  {
    "ts": 1796950713,
    "date": "Dec 10",
    "type": "Signing",
@@ -1576,13 +1583,6 @@
    "type": "Release",
    "title": "Release: yunoo_geek · Cleveland Browns",
    "body": "yunoo_geek was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1796945997,
-   "date": "Dec 10",
-   "type": "Gametime",
-   "title": "Gametime: New England Patriots vs Cleveland Browns",
-   "body": "Week 5 kicks off Dec 10 · 8:00 PM CT."
   },
   {
    "ts": 1796945588,
@@ -1965,5 +1965,5 @@
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-11T00:59:58+00:00"
+ "updated": "2026-12-11T01:25:58+00:00"
 }
