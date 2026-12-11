@@ -83,7 +83,7 @@
    "user": "",
    "roster": 12,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "StickyRobertBanks",
@@ -308,7 +308,7 @@
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
    "roster": 11,
-   "w": 3,
+   "w": 4,
    "l": 2,
    "players": [
     {
@@ -930,8 +930,8 @@
    "date": "Dec 10 · 7:30 PM CT",
    "away": "New England Patriots",
    "home": "Cleveland Browns",
-   "as": "",
-   "hs": ""
+   "as": 58,
+   "hs": 18
   },
   {
    "id": 53,
@@ -1545,6 +1545,13 @@
  ],
  "news": [
   {
+   "ts": 1796956905,
+   "date": "Dec 10",
+   "type": "Final",
+   "title": "Final: New England Patriots 58-18 Cleveland Browns",
+   "body": "Week 5. The New England Patriots win."
+  },
+  {
    "ts": 1796956425,
    "date": "Dec 10",
    "type": "Final",
@@ -1578,13 +1585,6 @@
    "type": "Final",
    "title": "Final: San Francisco 49ers 1-0 Carolina Panthers",
    "body": "Week 5. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796952357,
-   "date": "Dec 10",
-   "type": "Gametime",
-   "title": "Gametime: New England Patriots vs Cleveland Browns",
-   "body": "Week 5 kicks off Dec 10 · 7:30 PM CT."
   },
   {
    "ts": 1796950713,
@@ -1971,5 +1971,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T02:33:45+00:00"
+ "updated": "2026-12-11T02:41:46+00:00"
 }
