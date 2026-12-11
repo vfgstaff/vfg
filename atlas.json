@@ -981,7 +981,7 @@
   {
    "id": 70,
    "week": 8,
-   "date": "By Dec 14",
+   "date": "Dec 11 · 9:00 PM CT",
    "away": "San Francisco 49ers",
    "home": "Las Vegas Raiders",
    "as": "",
@@ -1568,6 +1568,13 @@
  ],
  "news": [
   {
+   "ts": 1797032224,
+   "date": "Dec 11",
+   "type": "Gametime",
+   "title": "Gametime: San Francisco 49ers vs Las Vegas Raiders",
+   "body": "Week 8 kicks off Dec 11 · 9:00 PM CT."
+  },
+  {
    "ts": 1797028870,
    "date": "Dec 11",
    "type": "Promotion",
@@ -1979,16 +1986,9 @@
    "type": "Signing",
    "title": "Signing: veMir · New England Patriots",
    "body": "veMir signed with the New England Patriots."
-  },
-  {
-   "ts": 1796876621,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: tinu · New England Patriots",
-   "body": "tinu was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T23:31:05+00:00"
+ "updated": "2026-12-11T23:37:05+00:00"
 }
