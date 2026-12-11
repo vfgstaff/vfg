@@ -388,7 +388,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 1,
    "players": [
@@ -468,6 +468,13 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1014,11 +1021,6 @@
    "discord": "7ktrashio"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1541,6 +1543,13 @@
  ],
  "news": [
   {
+   "ts": 1796955669,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Philadelphia Eagles",
+   "body": "850hitem signed with the Philadelphia Eagles."
+  },
+  {
    "ts": 1796953916,
    "date": "Dec 10",
    "type": "Demand",
@@ -1952,13 +1961,6 @@
    "type": "Final",
    "title": "Final: Carolina Panthers 57-60 Philadelphia Eagles",
    "body": "Week 6. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1796871179,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · New England Patriots",
-   "body": "benmosetablet signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -1967,5 +1969,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T02:07:45+00:00"
+ "updated": "2026-12-11T02:21:46+00:00"
 }
