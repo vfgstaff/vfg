@@ -238,7 +238,7 @@
      "user": "",
      "role": "",
      "display": "warstar",
-     "discord": "war"
+     "discord": "warstar"
     },
     {
      "name": "loc_kk",
@@ -1971,5 +1971,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T02:41:46+00:00"
+ "updated": "2026-12-11T02:59:46+00:00"
 }
