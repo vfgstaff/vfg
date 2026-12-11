@@ -306,24 +306,6 @@
    ]
   },
   {
-   "name": "Los Angeles Chargers",
-   "color": "#0080C6",
-   "owner": "we_lovebaconzz",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "we_lovebaconzz",
-     "user": "",
-     "role": "FO",
-     "display": "lazar",
-     "discord": "lazar"
-    }
-   ]
-  },
-  {
    "name": "New England Patriots",
    "color": "#002244",
    "owner": "THE Fl Hero",
@@ -1007,6 +989,78 @@
    "home": "Los Angeles Rams",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 59,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Atlanta Falcons",
+   "home": "Los Angeles Chargers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 60,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Las Vegas Raiders",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 61,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 62,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Philadelphia Eagles",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 63,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 64,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "New England Patriots",
+   "home": "Los Angeles Chargers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 65,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "Las Vegas Raiders",
+   "home": "Philadelphia Eagles",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 66,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "San Francisco 49ers",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -1524,6 +1578,11 @@
    "discord": "wasef"
   },
   {
+   "name": "we_lovebaconzz",
+   "display": "lazar",
+   "discord": "lazar"
+  },
+  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1550,6 +1609,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796962641,
+   "date": "Dec 10",
+   "type": "Franchise",
+   "title": "Los Angeles Chargers disbanded",
+   "body": "The Los Angeles Chargers franchise was disbanded."
+  },
   {
    "ts": 1796962352,
    "date": "Dec 10",
@@ -1962,13 +2028,6 @@
    "type": "Release",
    "title": "Release: rxhlurx · Carolina Panthers",
    "body": "rxhlurx was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: XenLorex · Carolina Panthers",
-   "body": "XenLorex was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -1977,5 +2036,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T04:13:45+00:00"
+ "updated": "2026-12-11T04:17:24+00:00"
 }
