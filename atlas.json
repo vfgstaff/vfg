@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "rita",
      "discord": "ritas"
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": "",
+     "display": "mega",
+     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     }
    ]
   },
@@ -1272,11 +1279,6 @@
    "discord": "SupaDupaTroopa"
   },
   {
-   "name": "Kindfaze12",
-   "display": "mega",
-   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-  },
-  {
    "name": "king2exclus1ve",
    "display": "king2exclus1ve",
    "discord": "King2exclusive"
@@ -1548,6 +1550,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796962352,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Kindfaze12 · Atlanta Falcons",
+   "body": "Kindfaze12 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796961754,
    "date": "Dec 10",
@@ -1960,13 +1969,6 @@
    "type": "Release",
    "title": "Release: XenLorex · Carolina Panthers",
    "body": "XenLorex was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: veMir · Carolina Panthers",
-   "body": "veMir was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -1975,5 +1977,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T04:03:45+00:00"
+ "updated": "2026-12-11T04:13:45+00:00"
 }
