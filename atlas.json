@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 4,
    "l": 1,
    "players": [
@@ -73,6 +73,13 @@
      "role": "",
      "display": "iinexistence",
      "discord": "warywase424"
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
+     "role": "",
+     "display": "jgkdfapwpqzz",
+     "discord": "apolo"
     }
    ]
   },
@@ -1268,6 +1275,11 @@
    "discord": "King2exclusive"
   },
   {
+   "name": "KingGeoThe30th",
+   "display": "KingGeoThe30th",
+   "discord": "Geo"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1533,17 +1545,19 @@
    "discord": "Void"
   },
   {
-   "name": "zerofearzzz7",
-   "display": "jgkdfapwpqzz",
-   "discord": "apolo"
-  },
-  {
    "name": "zupmuk",
    "display": "alam",
    "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1796957991,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · Atlanta Falcons",
+   "body": "zerofearzzz7 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1796956905,
    "date": "Dec 10",
@@ -1956,13 +1970,6 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Las Vegas Raiders",
    "body": "Eli6is signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796872434,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Eli6is · Carolina Panthers",
-   "body": "Eli6is was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -1971,5 +1978,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T02:59:46+00:00"
+ "updated": "2026-12-11T03:01:45+00:00"
 }
