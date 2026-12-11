@@ -575,6 +575,13 @@
      "discord": "armaanini"
     },
     {
+     "name": "Tranxction",
+     "user": "",
+     "role": "HC",
+     "display": "WhyMe",
+     "discord": "WhyMe"
+    },
+    {
      "name": "Zeus10610",
      "user": "",
      "role": "",
@@ -622,13 +629,6 @@
      "role": "",
      "display": "Epicly",
      "discord": "Mrdirtyboi"
-    },
-    {
-     "name": "Tranxction",
-     "user": "",
-     "role": "",
-     "display": "WhyMe",
-     "discord": "WhyMe"
     },
     {
      "name": "Zazbug59",
@@ -1262,6 +1262,11 @@
    "discord": "fent"
   },
   {
+   "name": "FreezeMud",
+   "display": "creed",
+   "discord": "tee"
+  },
+  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
@@ -1583,6 +1588,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796995541,
+   "date": "Dec 11",
+   "type": "Promotion",
+   "title": "Promotion: Tranxction · Tampa Bay Buccaneers",
+   "body": "Tranxction was named Head Coach of the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796975978,
    "date": "Dec 11",
@@ -1995,16 +2007,9 @@
    "type": "Release",
    "title": "Release: Zazbug59 · Cleveland Browns",
    "body": "Zazbug59 was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1796874535,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Las Vegas Raiders",
-   "body": "wasoofs signed with the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T13:10:44+00:00"
+ "updated": "2026-12-11T13:26:44+00:00"
 }
