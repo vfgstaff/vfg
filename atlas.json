@@ -571,7 +571,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -644,6 +644,13 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "Tranxction",
+     "user": "",
+     "role": "",
+     "display": "WhyMe",
+     "discord": "WhyMe"
     }
    ]
   }
@@ -1249,6 +1256,11 @@
    "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
   },
   {
+   "name": "king2exclus1ve",
+   "display": "king2exclus1ve",
+   "discord": "King2exclusive"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1469,11 +1481,6 @@
    "discord": "denim"
   },
   {
-   "name": "Tranxction",
-   "display": "WhyMe",
-   "discord": "WhyMe"
-  },
-  {
    "name": "tuvulia",
    "display": "tuvulia",
    "discord": "monclair"
@@ -1535,6 +1542,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796950713,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Tranxction · Tampa Bay Buccaneers",
+   "body": "Tranxction signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796950079,
    "date": "Dec 10",
@@ -1947,16 +1961,9 @@
    "type": "Final",
    "title": "Final: Philadelphia Eagles 1-0 Los Angeles Rams",
    "body": "Week 5. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1796868296,
-   "date": "Dec 9",
-   "type": "Final",
-   "title": "Final: Las Vegas Raiders 44-42 Atlanta Falcons",
-   "body": "Week 5. The Las Vegas Raiders win."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-11T00:55:58+00:00"
+ "updated": "2026-12-11T00:59:58+00:00"
 }
