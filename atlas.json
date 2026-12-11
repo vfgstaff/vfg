@@ -470,13 +470,6 @@
      "discord": "Mrcolor-3"
     },
     {
-     "name": "2gsoftren",
-     "user": "",
-     "role": "",
-     "display": "thebignoobofpvp",
-     "discord": "alamsurbantrees"
-    },
-    {
      "name": "Deadgoofys9",
      "user": "",
      "role": "",
@@ -489,6 +482,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "",
+     "display": "tinu",
+     "discord": "Tinu"
     }
    ]
   },
@@ -585,7 +585,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 2,
    "players": [
@@ -630,13 +630,6 @@
      "role": "",
      "display": "Looping",
      "discord": "Looping"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
     },
     {
      "name": "Tripgeekkee",
@@ -1023,6 +1016,11 @@
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
+  },
+  {
+   "name": "2gsoftren",
+   "display": "thebignoobofpvp",
+   "discord": "alamsurbantrees"
   },
   {
    "name": "3slasherjace",
@@ -1547,6 +1545,27 @@
  ],
  "news": [
   {
+   "ts": 1796961417,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: tinu · Philadelphia Eagles",
+   "body": "tinu signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796961399,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: 2gsoftren · Philadelphia Eagles",
+   "body": "2gsoftren was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1796961364,
+   "date": "Dec 10",
+   "type": "Demand",
+   "title": "Demand: tinu · Tampa Bay Buccaneers",
+   "body": "tinu demanded out of the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1796957991,
    "date": "Dec 10",
    "type": "Signing",
@@ -1944,27 +1963,6 @@
    "type": "Signing",
    "title": "Signing: Kindfaze12 · Las Vegas Raiders",
    "body": "Kindfaze12 signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796872696,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Txulps · Las Vegas Raiders",
-   "body": "Txulps was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796872602,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Kindfaze12 · Carolina Panthers",
-   "body": "Kindfaze12 was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872491,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Las Vegas Raiders",
-   "body": "Eli6is signed with the Las Vegas Raiders."
   }
  ],
  "stream": {
@@ -1973,5 +1971,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T03:41:45+00:00"
+ "updated": "2026-12-11T03:57:45+00:00"
 }
