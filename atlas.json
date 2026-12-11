@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 4,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "sploom",
      "discord": "vortex"
+    },
+    {
+     "name": "Rob_thundercat",
+     "user": "",
+     "role": "",
+     "display": "wsper",
+     "discord": "wsper (2015 is not when i born)"
     }
    ]
   },
@@ -1443,11 +1450,6 @@
    "discord": "𝓡𝓮𝓪𝓹𝓮𝓻⭐"
   },
   {
-   "name": "Rob_thundercat",
-   "display": "wsper",
-   "discord": "wsper (2015 is not when i born)"
-  },
-  {
    "name": "rxhlurx",
    "display": "wisn",
    "discord": "rahbizzy"
@@ -1574,6 +1576,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797020415,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: Rob_thundercat · Cleveland Browns",
+   "body": "Rob_thundercat signed with the Cleveland Browns."
+  },
   {
    "ts": 1797018664,
    "date": "Dec 11",
@@ -1986,16 +1995,9 @@
    "type": "Signing",
    "title": "Signing: Deadgoofys9 · Philadelphia Eagles",
    "body": "Deadgoofys9 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796875287,
-   "date": "Dec 9",
-   "type": "Demand",
-   "title": "Demand: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd demanded out of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T19:51:05+00:00"
+ "updated": "2026-12-11T20:21:05+00:00"
 }
