@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
     }
    ]
   },
@@ -1259,11 +1266,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hiiiii074",
-   "display": "Glo DK",
-   "discord": "DK"
-  },
-  {
    "name": "hrzu",
    "display": "ready rightnauh",
    "discord": "hrzu"
@@ -1560,6 +1562,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797028588,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: hiiiii074 · Atlanta Falcons",
+   "body": "hiiiii074 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797028329,
    "date": "Dec 11",
@@ -1972,16 +1981,9 @@
    "type": "Signing",
    "title": "Signing: Diztancedd · New England Patriots",
    "body": "Diztancedd signed with the New England Patriots."
-  },
-  {
-   "ts": 1796876386,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: fwly · New England Patriots",
-   "body": "fwly was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T22:33:05+00:00"
+ "updated": "2026-12-11T22:37:05+00:00"
 }
