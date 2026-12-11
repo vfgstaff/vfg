@@ -292,7 +292,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 2,
    "players": [
@@ -337,13 +337,6 @@
      "role": "",
      "display": "Miles",
      "discord": "Yh"
-    },
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "",
-     "display": "raskal",
-     "discord": "raskal"
     },
     {
      "name": "benmosetablet",
@@ -1067,6 +1060,11 @@
    "discord": "Jace"
   },
   {
+   "name": "47stars",
+   "display": "raskal",
+   "discord": "raskal"
+  },
+  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -1579,6 +1577,13 @@
  ],
  "news": [
   {
+   "ts": 1796963408,
+   "date": "Dec 10",
+   "type": "Demand",
+   "title": "Demand: 47stars · New England Patriots",
+   "body": "47stars demanded out of the New England Patriots."
+  },
+  {
    "ts": 1796962926,
    "date": "Dec 10",
    "type": "Suspension",
@@ -1990,13 +1995,6 @@
    "type": "Release",
    "title": "Release: tuvulia · Carolina Panthers",
    "body": "tuvulia was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Binarytoucher · Carolina Panthers",
-   "body": "Binarytoucher was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -2005,5 +2003,5 @@
   "at": 1796953604
  },
  "api": "https://alarm-reasonable-americans-charged.trycloudflare.com",
- "updated": "2026-12-11T04:23:09+00:00"
+ "updated": "2026-12-11T04:31:09+00:00"
 }
