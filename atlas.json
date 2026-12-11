@@ -961,7 +961,7 @@
   {
    "id": 67,
    "week": 7,
-   "date": "By Dec 14",
+   "date": "Dec 11 · 8:00 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Atlanta Falcons",
    "as": "",
@@ -1575,6 +1575,13 @@
  ],
  "news": [
   {
+   "ts": 1797018664,
+   "date": "Dec 11",
+   "type": "Gametime",
+   "title": "Gametime: Tampa Bay Buccaneers vs Atlanta Falcons",
+   "body": "Week 7 kicks off Dec 11 · 8:00 PM CT."
+  },
+  {
    "ts": 1796995541,
    "date": "Dec 11",
    "type": "Promotion",
@@ -1986,16 +1993,9 @@
    "type": "Demand",
    "title": "Demand: Diztancedd · Atlanta Falcons",
    "body": "Diztancedd demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1796875010,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Zazbug59 · Cleveland Browns",
-   "body": "Zazbug59 was released by the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T19:29:05+00:00"
+ "updated": "2026-12-11T19:51:05+00:00"
 }
