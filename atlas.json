@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "",
+ "series_note": "Series 4 (Weeks 7 and 8) must be played by December 14, 11:59 PM CT.",
  "teams": [
   {
    "name": "Atlanta Falcons",
@@ -971,6 +971,60 @@
    "home": "Los Angeles Rams",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 67,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 68,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "Las Vegas Raiders",
+   "home": "Philadelphia Eagles",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 69,
+   "week": 7,
+   "date": "By Dec 14",
+   "away": "San Francisco 49ers",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 70,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "San Francisco 49ers",
+   "home": "Las Vegas Raiders",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 71,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "Tampa Bay Buccaneers",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 72,
+   "week": 8,
+   "date": "By Dec 14",
+   "away": "Philadelphia Eagles",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -1525,6 +1579,13 @@
  ],
  "news": [
   {
+   "ts": 1796962926,
+   "date": "Dec 10",
+   "type": "Suspension",
+   "title": "Suspension: cangruadkaiTik",
+   "body": "cangruadkaiTik was suspended indefinitely."
+  },
+  {
    "ts": 1796962887,
    "date": "Dec 10",
    "type": "Franchise",
@@ -1936,13 +1997,6 @@
    "type": "Release",
    "title": "Release: Binarytoucher · Carolina Panthers",
    "body": "Binarytoucher was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: Deadgoofys9 · Carolina Panthers",
-   "body": "Deadgoofys9 was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -1951,5 +2005,5 @@
   "at": 1796953604
  },
  "api": "https://alarm-reasonable-americans-charged.trycloudflare.com",
- "updated": "2026-12-11T04:21:31+00:00"
+ "updated": "2026-12-11T04:23:09+00:00"
 }
