@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 4,
    "players": [
@@ -140,13 +140,6 @@
      "role": "",
      "display": "elx",
      "discord": "starboycreed"
-    },
-    {
-     "name": "Gumutic",
-     "user": "",
-     "role": "",
-     "display": "Findsxiix",
-     "discord": "/𝘴𝘪𝘹𝘹𝘹𝘪"
     },
     {
      "name": "Ahmed_Alt17",
@@ -2011,5 +2004,5 @@
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T16:46:44+00:00"
+ "updated": "2026-12-11T16:50:44+00:00"
 }
