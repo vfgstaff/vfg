@@ -318,13 +318,6 @@
      "discord": "pepper"
     },
     {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
-    },
-    {
      "name": "Red123true",
      "user": "",
      "role": "",
@@ -365,6 +358,13 @@
      "role": "",
      "display": "mirmir",
      "discord": "mirmir"
+    },
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "",
+     "display": "alam",
+     "discord": "ali"
     }
    ]
   },
@@ -1215,6 +1215,11 @@
    "discord": "doubled"
   },
   {
+   "name": "destrxyrxd",
+   "display": "Jay",
+   "discord": "desty"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1568,14 +1573,23 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
-  },
-  {
-   "name": "zupmuk",
-   "display": "alam",
-   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1796963546,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: zupmuk · New England Patriots",
+   "body": "zupmuk signed with the New England Patriots."
+  },
+  {
+   "ts": 1796963490,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: destrxyrxd · New England Patriots",
+   "body": "destrxyrxd was released by the New England Patriots."
+  },
   {
    "ts": 1796963408,
    "date": "Dec 10",
@@ -1981,20 +1995,6 @@
    "type": "Demand",
    "title": "Demand: snowcutiee0 · Atlanta Falcons",
    "body": "snowcutiee0 demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: hrzu · Carolina Panthers",
-   "body": "hrzu was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: tuvulia · Carolina Panthers",
-   "body": "tuvulia was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -2003,5 +2003,5 @@
   "at": 1796953604
  },
  "api": "https://alarm-reasonable-americans-charged.trycloudflare.com",
- "updated": "2026-12-11T04:31:09+00:00"
+ "updated": "2026-12-11T04:33:09+00:00"
 }
