@@ -549,7 +549,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 2,
    "players": [
@@ -566,13 +566,6 @@
      "role": "GM",
      "display": "armaanini",
      "discord": "armaanini"
-    },
-    {
-     "name": "Tranxction",
-     "user": "",
-     "role": "HC",
-     "display": "WhyMe",
-     "discord": "WhyMe"
     },
     {
      "name": "Zeus10610",
@@ -2004,5 +1997,5 @@
  ],
  "stream": null,
  "api": "https://arrow-context-continually-sullivan.trycloudflare.com",
- "updated": "2026-12-11T18:51:40+00:00"
+ "updated": "2026-12-11T18:53:40+00:00"
 }
