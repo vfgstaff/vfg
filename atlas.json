@@ -26,6 +26,13 @@
      "discord": "Joel"
     },
     {
+     "name": "wasoofs",
+     "user": "",
+     "role": "HC",
+     "display": "wasef",
+     "discord": "wasef"
+    },
+    {
      "name": "StBreeezy",
      "user": "",
      "role": "",
@@ -80,13 +87,6 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "hiiiii074",
@@ -1563,6 +1563,13 @@
  ],
  "news": [
   {
+   "ts": 1797028870,
+   "date": "Dec 11",
+   "type": "Promotion",
+   "title": "Promotion: wasoofs · Atlanta Falcons",
+   "body": "wasoofs was named Head Coach of the Atlanta Falcons."
+  },
+  {
    "ts": 1797028588,
    "date": "Dec 11",
    "type": "Signing",
@@ -1974,16 +1981,9 @@
    "type": "Release",
    "title": "Release: tinu · New England Patriots",
    "body": "tinu was released by the New England Patriots."
-  },
-  {
-   "ts": 1796876406,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: Diztancedd · New England Patriots",
-   "body": "Diztancedd signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T22:37:05+00:00"
+ "updated": "2026-12-11T22:43:06+00:00"
 }
