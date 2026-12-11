@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "Series 3 (Weeks 5 and 6) must be played by December 11, 11:59 PM CT.",
+ "series_note": "Series 4 (Weeks 7 and 8) must be played by December 14, 11:59 PM CT.",
  "teams": [
   {
    "name": "Atlanta Falcons",
@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 12,
-   "w": 4,
+   "w": 5,
    "l": 1,
    "players": [
     {
@@ -104,7 +104,7 @@
    "user": "",
    "roster": 12,
    "w": 0,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "StickyRobertBanks",
@@ -951,8 +951,8 @@
    "date": "Dec 10 · 9:00 PM CT",
    "away": "Cleveland Browns",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 36,
+   "hs": 62
   },
   {
    "id": 55,
@@ -1610,6 +1610,13 @@
  ],
  "news": [
   {
+   "ts": 1796962665,
+   "date": "Dec 10",
+   "type": "Final",
+   "title": "Final: Cleveland Browns 36-62 Atlanta Falcons",
+   "body": "Week 6. The Atlanta Falcons win."
+  },
+  {
    "ts": 1796962641,
    "date": "Dec 10",
    "type": "Franchise",
@@ -1818,13 +1825,6 @@
    "type": "Release",
    "title": "Release: armaanini · New England Patriots",
    "body": "armaanini was released by the New England Patriots."
-  },
-  {
-   "ts": 1796932885,
-   "date": "Dec 10",
-   "type": "Gametime",
-   "title": "Gametime: Cleveland Browns vs Atlanta Falcons",
-   "body": "Week 6 kicks off Dec 10 · 9:00 PM CT."
   },
   {
    "ts": 1796932850,
@@ -2036,5 +2036,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T04:17:24+00:00"
+ "updated": "2026-12-11T04:17:45+00:00"
 }
