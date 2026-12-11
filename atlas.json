@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 1,
    "players": [
@@ -45,13 +45,6 @@
      "role": "",
      "display": "rose",
      "discord": "rose"
-    },
-    {
-     "name": "Missingspray",
-     "user": "",
-     "role": "",
-     "display": "spray",
-     "discord": "†"
     },
     {
      "name": "xXGamingwitAustinXx",
@@ -1363,6 +1356,11 @@
    "discord": "PRoxY"
   },
   {
+   "name": "Missingspray",
+   "display": "spray",
+   "discord": "†"
+  },
+  {
    "name": "Mochi_isback1",
    "display": "Mochi",
    "discord": "Tobin"
@@ -1569,6 +1567,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797028023,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: Missingspray · Atlanta Falcons",
+   "body": "Missingspray was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797022795,
    "date": "Dec 11",
@@ -1981,16 +1986,9 @@
    "type": "Promotion",
    "title": "Promotion: mueranger21 · Los Angeles Chargers",
    "body": "mueranger21 was named General Manager of the Los Angeles Chargers."
-  },
-  {
-   "ts": 1796875759,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Philadelphia Eagles",
-   "body": "rxhlurx signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T21:59:05+00:00"
+ "updated": "2026-12-11T22:27:05+00:00"
 }
