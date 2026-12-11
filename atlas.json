@@ -26,13 +26,6 @@
      "discord": "Joel"
     },
     {
-     "name": "5A1vS",
-     "user": "",
-     "role": "",
-     "display": "Fylnnlee",
-     "discord": "Flynn"
-    },
-    {
      "name": "StBreeezy",
      "user": "",
      "role": "",
@@ -87,6 +80,13 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -1044,6 +1044,11 @@
    "discord": "raskal"
   },
   {
+   "name": "5A1vS",
+   "display": "Fylnnlee",
+   "discord": "Flynn"
+  },
+  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -1529,11 +1534,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1560,6 +1560,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797028329,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Atlanta Falcons",
+   "body": "wasoofs signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797028311,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: 5A1vS · Atlanta Falcons",
+   "body": "5A1vS was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797028023,
    "date": "Dec 11",
@@ -1965,23 +1979,9 @@
    "type": "Release",
    "title": "Release: fwly · New England Patriots",
    "body": "fwly was released by the New England Patriots."
-  },
-  {
-   "ts": 1796875899,
-   "date": "Dec 9",
-   "type": "Promotion",
-   "title": "Promotion: the_Flashkidr · Los Angeles Chargers",
-   "body": "the_Flashkidr was named Head Coach of the Los Angeles Chargers."
-  },
-  {
-   "ts": 1796875835,
-   "date": "Dec 9",
-   "type": "Promotion",
-   "title": "Promotion: mueranger21 · Los Angeles Chargers",
-   "body": "mueranger21 was named General Manager of the Los Angeles Chargers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T22:31:05+00:00"
+ "updated": "2026-12-11T22:33:05+00:00"
 }
