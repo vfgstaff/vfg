@@ -1425,6 +1425,11 @@
    "discord": "fent"
   },
   {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1576,6 +1581,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796972859,
+   "date": "Dec 11",
+   "type": "Suspension",
+   "title": "Suspension: THE Fl Hero",
+   "body": "THE Fl Hero was suspended indefinitely."
+  },
   {
    "ts": 1796972477,
    "date": "Dec 11",
@@ -1988,16 +2000,9 @@
    "type": "Release",
    "title": "Release: vBestwill · Las Vegas Raiders",
    "body": "vBestwill was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796873655,
-   "date": "Dec 9",
-   "type": "Promotion",
-   "title": "Promotion: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 was named General Manager of the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T07:02:44+00:00"
+ "updated": "2026-12-11T07:08:44+00:00"
 }
