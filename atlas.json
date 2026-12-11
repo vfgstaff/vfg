@@ -556,7 +556,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 2,
    "players": [
@@ -636,6 +636,13 @@
      "role": "",
      "display": "Void",
      "discord": "Void"
+    },
+    {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "",
+     "display": "silver",
+     "discord": "silver"
     }
    ]
   }
@@ -1440,11 +1447,6 @@
    "discord": "⃟"
   },
   {
-   "name": "realaimbxtter",
-   "display": "silver",
-   "discord": "silver"
-  },
-  {
    "name": "Rey2lit3",
    "display": "Reaper",
    "discord": "𝓡𝓮𝓪𝓹𝓮𝓻⭐"
@@ -1581,6 +1583,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796975978,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: realaimbxtter · Tampa Bay Buccaneers",
+   "body": "realaimbxtter signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796972859,
    "date": "Dec 11",
@@ -1993,16 +2002,9 @@
    "type": "Signing",
    "title": "Signing: wasoofs · Las Vegas Raiders",
    "body": "wasoofs signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796874518,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: vBestwill · Las Vegas Raiders",
-   "body": "vBestwill was released by the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T07:40:44+00:00"
+ "updated": "2026-12-11T08:00:44+00:00"
 }
