@@ -1257,6 +1257,11 @@
    "discord": "Chainlux_splashy"
   },
   {
+   "name": "Fenterentz",
+   "display": "Fenterentz",
+   "discord": "fent"
+  },
+  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
@@ -1425,11 +1430,6 @@
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
-  },
-  {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "fent"
   },
   {
    "name": "Pledgia",
@@ -2006,5 +2006,5 @@
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T12:18:44+00:00"
+ "updated": "2026-12-11T12:20:44+00:00"
 }
