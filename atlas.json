@@ -571,7 +571,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 1,
    "players": [
@@ -595,13 +595,6 @@
      "role": "",
      "display": "Zxy",
      "discord": "Zxy"
-    },
-    {
-     "name": "bombird18",
-     "user": "",
-     "role": "",
-     "display": "bombird18",
-     "discord": "bombird18"
     },
     {
      "name": "deadlywombat4",
@@ -1101,6 +1094,11 @@
    "discord": "Robert"
   },
   {
+   "name": "bombird18",
+   "display": "bombird18",
+   "discord": "bombird18"
+  },
+  {
    "name": "Boogiedownjayy",
    "display": "Lynx",
    "discord": "Lynx"
@@ -1543,6 +1541,13 @@
  ],
  "news": [
   {
+   "ts": 1796950079,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: bombird18 · Tampa Bay Buccaneers",
+   "body": "bombird18 was released by the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1796949940,
    "date": "Dec 10",
    "type": "Signing",
@@ -1954,16 +1959,9 @@
    "type": "Final",
    "title": "Final: Las Vegas Raiders 44-42 Atlanta Falcons",
    "body": "Week 5. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1796867509,
-   "date": "Dec 9",
-   "type": "Demand",
-   "title": "Demand: s0whatiffffwe_died · Atlanta Falcons",
-   "body": "s0whatiffffwe_died demanded out of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-11T00:45:58+00:00"
+ "updated": "2026-12-11T00:49:58+00:00"
 }
