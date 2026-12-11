@@ -193,24 +193,6 @@
    ]
   },
   {
-   "name": "Detroit Lions",
-   "color": "#0076B6",
-   "owner": "cangruadkaiTik",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "cangruadkaiTik",
-     "user": "",
-     "role": "FO",
-     "display": "ihyxyris",
-     "discord": "5o5"
-    }
-   ]
-  },
-  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "Nicholas_isback",
@@ -1141,6 +1123,11 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
+   "name": "cangruadkaiTik",
+   "display": "ihyxyris",
+   "discord": "5o5"
+  },
+  {
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
@@ -1537,6 +1524,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796962887,
+   "date": "Dec 10",
+   "type": "Franchise",
+   "title": "Detroit Lions disbanded",
+   "body": "The Detroit Lions franchise was disbanded."
+  },
   {
    "ts": 1796962683,
    "date": "Dec 10",
@@ -1949,13 +1943,6 @@
    "type": "Release",
    "title": "Release: Deadgoofys9 · Carolina Panthers",
    "body": "Deadgoofys9 was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: zerofearzzz7 · Carolina Panthers",
-   "body": "zerofearzzz7 was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -1963,6 +1950,6 @@
   "title": "ohitsmxy - Live on Twitch",
   "at": 1796953604
  },
- "api": "",
- "updated": "2026-12-11T04:19:36+00:00"
+ "api": "https://alarm-reasonable-americans-charged.trycloudflare.com",
+ "updated": "2026-12-11T04:21:31+00:00"
 }
