@@ -484,7 +484,7 @@
    "owner": "urcasualplayer0",
    "user": "",
    "roster": 11,
-   "w": 3,
+   "w": 4,
    "l": 2,
    "players": [
     {
@@ -905,8 +905,8 @@
    "date": "Dec 8 · 7:00 PM CT",
    "away": "San Francisco 49ers",
    "home": "Carolina Panthers",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 51,
@@ -1543,6 +1543,13 @@
  ],
  "news": [
   {
+   "ts": 1796953585,
+   "date": "Dec 10",
+   "type": "Final",
+   "title": "Final: San Francisco 49ers 1-0 Carolina Panthers",
+   "body": "Week 5. The San Francisco 49ers win."
+  },
+  {
    "ts": 1796952357,
    "date": "Dec 10",
    "type": "Gametime",
@@ -1954,16 +1961,9 @@
    "type": "Final",
    "title": "Final: San Francisco 49ers 1-0 Los Angeles Rams",
    "body": "Week 6. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796868481,
-   "date": "Dec 9",
-   "type": "Final",
-   "title": "Final: Philadelphia Eagles 1-0 Los Angeles Rams",
-   "body": "Week 5. The Philadelphia Eagles win."
   }
  ],
  "stream": null,
  "api": "https://persistent-saving-interpretation-mounting.trycloudflare.com",
- "updated": "2026-12-11T01:45:41+00:00"
+ "updated": "2026-12-11T01:46:25+00:00"
 }
