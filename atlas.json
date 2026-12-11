@@ -542,7 +542,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 2,
    "players": [
@@ -559,13 +559,6 @@
      "role": "GM",
      "display": "armaanini",
      "discord": "armaanini"
-    },
-    {
-     "name": "Zeus10610",
-     "user": "",
-     "role": "",
-     "display": "Noble_spook",
-     "discord": "Spook"
     },
     {
      "name": "Jiggletron05",
@@ -1990,5 +1983,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T22:27:05+00:00"
+ "updated": "2026-12-11T22:31:05+00:00"
 }
