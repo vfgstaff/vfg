@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -80,6 +80,13 @@
      "role": "",
      "display": "jgkdfapwpqzz",
      "discord": "apolo"
+    },
+    {
+     "name": "s0whatiffffwe_died",
+     "user": "",
+     "role": "",
+     "display": "rita",
+     "discord": "ritas"
     }
    ]
   },
@@ -585,7 +592,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 2,
    "players": [
@@ -595,6 +602,13 @@
      "role": "FO",
      "display": "neo",
      "discord": "neojure"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "GM",
+     "display": "armaanini",
+     "discord": "armaanini"
     },
     {
      "name": "Zeus10610",
@@ -646,18 +660,18 @@
      "discord": "Mrdirtyboi"
     },
     {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
      "name": "Tranxction",
      "user": "",
      "role": "",
      "display": "WhyMe",
      "discord": "WhyMe"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Void"
     }
    ]
   }
@@ -1413,11 +1427,6 @@
    "discord": "rahbizzy"
   },
   {
-   "name": "s0whatiffffwe_died",
-   "display": "rita",
-   "discord": "ritas"
-  },
-  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1533,17 +1542,33 @@
    "discord": "⃟"
   },
   {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Void"
-  },
-  {
    "name": "zupmuk",
    "display": "alam",
    "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1796961754,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Tampa Bay Buccaneers",
+   "body": "Zazbug59 signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796961740,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: s0whatiffffwe_died · Atlanta Falcons",
+   "body": "s0whatiffffwe_died signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1796961731,
+   "date": "Dec 10",
+   "type": "Promotion",
+   "title": "Promotion: armaanini · Tampa Bay Buccaneers",
+   "body": "armaanini was named General Manager of the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796961417,
    "date": "Dec 10",
@@ -1942,27 +1967,6 @@
    "type": "Release",
    "title": "Release: veMir · Carolina Panthers",
    "body": "veMir was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: wasoofs · Carolina Panthers",
-   "body": "wasoofs was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1796872831,
-   "date": "Dec 9",
-   "type": "Franchise",
-   "title": "Carolina Panthers disbanded",
-   "body": "The Carolina Panthers franchise was disbanded."
-  },
-  {
-   "ts": 1796872724,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: Kindfaze12 · Las Vegas Raiders",
-   "body": "Kindfaze12 signed with the Las Vegas Raiders."
   }
  ],
  "stream": {
@@ -1971,5 +1975,5 @@
   "at": 1796953604
  },
  "api": "https://monte-cached-volume-eminem.trycloudflare.com",
- "updated": "2026-12-11T03:57:45+00:00"
+ "updated": "2026-12-11T04:03:45+00:00"
 }
