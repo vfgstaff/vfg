@@ -81,7 +81,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -140,13 +140,6 @@
      "role": "",
      "display": "",
      "discord": "kAi"
-    },
-    {
-     "name": "yunoo_geek",
-     "user": "",
-     "role": "",
-     "display": "geek",
-     "discord": "⃟"
     },
     {
      "name": "BigGbossMoney543",
@@ -1528,6 +1521,11 @@
    "discord": "rhory dingleberry"
   },
   {
+   "name": "yunoo_geek",
+   "display": "geek",
+   "discord": "⃟"
+  },
+  {
    "name": "Zazbug59",
    "display": "Void",
    "discord": "Void"
@@ -1544,6 +1542,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796948209,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: yunoo_geek · Cleveland Browns",
+   "body": "yunoo_geek was released by the Cleveland Browns."
+  },
   {
    "ts": 1796945997,
    "date": "Dec 10",
@@ -1956,16 +1961,9 @@
    "type": "Release",
    "title": "Release: AdoIescenes · Los Angeles Rams",
    "body": "AdoIescenes was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1796864604,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: realaimbxtter · Los Angeles Rams",
-   "body": "realaimbxtter was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-11T00:11:58+00:00"
+ "updated": "2026-12-11T00:17:58+00:00"
 }
