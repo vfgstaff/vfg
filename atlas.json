@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 4,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "",
      "discord": "kAi"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "",
-     "display": "toney",
-     "discord": "toney"
     },
     {
      "name": "EpiclyBaconHair1",
@@ -1140,6 +1133,11 @@
    "discord": "^"
   },
   {
+   "name": "BigGbossMoney543",
+   "display": "toney",
+   "discord": "toney"
+  },
+  {
    "name": "Binarytoucher",
    "display": "Binarytoucher",
    "discord": "Robert"
@@ -1577,6 +1575,13 @@
  ],
  "news": [
   {
+   "ts": 1797022795,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: BigGbossMoney543 · Cleveland Browns",
+   "body": "BigGbossMoney543 was released by the Cleveland Browns."
+  },
+  {
    "ts": 1797020415,
    "date": "Dec 11",
    "type": "Signing",
@@ -1988,16 +1993,9 @@
    "type": "Signing",
    "title": "Signing: rxhlurx · Philadelphia Eagles",
    "body": "rxhlurx signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796875710,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Philadelphia Eagles",
-   "body": "Deadgoofys9 signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-11T20:29:05+00:00"
+ "updated": "2026-12-11T21:01:05+00:00"
 }
