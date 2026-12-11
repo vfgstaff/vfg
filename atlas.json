@@ -583,13 +583,6 @@
      "discord": "neojure"
     },
     {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "HC",
-     "display": "creed",
-     "discord": "tee"
-    },
-    {
      "name": "Zeus10610",
      "user": "",
      "role": "",
@@ -651,6 +644,13 @@
      "role": "",
      "display": "Epicly",
      "discord": "Mrdirtyboi"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
     }
    ]
   }
@@ -1066,11 +1066,6 @@
    "discord": "anti"
   },
   {
-   "name": "armaanini",
-   "display": "armaanini",
-   "discord": "armaanini"
-  },
-  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -1431,6 +1426,11 @@
    "discord": "snow"
   },
   {
+   "name": "sp_loom",
+   "display": "sploom",
+   "discord": "vortex"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1542,6 +1542,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1796949940,
+   "date": "Dec 10",
+   "type": "Signing",
+   "title": "Signing: armaanini · Tampa Bay Buccaneers",
+   "body": "armaanini signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1796949886,
+   "date": "Dec 10",
+   "type": "Release",
+   "title": "Release: FreezeMud · Tampa Bay Buccaneers",
+   "body": "FreezeMud was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1796948209,
    "date": "Dec 10",
@@ -1947,23 +1961,9 @@
    "type": "Demand",
    "title": "Demand: s0whatiffffwe_died · Atlanta Falcons",
    "body": "s0whatiffffwe_died demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1796867085,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796864604,
-   "date": "Dec 9",
-   "type": "Release",
-   "title": "Release: AdoIescenes · Los Angeles Rams",
-   "body": "AdoIescenes was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://holes-paragraph-release-finding.trycloudflare.com",
- "updated": "2026-12-11T00:17:58+00:00"
+ "updated": "2026-12-11T00:45:58+00:00"
 }
