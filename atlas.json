@@ -195,17 +195,17 @@
   {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
-   "owner": "Nicholas_isback",
+   "owner": "thugfcts",
    "user": "",
    "roster": 12,
    "w": 6,
    "l": 0,
    "players": [
     {
-     "name": "Nicholas_isback",
+     "name": "thugfcts",
      "user": "",
      "role": "FO",
-     "display": "nicky",
+     "display": "thugfcts",
      "discord": "Lefupajames"
     },
     {
@@ -2006,5 +2006,5 @@
  ],
  "stream": null,
  "api": "https://generator-aircraft-regarding-indexes.trycloudflare.com",
- "updated": "2026-12-11T12:20:44+00:00"
+ "updated": "2026-12-11T12:38:44+00:00"
 }
