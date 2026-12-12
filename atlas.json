@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 7,
    "l": 1,
    "players": [
@@ -73,6 +73,13 @@
      "role": "",
      "display": "mirmir",
      "discord": "mirmir"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Yh"
     }
    ]
   },
@@ -1025,11 +1032,6 @@
    "discord": "aro"
   },
   {
-   "name": "Astro3goat",
-   "display": "Miles",
-   "discord": "Yh"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -1562,6 +1564,13 @@
  ],
  "news": [
   {
+   "ts": 1797115008,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Atlanta Falcons",
+   "body": "Astro3goat signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797112093,
    "date": "Dec 12",
    "type": "Demand",
@@ -1973,16 +1982,9 @@
    "type": "Signing",
    "title": "Signing: hailjoey217 · Cleveland Browns",
    "body": "hailjoey217 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1797028870,
-   "date": "Dec 11",
-   "type": "Promotion",
-   "title": "Promotion: wasoofs · Atlanta Falcons",
-   "body": "wasoofs was named Head Coach of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://flu-induction-begin-lease.trycloudflare.com",
- "updated": "2026-12-12T22:15:57+00:00"
+ "updated": "2026-12-12T22:37:57+00:00"
 }
