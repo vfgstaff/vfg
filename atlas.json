@@ -535,7 +535,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -615,6 +615,13 @@
      "role": "",
      "display": "geek",
      "discord": "⃟"
+    },
+    {
+     "name": "lukas1209765",
+     "user": "",
+     "role": "",
+     "display": "LukasTheOneAndONLY",
+     "discord": "LukasDaPukas"
     }
    ]
   }
@@ -1334,11 +1341,6 @@
    "discord": "limltless🕊"
   },
   {
-   "name": "lukas1209765",
-   "display": "LukasTheOneAndONLY",
-   "discord": "LukasDaPukas"
-  },
-  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1565,6 +1567,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797051213,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: lukas1209765 · Tampa Bay Buccaneers",
+   "body": "lukas1209765 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797047824,
    "date": "Dec 11",
@@ -1977,16 +1986,9 @@
    "type": "Release",
    "title": "Release: wasoofs · Las Vegas Raiders",
    "body": "wasoofs was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796943957,
-   "date": "Dec 10",
-   "type": "Franchise",
-   "title": "Tampa Bay Buccaneers claimed",
-   "body": "Qd_zUUe is the new Franchise Owner of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T04:51:05+00:00"
+ "updated": "2026-12-12T04:55:05+00:00"
 }
