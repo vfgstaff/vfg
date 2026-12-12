@@ -95,7 +95,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 4,
    "players": [
@@ -105,13 +105,6 @@
      "role": "FO",
      "display": "sticky",
      "discord": "sticky"
-    },
-    {
-     "name": "Awesome635635",
-     "user": "",
-     "role": "GM",
-     "display": "sealio",
-     "discord": "sealio"
     },
     {
      "name": "Marsh1180",
@@ -1106,6 +1099,11 @@
    "discord": "exo"
   },
   {
+   "name": "Awesome635635",
+   "display": "sealio",
+   "discord": "sealio"
+  },
+  {
    "name": "b_ruh15",
    "display": "shades",
    "discord": "shades"
@@ -1568,6 +1566,13 @@
  ],
  "news": [
   {
+   "ts": 1797051750,
+   "date": "Dec 11",
+   "type": "Demand",
+   "title": "Demand: Awesome635635 · Cleveland Browns",
+   "body": "Awesome635635 demanded out of the Cleveland Browns."
+  },
+  {
    "ts": 1797051213,
    "date": "Dec 11",
    "type": "Signing",
@@ -1979,16 +1984,9 @@
    "type": "Signing",
    "title": "Signing: XenLorex · Las Vegas Raiders",
    "body": "XenLorex signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796944040,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: wasoofs · Las Vegas Raiders",
-   "body": "wasoofs was released by the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T04:55:05+00:00"
+ "updated": "2026-12-12T05:03:05+00:00"
 }
