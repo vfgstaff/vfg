@@ -507,7 +507,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -559,13 +559,6 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "Mrdirtyboi"
     },
     {
      "name": "Zazbug59",
@@ -1443,6 +1436,11 @@
    "discord": "†BUGG†"
   },
   {
+   "name": "Shinybacon07907",
+   "display": "Epicly",
+   "discord": "Mrdirtyboi"
+  },
+  {
    "name": "silentvetements",
    "display": "072",
    "discord": "reapwatusow072"
@@ -1559,6 +1557,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797058241,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Shinybacon07907 · Tampa Bay Buccaneers",
+   "body": "Shinybacon07907 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797058035,
    "date": "Dec 12",
@@ -1971,16 +1976,9 @@
    "type": "Signing",
    "title": "Signing: Tranxction · Tampa Bay Buccaneers",
    "body": "Tranxction signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796950079,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: bombird18 · Tampa Bay Buccaneers",
-   "body": "bombird18 was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T06:49:05+00:00"
+ "updated": "2026-12-12T06:51:05+00:00"
 }
