@@ -176,7 +176,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +193,13 @@
      "role": "HC",
      "display": "Mrcolor3",
      "discord": "Tappz"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "Mrdirtyboi"
     }
    ]
   },
@@ -1428,11 +1435,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "Mrdirtyboi"
-  },
-  {
    "name": "silentvetements",
    "display": "072",
    "discord": "reapwatusow072"
@@ -1564,6 +1566,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797104098,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Dallas Cowboys",
+   "body": "Shinybacon07907 signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797103534,
    "date": "Dec 12",
@@ -1976,16 +1985,9 @@
    "type": "Signing",
    "title": "Signing: realaimbxtter · Tampa Bay Buccaneers",
    "body": "realaimbxtter signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796972859,
-   "date": "Dec 11",
-   "type": "Suspension",
-   "title": "Suspension: THE Fl Hero",
-   "body": "THE Fl Hero was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T19:28:51+00:00"
+ "updated": "2026-12-12T19:36:51+00:00"
 }
