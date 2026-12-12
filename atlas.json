@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -31,13 +31,6 @@
      "role": "",
      "display": "St Breezy",
      "discord": "St Breezy"
-    },
-    {
-     "name": "ailaissweet",
-     "user": "",
-     "role": "",
-     "display": "rose",
-     "discord": "rose"
     },
     {
      "name": "fwly",
@@ -1032,6 +1025,11 @@
    "discord": "Ahmed"
   },
   {
+   "name": "ailaissweet",
+   "display": "rose",
+   "discord": "rose"
+  },
+  {
    "name": "AimbotMAYBE2367",
    "display": "VLT_UkActYN",
    "discord": "☛$𝖀𝖐𝕬𝖈𝖙$ッ☚"
@@ -1554,6 +1552,13 @@
  ],
  "news": [
   {
+   "ts": 1797098682,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: ailaissweet · Atlanta Falcons",
+   "body": "ailaissweet was released by the Atlanta Falcons."
+  },
+  {
    "ts": 1797098144,
    "date": "Dec 12",
    "type": "Demand",
@@ -1965,16 +1970,9 @@
    "type": "Signing",
    "title": "Signing: s0whatiffffwe_died · Atlanta Falcons",
    "body": "s0whatiffffwe_died signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796961731,
-   "date": "Dec 10",
-   "type": "Promotion",
-   "title": "Promotion: armaanini · Tampa Bay Buccaneers",
-   "body": "armaanini was named General Manager of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://substantially-lat-red-capture.trycloudflare.com",
- "updated": "2026-12-12T17:55:58+00:00"
+ "updated": "2026-12-12T18:05:58+00:00"
 }
