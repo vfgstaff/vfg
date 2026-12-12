@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "",
+     "display": "sealio",
+     "discord": "sealio"
     }
    ]
   },
@@ -1067,11 +1074,6 @@
    "discord": "exo"
   },
   {
-   "name": "Awesome635635",
-   "display": "sealio",
-   "discord": "sealio"
-  },
-  {
    "name": "b_ruh15",
    "display": "shades",
    "discord": "shades"
@@ -1554,6 +1556,13 @@
  ],
  "news": [
   {
+   "ts": 1797097620,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Awesome635635 · Atlanta Falcons",
+   "body": "Awesome635635 signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797095601,
    "date": "Dec 12",
    "type": "Demand",
@@ -1965,16 +1974,9 @@
    "type": "Signing",
    "title": "Signing: tinu · Philadelphia Eagles",
    "body": "tinu signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796961399,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: 2gsoftren · Philadelphia Eagles",
-   "body": "2gsoftren was released by the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T17:45:33+00:00"
+ "updated": "2026-12-12T17:47:33+00:00"
 }
