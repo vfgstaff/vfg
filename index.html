@@ -1557,9 +1557,7 @@ function awardRace(keys,n,L){
   return [...m.values()].filter(e=>e.pts>0).sort((a,b)=>b.pts-a.pts||a.n.localeCompare(b.n)).slice(0,n);
 }
 function coachOf(t){ const p=(t.players||[]).find(x=>/^(hc|head coach)$/i.test(x.role||"")); return p ? p.name : (t.owner||t.name); }
-/* HCOTY_OUT: coaches not eligible for Head Coach of the Year (joined too late in the season) */
-const HCOTY_OUT=["mundoalex08"];
-function coachRace(n){ return [...VFG.teams].filter(t=>(+t.w||0)+(+t.l||0)>0&&!HCOTY_OUT.includes(String(coachOf(t)).toLowerCase())).sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name)).slice(0,n).map(t=>({n:coachOf(t),t})); }
+function coachRace(n){ return [...VFG.teams].filter(t=>(+t.w||0)+(+t.l||0)>0).sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name)).slice(0,n).map(t=>({n:coachOf(t),t})); }
 function hasS4(){ return Object.values(VFG.leaders||{}).some(l=>l&&l.length); }
 function teamOf(n){ const k=key(n), ck=key(canon(n)), ok=ovrKey(n); return VFG.teams.find(t=>(t.players||[]).some(p=>key(p.name)===k||(p.user&&key(p.user)===k)||key(canon(p.name))===ck||(ok&&ovrKey(p.name)===ok)||key(knownName(p.name,p.display,p.discord))===k)||key(t.user||"")===k||key(t.owner||"")===k); }
 function teamByName(n){ return VFG.teams.find(x=>x.name===n||x.abbr===n); }
