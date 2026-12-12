@@ -1470,7 +1470,7 @@ const loadLive=async()=>{
     if(r.ok){const A=await r.json();
       /* safety net: if ATLAS sends a broken update (it once pushed 0-1 teams after a restart, before Discord roles loaded),
          keep the last good franchises and rosters from atlas-good.json and lay any fresh team data from ATLAS on top. */
-      if(Array.isArray(A.teams)&&A.teams.length<8){try{const gr=await fetch("atlas-good.json?t="+Date.now(),{cache:"no-store"});
+      if(Array.isArray(A.teams)&&A.teams.length<3){try{const gr=await fetch("atlas-good.json?t="+Date.now(),{cache:"no-store"});
         if(gr.ok){const G=await gr.json();if(G&&Array.isArray(G.teams)&&G.teams.length>A.teams.length){const fresh=new Map(A.teams.filter(t=>(t.players||[]).length).map(t=>[t.name,t]));
           A.teams=G.teams.map(t=>fresh.get(t.name)||t);if(Array.isArray(G.free_agents))A.free_agents=G.free_agents;if(!(A.contracts||[]).length&&Array.isArray(G.contracts))A.contracts=G.contracts;}}}catch(e){}}
       if(Array.isArray(A.teams)&&A.teams.length){const ab=Object.fromEntries(VFG.teams.map(t=>[t.name,t.abbr]));
