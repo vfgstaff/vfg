@@ -303,7 +303,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -383,6 +383,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "EpiclyBaconHair1",
+     "user": "",
+     "role": "",
+     "display": "epicl",
+     "discord": "epiclylovesallraces"
     }
    ]
   },
@@ -1195,11 +1202,6 @@
    "discord": "EnvyLuxxx"
   },
   {
-   "name": "EpiclyBaconHair1",
-   "display": "epicl",
-   "discord": "epiclylovesallraces"
-  },
-  {
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
@@ -1566,6 +1568,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797106440,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: EpiclyBaconHair1 · Philadelphia Eagles",
+   "body": "EpiclyBaconHair1 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1797106370,
    "date": "Dec 12",
@@ -1978,16 +1987,9 @@
    "type": "Release",
    "title": "Release: Missingspray · Atlanta Falcons",
    "body": "Missingspray was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797022795,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: BigGbossMoney543 · Cleveland Browns",
-   "body": "BigGbossMoney543 was released by the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T20:12:51+00:00"
+ "updated": "2026-12-12T20:14:51+00:00"
 }
