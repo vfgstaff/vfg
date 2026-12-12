@@ -359,7 +359,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 1,
    "players": [
@@ -425,13 +425,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "tinu",
@@ -1049,6 +1042,11 @@
    "discord": "Flynn"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1566,6 +1564,13 @@
  ],
  "news": [
   {
+   "ts": 1797052575,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: 850hitem · Philadelphia Eagles",
+   "body": "850hitem was released by the Philadelphia Eagles."
+  },
+  {
    "ts": 1797051904,
    "date": "Dec 11",
    "type": "Final",
@@ -1977,16 +1982,9 @@
    "type": "Release",
    "title": "Release: Kindfaze12 · Las Vegas Raiders",
    "body": "Kindfaze12 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796944139,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Las Vegas Raiders",
-   "body": "XenLorex signed with the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T05:05:06+00:00"
+ "updated": "2026-12-12T05:17:05+00:00"
 }
