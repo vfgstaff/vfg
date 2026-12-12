@@ -556,7 +556,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 2,
    "players": [
@@ -629,6 +629,13 @@
      "role": "",
      "display": "silver",
      "discord": "silver"
+    },
+    {
+     "name": "yunoo_geek",
+     "user": "",
+     "role": "",
+     "display": "geek",
+     "discord": "⃟"
     }
    ]
   }
@@ -1566,14 +1573,16 @@
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
-  },
-  {
-   "name": "yunoo_geek",
-   "display": "geek",
-   "discord": "⃟"
   }
  ],
  "news": [
+  {
+   "ts": 1797033888,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: yunoo_geek · Tampa Bay Buccaneers",
+   "body": "yunoo_geek signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797033768,
    "date": "Dec 11",
@@ -1986,16 +1995,9 @@
    "type": "Demand",
    "title": "Demand: veMir · New England Patriots",
    "body": "veMir demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796877358,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: tinu · Tampa Bay Buccaneers",
-   "body": "tinu signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:03:05+00:00"
+ "updated": "2026-12-12T00:05:05+00:00"
 }
