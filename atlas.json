@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 7,
    "l": 1,
    "players": [
@@ -66,13 +66,6 @@
      "role": "",
      "display": "fakez",
      "discord": "f"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     },
     {
      "name": "Awesome635635",
@@ -1544,6 +1537,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1565,6 +1563,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797112093,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: Wifebxater · Atlanta Falcons",
+   "body": "Wifebxater demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1797110974,
    "date": "Dec 12",
@@ -1977,16 +1982,9 @@
    "type": "Promotion",
    "title": "Promotion: wasoofs · Atlanta Falcons",
    "body": "wasoofs was named Head Coach of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797028588,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: hiiiii074 · Atlanta Falcons",
-   "body": "hiiiii074 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T21:30:51+00:00"
+ "updated": "2026-12-12T21:48:51+00:00"
 }
