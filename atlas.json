@@ -549,7 +549,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 2,
    "players": [
@@ -566,6 +566,13 @@
      "role": "GM",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "Tranxction",
+     "user": "",
+     "role": "HC",
+     "display": "WhyMe",
+     "discord": "WhyMe"
     },
     {
      "name": "Jiggletron05",
@@ -1303,6 +1310,11 @@
    "discord": "аіﱞmеr"
   },
   {
+   "name": "jodee",
+   "display": "jodee",
+   "discord": "jodie"
+  },
+  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "heal my height"
@@ -1992,5 +2004,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:11:05+00:00"
+ "updated": "2026-12-12T00:15:05+00:00"
 }
