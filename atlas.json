@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -24,13 +24,6 @@
      "role": "HC",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "StBreeezy",
-     "user": "",
-     "role": "",
-     "display": "St Breezy",
-     "discord": "St Breezy"
     },
     {
      "name": "fwly",
@@ -1461,6 +1454,11 @@
    "discord": "snow"
   },
   {
+   "name": "StBreeezy",
+   "display": "St Breezy",
+   "discord": "St Breezy"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1567,6 +1565,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797110974,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: StBreeezy · Atlanta Falcons",
+   "body": "StBreeezy was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797107275,
    "date": "Dec 12",
@@ -1979,16 +1984,9 @@
    "type": "Signing",
    "title": "Signing: hiiiii074 · Atlanta Falcons",
    "body": "hiiiii074 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797028329,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Atlanta Falcons",
-   "body": "wasoofs signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T21:24:51+00:00"
+ "updated": "2026-12-12T21:30:51+00:00"
 }
