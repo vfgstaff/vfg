@@ -162,7 +162,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -200,6 +200,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -994,11 +1001,6 @@
    "discord": "adyy"
   },
   {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1571,6 +1573,13 @@
  ],
  "news": [
   {
+   "ts": 1797118090,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Dallas Cowboys",
+   "body": "Ahmed_Alt17 signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1797117742,
    "date": "Dec 12",
    "type": "Promotion",
@@ -1982,16 +1991,9 @@
    "type": "Release",
    "title": "Release: xXGamingwitAustinXx · Atlanta Falcons",
    "body": "xXGamingwitAustinXx was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797034655,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: iinexistence · Atlanta Falcons",
-   "body": "iinexistence was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://rebate-painted-exhibitions-attributes.trycloudflare.com",
- "updated": "2026-12-12T23:23:36+00:00"
+ "updated": "2026-12-12T23:29:36+00:00"
 }
