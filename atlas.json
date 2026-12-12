@@ -172,6 +172,31 @@
    ]
   },
   {
+   "name": "Dallas Cowboys",
+   "color": "#003594",
+   "owner": "benmosetablet",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "FO",
+     "display": "Benmose",
+     "discord": "Benmose"
+    },
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "HC",
+     "display": "Mrcolor3",
+     "discord": "Tappz"
+    }
+   ]
+  },
+  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -1040,11 +1065,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
@@ -1450,11 +1470,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tappzzzzzzz",
-   "display": "Mrcolor3",
-   "discord": "Tappz"
-  },
-  {
    "name": "ThebignoobofPVP",
    "display": "isellyourpasses",
    "discord": "wbubby."
@@ -1546,6 +1561,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797103172,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz was named Head Coach of the Dallas Cowboys."
+  },
+  {
+   "ts": 1797103148,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz signed with the Dallas Cowboys."
+  },
+  {
+   "ts": 1797103112,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Dallas Cowboys claimed",
+   "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
+  },
   {
    "ts": 1797101172,
    "date": "Dec 12",
@@ -1944,30 +1980,9 @@
    "type": "Suspension",
    "title": "Suspension: ayzum",
    "body": "ayzum was suspended indefinitely."
-  },
-  {
-   "ts": 1796963546,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: zupmuk · New England Patriots",
-   "body": "zupmuk signed with the New England Patriots."
-  },
-  {
-   "ts": 1796963490,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: destrxyrxd · New England Patriots",
-   "body": "destrxyrxd was released by the New England Patriots."
-  },
-  {
-   "ts": 1796963408,
-   "date": "Dec 10",
-   "type": "Demand",
-   "title": "Demand: 47stars · New England Patriots",
-   "body": "47stars demanded out of the New England Patriots."
   }
  ],
  "stream": null,
- "api": "https://remedy-seas-views-commodity.trycloudflare.com",
- "updated": "2026-12-12T19:17:58+00:00"
+ "api": "",
+ "updated": "2026-12-12T19:20:17+00:00"
 }
