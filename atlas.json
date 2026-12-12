@@ -8,7 +8,7 @@
    "owner": "twentyfourdreams",
    "user": "",
    "roster": 12,
-   "w": 5,
+   "w": 6,
    "l": 1,
    "players": [
     {
@@ -551,7 +551,7 @@
    "user": "",
    "roster": 11,
    "w": 4,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "Qd_zUUe",
@@ -964,8 +964,8 @@
    "date": "Dec 11 · 8:00 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 68,
+   "hs": 80
   },
   {
    "id": 68,
@@ -1570,6 +1570,13 @@
  ],
  "news": [
   {
+   "ts": 1797044824,
+   "date": "Dec 11",
+   "type": "Final",
+   "title": "Final: Tampa Bay Buccaneers 68-80 Atlanta Falcons",
+   "body": "Week 7. The Atlanta Falcons win."
+  },
+  {
    "ts": 1797044384,
    "date": "Dec 11",
    "type": "Demand",
@@ -1701,13 +1708,6 @@
    "type": "Signing",
    "title": "Signing: Rob_thundercat · Cleveland Browns",
    "body": "Rob_thundercat signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1797018664,
-   "date": "Dec 11",
-   "type": "Gametime",
-   "title": "Gametime: Tampa Bay Buccaneers vs Atlanta Falcons",
-   "body": "Week 7 kicks off Dec 11 · 8:00 PM CT."
   },
   {
    "ts": 1796995541,
@@ -1992,5 +1992,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T03:01:05+00:00"
+ "updated": "2026-12-12T03:07:05+00:00"
 }
