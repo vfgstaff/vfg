@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 7,
    "l": 1,
    "players": [
@@ -45,13 +45,6 @@
      "role": "",
      "display": "rita",
      "discord": "ritas"
-    },
-    {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": "",
-     "display": "mega",
-     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     },
     {
      "name": "Missingspray",
@@ -1991,5 +1984,5 @@
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T21:54:51+00:00"
+ "updated": "2026-12-12T21:58:51+00:00"
 }
