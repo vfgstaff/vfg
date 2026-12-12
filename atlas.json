@@ -461,7 +461,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 2,
    "players": [
@@ -541,6 +541,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
     }
    ]
   },
@@ -1380,7 +1387,7 @@
   {
    "name": "Mr_noobtotw",
    "display": "Gl0ck",
-   "discord": "SoloWarrior"
+   "discord": "Warrior"
   },
   {
    "name": "MrBeastBoy58383",
@@ -1548,11 +1555,6 @@
    "discord": "lazar"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1569,6 +1571,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797045766,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · San Francisco 49ers",
+   "body": "xXGamingwitAustinXx signed with the San Francisco 49ers."
+  },
   {
    "ts": 1797044824,
    "date": "Dec 11",
@@ -1981,16 +1990,9 @@
    "type": "Signing",
    "title": "Signing: iinexistence · Atlanta Falcons",
    "body": "iinexistence signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796935148,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: veMir · New England Patriots",
-   "body": "veMir signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T03:07:05+00:00"
+ "updated": "2026-12-12T03:23:05+00:00"
 }
