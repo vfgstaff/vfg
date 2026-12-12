@@ -977,7 +977,7 @@
   {
    "id": 68,
    "week": 7,
-   "date": "By Dec 14",
+   "date": "Dec 11 · 11:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Philadelphia Eagles",
    "as": "",
@@ -1582,6 +1582,13 @@
  ],
  "news": [
   {
+   "ts": 1797037144,
+   "date": "Dec 11",
+   "type": "Gametime",
+   "title": "Gametime: Las Vegas Raiders vs Philadelphia Eagles",
+   "body": "Week 7 kicks off Dec 11 · 11:00 PM CT."
+  },
+  {
    "ts": 1797034803,
    "date": "Dec 11",
    "type": "Signing",
@@ -1993,16 +2000,9 @@
    "type": "Demand",
    "title": "Demand: Qd_zUUe · Tampa Bay Buccaneers",
    "body": "Qd_zUUe demanded out of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796907182,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Tampa Bay Buccaneers",
-   "body": "Shinybacon07907 signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:53:05+00:00"
+ "updated": "2026-12-12T00:59:10+00:00"
 }
