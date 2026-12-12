@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -80,13 +80,6 @@
      "role": "",
      "display": "spray",
      "discord": "†"
-    },
-    {
-     "name": "jodee",
-     "user": "",
-     "role": "",
-     "display": "jodee",
-     "discord": "jodie"
     },
     {
      "name": "fakez_2x",
@@ -1269,6 +1262,11 @@
    "discord": "Zxy"
   },
   {
+   "name": "jodee",
+   "display": "jodee",
+   "discord": "jodie"
+  },
+  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "heal my height"
@@ -1550,6 +1548,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797094554,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: jodee · Atlanta Falcons",
+   "body": "jodee was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797074648,
    "date": "Dec 12",
@@ -1962,16 +1967,9 @@
    "type": "Final",
    "title": "Final: Tampa Bay Buccaneers 26-70 Las Vegas Raiders",
    "body": "Week 6. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1796956318,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: sp_loom · Cleveland Browns",
-   "body": "sp_loom signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T16:45:33+00:00"
+ "updated": "2026-12-12T16:57:33+00:00"
 }
