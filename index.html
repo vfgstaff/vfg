@@ -1461,7 +1461,7 @@ const gviz=async(id,tab)=>{const r=await fetch(`https://docs.google.com/spreadsh
 const objs=rows=>{const h=rows[0].map(x=>x.toLowerCase());return rows.slice(1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]??""])))};
 const n0=v=>{const x=parseFloat(String(v||"").replace(/[,%]/g,""));return isFinite(x)?x:0};
 /* STATFIX: corrected Season 4 totals that win over the stat sheet. [name, ...values in STATCOLS order] */
-const STATFIX={TEs:[["sonsonsonsonsz",5,43,520,7,46]]};
+const STATFIX={TEs:[["sonsonsonsonsz",5,43,520,7,46]],DEFs:[["wasef",4,14,3,0,0,0]]};
 const STATCOLS={QBs:["GP","COMP","ATT","YDS","TDS","INT","LONG"],WRs:["GP","CATCHES","YDS","TDS","LONG"],TEs:["GP","CATCHES","YDS","TDS","LONG"],DEFs:["GP","TACKLES","INT","DEF TD","SAFETIES","SACKS"],OLs:["GP","SKS/ALL","Plays","Plays Blocked"],Kickers:["GP","GOOD","ATT","LONG"]};
 const loadLive=async()=>{
   let changed=false;
