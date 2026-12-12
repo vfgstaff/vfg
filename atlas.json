@@ -5,18 +5,18 @@
   {
    "name": "Atlanta Falcons",
    "color": "#A71930",
-   "owner": "twentyfourdreams",
+   "owner": "zupmuk",
    "user": "",
    "roster": 12,
    "w": 6,
    "l": 1,
    "players": [
     {
-     "name": "twentyfourdreams",
+     "name": "zupmuk",
      "user": "",
      "role": "FO",
-     "display": "twentyfourdreams",
-     "discord": "twenty"
+     "display": "alam",
+     "discord": "ali"
     },
     {
      "name": "Alteriormotivve",
@@ -285,7 +285,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 9,
+   "roster": 8,
    "w": 4,
    "l": 2,
    "players": [
@@ -344,13 +344,6 @@
      "role": "",
      "display": "mirmir",
      "discord": "mirmir"
-    },
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "",
-     "display": "alam",
-     "discord": "ali"
     }
    ]
   },
@@ -1556,9 +1549,28 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
+  },
+  {
+   "name": "zupmuk",
+   "display": "alam",
+   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1797062080,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Atlanta Falcons claimed",
+   "body": "zupmuk is the new Franchise Owner of the Atlanta Falcons."
+  },
+  {
+   "ts": 1797062058,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: zupmuk · New England Patriots",
+   "body": "zupmuk demanded out of the New England Patriots."
+  },
   {
    "ts": 1797058272,
    "date": "Dec 12",
@@ -1964,23 +1976,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Philadelphia Eagles",
    "body": "850hitem signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796953916,
-   "date": "Dec 10",
-   "type": "Demand",
-   "title": "Demand: hiiiii074 · New England Patriots",
-   "body": "hiiiii074 demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796953585,
-   "date": "Dec 10",
-   "type": "Final",
-   "title": "Final: San Francisco 49ers 1-0 Carolina Panthers",
-   "body": "Week 5. The San Francisco 49ers win."
   }
  ],
  "stream": null,
- "api": "https://hope-pixels-gem-yeah.trycloudflare.com",
- "updated": "2026-12-12T07:50:54+00:00"
+ "api": "",
+ "updated": "2026-12-12T07:54:41+00:00"
 }
