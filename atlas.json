@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 5,
    "l": 1,
    "players": [
@@ -47,25 +47,11 @@
      "discord": "rose"
     },
     {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
-    },
-    {
      "name": "fwly",
      "user": "",
      "role": "",
      "display": "zenko",
      "discord": "zenko"
-    },
-    {
-     "name": "iinexistence",
-     "user": "",
-     "role": "",
-     "display": "iinexistence",
-     "discord": "warywase424"
     },
     {
      "name": "zerofearzzz7",
@@ -1290,6 +1276,11 @@
    "discord": "hrzu"
   },
   {
+   "name": "iinexistence",
+   "display": "iinexistence",
+   "discord": "warywase424"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "leryuk"
@@ -1565,6 +1556,11 @@
    "discord": "lazar"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1581,6 +1577,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797034678,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: xXGamingwitAustinXx · Atlanta Falcons",
+   "body": "xXGamingwitAustinXx was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797034655,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: iinexistence · Atlanta Falcons",
+   "body": "iinexistence was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797033888,
    "date": "Dec 11",
@@ -1986,23 +1996,9 @@
    "type": "Signing",
    "title": "Signing: Tripgeekkee · Tampa Bay Buccaneers",
    "body": "Tripgeekkee signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796895644,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: superanima2012 · Tampa Bay Buccaneers",
-   "body": "superanima2012 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796882010,
-   "date": "Dec 9",
-   "type": "Demand",
-   "title": "Demand: veMir · New England Patriots",
-   "body": "veMir demanded out of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:15:05+00:00"
+ "updated": "2026-12-12T00:19:05+00:00"
 }
