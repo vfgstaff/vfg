@@ -461,7 +461,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 2,
    "players": [
@@ -534,13 +534,6 @@
      "role": "",
      "display": "JUMPPOWER",
      "discord": "Tyrone💢"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     }
    ]
   },
@@ -1548,6 +1541,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1569,6 +1567,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797047565,
+   "date": "Dec 11",
+   "type": "Demand",
+   "title": "Demand: Wifebxater · San Francisco 49ers",
+   "body": "Wifebxater demanded out of the San Francisco 49ers."
+  },
   {
    "ts": 1797045981,
    "date": "Dec 11",
@@ -1981,16 +1986,9 @@
    "type": "Franchise",
    "title": "Tampa Bay Buccaneers claimed",
    "body": "Qd_zUUe is the new Franchise Owner of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796937845,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: 3kFlyShrimp · Cleveland Browns",
-   "body": "3kFlyShrimp signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T03:27:05+00:00"
+ "updated": "2026-12-12T03:53:05+00:00"
 }
