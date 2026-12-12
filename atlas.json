@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "twentyfourdreams",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 1,
    "players": [
@@ -73,13 +73,6 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "Missingspray",
@@ -1990,5 +1983,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T03:57:05+00:00"
+ "updated": "2026-12-12T04:17:05+00:00"
 }
