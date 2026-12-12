@@ -174,6 +174,13 @@
      "discord": "Benmose"
     },
     {
+     "name": "850hitem",
+     "user": "",
+     "role": "GM",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
      "name": "Tappzzzzzzz",
      "user": "",
      "role": "HC",
@@ -193,13 +200,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -1571,6 +1571,13 @@
  ],
  "news": [
   {
+   "ts": 1797117742,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Dallas Cowboys",
+   "body": "850hitem was named General Manager of the Dallas Cowboys."
+  },
+  {
    "ts": 1797117466,
    "date": "Dec 12",
    "type": "Signing",
@@ -1982,16 +1989,9 @@
    "type": "Release",
    "title": "Release: iinexistence · Atlanta Falcons",
    "body": "iinexistence was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797033888,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: yunoo_geek · Tampa Bay Buccaneers",
-   "body": "yunoo_geek signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://rebate-painted-exhibitions-attributes.trycloudflare.com",
- "updated": "2026-12-12T23:19:36+00:00"
+ "updated": "2026-12-12T23:23:36+00:00"
 }
