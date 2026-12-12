@@ -1152,7 +1152,9 @@ const tick = () => {
 tick(); const timer = setInterval(tick, 1000);
 
 /* teams */
-const sorted = () => [...VFG.teams].sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name));
+/* standings order: most wins, fewest losses, then head-to-head, then name (h2h-tiebreak) */
+const h2hWins = (x,y) => (VFG.games||[]).filter(g=>+g.week<90&&((g.away===x&&g.home===y)||(g.away===y&&g.home===x))).reduce((n,g)=>{ let w=null; if (g.ff) w=g.ff; else if (g.hs!==""&&g.hs!=null&&g.as!==""&&g.as!=null&&+g.hs!==+g.as) w=(+g.as>+g.hs)?g.away:g.home; return n+(w===x?1:0); },0);
+const sorted = () => [...VFG.teams].sort((a,b)=>(b.w-a.w)||(a.l-b.l)||(h2hWins(b.name,a.name)-h2hWins(a.name,b.name))||a.name.localeCompare(b.name));
 /* atlas-roster: each team card can open its roster (players come from atlas.json) */
 const teamCard = t => { const r=Math.min(+t.roster||0,VFG.rosterMax); const pl=Array.isArray(t.players)?t.players:[];
   /* roster names: the name people know them by (tap for their profile), with the Roblox username under it */
