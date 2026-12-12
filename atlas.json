@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 7,
    "l": 1,
    "players": [
@@ -17,13 +17,6 @@
      "role": "FO",
      "display": "alam",
      "discord": "ali"
-    },
-    {
-     "name": "Alteriormotivve",
-     "user": "",
-     "role": "GM",
-     "display": "joel",
-     "discord": "Joel"
     },
     {
      "name": "wasoofs",
@@ -1554,6 +1547,13 @@
  ],
  "news": [
   {
+   "ts": 1797094966,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Alteriormotivve · Atlanta Falcons",
+   "body": "Alteriormotivve was released by the Atlanta Falcons."
+  },
+  {
    "ts": 1797094554,
    "date": "Dec 12",
    "type": "Release",
@@ -1965,16 +1965,9 @@
    "type": "Final",
    "title": "Final: New England Patriots 58-18 Cleveland Browns",
    "body": "Week 5. The New England Patriots win."
-  },
-  {
-   "ts": 1796956425,
-   "date": "Dec 10",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 26-70 Las Vegas Raiders",
-   "body": "Week 6. The Las Vegas Raiders win."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T16:59:33+00:00"
+ "updated": "2026-12-12T17:03:33+00:00"
 }
