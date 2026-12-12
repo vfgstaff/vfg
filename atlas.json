@@ -458,7 +458,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -538,6 +538,13 @@
      "role": "",
      "display": "goop",
      "discord": "veryproandyes"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   }
@@ -1427,11 +1434,6 @@
    "discord": "rahbizzy"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1568,6 +1570,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797106661,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Tampa Bay Buccaneers",
+   "body": "Ryryon98fps signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797106440,
    "date": "Dec 12",
@@ -1980,16 +1989,9 @@
    "type": "Release",
    "title": "Release: 5A1vS · Atlanta Falcons",
    "body": "5A1vS was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797028023,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: Missingspray · Atlanta Falcons",
-   "body": "Missingspray was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T20:14:51+00:00"
+ "updated": "2026-12-12T20:18:51+00:00"
 }
