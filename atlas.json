@@ -185,7 +185,7 @@
    "user": "",
    "roster": 12,
    "w": 7,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "thugfcts",
@@ -360,7 +360,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 5,
+   "w": 6,
    "l": 1,
    "players": [
     {
@@ -959,8 +959,8 @@
    "date": "Dec 11 · 11:00 PM CT",
    "away": "Las Vegas Raiders",
    "home": "Philadelphia Eagles",
-   "as": "",
-   "hs": ""
+   "as": 49,
+   "hs": 58
   },
   {
    "id": 69,
@@ -1566,6 +1566,13 @@
  ],
  "news": [
   {
+   "ts": 1797051904,
+   "date": "Dec 11",
+   "type": "Final",
+   "title": "Final: Las Vegas Raiders 49-58 Philadelphia Eagles",
+   "body": "Week 7. The Philadelphia Eagles win."
+  },
+  {
    "ts": 1797051750,
    "date": "Dec 11",
    "type": "Demand",
@@ -1641,13 +1648,6 @@
    "type": "Demand",
    "title": "Demand: ToxicJuice576 · Philadelphia Eagles",
    "body": "ToxicJuice576 demanded out of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797037144,
-   "date": "Dec 11",
-   "type": "Gametime",
-   "title": "Gametime: Las Vegas Raiders vs Philadelphia Eagles",
-   "body": "Week 7 kicks off Dec 11 · 11:00 PM CT."
   },
   {
    "ts": 1797034803,
@@ -1988,5 +1988,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T05:03:05+00:00"
+ "updated": "2026-12-12T05:05:06+00:00"
 }
