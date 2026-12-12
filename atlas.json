@@ -198,7 +198,7 @@
    "owner": "thugfcts",
    "user": "",
    "roster": 12,
-   "w": 6,
+   "w": 7,
    "l": 0,
    "players": [
     {
@@ -463,7 +463,7 @@
    "user": "",
    "roster": 10,
    "w": 4,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "urcasualplayer0",
@@ -984,8 +984,8 @@
    "date": "Dec 11 · 9:00 PM CT",
    "away": "San Francisco 49ers",
    "home": "Las Vegas Raiders",
-   "as": "",
-   "hs": ""
+   "as": 25,
+   "hs": 65
   },
   {
    "id": 71,
@@ -1568,6 +1568,13 @@
  ],
  "news": [
   {
+   "ts": 1797047824,
+   "date": "Dec 11",
+   "type": "Final",
+   "title": "Final: San Francisco 49ers 25-65 Las Vegas Raiders",
+   "body": "Week 8. The Las Vegas Raiders win."
+  },
+  {
    "ts": 1797047565,
    "date": "Dec 11",
    "type": "Demand",
@@ -1671,13 +1678,6 @@
    "type": "Signing",
    "title": "Signing: hailjoey217 · Cleveland Browns",
    "body": "hailjoey217 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1797032224,
-   "date": "Dec 11",
-   "type": "Gametime",
-   "title": "Gametime: San Francisco 49ers vs Las Vegas Raiders",
-   "body": "Week 8 kicks off Dec 11 · 9:00 PM CT."
   },
   {
    "ts": 1797028870,
@@ -1990,5 +1990,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T03:53:05+00:00"
+ "updated": "2026-12-12T03:57:05+00:00"
 }
