@@ -286,8 +286,8 @@
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
    "roster": 8,
-   "w": 4,
-   "l": 2,
+   "w": 5,
+   "l": 3,
    "players": [
     {
      "name": "THE Fl Hero",
@@ -1980,5 +1980,5 @@
  ],
  "stream": null,
  "api": "https://benz-equality-victorian-breaking.trycloudflare.com",
- "updated": "2026-12-12T08:32:33+00:00"
+ "updated": "2026-12-12T08:33:07+00:00"
 }
