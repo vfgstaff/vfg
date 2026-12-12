@@ -95,7 +95,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 4,
    "players": [
@@ -133,13 +133,6 @@
      "role": "",
      "display": "",
      "discord": "kAi"
-    },
-    {
-     "name": "EpiclyBaconHair1",
-     "user": "",
-     "role": "",
-     "display": "epicl",
-     "discord": "epiclylovesallraces"
     },
     {
      "name": "3kFlyShrimp",
@@ -1195,6 +1188,11 @@
    "discord": "EnvyLuxxx"
   },
   {
+   "name": "EpiclyBaconHair1",
+   "display": "epicl",
+   "discord": "epiclylovesallraces"
+  },
+  {
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
@@ -1566,6 +1564,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797106155,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: EpiclyBaconHair1 · Cleveland Browns",
+   "body": "EpiclyBaconHair1 demanded out of the Cleveland Browns."
+  },
   {
    "ts": 1797104098,
    "date": "Dec 12",
@@ -1978,16 +1983,9 @@
    "type": "Promotion",
    "title": "Promotion: Tranxction · Tampa Bay Buccaneers",
    "body": "Tranxction was named Head Coach of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796975978,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: realaimbxtter · Tampa Bay Buccaneers",
-   "body": "realaimbxtter signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T20:08:51+00:00"
+ "updated": "2026-12-12T20:10:51+00:00"
 }
