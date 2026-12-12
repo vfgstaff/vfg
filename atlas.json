@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 4,
    "players": [
@@ -133,13 +133,6 @@
      "role": "",
      "display": "elx",
      "discord": "creed"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
     },
     {
      "name": "kAi",
@@ -1041,6 +1034,11 @@
    "discord": "adyy"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "AimbotMAYBE2367",
    "display": "VLT_UkActYN",
    "discord": "☛$𝖀𝖐𝕬𝖈𝖙$ッ☚"
@@ -1553,6 +1551,13 @@
  ],
  "news": [
   {
+   "ts": 1797074648,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: Ahmed_Alt17 · Cleveland Browns",
+   "body": "Ahmed_Alt17 demanded out of the Cleveland Browns."
+  },
+  {
    "ts": 1797062080,
    "date": "Dec 12",
    "type": "Franchise",
@@ -1964,16 +1969,9 @@
    "type": "Signing",
    "title": "Signing: sp_loom · Cleveland Browns",
    "body": "sp_loom signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796955669,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Philadelphia Eagles",
-   "body": "850hitem signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T11:17:33+00:00"
+ "updated": "2026-12-12T11:25:33+00:00"
 }
