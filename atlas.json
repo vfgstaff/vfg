@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -80,6 +80,13 @@
      "role": "",
      "display": "fakez",
      "discord": "f"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1515,11 +1522,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1546,6 +1548,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797095035,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Atlanta Falcons",
+   "body": "Wifebxater signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797094966,
    "date": "Dec 12",
@@ -1958,16 +1967,9 @@
    "type": "Signing",
    "title": "Signing: zerofearzzz7 · Atlanta Falcons",
    "body": "zerofearzzz7 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1796956905,
-   "date": "Dec 10",
-   "type": "Final",
-   "title": "Final: New England Patriots 58-18 Cleveland Browns",
-   "body": "Week 5. The New England Patriots win."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T17:03:33+00:00"
+ "updated": "2026-12-12T17:05:33+00:00"
 }
