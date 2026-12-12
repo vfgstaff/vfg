@@ -278,7 +278,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 8,
+   "roster": 7,
    "w": 5,
    "l": 3,
    "players": [
@@ -330,13 +330,6 @@
      "role": "",
      "display": "Bestwill",
      "discord": "Bestwillwillpebblerwebblerbubuh"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "",
-     "display": "mirmir",
-     "discord": "mirmir"
     }
    ]
   },
@@ -1514,6 +1507,11 @@
    "discord": "X2Jay"
   },
   {
+   "name": "veMir",
+   "display": "mirmir",
+   "discord": "mirmir"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1555,6 +1553,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797098144,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: veMir · New England Patriots",
+   "body": "veMir demanded out of the New England Patriots."
+  },
   {
    "ts": 1797097620,
    "date": "Dec 12",
@@ -1967,16 +1972,9 @@
    "type": "Promotion",
    "title": "Promotion: armaanini · Tampa Bay Buccaneers",
    "body": "armaanini was named General Manager of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796961417,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: tinu · Philadelphia Eagles",
-   "body": "tinu signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://substantially-lat-red-capture.trycloudflare.com",
- "updated": "2026-12-12T17:53:58+00:00"
+ "updated": "2026-12-12T17:55:58+00:00"
 }
