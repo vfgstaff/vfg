@@ -272,7 +272,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 6,
+   "w": 7,
    "l": 1,
    "players": [
     {
@@ -886,8 +886,8 @@
    "date": "By Dec 14",
    "away": "Philadelphia Eagles",
    "home": "New England Patriots",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   }
  ],
  "playoffs": null,
@@ -1537,6 +1537,13 @@
  ],
  "news": [
   {
+   "ts": 1797101172,
+   "date": "Dec 12",
+   "type": "Final",
+   "title": "Final: Philadelphia Eagles 1-0 New England Patriots",
+   "body": "Week 8. The Philadelphia Eagles win."
+  },
+  {
    "ts": 1797101128,
    "date": "Dec 12",
    "type": "Release",
@@ -1948,16 +1955,9 @@
    "type": "Demand",
    "title": "Demand: 47stars · New England Patriots",
    "body": "47stars demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1796962926,
-   "date": "Dec 10",
-   "type": "Suspension",
-   "title": "Suspension: cangruadkaiTik",
-   "body": "cangruadkaiTik was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://substantially-lat-red-capture.trycloudflare.com",
- "updated": "2026-12-12T18:45:46+00:00"
+ "updated": "2026-12-12T18:46:12+00:00"
 }
