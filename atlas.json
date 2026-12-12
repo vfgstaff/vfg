@@ -285,7 +285,7 @@
    "color": "#002244",
    "owner": "THE Fl Hero",
    "user": "thizzinfu",
-   "roster": 10,
+   "roster": 9,
    "w": 4,
    "l": 2,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "armaaninibiggestfan",
      "discord": "Static"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "pepper"
     },
     {
      "name": "Red123true",
@@ -521,7 +514,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -601,6 +594,13 @@
      "role": "",
      "display": "LukasTheOneAndONLY",
      "discord": "LukasDaPukas"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "pepper"
     }
    ]
   }
@@ -1562,6 +1562,20 @@
  ],
  "news": [
   {
+   "ts": 1797056941,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Tampa Bay Buccaneers",
+   "body": "Idotsfrl signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797056913,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: Idotsfrl · New England Patriots",
+   "body": "Idotsfrl demanded out of the New England Patriots."
+  },
+  {
    "ts": 1797055550,
    "date": "Dec 12",
    "type": "Signing",
@@ -1966,23 +1980,9 @@
    "type": "Signing",
    "title": "Signing: armaanini · Tampa Bay Buccaneers",
    "body": "armaanini signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796949886,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: FreezeMud · Tampa Bay Buccaneers",
-   "body": "FreezeMud was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796948209,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: yunoo_geek · Cleveland Browns",
-   "body": "yunoo_geek was released by the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T06:07:05+00:00"
+ "updated": "2026-12-12T06:29:05+00:00"
 }
