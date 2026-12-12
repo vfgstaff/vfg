@@ -507,7 +507,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -587,6 +587,13 @@
      "role": "",
      "display": "Drd1",
      "discord": "pepper"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
     }
    ]
   }
@@ -1226,11 +1233,6 @@
    "discord": "tee"
   },
   {
-   "name": "geek_67676767",
-   "display": "goop",
-   "discord": "veryproandyes"
-  },
-  {
    "name": "googIing",
    "display": "googling",
    "discord": "e"
@@ -1557,6 +1559,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797058272,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · Tampa Bay Buccaneers",
+   "body": "geek_67676767 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797058241,
    "date": "Dec 12",
@@ -1969,16 +1978,9 @@
    "type": "Final",
    "title": "Final: San Francisco 49ers 1-0 Carolina Panthers",
    "body": "Week 5. The San Francisco 49ers win."
-  },
-  {
-   "ts": 1796950713,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: Tranxction · Tampa Bay Buccaneers",
-   "body": "Tranxction signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T06:51:05+00:00"
+ "updated": "2026-12-12T06:53:05+00:00"
 }
