@@ -426,7 +426,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 4,
    "l": 3,
    "players": [
@@ -436,13 +436,6 @@
      "role": "FO",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "GM",
-     "display": "Mrcolor3",
-     "discord": "Tappz"
     },
     {
      "name": "AGB_tfue",
@@ -1474,6 +1467,11 @@
    "discord": "Rxgret0"
   },
   {
+   "name": "Tappzzzzzzz",
+   "display": "Mrcolor3",
+   "discord": "Tappz"
+  },
+  {
    "name": "ThebignoobofPVP",
    "display": "isellyourpasses",
    "discord": "wbubby."
@@ -1555,6 +1553,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797095601,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: Tappzzzzzzz · San Francisco 49ers",
+   "body": "Tappzzzzzzz demanded out of the San Francisco 49ers."
+  },
   {
    "ts": 1797095253,
    "date": "Dec 12",
@@ -1967,16 +1972,9 @@
    "type": "Release",
    "title": "Release: 2gsoftren · Philadelphia Eagles",
    "body": "2gsoftren was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1796961364,
-   "date": "Dec 10",
-   "type": "Demand",
-   "title": "Demand: tinu · Tampa Bay Buccaneers",
-   "body": "tinu demanded out of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T17:09:33+00:00"
+ "updated": "2026-12-12T17:13:33+00:00"
 }
