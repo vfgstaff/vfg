@@ -366,7 +366,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 1,
    "players": [
@@ -411,13 +411,6 @@
      "role": "",
      "display": "CertifiedZona",
      "discord": "†𝓩𝓸𝓷𝓮𝓧†"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
     },
     {
      "name": "BibiYahu271thousand",
@@ -1535,6 +1528,11 @@
    "discord": "denim"
   },
   {
+   "name": "ToxicJuice576",
+   "display": "Juice",
+   "discord": "Juice"
+  },
+  {
    "name": "tuvulia",
    "display": "tuvulia",
    "discord": "monclair"
@@ -1581,6 +1579,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797037250,
+   "date": "Dec 11",
+   "type": "Demand",
+   "title": "Demand: ToxicJuice576 · Philadelphia Eagles",
+   "body": "ToxicJuice576 demanded out of the Philadelphia Eagles."
+  },
   {
    "ts": 1797037144,
    "date": "Dec 11",
@@ -1993,16 +1998,9 @@
    "type": "Signing",
    "title": "Signing: vBestwill · New England Patriots",
    "body": "vBestwill signed with the New England Patriots."
-  },
-  {
-   "ts": 1796917757,
-   "date": "Dec 10",
-   "type": "Demand",
-   "title": "Demand: Qd_zUUe · Tampa Bay Buccaneers",
-   "body": "Qd_zUUe demanded out of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:59:10+00:00"
+ "updated": "2026-12-12T01:01:05+00:00"
 }
