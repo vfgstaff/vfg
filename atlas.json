@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "sealio",
      "discord": "sealio"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "",
+     "display": "mirmir",
+     "discord": "mirmir"
     }
    ]
   },
@@ -1524,11 +1531,6 @@
    "discord": "Bestwillwillpebblerwebblerbubuh"
   },
   {
-   "name": "veMir",
-   "display": "mirmir",
-   "discord": "mirmir"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1565,6 +1567,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797107275,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: veMir · Atlanta Falcons",
+   "body": "veMir signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797106661,
    "date": "Dec 12",
@@ -1977,16 +1986,9 @@
    "type": "Signing",
    "title": "Signing: wasoofs · Atlanta Falcons",
    "body": "wasoofs signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797028311,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: 5A1vS · Atlanta Falcons",
-   "body": "5A1vS was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T20:20:51+00:00"
+ "updated": "2026-12-12T20:28:51+00:00"
 }
