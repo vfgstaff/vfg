@@ -1484,6 +1484,11 @@
    "discord": "Juice"
   },
   {
+   "name": "Travishunter_15",
+   "display": "Kam_100",
+   "discord": "Kam"
+  },
+  {
    "name": "tuvulia",
    "display": "tuvulia",
    "discord": "monclair"
@@ -1968,5 +1973,5 @@
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T15:19:33+00:00"
+ "updated": "2026-12-12T15:41:33+00:00"
 }
