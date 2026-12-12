@@ -444,7 +444,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -503,13 +503,6 @@
      "role": "",
      "display": "Void",
      "discord": "Void"
-    },
-    {
-     "name": "realaimbxtter",
-     "user": "",
-     "role": "",
-     "display": "silver",
-     "discord": "silver"
     },
     {
      "name": "lukas1209765",
@@ -1405,6 +1398,11 @@
    "discord": "⃟"
   },
   {
+   "name": "realaimbxtter",
+   "display": "silver",
+   "discord": "silver"
+  },
+  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -1566,6 +1564,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797103534,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: realaimbxtter · Tampa Bay Buccaneers",
+   "body": "realaimbxtter was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797103172,
    "date": "Dec 12",
@@ -1978,16 +1983,9 @@
    "type": "Suspension",
    "title": "Suspension: THE Fl Hero",
    "body": "THE Fl Hero was suspended indefinitely."
-  },
-  {
-   "ts": 1796972477,
-   "date": "Dec 11",
-   "type": "Suspension",
-   "title": "Suspension: ayzum",
-   "body": "ayzum was suspended indefinitely."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-12T19:24:51+00:00"
+ "api": "https://steel-rock-digest-maximize.trycloudflare.com",
+ "updated": "2026-12-12T19:26:51+00:00"
 }
