@@ -338,7 +338,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 1,
    "players": [
@@ -411,6 +411,13 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -1172,11 +1179,6 @@
    "discord": "doubled"
   },
   {
-   "name": "destrxyrxd",
-   "display": "Jay",
-   "discord": "desty"
-  },
-  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1553,6 +1555,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797095253,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Philadelphia Eagles",
+   "body": "destrxyrxd signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1797095035,
    "date": "Dec 12",
@@ -1965,16 +1974,9 @@
    "type": "Demand",
    "title": "Demand: tinu · Tampa Bay Buccaneers",
    "body": "tinu demanded out of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796957991,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: zerofearzzz7 · Atlanta Falcons",
-   "body": "zerofearzzz7 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://explore-trading-urgent-civic.trycloudflare.com",
- "updated": "2026-12-12T17:07:33+00:00"
+ "updated": "2026-12-12T17:09:33+00:00"
 }
