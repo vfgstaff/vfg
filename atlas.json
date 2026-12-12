@@ -521,7 +521,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -594,13 +594,6 @@
      "role": "",
      "display": "silver",
      "discord": "silver"
-    },
-    {
-     "name": "yunoo_geek",
-     "user": "",
-     "role": "",
-     "display": "geek",
-     "discord": "⃟"
     },
     {
      "name": "lukas1209765",
@@ -1560,9 +1553,21 @@
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
+  },
+  {
+   "name": "yunoo_geek",
+   "display": "geek",
+   "discord": "⃟"
   }
  ],
  "news": [
+  {
+   "ts": 1797053691,
+   "date": "Dec 11",
+   "type": "Release",
+   "title": "Release: yunoo_geek · Tampa Bay Buccaneers",
+   "body": "yunoo_geek was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797052575,
    "date": "Dec 11",
@@ -1975,16 +1980,9 @@
    "type": "Signing",
    "title": "Signing: Txulps · Las Vegas Raiders",
    "body": "Txulps signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1796944495,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: Kindfaze12 · Las Vegas Raiders",
-   "body": "Kindfaze12 was released by the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T05:31:05+00:00"
+ "updated": "2026-12-12T05:35:05+00:00"
 }
