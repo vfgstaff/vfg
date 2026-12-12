@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 4,
    "players": [
@@ -182,13 +182,6 @@
      "role": "",
      "display": "wsper",
      "discord": "wsper (2015 is not when i born)"
-    },
-    {
-     "name": "hailjoey217",
-     "user": "",
-     "role": "",
-     "display": "distant",
-     "discord": "j"
     }
    ]
   },
@@ -1999,5 +1992,5 @@
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:05:05+00:00"
+ "updated": "2026-12-12T00:11:05+00:00"
 }
