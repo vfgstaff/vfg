@@ -1185,6 +1185,11 @@
    "discord": "Nova"
   },
   {
+   "name": "DPT_Z34",
+   "display": "DPT_Z34",
+   "discord": "jayMzee"
+  },
+  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -1984,5 +1989,5 @@
  ],
  "stream": null,
  "api": "https://substantially-lat-red-capture.trycloudflare.com",
- "updated": "2026-12-12T18:13:58+00:00"
+ "updated": "2026-12-12T18:41:58+00:00"
 }
