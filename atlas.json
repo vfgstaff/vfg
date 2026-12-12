@@ -162,7 +162,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -207,6 +207,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "",
+     "display": "Pledgia",
+     "discord": "pledgia"
     }
    ]
   },
@@ -1401,11 +1408,6 @@
    "discord": "bobo"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1572,6 +1574,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797118778,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Pledgia · Dallas Cowboys",
+   "body": "Pledgia signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797118090,
    "date": "Dec 12",
@@ -1984,16 +1993,9 @@
    "type": "Signing",
    "title": "Signing: Missingspray · Atlanta Falcons",
    "body": "Missingspray signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797034678,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: xXGamingwitAustinXx · Atlanta Falcons",
-   "body": "xXGamingwitAustinXx was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
- "api": "https://rebate-painted-exhibitions-attributes.trycloudflare.com",
- "updated": "2026-12-12T23:29:36+00:00"
+ "api": "",
+ "updated": "2026-12-12T23:40:29+00:00"
 }
