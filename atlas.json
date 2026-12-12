@@ -162,7 +162,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +193,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -972,11 +979,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1569,6 +1571,13 @@
  ],
  "news": [
   {
+   "ts": 1797117466,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Dallas Cowboys",
+   "body": "850hitem signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1797115008,
    "date": "Dec 12",
    "type": "Signing",
@@ -1980,16 +1989,9 @@
    "type": "Signing",
    "title": "Signing: yunoo_geek · Tampa Bay Buccaneers",
    "body": "yunoo_geek signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797033768,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: hailjoey217 · Cleveland Browns",
-   "body": "hailjoey217 signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://rebate-painted-exhibitions-attributes.trycloudflare.com",
- "updated": "2026-12-12T23:01:36+00:00"
+ "updated": "2026-12-12T23:19:36+00:00"
 }
