@@ -549,7 +549,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 2,
    "players": [
@@ -573,13 +573,6 @@
      "role": "HC",
      "display": "WhyMe",
      "discord": "WhyMe"
-    },
-    {
-     "name": "Jiggletron05",
-     "user": "",
-     "role": "",
-     "display": "Zxy",
-     "discord": "Zxy"
     },
     {
      "name": "deadlywombat4",
@@ -1305,6 +1298,11 @@
    "discord": "аіﱞmеr"
   },
   {
+   "name": "Jiggletron05",
+   "display": "Zxy",
+   "discord": "Zxy"
+  },
+  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "heal my height"
@@ -1571,6 +1569,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797044384,
+   "date": "Dec 11",
+   "type": "Demand",
+   "title": "Demand: Jiggletron05 · Tampa Bay Buccaneers",
+   "body": "Jiggletron05 demanded out of the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797040958,
    "date": "Dec 11",
@@ -1983,16 +1988,9 @@
    "type": "Signing",
    "title": "Signing: veMir · New England Patriots",
    "body": "veMir signed with the New England Patriots."
-  },
-  {
-   "ts": 1796934820,
-   "date": "Dec 10",
-   "type": "Release",
-   "title": "Release: armaanini · New England Patriots",
-   "body": "armaanini was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T02:35:05+00:00"
+ "updated": "2026-12-12T03:01:05+00:00"
 }
