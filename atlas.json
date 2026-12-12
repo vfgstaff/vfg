@@ -169,7 +169,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +193,13 @@
      "role": "",
      "display": "Epicly",
      "discord": "Mrdirtyboi"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
     }
    ]
   },
@@ -892,7 +899,7 @@
   {
    "id": 71,
    "week": 8,
-   "date": "By Dec 14",
+   "date": "Dec 12 · 8:00 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Cleveland Browns",
    "as": "",
@@ -1538,11 +1545,6 @@
    "discord": "lazar"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1564,6 +1566,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797106370,
+   "date": "Dec 12",
+   "type": "Gametime",
+   "title": "Gametime: Tampa Bay Buccaneers vs Cleveland Browns",
+   "body": "Week 8 kicks off Dec 12 · 8:00 PM CT."
+  },
+  {
+   "ts": 1797106365,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Dallas Cowboys",
+   "body": "xXGamingwitAustinXx signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797106155,
    "date": "Dec 12",
@@ -1969,23 +1985,9 @@
    "type": "Release",
    "title": "Release: BigGbossMoney543 · Cleveland Browns",
    "body": "BigGbossMoney543 was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797020415,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: Rob_thundercat · Cleveland Browns",
-   "body": "Rob_thundercat signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1796995541,
-   "date": "Dec 11",
-   "type": "Promotion",
-   "title": "Promotion: Tranxction · Tampa Bay Buccaneers",
-   "body": "Tranxction was named Head Coach of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://steel-rock-digest-maximize.trycloudflare.com",
- "updated": "2026-12-12T20:10:51+00:00"
+ "updated": "2026-12-12T20:12:51+00:00"
 }
