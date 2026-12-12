@@ -440,7 +440,7 @@
    "color": "#AA0000",
    "owner": "urcasualplayer0",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 4,
    "l": 3,
    "players": [
@@ -478,13 +478,6 @@
      "role": "",
      "display": "SaidRSPN",
      "discord": "said"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
     },
     {
      "name": "sinsession",
@@ -1240,6 +1233,11 @@
    "discord": "tee"
   },
   {
+   "name": "geek_67676767",
+   "display": "goop",
+   "discord": "veryproandyes"
+  },
+  {
    "name": "googIing",
    "display": "googling",
    "discord": "e"
@@ -1561,6 +1559,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797058035,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: geek_67676767 · San Francisco 49ers",
+   "body": "geek_67676767 demanded out of the San Francisco 49ers."
+  },
   {
    "ts": 1797056941,
    "date": "Dec 12",
@@ -1973,16 +1978,9 @@
    "type": "Release",
    "title": "Release: bombird18 · Tampa Bay Buccaneers",
    "body": "bombird18 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796949940,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: armaanini · Tampa Bay Buccaneers",
-   "body": "armaanini signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T06:29:05+00:00"
+ "updated": "2026-12-12T06:49:05+00:00"
 }
