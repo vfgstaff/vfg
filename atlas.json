@@ -1572,6 +1572,13 @@
  ],
  "news": [
   {
+   "ts": 1797040958,
+   "date": "Dec 11",
+   "type": "Suspension",
+   "title": "Suspension: zupmuk",
+   "body": "zupmuk was suspended indefinitely."
+  },
+  {
    "ts": 1797038585,
    "date": "Dec 11",
    "type": "Signing",
@@ -1983,16 +1990,9 @@
    "type": "Release",
    "title": "Release: armaanini · New England Patriots",
    "body": "armaanini was released by the New England Patriots."
-  },
-  {
-   "ts": 1796932850,
-   "date": "Dec 10",
-   "type": "Signing",
-   "title": "Signing: fwly · Atlanta Falcons",
-   "body": "fwly signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T02:01:05+00:00"
+ "updated": "2026-12-12T02:03:05+00:00"
 }
