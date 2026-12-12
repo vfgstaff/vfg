@@ -102,7 +102,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 4,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "wsper",
      "discord": "wsper (2015 is not when i born)"
+    },
+    {
+     "name": "hailjoey217",
+     "user": "",
+     "role": "",
+     "display": "distant",
+     "discord": "j"
     }
    ]
   },
@@ -1271,11 +1278,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hailjoey217",
-   "display": "distant",
-   "discord": "j"
-  },
-  {
    "name": "hrzu",
    "display": "ready rightnauh",
    "discord": "hrzu"
@@ -1572,6 +1574,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797033768,
+   "date": "Dec 11",
+   "type": "Signing",
+   "title": "Signing: hailjoey217 · Cleveland Browns",
+   "body": "hailjoey217 signed with the Cleveland Browns."
+  },
   {
    "ts": 1797032224,
    "date": "Dec 11",
@@ -1984,16 +1993,9 @@
    "type": "Signing",
    "title": "Signing: tinu · Tampa Bay Buccaneers",
    "body": "tinu signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1796876708,
-   "date": "Dec 9",
-   "type": "Signing",
-   "title": "Signing: veMir · New England Patriots",
-   "body": "veMir signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://drawing-supported-fossil-experienced.trycloudflare.com",
- "updated": "2026-12-12T00:01:05+00:00"
+ "updated": "2026-12-12T00:03:05+00:00"
 }
