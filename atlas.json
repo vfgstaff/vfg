@@ -1575,6 +1575,13 @@
  ],
  "news": [
   {
+   "ts": 1797119722,
+   "date": "Dec 12",
+   "type": "Suspension",
+   "title": "Suspension: MrBeastBoy58383",
+   "body": "MrBeastBoy58383 was suspended indefinitely."
+  },
+  {
    "ts": 1797118778,
    "date": "Dec 12",
    "type": "Signing",
@@ -1986,16 +1993,9 @@
    "type": "Signing",
    "title": "Signing: jodee · Atlanta Falcons",
    "body": "jodee signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797034794,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: Missingspray · Atlanta Falcons",
-   "body": "Missingspray signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-12T23:52:48+00:00"
+ "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
+ "updated": "2026-12-12T23:55:46+00:00"
 }
