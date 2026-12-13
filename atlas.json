@@ -102,7 +102,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "EnvyLuxxx",
      "discord": "EnvyLuxxx"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1577,11 +1584,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1608,6 +1610,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797141078,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Dallas Cowboys",
+   "body": "Wifebxater signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797139026,
    "date": "Dec 12",
@@ -2020,16 +2029,9 @@
    "type": "Release",
    "title": "Release: 850hitem · Dallas Cowboys",
    "body": "850hitem was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Shinybacon07907 · Dallas Cowboys",
-   "body": "Shinybacon07907 was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-13T05:49:15+00:00"
+ "updated": "2026-12-13T05:51:19+00:00"
 }
