@@ -95,7 +95,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "silver",
      "discord": "silver"
+    },
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "",
+     "display": "Pledgia",
+     "discord": "pledgia"
     }
    ]
   },
@@ -390,6 +397,94 @@
      "role": "",
      "display": "sealio",
      "discord": "sealio"
+    }
+   ]
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "color": "#D50A0A",
+   "owner": "Qd_zUUe",
+   "user": "",
+   "roster": 11,
+   "w": 5,
+   "l": 3,
+   "players": [
+    {
+     "name": "Qd_zUUe",
+     "user": "",
+     "role": "FO",
+     "display": "neo",
+     "discord": "neo bored"
+    },
+    {
+     "name": "Tranxction",
+     "user": "",
+     "role": "HC",
+     "display": "WhyMe",
+     "discord": "WhyMe"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
+    },
+    {
+     "name": "lukas1209765",
+     "user": "",
+     "role": "",
+     "display": "LukasTheOneAndONLY",
+     "discord": "LukasDaPukas"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "pepper"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "",
+     "display": "creed",
+     "discord": "tee"
+    },
+    {
+     "name": "superanima2012",
+     "user": "",
+     "role": "",
+     "display": "Desire",
+     "discord": "Desire 🎸"
     }
    ]
   }
@@ -1249,11 +1344,6 @@
    "discord": "bobo"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1465,6 +1555,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797135071,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Pledgia · Dallas Cowboys",
+   "body": "Pledgia signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797134868,
    "date": "Dec 12",
@@ -1877,16 +1974,9 @@
    "type": "Demand",
    "title": "Demand: Awesome635635 · Atlanta Falcons",
    "body": "Awesome635635 demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797120254,
-   "date": "Dec 12",
-   "type": "Suspension",
-   "title": "Suspension: Limitless",
-   "body": "Limitless was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-13T04:08:46+00:00"
+ "updated": "2026-12-13T04:12:46+00:00"
 }
