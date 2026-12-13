@@ -229,7 +229,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -309,13 +309,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   },
@@ -1373,6 +1366,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1559,6 +1557,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797137613,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: rxhlurx · Las Vegas Raiders",
+   "body": "rxhlurx demanded out of the Las Vegas Raiders."
+  },
   {
    "ts": 1797136990,
    "date": "Dec 12",
@@ -1971,16 +1976,9 @@
    "type": "Signing",
    "title": "Signing: FreezeMud · Tampa Bay Buccaneers",
    "body": "FreezeMud signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797131356,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Zazbug59 · Tampa Bay Buccaneers",
-   "body": "Zazbug59 was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:43:28+00:00"
+ "updated": "2026-12-13T04:55:28+00:00"
 }
