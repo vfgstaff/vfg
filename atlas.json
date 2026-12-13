@@ -180,7 +180,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -211,13 +211,6 @@
      "role": "",
      "display": "Epicly",
      "discord": "Rip punch the monkey"
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
     },
     {
      "name": "Ahmed_Alt17",
@@ -1589,6 +1582,11 @@
    "discord": "lazar"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1610,6 +1608,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797129352,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: xXGamingwitAustinXx · Dallas Cowboys",
+   "body": "xXGamingwitAustinXx demanded out of the Dallas Cowboys."
+  },
   {
    "ts": 1797127314,
    "date": "Dec 12",
@@ -2022,16 +2027,9 @@
    "type": "Final",
    "title": "Final: Las Vegas Raiders 49-58 Philadelphia Eagles",
    "body": "Week 7. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1797051750,
-   "date": "Dec 11",
-   "type": "Demand",
-   "title": "Demand: Awesome635635 · Cleveland Browns",
-   "body": "Awesome635635 demanded out of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T02:35:46+00:00"
+ "updated": "2026-12-13T02:37:46+00:00"
 }
