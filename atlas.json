@@ -162,7 +162,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -228,6 +228,13 @@
      "role": "",
      "display": "silver",
      "discord": "silver"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1557,11 +1564,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "Ybxkame",
    "display": "Che",
    "discord": "Khaos"
@@ -1583,6 +1585,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797124540,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Dallas Cowboys",
+   "body": "Wifebxater signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797122942,
    "date": "Dec 12",
@@ -1995,16 +2004,9 @@
    "type": "Final",
    "title": "Final: San Francisco 49ers 25-65 Las Vegas Raiders",
    "body": "Week 8. The Las Vegas Raiders win."
-  },
-  {
-   "ts": 1797047565,
-   "date": "Dec 11",
-   "type": "Demand",
-   "title": "Demand: Wifebxater · San Francisco 49ers",
-   "body": "Wifebxater demanded out of the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:49:46+00:00"
+ "updated": "2026-12-13T01:15:47+00:00"
 }
