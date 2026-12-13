@@ -1577,6 +1577,13 @@
  ],
  "news": [
   {
+   "ts": 1797120254,
+   "date": "Dec 12",
+   "type": "Suspension",
+   "title": "Suspension: Limitless",
+   "body": "Limitless was suspended indefinitely."
+  },
+  {
    "ts": 1797120099,
    "date": "Dec 12",
    "type": "Signing",
@@ -1988,16 +1995,9 @@
    "type": "Signing",
    "title": "Signing: Therealfattah6 · Cleveland Browns",
    "body": "Therealfattah6 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1797037250,
-   "date": "Dec 11",
-   "type": "Demand",
-   "title": "Demand: ToxicJuice576 · Philadelphia Eagles",
-   "body": "ToxicJuice576 demanded out of the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:01:46+00:00"
+ "updated": "2026-12-13T00:05:46+00:00"
 }
