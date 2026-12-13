@@ -511,7 +511,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -591,6 +591,13 @@
      "role": "",
      "display": "Ryy",
      "discord": "Ryy"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "",
+     "display": "creed",
+     "discord": "tee"
     }
    ]
   }
@@ -1245,11 +1252,6 @@
    "discord": "pack"
   },
   {
-   "name": "FreezeMud",
-   "display": "creed",
-   "discord": "tee"
-  },
-  {
    "name": "googIing",
    "display": "googling",
    "discord": "e"
@@ -1606,6 +1608,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797131399,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: FreezeMud · Tampa Bay Buccaneers",
+   "body": "FreezeMud signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797131356,
    "date": "Dec 12",
@@ -2018,16 +2027,9 @@
    "type": "Release",
    "title": "Release: yunoo_geek · Tampa Bay Buccaneers",
    "body": "yunoo_geek was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797052575,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: 850hitem · Philadelphia Eagles",
-   "body": "850hitem was released by the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:09:46+00:00"
+ "updated": "2026-12-13T03:11:46+00:00"
 }
