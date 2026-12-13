@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -80,6 +80,13 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": "",
+     "display": "mega",
+     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
     }
    ]
   },
@@ -106,7 +113,7 @@
    "color": "#FF3C00",
    "owner": "StickyRobertBanks",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 2,
    "l": 4,
    "players": [
@@ -116,13 +123,6 @@
      "role": "FO",
      "display": "sticky",
      "discord": "sticky"
-    },
-    {
-     "name": "Marsh1180",
-     "user": "",
-     "role": "HC",
-     "display": "Marsh",
-     "discord": "Marsh"
     },
     {
      "name": "bIassic",
@@ -2031,5 +2031,5 @@
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T02:37:46+00:00"
+ "updated": "2026-12-13T03:07:46+00:00"
 }
