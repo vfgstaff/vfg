@@ -113,7 +113,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 4,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -144,6 +144,27 @@
      "role": "",
      "display": "anti",
      "discord": "anti"
+    },
+    {
+     "name": "Rob_thundercat",
+     "user": "",
+     "role": "",
+     "display": "wsper",
+     "discord": "wsper (2015 is not when i born)"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Trellypoo"
     }
    ]
   },
@@ -334,101 +355,6 @@
      "role": "",
      "display": "sealio",
      "discord": "sealio"
-    }
-   ]
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "color": "#D50A0A",
-   "owner": "Qd_zUUe",
-   "user": "",
-   "roster": 12,
-   "w": 5,
-   "l": 3,
-   "players": [
-    {
-     "name": "Qd_zUUe",
-     "user": "",
-     "role": "FO",
-     "display": "neo",
-     "discord": "Changes"
-    },
-    {
-     "name": "Tranxction",
-     "user": "",
-     "role": "HC",
-     "display": "WhyMe",
-     "discord": "WhyMe"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Trellypoo"
-    },
-    {
-     "name": "31M1RI",
-     "user": "",
-     "role": "",
-     "display": "rem",
-     "discord": "rem"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
-    },
-    {
-     "name": "lukas1209765",
-     "user": "",
-     "role": "",
-     "display": "LukasTheOneAndONLY",
-     "discord": "LukasDaPukas"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "pepper"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
-    },
-    {
-     "name": "superanima2012",
-     "user": "",
-     "role": "",
-     "display": "Desire",
-     "discord": "Desire 🎸"
     }
    ]
   }
@@ -1328,11 +1254,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "Rob_thundercat",
-   "display": "wsper",
-   "discord": "wsper (2015 is not when i born)"
-  },
-  {
    "name": "rxhlurx",
    "display": "wisn",
    "discord": "rahbizzy"
@@ -1473,11 +1394,6 @@
    "discord": "X2Jay"
   },
   {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
-  },
-  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -1539,6 +1455,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797134533,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Indianapolis Colts",
+   "body": "deadlywombat4 signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797134501,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: deadlywombat4 · Tampa Bay Buccaneers",
+   "body": "deadlywombat4 demanded out of the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797134465,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Indianapolis Colts",
+   "body": "urcasualplayer0 signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797134464,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Rob_thundercat · Indianapolis Colts",
+   "body": "Rob_thundercat signed with the Indianapolis Colts."
+  },
   {
    "ts": 1797134348,
    "date": "Dec 12",
@@ -1930,37 +1874,9 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · Atlanta Falcons",
    "body": "Astro3goat signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797112093,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: Wifebxater · Atlanta Falcons",
-   "body": "Wifebxater demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797110974,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: StBreeezy · Atlanta Falcons",
-   "body": "StBreeezy was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797107275,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: veMir · Atlanta Falcons",
-   "body": "veMir signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797106661,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · Tampa Bay Buccaneers",
-   "body": "Ryryon98fps signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-13T04:01:03+00:00"
+ "api": "https://exempt-hospitality-monitoring-validity.trycloudflare.com",
+ "updated": "2026-12-13T04:03:04+00:00"
 }
