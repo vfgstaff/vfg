@@ -162,7 +162,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -221,6 +221,13 @@
      "role": "",
      "display": "Limitless",
      "discord": "limltless🕊"
+    },
+    {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "",
+     "display": "silver",
+     "discord": "silver"
     }
    ]
   },
@@ -1425,11 +1432,6 @@
    "discord": "⃟"
   },
   {
-   "name": "realaimbxtter",
-   "display": "silver",
-   "discord": "silver"
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -1581,6 +1583,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797122140,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: realaimbxtter · Dallas Cowboys",
+   "body": "realaimbxtter signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797120965,
    "date": "Dec 12",
@@ -1993,16 +2002,9 @@
    "type": "Demand",
    "title": "Demand: xXGamingwitAustinXx · San Francisco 49ers",
    "body": "xXGamingwitAustinXx demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1797045766,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · San Francisco 49ers",
-   "body": "xXGamingwitAustinXx signed with the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:29:46+00:00"
+ "updated": "2026-12-13T00:35:46+00:00"
 }
