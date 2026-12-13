@@ -114,7 +114,7 @@
    "owner": "StickyRobertBanks",
    "user": "",
    "roster": 8,
-   "w": 2,
+   "w": 3,
    "l": 4,
    "players": [
     {
@@ -891,8 +891,8 @@
    "date": "By Dec 14",
    "away": "San Francisco 49ers",
    "home": "Cleveland Browns",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 70,
@@ -1584,6 +1584,13 @@
  ],
  "news": [
   {
+   "ts": 1797131618,
+   "date": "Dec 12",
+   "type": "Final",
+   "title": "Final: San Francisco 49ers 0-1 Cleveland Browns",
+   "body": "Week 7. The Cleveland Browns win."
+  },
+  {
    "ts": 1797131514,
    "date": "Dec 12",
    "type": "Release",
@@ -1995,16 +2002,9 @@
    "type": "Demand",
    "title": "Demand: zupmuk · New England Patriots",
    "body": "zupmuk demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1797058272,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · Tampa Bay Buccaneers",
-   "body": "geek_67676767 signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:12:13+00:00"
+ "updated": "2026-12-13T03:13:38+00:00"
 }
