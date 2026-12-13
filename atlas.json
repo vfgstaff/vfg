@@ -180,7 +180,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -253,6 +253,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "06220511",
+     "user": "",
+     "role": "",
+     "display": "622 lolololol",
+     "discord": "big z"
     }
    ]
   },
@@ -1604,6 +1611,13 @@
  ],
  "news": [
   {
+   "ts": 1797126125,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: 06220511 · Dallas Cowboys",
+   "body": "06220511 signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1797124540,
    "date": "Dec 12",
    "type": "Signing",
@@ -2015,16 +2029,9 @@
    "type": "Signing",
    "title": "Signing: lukas1209765 · Tampa Bay Buccaneers",
    "body": "lukas1209765 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797047824,
-   "date": "Dec 11",
-   "type": "Final",
-   "title": "Final: San Francisco 49ers 25-65 Las Vegas Raiders",
-   "body": "Week 8. The Las Vegas Raiders win."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T01:33:47+00:00"
+ "updated": "2026-12-13T01:43:46+00:00"
 }
