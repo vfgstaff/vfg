@@ -148,7 +148,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -214,6 +214,13 @@
      "role": "",
      "display": "Looping",
      "discord": "Looping"
+    },
+    {
+     "name": "Kingkrusher06",
+     "user": "",
+     "role": "",
+     "display": "XO_Kingkrusher06",
+     "discord": "Kingkrusher"
     }
    ]
   },
@@ -1236,11 +1243,6 @@
    "discord": "Geo"
   },
   {
-   "name": "Kingkrusher06",
-   "display": "XO_Kingkrusher06",
-   "discord": "Kingkrusher"
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1557,6 +1559,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797136201,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Kingkrusher06 · Indianapolis Colts",
+   "body": "Kingkrusher06 signed with the Indianapolis Colts."
+  },
   {
    "ts": 1797136035,
    "date": "Dec 12",
@@ -1969,16 +1978,9 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Dallas Cowboys",
    "body": "Wifebxater signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797122942,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: tinu · Philadelphia Eagles",
-   "body": "tinu was named Assistant Coach of the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:27:29+00:00"
+ "updated": "2026-12-13T04:31:28+00:00"
 }
