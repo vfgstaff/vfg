@@ -1611,6 +1611,13 @@
  ],
  "news": [
   {
+   "ts": 1797127314,
+   "date": "Dec 12",
+   "type": "Suspension",
+   "title": "Suspension: starboycreed123",
+   "body": "starboycreed123 was suspended indefinitely."
+  },
+  {
    "ts": 1797126125,
    "date": "Dec 12",
    "type": "Signing",
@@ -2022,16 +2029,9 @@
    "type": "Demand",
    "title": "Demand: Awesome635635 · Cleveland Browns",
    "body": "Awesome635635 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1797051213,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: lukas1209765 · Tampa Bay Buccaneers",
-   "body": "lukas1209765 signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T01:53:46+00:00"
+ "updated": "2026-12-13T02:03:46+00:00"
 }
