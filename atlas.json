@@ -1249,6 +1249,11 @@
    "discord": "flood"
   },
   {
+   "name": "Fygo",
+   "display": "Fygo",
+   "discord": "frq"
+  },
+  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -2073,5 +2078,5 @@
  ],
  "stream": null,
  "api": "https://reached-tier-ton-arising.trycloudflare.com",
- "updated": "2026-12-13T22:55:03+00:00"
+ "updated": "2026-12-13T23:25:03+00:00"
 }
