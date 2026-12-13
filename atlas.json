@@ -155,7 +155,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -228,6 +228,13 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Void"
     }
    ]
   },
@@ -364,13 +371,6 @@
      "discord": "Wraburger"
     },
     {
-     "name": "LMXZC2",
-     "user": "",
-     "role": "",
-     "display": "CertifiedZona",
-     "discord": "†𝓩𝓸𝓷𝓮𝓧†"
-    },
-    {
      "name": "BibiYahu271thousand",
      "user": "",
      "role": "",
@@ -411,6 +411,13 @@
      "role": "",
      "display": "sealio",
      "discord": "sealio"
+    },
+    {
+     "name": "king12de2",
+     "user": "",
+     "role": "",
+     "display": "DPTx2K_DDOT",
+     "discord": "ᵏᵃᶻᵉ 𓏵"
     }
    ]
   },
@@ -1238,11 +1245,6 @@
    "discord": "SupaDupaTroopa"
   },
   {
-   "name": "king12de2",
-   "display": "DPTx2K_DDOT",
-   "discord": "ᵏᵃᶻᵉ 𓏵"
-  },
-  {
    "name": "king2exclus1ve",
    "display": "king2exclus1ve",
    "discord": "King2exclusive"
@@ -1281,6 +1283,11 @@
    "name": "Limitless",
    "display": "Limitless",
    "discord": "limltless🕊"
+  },
+  {
+   "name": "LMXZC2",
+   "display": "CertifiedZona",
+   "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
    "name": "Manmanklod",
@@ -1556,14 +1563,30 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
-  },
-  {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Void"
   }
  ],
  "news": [
+  {
+   "ts": 1797138058,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: king12de2 · Philadelphia Eagles",
+   "body": "king12de2 signed with the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797138049,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Indianapolis Colts",
+   "body": "Zazbug59 signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797138042,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: LMXZC2 · Philadelphia Eagles",
+   "body": "LMXZC2 was released by the Philadelphia Eagles."
+  },
   {
    "ts": 1797137936,
    "date": "Dec 12",
@@ -1962,30 +1985,9 @@
    "type": "Release",
    "title": "Release: evinbreak666 · San Francisco 49ers",
    "body": "evinbreak666 was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1797131514,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: ThatBoyHoddie · San Francisco 49ers",
-   "body": "ThatBoyHoddie was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1797131514,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: AGB_tfue · San Francisco 49ers",
-   "body": "AGB_tfue was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1797131514,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "San Francisco 49ers disbanded",
-   "body": "The San Francisco 49ers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:59:29+00:00"
+ "updated": "2026-12-13T05:01:28+00:00"
 }
