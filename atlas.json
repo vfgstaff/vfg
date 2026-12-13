@@ -127,7 +127,7 @@
     {
      "name": "armaanini",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "armaanini",
      "discord": "armaanini"
     },
@@ -1538,6 +1538,13 @@
  ],
  "news": [
   {
+   "ts": 1797134078,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: armaanini · Indianapolis Colts",
+   "body": "armaanini was named General Manager of the Indianapolis Colts."
+  },
+  {
    "ts": 1797133867,
    "date": "Dec 12",
    "type": "Signing",
@@ -1949,16 +1956,9 @@
    "type": "Signing",
    "title": "Signing: EpiclyBaconHair1 · Philadelphia Eagles",
    "body": "EpiclyBaconHair1 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797106365,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Dallas Cowboys",
-   "body": "xXGamingwitAustinXx signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:51:46+00:00"
+ "updated": "2026-12-13T03:55:46+00:00"
 }
