@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 7,
    "l": 1,
    "players": [
@@ -59,13 +59,6 @@
      "role": "",
      "display": "fakez",
      "discord": "f"
-    },
-    {
-     "name": "Awesome635635",
-     "user": "",
-     "role": "",
-     "display": "sealio",
-     "discord": "sealio"
     },
     {
      "name": "veMir",
@@ -1055,6 +1048,11 @@
    "discord": "exo"
   },
   {
+   "name": "Awesome635635",
+   "display": "sealio",
+   "discord": "sealio"
+  },
+  {
    "name": "ayzum",
    "display": "armaaninibiggestfan",
    "discord": "Static"
@@ -1577,6 +1575,13 @@
  ],
  "news": [
   {
+   "ts": 1797120511,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: Awesome635635 · Atlanta Falcons",
+   "body": "Awesome635635 demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1797120254,
    "date": "Dec 12",
    "type": "Suspension",
@@ -1988,16 +1993,9 @@
    "type": "Suspension",
    "title": "Suspension: zupmuk",
    "body": "zupmuk was suspended indefinitely."
-  },
-  {
-   "ts": 1797038585,
-   "date": "Dec 11",
-   "type": "Signing",
-   "title": "Signing: Therealfattah6 · Cleveland Browns",
-   "body": "Therealfattah6 signed with the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:05:46+00:00"
+ "updated": "2026-12-13T00:09:47+00:00"
 }
