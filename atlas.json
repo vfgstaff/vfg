@@ -148,7 +148,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,13 +193,6 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Trellypoo"
     },
     {
      "name": "PentUpSorrow",
@@ -1096,6 +1089,11 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
+   "name": "deadlywombat4",
+   "display": "Trellypoo",
+   "discord": "Trellypoo"
+  },
+  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1558,6 +1556,13 @@
  ],
  "news": [
   {
+   "ts": 1797135726,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: deadlywombat4 · Indianapolis Colts",
+   "body": "deadlywombat4 demanded out of the Indianapolis Colts."
+  },
+  {
    "ts": 1797135325,
    "date": "Dec 12",
    "type": "Signing",
@@ -1969,16 +1974,9 @@
    "type": "Signing",
    "title": "Signing: Awesome635635 · Philadelphia Eagles",
    "body": "Awesome635635 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797120715,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Kingkrusher06 · Philadelphia Eagles",
-   "body": "Kingkrusher06 was released by the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:17:28+00:00"
+ "updated": "2026-12-13T04:23:29+00:00"
 }
