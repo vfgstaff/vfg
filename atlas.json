@@ -405,7 +405,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 3,
    "players": [
@@ -485,6 +485,13 @@
      "role": "",
      "display": "Desire",
      "discord": "Desire 🎸"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Trellypoo"
     }
    ]
   }
@@ -1089,11 +1096,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "deadlywombat4",
-   "display": "Trellypoo",
-   "discord": "Trellypoo"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1556,6 +1558,13 @@
  ],
  "news": [
   {
+   "ts": 1797135884,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Tampa Bay Buccaneers",
+   "body": "deadlywombat4 signed with the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1797135726,
    "date": "Dec 12",
    "type": "Demand",
@@ -1967,16 +1976,9 @@
    "type": "Signing",
    "title": "Signing: Diztancedd · Atlanta Falcons",
    "body": "Diztancedd signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797120864,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Awesome635635 · Philadelphia Eagles",
-   "body": "Awesome635635 signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:23:29+00:00"
+ "updated": "2026-12-13T04:25:28+00:00"
 }
