@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -1371,11 +1378,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "rxhlurx",
-   "display": "wisn",
-   "discord": "rahbizzy"
-  },
-  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1562,6 +1564,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797137936,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · Atlanta Falcons",
+   "body": "rxhlurx signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797137613,
    "date": "Dec 12",
@@ -1974,16 +1983,9 @@
    "type": "Franchise",
    "title": "San Francisco 49ers disbanded",
    "body": "The San Francisco 49ers franchise was disbanded."
-  },
-  {
-   "ts": 1797131399,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: FreezeMud · Tampa Bay Buccaneers",
-   "body": "FreezeMud signed with the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:57:28+00:00"
+ "updated": "2026-12-13T04:59:29+00:00"
 }
