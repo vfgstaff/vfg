@@ -148,7 +148,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -207,6 +207,13 @@
      "role": "",
      "display": "",
      "discord": "kAi"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
     }
    ]
   },
@@ -405,7 +412,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 3,
    "players": [
@@ -429,13 +436,6 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
     },
     {
      "name": "Tripgeekkee",
@@ -1558,6 +1558,20 @@
  ],
  "news": [
   {
+   "ts": 1797136035,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: 123Dontmindme12 · Indianapolis Colts",
+   "body": "123Dontmindme12 signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797136017,
+   "date": "Dec 12",
+   "type": "Demand",
+   "title": "Demand: 123Dontmindme12 · Tampa Bay Buccaneers",
+   "body": "123Dontmindme12 demanded out of the Tampa Bay Buccaneers."
+  },
+  {
    "ts": 1797135884,
    "date": "Dec 12",
    "type": "Signing",
@@ -1962,23 +1976,9 @@
    "type": "Promotion",
    "title": "Promotion: tinu · Philadelphia Eagles",
    "body": "tinu was named Assistant Coach of the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797122140,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: realaimbxtter · Dallas Cowboys",
-   "body": "realaimbxtter signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797120965,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:25:28+00:00"
+ "updated": "2026-12-13T04:27:29+00:00"
 }
