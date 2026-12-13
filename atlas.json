@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 13,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -45,13 +45,6 @@
      "role": "",
      "display": "rita",
      "discord": "ritas"
-    },
-    {
-     "name": "Missingspray",
-     "user": "",
-     "role": "",
-     "display": "spray",
-     "discord": "†"
     },
     {
      "name": "fakez_2x",
@@ -1369,6 +1362,11 @@
    "discord": "PRoxY"
   },
   {
+   "name": "Missingspray",
+   "display": "spray",
+   "discord": "†"
+  },
+  {
    "name": "Mochi_isback1",
    "display": "Mochi",
    "discord": "Tobin"
@@ -1615,6 +1613,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797182220,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Missingspray · Atlanta Falcons",
+   "body": "Missingspray was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797143049,
    "date": "Dec 13",
@@ -2027,16 +2032,9 @@
    "type": "Release",
    "title": "Release: Limitless · Dallas Cowboys",
    "body": "Limitless was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Pledgia · Dallas Cowboys",
-   "body": "Pledgia was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://customise-other-consider-wearing.trycloudflare.com",
- "updated": "2026-12-13T17:08:10+00:00"
+ "updated": "2026-12-13T17:18:10+00:00"
 }
