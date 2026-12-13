@@ -484,7 +484,7 @@
      "user": "",
      "role": "FO",
      "display": "neo",
-     "discord": "aloneboy"
+     "discord": "NeoS Envy"
     },
     {
      "name": "Tranxction",
@@ -1242,6 +1242,11 @@
    "name": "flooduh",
    "display": "will",
    "discord": "flood"
+  },
+  {
+   "name": "gftedhtrde5",
+   "display": "Quan",
+   "discord": "Quan"
   },
   {
    "name": "googIing",
@@ -2058,5 +2063,5 @@
  ],
  "stream": null,
  "api": "https://reached-tier-ton-arising.trycloudflare.com",
- "updated": "2026-12-13T20:17:03+00:00"
+ "updated": "2026-12-13T20:29:04+00:00"
 }
