@@ -380,7 +380,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -460,6 +460,13 @@
      "role": "",
      "display": "DPTx2K_DDOT",
      "discord": "ᵏᵃᶻᵉ 𓏵"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -2036,5 +2043,5 @@
  ],
  "stream": null,
  "api": "https://choice-intensive-supply-walked.trycloudflare.com",
- "updated": "2026-12-13T17:29:46+00:00"
+ "updated": "2026-12-13T17:31:45+00:00"
 }
