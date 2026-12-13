@@ -1,6 +1,6 @@
 {
  "season": 1,
- "series_note": "Series 4 (Weeks 7 and 8) must be played by December 14, 11:59 PM CT.",
+ "series_note": "",
  "teams": [
   {
    "name": "Atlanta Falcons",
@@ -87,172 +87,6 @@
      "role": "",
      "display": "mega",
      "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-    }
-   ]
-  },
-  {
-   "name": "Buffalo Bills",
-   "color": "#00338D",
-   "owner": "TheTrollageBoy",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "FO",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    }
-   ]
-  },
-  {
-   "name": "Cleveland Browns",
-   "color": "#FF3C00",
-   "owner": "StickyRobertBanks",
-   "user": "",
-   "roster": 8,
-   "w": 3,
-   "l": 4,
-   "players": [
-    {
-     "name": "StickyRobertBanks",
-     "user": "",
-     "role": "FO",
-     "display": "sticky",
-     "discord": "sticky"
-    },
-    {
-     "name": "bIassic",
-     "user": "",
-     "role": "",
-     "display": "bIassic",
-     "discord": "bossupppp"
-    },
-    {
-     "name": "starboycreed123",
-     "user": "",
-     "role": "",
-     "display": "elx",
-     "discord": "creed"
-    },
-    {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": "",
-     "display": "",
-     "discord": "kAi"
-    },
-    {
-     "name": "3kFlyShrimp",
-     "user": "",
-     "role": "",
-     "display": "Tyzo",
-     "discord": "Tyzo"
-    },
-    {
-     "name": "sp_loom",
-     "user": "",
-     "role": "",
-     "display": "sploom",
-     "discord": "vortex"
-    },
-    {
-     "name": "Rob_thundercat",
-     "user": "",
-     "role": "",
-     "display": "wsper",
-     "discord": "wsper (2015 is not when i born)"
-    },
-    {
-     "name": "Therealfattah6",
-     "user": "",
-     "role": "",
-     "display": "Greatpower",
-     "discord": "greatpower"
-    }
-   ]
-  },
-  {
-   "name": "Dallas Cowboys",
-   "color": "#003594",
-   "owner": "benmosetablet",
-   "user": "",
-   "roster": 10,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "FO",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "GM",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "HC",
-     "display": "Mrcolor3",
-     "discord": "Tappz"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "Rip punch the monkey"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
-    },
-    {
-     "name": "Limitless",
-     "user": "",
-     "role": "",
-     "display": "Limitless",
-     "discord": "limltless🕊"
-    },
-    {
-     "name": "realaimbxtter",
-     "user": "",
-     "role": "",
-     "display": "silver",
-     "discord": "silver"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
-    },
-    {
-     "name": "06220511",
-     "user": "",
-     "role": "",
-     "display": "622 lolololol",
-     "discord": "since62"
     }
    ]
   },
@@ -452,7 +286,7 @@
    "owner": "Qd_zUUe",
    "user": "",
    "roster": 12,
-   "w": 4,
+   "w": 5,
    "l": 3,
    "players": [
     {
@@ -909,8 +743,8 @@
    "date": "Dec 12 · 8:00 PM CT",
    "away": "Tampa Bay Buccaneers",
    "home": "Cleveland Browns",
-   "as": "",
-   "hs": ""
+   "as": 7,
+   "hs": 0
   },
   {
    "id": 72,
@@ -926,6 +760,11 @@
  "hall_of_fame": [],
  "contracts": [],
  "free_agents": [
+  {
+   "name": "06220511",
+   "display": "622 lolololol",
+   "discord": "since62"
+  },
   {
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
@@ -972,6 +811,11 @@
    "discord": "Flynn"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -990,6 +834,11 @@
    "name": "AGB_tfue",
    "display": "AGB_tfue",
    "discord": "🇨🇱ャ"
+  },
+  {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
   },
   {
    "name": "ailaissweet",
@@ -1065,6 +914,11 @@
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
+  },
+  {
+   "name": "bIassic",
+   "display": "bIassic",
+   "discord": "bossupppp"
   },
   {
    "name": "BigGbossMoney543",
@@ -1312,6 +1166,11 @@
    "discord": "🫨"
   },
   {
+   "name": "Limitless",
+   "display": "Limitless",
+   "discord": "limltless🕊"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1392,6 +1251,11 @@
    "discord": "bobo"
   },
   {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1400,6 +1264,11 @@
    "name": "Qpka61",
    "display": "meonster",
    "discord": "⃟"
+  },
+  {
+   "name": "realaimbxtter",
+   "display": "silver",
+   "discord": "silver"
   },
   {
    "name": "Red123true",
@@ -1420,6 +1289,11 @@
    "name": "sfwpjfojfoejofje",
    "display": "bugg",
    "discord": "†BUGG†"
+  },
+  {
+   "name": "Shinybacon07907",
+   "display": "Epicly",
+   "discord": "Rip punch the monkey"
   },
   {
    "name": "shroioa",
@@ -1445,6 +1319,11 @@
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
+  },
+  {
+   "name": "starboycreed123",
+   "display": "elx",
+   "discord": "creed"
   },
   {
    "name": "StBreeezy",
@@ -1477,6 +1356,11 @@
    "discord": "Rxgret0"
   },
   {
+   "name": "Tappzzzzzzz",
+   "display": "Mrcolor3",
+   "discord": "Tappz"
+  },
+  {
    "name": "ThatBoyHoddie",
    "display": "GTR_Hoodie",
    "discord": "GTR_Hoodie"
@@ -1490,6 +1374,11 @@
    "name": "thefatalcena",
    "display": "thefatalcena",
    "discord": "you jackin me rn?"
+  },
+  {
+   "name": "TheTrollageBoy",
+   "display": "Trollage",
+   "discord": "TheTrollage"
   },
   {
    "name": "touchdenim",
@@ -1552,6 +1441,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1583,6 +1477,146 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797131706,
+   "date": "Dec 12",
+   "type": "Final",
+   "title": "Final: Tampa Bay Buccaneers 7-0 Cleveland Browns",
+   "body": "Week 8. The Tampa Bay Buccaneers win."
+  },
+  {
+   "ts": 1797131703,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Buffalo Bills disbanded",
+   "body": "The Buffalo Bills franchise was disbanded."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Therealfattah6 · Cleveland Browns",
+   "body": "Therealfattah6 was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Rob_thundercat · Cleveland Browns",
+   "body": "Rob_thundercat was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: sp_loom · Cleveland Browns",
+   "body": "sp_loom was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: 3kFlyShrimp · Cleveland Browns",
+   "body": "3kFlyShrimp was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: kAi · Cleveland Browns",
+   "body": "kAi (staticallylv1) was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: starboycreed123 · Cleveland Browns",
+   "body": "starboycreed123 was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: bIassic · Cleveland Browns",
+   "body": "bIassic was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1797131696,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Cleveland Browns disbanded",
+   "body": "The Cleveland Browns franchise was disbanded."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: 06220511 · Dallas Cowboys",
+   "body": "06220511 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Wifebxater · Dallas Cowboys",
+   "body": "Wifebxater was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: realaimbxtter · Dallas Cowboys",
+   "body": "realaimbxtter was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Limitless · Dallas Cowboys",
+   "body": "Limitless was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Pledgia · Dallas Cowboys",
+   "body": "Pledgia was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · Dallas Cowboys",
+   "body": "Ahmed_Alt17 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: 850hitem · Dallas Cowboys",
+   "body": "850hitem was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Shinybacon07907 · Dallas Cowboys",
+   "body": "Shinybacon07907 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797131683,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Dallas Cowboys disbanded",
+   "body": "The Dallas Cowboys franchise was disbanded."
+  },
   {
    "ts": 1797131618,
    "date": "Dec 12",
@@ -1815,13 +1849,6 @@
    "body": "EpiclyBaconHair1 signed with the Philadelphia Eagles."
   },
   {
-   "ts": 1797106370,
-   "date": "Dec 12",
-   "type": "Gametime",
-   "title": "Gametime: Tampa Bay Buccaneers vs Cleveland Browns",
-   "body": "Week 8 kicks off Dec 12 · 8:00 PM CT."
-  },
-  {
    "ts": 1797106365,
    "date": "Dec 12",
    "type": "Signing",
@@ -1869,142 +1896,9 @@
    "type": "Franchise",
    "title": "Dallas Cowboys claimed",
    "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797101172,
-   "date": "Dec 12",
-   "type": "Final",
-   "title": "Final: Philadelphia Eagles 1-0 New England Patriots",
-   "body": "Week 8. The Philadelphia Eagles win."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: vBestwill · New England Patriots",
-   "body": "vBestwill was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Diztancedd · New England Patriots",
-   "body": "Diztancedd was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: benmosetablet · New England Patriots",
-   "body": "benmosetablet was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Astro3goat · New England Patriots",
-   "body": "Astro3goat was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Red123true · New England Patriots",
-   "body": "Red123true was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: ayzum · New England Patriots",
-   "body": "ayzum was released by the New England Patriots."
-  },
-  {
-   "ts": 1797101128,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "New England Patriots disbanded",
-   "body": "The New England Patriots franchise was disbanded."
-  },
-  {
-   "ts": 1797098682,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: ailaissweet · Atlanta Falcons",
-   "body": "ailaissweet was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797098144,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: veMir · New England Patriots",
-   "body": "veMir demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1797097620,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Awesome635635 · Atlanta Falcons",
-   "body": "Awesome635635 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797095601,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: Tappzzzzzzz · San Francisco 49ers",
-   "body": "Tappzzzzzzz demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1797095253,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: destrxyrxd · Philadelphia Eagles",
-   "body": "destrxyrxd signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797095035,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Atlanta Falcons",
-   "body": "Wifebxater signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797094966,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Alteriormotivve · Atlanta Falcons",
-   "body": "Alteriormotivve was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797094554,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: jodee · Atlanta Falcons",
-   "body": "jodee was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797074648,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: Ahmed_Alt17 · Cleveland Browns",
-   "body": "Ahmed_Alt17 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1797062080,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Atlanta Falcons claimed",
-   "body": "zupmuk is the new Franchise Owner of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797062058,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: zupmuk · New England Patriots",
-   "body": "zupmuk demanded out of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:13:38+00:00"
+ "updated": "2026-12-13T03:15:06+00:00"
 }
