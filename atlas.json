@@ -102,7 +102,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
+    },
+    {
+     "name": "EnvyLuxxx",
+     "user": "",
+     "role": "",
+     "display": "EnvyLuxxx",
+     "discord": "EnvyLuxxx"
     }
    ]
   },
@@ -1200,11 +1207,6 @@
    "discord": "Ego"
   },
   {
-   "name": "EnvyLuxxx",
-   "display": "EnvyLuxxx",
-   "discord": "EnvyLuxxx"
-  },
-  {
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
@@ -1606,6 +1608,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797139026,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: EnvyLuxxx · Dallas Cowboys",
+   "body": "EnvyLuxxx signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797139024,
    "date": "Dec 12",
@@ -2018,16 +2027,9 @@
    "type": "Release",
    "title": "Release: Shinybacon07907 · Dallas Cowboys",
    "body": "Shinybacon07907 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-13T05:17:05+00:00"
+ "updated": "2026-12-13T05:19:05+00:00"
 }
