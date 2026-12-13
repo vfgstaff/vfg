@@ -447,66 +447,6 @@
    ]
   },
   {
-   "name": "San Francisco 49ers",
-   "color": "#AA0000",
-   "owner": "urcasualplayer0",
-   "user": "",
-   "roster": 7,
-   "w": 4,
-   "l": 3,
-   "players": [
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "FO",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
-    },
-    {
-     "name": "AGB_tfue",
-     "user": "",
-     "role": "HC",
-     "display": "AGB_tfue",
-     "discord": "🇨🇱ャ"
-    },
-    {
-     "name": "ThatBoyHoddie",
-     "user": "",
-     "role": "",
-     "display": "GTR_Hoodie",
-     "discord": "GTR_Hoodie"
-    },
-    {
-     "name": "evinbreak666",
-     "user": "",
-     "role": "",
-     "display": "SaidRSPN",
-     "discord": "said"
-    },
-    {
-     "name": "sinsession",
-     "user": "",
-     "role": "",
-     "display": "sinsession",
-     "discord": "⃟"
-    },
-    {
-     "name": "shroioa",
-     "user": "",
-     "role": "",
-     "display": "shroioa",
-     "discord": "ida."
-    },
-    {
-     "name": "V1vuk",
-     "user": "",
-     "role": "",
-     "display": "JUMPPOWER",
-     "discord": "Tyrone💢"
-    }
-   ]
-  },
-  {
    "name": "Tampa Bay Buccaneers",
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
@@ -1047,6 +987,11 @@
    "discord": "adyy"
   },
   {
+   "name": "AGB_tfue",
+   "display": "AGB_tfue",
+   "discord": "🇨🇱ャ"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1240,6 +1185,11 @@
    "name": "EthanwitIce",
    "display": "Chain Reborn",
    "discord": "Chainlux_splashy"
+  },
+  {
+   "name": "evinbreak666",
+   "display": "SaidRSPN",
+   "discord": "said"
   },
   {
    "name": "Explusaa",
@@ -1472,6 +1422,11 @@
    "discord": "†BUGG†"
   },
   {
+   "name": "shroioa",
+   "display": "shroioa",
+   "discord": "ida."
+  },
+  {
    "name": "silentvetements",
    "display": "072",
    "discord": "reapwatusow072"
@@ -1480,6 +1435,11 @@
    "name": "sinful",
    "display": "sinful",
    "discord": "7iinful"
+  },
+  {
+   "name": "sinsession",
+   "display": "sinsession",
+   "discord": "⃟"
   },
   {
    "name": "snowcutiee0",
@@ -1515,6 +1475,11 @@
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
+  },
+  {
+   "name": "ThatBoyHoddie",
+   "display": "GTR_Hoodie",
+   "discord": "GTR_Hoodie"
   },
   {
    "name": "ThebignoobofPVP",
@@ -1555,6 +1520,16 @@
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
+  },
+  {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
+  },
+  {
+   "name": "V1vuk",
+   "display": "JUMPPOWER",
+   "discord": "Tyrone💢"
   },
   {
    "name": "vBestwill",
@@ -1608,6 +1583,55 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: V1vuk · San Francisco 49ers",
+   "body": "V1vuk was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: shroioa · San Francisco 49ers",
+   "body": "shroioa was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: sinsession · San Francisco 49ers",
+   "body": "sinsession was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: evinbreak666 · San Francisco 49ers",
+   "body": "evinbreak666 was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: ThatBoyHoddie · San Francisco 49ers",
+   "body": "ThatBoyHoddie was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: AGB_tfue · San Francisco 49ers",
+   "body": "AGB_tfue was released by the San Francisco 49ers."
+  },
+  {
+   "ts": 1797131514,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "San Francisco 49ers disbanded",
+   "body": "The San Francisco 49ers franchise was disbanded."
+  },
   {
    "ts": 1797131399,
    "date": "Dec 12",
@@ -1978,58 +2002,9 @@
    "type": "Signing",
    "title": "Signing: geek_67676767 · Tampa Bay Buccaneers",
    "body": "geek_67676767 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797058241,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Shinybacon07907 · Tampa Bay Buccaneers",
-   "body": "Shinybacon07907 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797058035,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: geek_67676767 · San Francisco 49ers",
-   "body": "geek_67676767 demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1797056941,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Tampa Bay Buccaneers",
-   "body": "Idotsfrl signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797056913,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1797055550,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: fakez_2x · Atlanta Falcons",
-   "body": "fakez_2x signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797055525,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: fakez_2x · San Francisco 49ers",
-   "body": "fakez_2x demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1797053691,
-   "date": "Dec 11",
-   "type": "Release",
-   "title": "Release: yunoo_geek · Tampa Bay Buccaneers",
-   "body": "yunoo_geek was released by the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:11:46+00:00"
+ "updated": "2026-12-13T03:12:13+00:00"
 }
