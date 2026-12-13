@@ -419,7 +419,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 3,
    "players": [
@@ -499,13 +499,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Trellypoo"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   }
@@ -1375,6 +1368,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1561,6 +1559,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797136418,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: rxhlurx · Tampa Bay Buccaneers",
+   "body": "rxhlurx was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797136337,
    "date": "Dec 12",
@@ -1973,16 +1978,9 @@
    "type": "Suspension",
    "title": "Suspension: starboycreed123",
    "body": "starboycreed123 was suspended indefinitely."
-  },
-  {
-   "ts": 1797126125,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: 06220511 · Dallas Cowboys",
-   "body": "06220511 signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T04:33:28+00:00"
+ "updated": "2026-12-13T04:35:28+00:00"
 }
