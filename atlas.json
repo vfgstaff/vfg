@@ -91,6 +91,24 @@
    ]
   },
   {
+   "name": "Dallas Cowboys",
+   "color": "#003594",
+   "owner": "benmosetablet",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "FO",
+     "display": "Benmose",
+     "discord": "Benmose"
+    }
+   ]
+  },
+  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -916,11 +934,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
@@ -1508,6 +1521,13 @@
  ],
  "news": [
   {
+   "ts": 1797133590,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Dallas Cowboys claimed",
+   "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
+  },
+  {
    "ts": 1797131706,
    "date": "Dec 12",
    "type": "Final",
@@ -1919,16 +1939,9 @@
    "type": "Signing",
    "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
    "body": "Tappzzzzzzz signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797103112,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Dallas Cowboys claimed",
-   "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:45:47+00:00"
+ "updated": "2026-12-13T03:47:46+00:00"
 }
