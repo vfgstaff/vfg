@@ -141,7 +141,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +193,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Trellypoo"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
     }
    ]
   },
@@ -1242,11 +1249,6 @@
    "discord": "bobo"
   },
   {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "pack"
-  },
-  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -1463,6 +1465,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797134868,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: PentUpSorrow · Indianapolis Colts",
+   "body": "PentUpSorrow signed with the Indianapolis Colts."
+  },
   {
    "ts": 1797134716,
    "date": "Dec 12",
@@ -1875,16 +1884,9 @@
    "type": "Suspension",
    "title": "Suspension: Limitless",
    "body": "Limitless was suspended indefinitely."
-  },
-  {
-   "ts": 1797120099,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Limitless · Dallas Cowboys",
-   "body": "Limitless signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
- "api": "https://exempt-hospitality-monitoring-validity.trycloudflare.com",
- "updated": "2026-12-13T04:07:03+00:00"
+ "api": "",
+ "updated": "2026-12-13T04:08:46+00:00"
 }
