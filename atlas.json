@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 13,
    "w": 7,
    "l": 1,
    "players": [
@@ -94,6 +94,13 @@
      "role": "",
      "display": "wisn",
      "discord": "rahbizzy"
+    },
+    {
+     "name": "Red123true",
+     "user": "",
+     "role": "",
+     "display": "RED",
+     "discord": "buzzball"
     }
    ]
   },
@@ -1434,11 +1441,6 @@
    "discord": "⃟"
   },
   {
-   "name": "Red123true",
-   "display": "RED",
-   "discord": "buzzball"
-  },
-  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1610,6 +1612,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797142955,
+   "date": "Dec 13",
+   "type": "Signing",
+   "title": "Signing: Red123true · Atlanta Falcons",
+   "body": "Red123true signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797141078,
    "date": "Dec 12",
@@ -2022,16 +2031,9 @@
    "type": "Release",
    "title": "Release: Ahmed_Alt17 · Dallas Cowboys",
    "body": "Ahmed_Alt17 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: 850hitem · Dallas Cowboys",
-   "body": "850hitem was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
- "api": "https://speed-when-polyphonic-featured.trycloudflare.com",
- "updated": "2026-12-13T05:59:12+00:00"
+ "api": "",
+ "updated": "2026-12-13T06:22:36+00:00"
 }
