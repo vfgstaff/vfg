@@ -109,6 +109,24 @@
    ]
   },
   {
+   "name": "Indianapolis Colts",
+   "color": "#002C5F",
+   "owner": "ayzum",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "ayzum",
+     "user": "",
+     "role": "FO",
+     "display": "armaaninibiggestfan",
+     "discord": "Static"
+    }
+   ]
+  },
+  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -904,11 +922,6 @@
    "discord": "exo"
   },
   {
-   "name": "ayzum",
-   "display": "armaaninibiggestfan",
-   "discord": "Static"
-  },
-  {
    "name": "b_ruh15",
    "display": "shades",
    "discord": "shades"
@@ -1521,6 +1534,13 @@
  ],
  "news": [
   {
+   "ts": 1797133746,
+   "date": "Dec 12",
+   "type": "Franchise",
+   "title": "Indianapolis Colts claimed",
+   "body": "ayzum is the new Franchise Owner of the Indianapolis Colts."
+  },
+  {
    "ts": 1797133590,
    "date": "Dec 12",
    "type": "Franchise",
@@ -1932,16 +1952,9 @@
    "type": "Promotion",
    "title": "Promotion: Tappzzzzzzz · Dallas Cowboys",
    "body": "Tappzzzzzzz was named Head Coach of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797103148,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:47:46+00:00"
+ "updated": "2026-12-13T03:49:46+00:00"
 }
