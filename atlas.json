@@ -511,7 +511,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -563,13 +563,6 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Void"
     },
     {
      "name": "lukas1209765",
@@ -1605,9 +1598,21 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
+  },
+  {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Void"
   }
  ],
  "news": [
+  {
+   "ts": 1797131356,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Zazbug59 · Tampa Bay Buccaneers",
+   "body": "Zazbug59 was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797129352,
    "date": "Dec 12",
@@ -2020,16 +2025,9 @@
    "type": "Release",
    "title": "Release: 850hitem · Philadelphia Eagles",
    "body": "850hitem was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797051904,
-   "date": "Dec 11",
-   "type": "Final",
-   "title": "Final: Las Vegas Raiders 49-58 Philadelphia Eagles",
-   "body": "Week 7. The Philadelphia Eagles win."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:07:46+00:00"
+ "updated": "2026-12-13T03:09:46+00:00"
 }
