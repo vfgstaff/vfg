@@ -102,7 +102,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -147,6 +147,13 @@
      "role": "",
      "display": "Pledgia",
      "discord": "pledgia"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "Rip punch the monkey"
     }
    ]
   },
@@ -1427,11 +1434,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "Rip punch the monkey"
-  },
-  {
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
@@ -1598,6 +1600,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797138916,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Dallas Cowboys",
+   "body": "Shinybacon07907 signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797138058,
    "date": "Dec 12",
@@ -2010,16 +2019,9 @@
    "type": "Release",
    "title": "Release: sinsession · San Francisco 49ers",
    "body": "sinsession was released by the San Francisco 49ers."
-  },
-  {
-   "ts": 1797131514,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: evinbreak666 · San Francisco 49ers",
-   "body": "evinbreak666 was released by the San Francisco 49ers."
   }
  ],
  "stream": null,
- "api": "https://programmes-supported-attempts-never.trycloudflare.com",
- "updated": "2026-12-13T05:13:23+00:00"
+ "api": "",
+ "updated": "2026-12-13T05:15:18+00:00"
 }
