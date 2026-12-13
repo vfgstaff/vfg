@@ -95,7 +95,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -107,6 +107,13 @@
      "discord": "Benmose"
     },
     {
+     "name": "850hitem",
+     "user": "",
+     "role": "GM",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
      "name": "Tappzzzzzzz",
      "user": "",
      "role": "HC",
@@ -114,18 +121,18 @@
      "discord": "Tappz"
     },
     {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
      "name": "06220511",
      "user": "",
      "role": "",
      "display": "622 lolololol",
      "discord": "since62"
+    },
+    {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "",
+     "display": "silver",
+     "discord": "silver"
     }
    ]
   },
@@ -1255,11 +1262,6 @@
    "discord": "⃟"
   },
   {
-   "name": "realaimbxtter",
-   "display": "silver",
-   "discord": "silver"
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -1461,6 +1463,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797134716,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: realaimbxtter · Dallas Cowboys",
+   "body": "realaimbxtter signed with the Dallas Cowboys."
+  },
+  {
+   "ts": 1797134704,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Dallas Cowboys",
+   "body": "850hitem was named General Manager of the Dallas Cowboys."
+  },
   {
    "ts": 1797134702,
    "date": "Dec 12",
@@ -1866,23 +1882,9 @@
    "type": "Signing",
    "title": "Signing: Limitless · Dallas Cowboys",
    "body": "Limitless signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797119722,
-   "date": "Dec 12",
-   "type": "Suspension",
-   "title": "Suspension: MrBeastBoy58383",
-   "body": "MrBeastBoy58383 was suspended indefinitely."
-  },
-  {
-   "ts": 1797118778,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Dallas Cowboys",
-   "body": "Pledgia signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://exempt-hospitality-monitoring-validity.trycloudflare.com",
- "updated": "2026-12-13T04:05:03+00:00"
+ "updated": "2026-12-13T04:07:03+00:00"
 }
