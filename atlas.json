@@ -250,7 +250,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -274,13 +274,6 @@
      "role": "",
      "display": "GTR_matt",
      "discord": "gtr_matt"
-    },
-    {
-     "name": "Kingkrusher06",
-     "user": "",
-     "role": "",
-     "display": "XO_Kingkrusher06",
-     "discord": "Kingkrusher"
     },
     {
      "name": "Lolprinceandking",
@@ -1241,6 +1234,11 @@
    "discord": "Geo"
   },
   {
+   "name": "Kingkrusher06",
+   "display": "XO_Kingkrusher06",
+   "discord": "Kingkrusher"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1507,6 +1505,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797120715,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: Kingkrusher06 · Philadelphia Eagles",
+   "body": "Kingkrusher06 was released by the Philadelphia Eagles."
+  },
   {
    "ts": 1797120511,
    "date": "Dec 12",
@@ -1919,16 +1924,9 @@
    "type": "Demand",
    "title": "Demand: Jiggletron05 · Tampa Bay Buccaneers",
    "body": "Jiggletron05 demanded out of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797040958,
-   "date": "Dec 11",
-   "type": "Suspension",
-   "title": "Suspension: zupmuk",
-   "body": "zupmuk was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:11:46+00:00"
+ "updated": "2026-12-13T00:13:46+00:00"
 }
