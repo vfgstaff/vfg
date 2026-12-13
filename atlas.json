@@ -113,7 +113,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 1,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -123,6 +123,27 @@
      "role": "FO",
      "display": "armaaninibiggestfan",
      "discord": "Static"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    },
+    {
+     "name": "anti_warp",
+     "user": "",
+     "role": "",
+     "display": "anti",
+     "discord": "anti"
     }
    ]
   },
@@ -321,7 +342,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 3,
    "players": [
@@ -331,13 +352,6 @@
      "role": "FO",
      "display": "neo",
      "discord": "Changes"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "GM",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "Tranxction",
@@ -907,11 +921,6 @@
    "discord": "DtB"
   },
   {
-   "name": "anti_warp",
-   "display": "anti",
-   "discord": "anti"
-  },
-  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -1432,11 +1441,6 @@
    "discord": "greatpower"
   },
   {
-   "name": "TheTrollageBoy",
-   "display": "Trollage",
-   "discord": "TheTrollage"
-  },
-  {
    "name": "touchdenim",
    "display": "denim",
    "discord": "denim"
@@ -1533,6 +1537,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797133867,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: anti_warp · Indianapolis Colts",
+   "body": "anti_warp signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797133864,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: TheTrollageBoy · Indianapolis Colts",
+   "body": "TheTrollageBoy signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797133841,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: armaanini · Indianapolis Colts",
+   "body": "armaanini signed with the Indianapolis Colts."
+  },
+  {
+   "ts": 1797133820,
+   "date": "Dec 12",
+   "type": "Release",
+   "title": "Release: armaanini · Tampa Bay Buccaneers",
+   "body": "armaanini was released by the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797133746,
    "date": "Dec 12",
@@ -1924,37 +1956,9 @@
    "type": "Signing",
    "title": "Signing: xXGamingwitAustinXx · Dallas Cowboys",
    "body": "xXGamingwitAustinXx signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797106155,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: EpiclyBaconHair1 · Cleveland Browns",
-   "body": "EpiclyBaconHair1 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1797104098,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Dallas Cowboys",
-   "body": "Shinybacon07907 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797103534,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: realaimbxtter · Tampa Bay Buccaneers",
-   "body": "realaimbxtter was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797103172,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz was named Head Coach of the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:49:46+00:00"
+ "updated": "2026-12-13T03:51:46+00:00"
 }
