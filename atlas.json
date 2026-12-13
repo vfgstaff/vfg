@@ -890,7 +890,37 @@
    "hs": 0
   }
  ],
- "playoffs": null,
+ "playoffs": {
+  "seeds": [
+   "Las Vegas Raiders",
+   "Atlanta Falcons",
+   "Philadelphia Eagles",
+   "Tampa Bay Buccaneers"
+  ],
+  "champion": "",
+  "games": [
+   {
+    "id": 73,
+    "week": 90,
+    "date": "By Dec 15",
+    "away": "Tampa Bay Buccaneers",
+    "home": "Las Vegas Raiders",
+    "as": "",
+    "hs": "",
+    "po": 1
+   },
+   {
+    "id": 74,
+    "week": 90,
+    "date": "By Dec 15",
+    "away": "Philadelphia Eagles",
+    "home": "Atlanta Falcons",
+    "as": "",
+    "hs": "",
+    "po": 1
+   }
+  ]
+ },
  "hall_of_fame": [],
  "contracts": [],
  "free_agents": [
@@ -1989,5 +2019,5 @@
  ],
  "stream": null,
  "api": "https://carey-solo-rica-thoughts.trycloudflare.com",
- "updated": "2026-12-13T05:01:28+00:00"
+ "updated": "2026-12-13T05:05:28+00:00"
 }
