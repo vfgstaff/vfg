@@ -1613,6 +1613,13 @@
  ],
  "news": [
   {
+   "ts": 1797143049,
+   "date": "Dec 13",
+   "type": "Signing",
+   "title": "Signing: Red123true · Atlanta Falcons",
+   "body": "Red123true signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797142955,
    "date": "Dec 13",
    "type": "Signing",
@@ -2024,16 +2031,9 @@
    "type": "Release",
    "title": "Release: Pledgia · Dallas Cowboys",
    "body": "Pledgia was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · Dallas Cowboys",
-   "body": "Ahmed_Alt17 was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-13T06:22:36+00:00"
+ "updated": "2026-12-13T06:24:10+00:00"
 }
