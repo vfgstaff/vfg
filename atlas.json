@@ -95,7 +95,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 1,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -105,6 +105,27 @@
      "role": "FO",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "HC",
+     "display": "Mrcolor3",
+     "discord": "Tappz"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
+     "name": "06220511",
+     "user": "",
+     "role": "",
+     "display": "622 lolololol",
+     "discord": "since62"
     }
    ]
   },
@@ -744,11 +765,6 @@
  "contracts": [],
  "free_agents": [
   {
-   "name": "06220511",
-   "display": "622 lolololol",
-   "discord": "since62"
-  },
-  {
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
    "discord": "MsFully"
@@ -797,11 +813,6 @@
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
-  },
-  {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
   },
   {
    "name": "Acetocool671",
@@ -1339,11 +1350,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tappzzzzzzz",
-   "display": "Mrcolor3",
-   "discord": "Tappz"
-  },
-  {
    "name": "ThatBoyHoddie",
    "display": "GTR_Hoodie",
    "discord": "GTR_Hoodie"
@@ -1455,6 +1461,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797134702,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: 06220511 · Dallas Cowboys",
+   "body": "06220511 signed with the Dallas Cowboys."
+  },
+  {
+   "ts": 1797134663,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Dallas Cowboys",
+   "body": "850hitem signed with the Dallas Cowboys."
+  },
+  {
+   "ts": 1797134660,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz was named Head Coach of the Dallas Cowboys."
+  },
+  {
+   "ts": 1797134613,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz signed with the Dallas Cowboys."
+  },
   {
    "ts": 1797134533,
    "date": "Dec 12",
@@ -1846,37 +1880,9 @@
    "type": "Signing",
    "title": "Signing: Pledgia · Dallas Cowboys",
    "body": "Pledgia signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797118090,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Dallas Cowboys",
-   "body": "Ahmed_Alt17 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797117742,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: 850hitem · Dallas Cowboys",
-   "body": "850hitem was named General Manager of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797117466,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Dallas Cowboys",
-   "body": "850hitem signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797115008,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Atlanta Falcons",
-   "body": "Astro3goat signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://exempt-hospitality-monitoring-validity.trycloudflare.com",
- "updated": "2026-12-13T04:03:04+00:00"
+ "updated": "2026-12-13T04:05:03+00:00"
 }
