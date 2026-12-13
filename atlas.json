@@ -387,7 +387,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -446,13 +446,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
     },
     {
      "name": "EpiclyBaconHair1",
@@ -2040,5 +2033,5 @@
  ],
  "stream": null,
  "api": "https://customise-other-consider-wearing.trycloudflare.com",
- "updated": "2026-12-13T16:28:10+00:00"
+ "updated": "2026-12-13T16:56:10+00:00"
 }
