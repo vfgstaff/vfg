@@ -350,6 +350,13 @@
      "discord": "K3nneth"
     },
     {
+     "name": "tinu",
+     "user": "",
+     "role": "AC",
+     "display": "tinu",
+     "discord": "Tinu"
+    },
+    {
      "name": "yoboicurry1",
      "user": "",
      "role": "",
@@ -390,13 +397,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
     },
     {
      "name": "destrxyrxd",
@@ -1584,6 +1584,13 @@
  ],
  "news": [
   {
+   "ts": 1797122942,
+   "date": "Dec 12",
+   "type": "Promotion",
+   "title": "Promotion: tinu · Philadelphia Eagles",
+   "body": "tinu was named Assistant Coach of the Philadelphia Eagles."
+  },
+  {
    "ts": 1797122140,
    "date": "Dec 12",
    "type": "Signing",
@@ -1995,16 +2002,9 @@
    "type": "Demand",
    "title": "Demand: Wifebxater · San Francisco 49ers",
    "body": "Wifebxater demanded out of the San Francisco 49ers."
-  },
-  {
-   "ts": 1797045981,
-   "date": "Dec 11",
-   "type": "Demand",
-   "title": "Demand: xXGamingwitAustinXx · San Francisco 49ers",
-   "body": "xXGamingwitAustinXx demanded out of the San Francisco 49ers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:35:46+00:00"
+ "updated": "2026-12-13T00:49:46+00:00"
 }
