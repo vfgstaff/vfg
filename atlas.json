@@ -250,7 +250,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -330,6 +330,13 @@
      "role": "",
      "display": "epicl",
      "discord": "epiclylovesallraces"
+    },
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "",
+     "display": "sealio",
+     "discord": "sealio"
     }
    ]
   },
@@ -974,11 +981,6 @@
    "discord": "exo"
   },
   {
-   "name": "Awesome635635",
-   "display": "sealio",
-   "discord": "sealio"
-  },
-  {
    "name": "ayzum",
    "display": "armaaninibiggestfan",
    "discord": "Static"
@@ -1331,7 +1333,7 @@
   {
    "name": "outfullys",
    "display": "yafioso",
-   "discord": "yafioso"
+   "discord": "02131029846874219"
   },
   {
    "name": "Pacablly",
@@ -1505,6 +1507,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797120864,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: Awesome635635 · Philadelphia Eagles",
+   "body": "Awesome635635 signed with the Philadelphia Eagles."
+  },
   {
    "ts": 1797120715,
    "date": "Dec 12",
@@ -1917,16 +1926,9 @@
    "type": "Final",
    "title": "Final: Tampa Bay Buccaneers 68-80 Atlanta Falcons",
    "body": "Week 7. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1797044384,
-   "date": "Dec 11",
-   "type": "Demand",
-   "title": "Demand: Jiggletron05 · Tampa Bay Buccaneers",
-   "body": "Jiggletron05 demanded out of the Tampa Bay Buccaneers."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:13:46+00:00"
+ "updated": "2026-12-13T00:15:47+00:00"
 }
