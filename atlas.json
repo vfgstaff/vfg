@@ -151,73 +151,6 @@
    ]
   },
   {
-   "name": "Dallas Cowboys",
-   "color": "#003594",
-   "owner": "benmosetablet",
-   "user": "",
-   "roster": 8,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "FO",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "GM",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "HC",
-     "display": "Mrcolor3",
-     "discord": "Tappz"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "Rip punch the monkey"
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
-    },
-    {
-     "name": "Limitless",
-     "user": "",
-     "role": "",
-     "display": "Limitless",
-     "discord": "limltless🕊"
-    }
-   ]
-  },
-  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -1997,5 +1930,5 @@
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T00:09:47+00:00"
+ "updated": "2026-12-13T00:11:46+00:00"
 }
