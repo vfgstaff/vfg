@@ -342,7 +342,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 3,
    "players": [
@@ -422,6 +422,13 @@
      "role": "",
      "display": "creed",
      "discord": "tee"
+    },
+    {
+     "name": "superanima2012",
+     "user": "",
+     "role": "",
+     "display": "Desire",
+     "discord": "Desire 🎸"
     }
    ]
   }
@@ -1401,11 +1408,6 @@
    "discord": "v"
   },
   {
-   "name": "superanima2012",
-   "display": "Desire",
-   "discord": "Desire 🎸"
-  },
-  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -1537,6 +1539,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797134348,
+   "date": "Dec 12",
+   "type": "Signing",
+   "title": "Signing: superanima2012 · Tampa Bay Buccaneers",
+   "body": "superanima2012 signed with the Tampa Bay Buccaneers."
+  },
   {
    "ts": 1797134078,
    "date": "Dec 12",
@@ -1949,16 +1958,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · Tampa Bay Buccaneers",
    "body": "Ryryon98fps signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797106440,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: EpiclyBaconHair1 · Philadelphia Eagles",
-   "body": "EpiclyBaconHair1 signed with the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://identifying-landing-monkey-screenshot.trycloudflare.com",
- "updated": "2026-12-13T03:57:46+00:00"
+ "updated": "2026-12-13T03:59:47+00:00"
 }
