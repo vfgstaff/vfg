@@ -285,7 +285,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 6,
    "w": 7,
    "l": 1,
    "players": [
@@ -295,20 +295,6 @@
      "role": "FO",
      "display": "thugfcts",
      "discord": "Lefupajames"
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "GM",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "HC",
-     "display": "Breezy",
-     "discord": "DeezyBreezyStillBrazy"
     },
     {
      "name": "rook",
@@ -339,25 +325,11 @@
      "discord": "LФCҜ ✞"
     },
     {
-     "name": "snaples",
-     "user": "",
-     "role": "",
-     "display": "snaples",
-     "discord": "vajy"
-    },
-    {
      "name": "Eli6is",
      "user": "",
      "role": "",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
     }
    ]
   },
@@ -1449,11 +1421,6 @@
    "discord": "vortex"
   },
   {
-   "name": "starboycreed123",
-   "display": "elx",
-   "discord": "creed"
-  },
-  {
    "name": "StBreeezy",
    "display": "St Breezy",
    "discord": "St Breezy"
@@ -1502,11 +1469,6 @@
    "name": "Therealfattah6",
    "display": "Greatpower",
    "discord": "greatpower"
-  },
-  {
-   "name": "Thizzboy9",
-   "display": "a_Irongod",
-   "discord": "Thizzinfu"
   },
   {
    "name": "Tj_QB4life",
@@ -2022,5 +1984,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:46:05+00:00"
+ "updated": "2026-12-14T02:52:06+00:00"
 }
