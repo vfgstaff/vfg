@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -1977,5 +1984,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:58:05+00:00"
+ "updated": "2026-12-14T03:00:05+00:00"
 }
