@@ -292,7 +292,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 7,
    "l": 1,
    "players": [
@@ -309,6 +309,13 @@
      "role": "GM",
      "display": "DrD5p000",
      "discord": "DrD5p000"
+    },
+    {
+     "name": "MundoAlex08",
+     "user": "",
+     "role": "HC",
+     "display": "Breezy",
+     "discord": "DeezyBreezyStillBrazy"
     },
     {
      "name": "rook",
@@ -2013,5 +2020,5 @@
  ],
  "stream": null,
  "api": "https://men-liability-pool-recipient.trycloudflare.com",
- "updated": "2026-12-14T23:19:34+00:00"
+ "updated": "2026-12-14T23:21:34+00:00"
 }
