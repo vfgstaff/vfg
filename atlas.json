@@ -373,7 +373,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -439,13 +439,6 @@
      "role": "",
      "display": "epicl",
      "discord": "epiclylovesallraces"
-    },
-    {
-     "name": "Awesome635635",
-     "user": "",
-     "role": "",
-     "display": "sealio",
-     "discord": "sealio"
     },
     {
      "name": "king12de2",
@@ -2034,5 +2027,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:32:05+00:00"
+ "updated": "2026-12-14T02:36:05+00:00"
 }
