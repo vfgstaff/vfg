@@ -285,7 +285,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 7,
    "l": 1,
    "players": [
@@ -337,6 +337,13 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
     }
    ]
   },
@@ -1991,5 +1998,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T04:20:05+00:00"
+ "updated": "2026-12-14T04:34:06+00:00"
 }
