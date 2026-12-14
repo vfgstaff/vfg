@@ -907,6 +907,11 @@
    "discord": "Jace"
   },
   {
+   "name": "47stars",
+   "display": "raskal",
+   "discord": "raskal"
+  },
+  {
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
@@ -1996,5 +2001,5 @@
  ],
  "stream": null,
  "api": "https://cet-forest-license-seasons.trycloudflare.com",
- "updated": "2026-12-14T18:10:15+00:00"
+ "updated": "2026-12-14T18:12:15+00:00"
 }
