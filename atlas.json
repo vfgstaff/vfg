@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -38,13 +38,6 @@
      "role": "",
      "display": "jgkdfapwpqzz",
      "discord": "apolo"
-    },
-    {
-     "name": "s0whatiffffwe_died",
-     "user": "",
-     "role": "",
-     "display": "rita",
-     "discord": "ritas"
     },
     {
      "name": "fakez_2x",
@@ -2068,5 +2061,5 @@
  ],
  "stream": null,
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T01:48:05+00:00"
+ "updated": "2026-12-14T01:54:05+00:00"
 }
