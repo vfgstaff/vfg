@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -87,13 +87,6 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   },
@@ -285,7 +278,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 7,
    "l": 1,
    "players": [
@@ -330,13 +323,6 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": "",
-     "display": "snaples",
-     "discord": "vajy"
     }
    ]
   },
@@ -1991,5 +1977,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:56:05+00:00"
+ "updated": "2026-12-14T02:58:05+00:00"
 }
