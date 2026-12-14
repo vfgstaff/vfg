@@ -1216,6 +1216,11 @@
    "discord": "hrzu"
   },
   {
+   "name": "Idotsfrl",
+   "display": "Drd1",
+   "discord": "pepper"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "‘"
@@ -1394,6 +1399,11 @@
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
+  },
+  {
+   "name": "Qd_zUUe",
+   "display": "neo",
+   "discord": "NeoS Envy"
   },
   {
    "name": "Qpka61",
@@ -2029,5 +2039,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:31:22+00:00"
+ "updated": "2026-12-14T02:31:33+00:00"
 }
