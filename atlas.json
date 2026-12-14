@@ -366,7 +366,7 @@
    "color": "#004C54",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 1,
    "players": [
@@ -446,6 +446,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "",
+     "display": "sealio",
+     "discord": "sealio"
     }
    ]
   }
@@ -2015,5 +2022,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:44:05+00:00"
+ "updated": "2026-12-14T02:46:05+00:00"
 }
