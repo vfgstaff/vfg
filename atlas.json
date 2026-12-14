@@ -937,12 +937,33 @@
    "Las Vegas Raiders",
    "Atlanta Falcons",
    "Philadelphia Eagles",
-   "Tampa Bay Buccaneers",
+   "Indianapolis Colts",
    "Dallas Cowboys",
-   "Indianapolis Colts"
+   "Tampa Bay Buccaneers"
   ],
   "champion": "",
-  "games": []
+  "games": [
+   {
+    "id": 77,
+    "week": 90,
+    "date": "By Dec 16",
+    "away": "Dallas Cowboys",
+    "home": "Philadelphia Eagles",
+    "as": "",
+    "hs": "",
+    "po": 1
+   },
+   {
+    "id": 78,
+    "week": 90,
+    "date": "By Dec 16",
+    "away": "Tampa Bay Buccaneers",
+    "home": "Indianapolis Colts",
+    "as": "",
+    "hs": "",
+    "po": 1
+   }
+  ]
  },
  "hall_of_fame": [],
  "contracts": [],
@@ -2056,6 +2077,6 @@
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-14T00:10:05+00:00"
+ "api": "https://changing-relate-bench-pressed.trycloudflare.com",
+ "updated": "2026-12-14T00:12:05+00:00"
 }
