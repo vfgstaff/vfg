@@ -197,7 +197,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -277,13 +277,6 @@
      "role": "",
      "display": "Void",
      "discord": "Void"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "pepper"
     }
    ]
   },
@@ -475,7 +468,7 @@
    "color": "#D50A0A",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 3,
    "players": [
@@ -548,6 +541,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "pepper"
     }
    ]
   }
@@ -1656,6 +1656,20 @@
  ],
  "news": [
   {
+   "ts": 1797209597,
+   "date": "Dec 13",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Tampa Bay Buccaneers",
+   "body": "Idotsfrl signed with the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797209597,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Idotsfrl · Indianapolis Colts",
+   "body": "Idotsfrl was released by the Indianapolis Colts."
+  },
+  {
    "ts": 1797182220,
    "date": "Dec 13",
    "type": "Release",
@@ -2060,23 +2074,9 @@
    "type": "Release",
    "title": "Release: Wifebxater · Dallas Cowboys",
    "body": "Wifebxater was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: realaimbxtter · Dallas Cowboys",
-   "body": "realaimbxtter was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Limitless · Dallas Cowboys",
-   "body": "Limitless was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
- "api": "https://changing-relate-bench-pressed.trycloudflare.com",
- "updated": "2026-12-14T00:40:05+00:00"
+ "api": "",
+ "updated": "2026-12-14T00:53:19+00:00"
 }
