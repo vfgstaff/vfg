@@ -285,7 +285,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 7,
    "l": 1,
    "players": [
@@ -295,6 +295,13 @@
      "role": "FO",
      "display": "thugfcts",
      "discord": "Lefupajames"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "GM",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     },
     {
      "name": "rook",
@@ -1984,5 +1991,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T03:00:05+00:00"
+ "updated": "2026-12-14T03:06:05+00:00"
 }
