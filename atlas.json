@@ -197,7 +197,7 @@
    "color": "#002C5F",
    "owner": "ayzum",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 2,
    "players": [
@@ -277,6 +277,13 @@
      "role": "",
      "display": "Void",
      "discord": "Void"
+    },
+    {
+     "name": "Lilbaby2003",
+     "user": "",
+     "role": "",
+     "display": "Lilbaby2003",
+     "discord": "🫨"
     }
    ]
   },
@@ -1359,11 +1366,6 @@
    "discord": "laxo"
   },
   {
-   "name": "Lilbaby2003",
-   "display": "Lilbaby2003",
-   "discord": "🫨"
-  },
-  {
    "name": "Limitless",
    "display": "Limitless",
    "discord": "limltless🕊"
@@ -1650,6 +1652,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797211564,
+   "date": "Dec 13",
+   "type": "Signing",
+   "title": "Signing: Lilbaby2003 · Indianapolis Colts",
+   "body": "Lilbaby2003 signed with the Indianapolis Colts."
+  },
   {
    "ts": 1797209597,
    "date": "Dec 13",
@@ -2062,16 +2071,9 @@
    "type": "Release",
    "title": "Release: 06220511 · Dallas Cowboys",
    "body": "06220511 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Wifebxater · Dallas Cowboys",
-   "body": "Wifebxater was released by the Dallas Cowboys."
   }
  ],
  "stream": null,
- "api": "https://superintendent-transaction-allowed-scroll.trycloudflare.com",
- "updated": "2026-12-14T01:19:19+00:00"
+ "api": "",
+ "updated": "2026-12-14T01:26:05+00:00"
 }
