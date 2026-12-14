@@ -942,28 +942,7 @@
    "Indianapolis Colts"
   ],
   "champion": "",
-  "games": [
-   {
-    "id": 75,
-    "week": 90,
-    "date": "By Dec 15",
-    "away": "Indianapolis Colts",
-    "home": "Philadelphia Eagles",
-    "as": "",
-    "hs": "",
-    "po": 1
-   },
-   {
-    "id": 76,
-    "week": 90,
-    "date": "By Dec 15",
-    "away": "Dallas Cowboys",
-    "home": "Tampa Bay Buccaneers",
-    "as": "",
-    "hs": "",
-    "po": 1
-   }
-  ]
+  "games": []
  },
  "hall_of_fame": [],
  "contracts": [],
@@ -2077,6 +2056,6 @@
   }
  ],
  "stream": null,
- "api": "https://reached-tier-ton-arising.trycloudflare.com",
- "updated": "2026-12-13T23:57:03+00:00"
+ "api": "",
+ "updated": "2026-12-14T00:10:05+00:00"
 }
