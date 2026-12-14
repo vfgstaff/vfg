@@ -102,7 +102,7 @@
    "color": "#003594",
    "owner": "benmosetablet",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 3,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "EnvyLuxxx",
      "discord": "EnvyLuxxx"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1996,5 +2003,5 @@
  ],
  "stream": null,
  "api": "https://cet-forest-license-seasons.trycloudflare.com",
- "updated": "2026-12-14T22:44:15+00:00"
+ "updated": "2026-12-14T23:04:15+00:00"
 }
