@@ -285,7 +285,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 7,
    "l": 1,
    "players": [
@@ -358,13 +358,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB"
     }
    ]
   },
@@ -2027,5 +2020,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:38:05+00:00"
+ "updated": "2026-12-14T02:42:05+00:00"
 }
