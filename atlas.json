@@ -462,94 +462,6 @@
      "discord": "desty"
     }
    ]
-  },
-  {
-   "name": "Tampa Bay Buccaneers",
-   "color": "#D50A0A",
-   "owner": "Qd_zUUe",
-   "user": "",
-   "roster": 11,
-   "w": 5,
-   "l": 3,
-   "players": [
-    {
-     "name": "Qd_zUUe",
-     "user": "",
-     "role": "FO",
-     "display": "neo",
-     "discord": "NeoS Envy"
-    },
-    {
-     "name": "Tranxction",
-     "user": "",
-     "role": "HC",
-     "display": "WhyMe",
-     "discord": "WhyMe"
-    },
-    {
-     "name": "31M1RI",
-     "user": "",
-     "role": "",
-     "display": "rem",
-     "discord": "rem"
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
-    },
-    {
-     "name": "lukas1209765",
-     "user": "",
-     "role": "",
-     "display": "LukasTheOneAndONLY",
-     "discord": "LukasDaPukas"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
-    },
-    {
-     "name": "superanima2012",
-     "user": "",
-     "role": "",
-     "display": "Desire",
-     "discord": "Desire 🎸"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Looping"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "pepper"
-    }
-   ]
   }
  ],
  "games": [
@@ -959,8 +871,8 @@
     "date": "By Dec 16",
     "away": "Tampa Bay Buccaneers",
     "home": "Indianapolis Colts",
-    "as": "",
-    "hs": "",
+    "as": 0,
+    "hs": 1,
     "po": 1
    }
   ]
@@ -997,6 +909,11 @@
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
+  },
+  {
+   "name": "31M1RI",
+   "display": "rem",
+   "discord": "rem"
   },
   {
    "name": "3kFlyShrimp",
@@ -1194,6 +1111,11 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
+   "name": "deadlywombat4",
+   "display": "Trellypoo",
+   "discord": "Looping"
+  },
+  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1249,9 +1171,19 @@
    "discord": "flood"
   },
   {
+   "name": "FreezeMud",
+   "display": "creed",
+   "discord": "tee"
+  },
+  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
+  },
+  {
+   "name": "geek_67676767",
+   "display": "goop",
+   "discord": "veryproandyes"
   },
   {
    "name": "gftedhtrde5",
@@ -1369,6 +1301,11 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
+   "name": "lukas1209765",
+   "display": "LukasTheOneAndONLY",
+   "discord": "LukasDaPukas"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1469,6 +1406,11 @@
    "discord": "EuSla"
   },
   {
+   "name": "Ryryon98fps",
+   "display": "Ryy",
+   "discord": "Ryy"
+  },
+  {
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
@@ -1529,6 +1471,11 @@
    "discord": "v"
   },
   {
+   "name": "superanima2012",
+   "display": "Desire",
+   "discord": "Desire 🎸"
+  },
+  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -1579,9 +1526,19 @@
    "discord": "Juice"
   },
   {
+   "name": "Tranxction",
+   "display": "WhyMe",
+   "discord": "WhyMe"
+  },
+  {
    "name": "Travishunter_15",
    "display": "Kam_100",
    "discord": "Kam"
+  },
+  {
+   "name": "Tripgeekkee",
+   "display": "Trip",
+   "discord": "KilleM"
   },
   {
    "name": "twentyfourdreams",
@@ -1645,6 +1602,83 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Idotsfrl · Tampa Bay Buccaneers",
+   "body": "Idotsfrl was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: deadlywombat4 · Tampa Bay Buccaneers",
+   "body": "deadlywombat4 was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: superanima2012 · Tampa Bay Buccaneers",
+   "body": "superanima2012 was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: FreezeMud · Tampa Bay Buccaneers",
+   "body": "FreezeMud was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Ryryon98fps · Tampa Bay Buccaneers",
+   "body": "Ryryon98fps was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: geek_67676767 · Tampa Bay Buccaneers",
+   "body": "geek_67676767 was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: lukas1209765 · Tampa Bay Buccaneers",
+   "body": "lukas1209765 was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Tranxction · Tampa Bay Buccaneers",
+   "body": "Tranxction was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: Tripgeekkee · Tampa Bay Buccaneers",
+   "body": "Tripgeekkee was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Release",
+   "title": "Release: 31M1RI · Tampa Bay Buccaneers",
+   "body": "31M1RI was released by the Tampa Bay Buccaneers."
+  },
+  {
+   "ts": 1797215462,
+   "date": "Dec 13",
+   "type": "Franchise",
+   "title": "Tampa Bay Buccaneers disbanded",
+   "body": "The Tampa Bay Buccaneers franchise was disbanded."
+  },
   {
    "ts": 1797211564,
    "date": "Dec 13",
@@ -1987,83 +2021,6 @@
    "type": "Franchise",
    "title": "Dallas Cowboys claimed",
    "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797131706,
-   "date": "Dec 12",
-   "type": "Final",
-   "title": "Final: Tampa Bay Buccaneers 7-0 Cleveland Browns",
-   "body": "Week 8. The Tampa Bay Buccaneers win."
-  },
-  {
-   "ts": 1797131703,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Buffalo Bills disbanded",
-   "body": "The Buffalo Bills franchise was disbanded."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Therealfattah6 · Cleveland Browns",
-   "body": "Therealfattah6 was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Rob_thundercat · Cleveland Browns",
-   "body": "Rob_thundercat was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: sp_loom · Cleveland Browns",
-   "body": "sp_loom was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: 3kFlyShrimp · Cleveland Browns",
-   "body": "3kFlyShrimp was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: kAi · Cleveland Browns",
-   "body": "kAi (staticallylv1) was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: starboycreed123 · Cleveland Browns",
-   "body": "starboycreed123 was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: bIassic · Cleveland Browns",
-   "body": "bIassic was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1797131696,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Cleveland Browns disbanded",
-   "body": "The Cleveland Browns franchise was disbanded."
-  },
-  {
-   "ts": 1797131683,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: 06220511 · Dallas Cowboys",
-   "body": "06220511 was released by the Dallas Cowboys."
   }
  ],
  "stream": {
@@ -2072,5 +2029,5 @@
   "at": 1797213974
  },
  "api": "https://lotus-mar-grid-text.trycloudflare.com",
- "updated": "2026-12-14T02:08:05+00:00"
+ "updated": "2026-12-14T02:31:22+00:00"
 }
