@@ -684,26 +684,6 @@
     "as": 0,
     "hs": 1,
     "po": 1
-   },
-   {
-    "id": 79,
-    "week": 91,
-    "date": "By Dec 17",
-    "away": "Indianapolis Colts",
-    "home": "Las Vegas Raiders",
-    "as": "",
-    "hs": "",
-    "po": 2
-   },
-   {
-    "id": 80,
-    "week": 91,
-    "date": "By Dec 17",
-    "away": "Philadelphia Eagles",
-    "home": "Atlanta Falcons",
-    "as": "",
-    "hs": "",
-    "po": 2
    }
   ]
  },
@@ -1974,6 +1954,6 @@
   }
  ],
  "stream": null,
- "api": "https://appears-totally-exhibitions-webcast.trycloudflare.com",
- "updated": "2026-12-15T03:25:44+00:00"
+ "api": "",
+ "updated": "2026-12-15T03:26:16+00:00"
 }
