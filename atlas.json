@@ -684,6 +684,26 @@
     "as": 0,
     "hs": 1,
     "po": 1
+   },
+   {
+    "id": 79,
+    "week": 91,
+    "date": "By Dec 17",
+    "away": "Indianapolis Colts",
+    "home": "Las Vegas Raiders",
+    "as": "",
+    "hs": "",
+    "po": 2
+   },
+   {
+    "id": 80,
+    "week": 91,
+    "date": "By Dec 17",
+    "away": "Philadelphia Eagles",
+    "home": "Atlanta Falcons",
+    "as": "",
+    "hs": "",
+    "po": 2
    }
   ]
  },
@@ -1950,5 +1970,5 @@
  ],
  "stream": null,
  "api": "https://men-liability-pool-recipient.trycloudflare.com",
- "updated": "2026-12-15T03:21:34+00:00"
+ "updated": "2026-12-15T03:23:34+00:00"
 }
