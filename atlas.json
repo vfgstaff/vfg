@@ -98,101 +98,6 @@
    ]
   },
   {
-   "name": "Dallas Cowboys",
-   "color": "#003594",
-   "owner": "benmosetablet",
-   "user": "",
-   "roster": 12,
-   "w": 5,
-   "l": 3,
-   "players": [
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "FO",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "GM",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "HC",
-     "display": "Mrcolor3",
-     "discord": "Tappz"
-    },
-    {
-     "name": "06220511",
-     "user": "",
-     "role": "",
-     "display": "622 lolololol",
-     "discord": "since62"
-    },
-    {
-     "name": "realaimbxtter",
-     "user": "",
-     "role": "",
-     "display": "silver",
-     "discord": "silver"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "Pudgyfella41"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "90cent"
-    },
-    {
-     "name": "Elijahfanspys2",
-     "user": "",
-     "role": "",
-     "display": "Dpt_Eli",
-     "discord": "Dpt_eli"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
-    },
-    {
-     "name": "EnvyLuxxx",
-     "user": "",
-     "role": "",
-     "display": "EnvyLuxxx",
-     "discord": "EnvyLuxxx"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
-    }
-   ]
-  },
-  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -786,6 +691,11 @@
  "contracts": [],
  "free_agents": [
   {
+   "name": "06220511",
+   "display": "622 lolololol",
+   "discord": "since62"
+  },
+  {
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
    "discord": "MsFully"
@@ -844,6 +754,11 @@
    "name": "6eekerr",
    "display": "6eekerr",
    "discord": "6eeker"
+  },
+  {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
   },
   {
    "name": "Acetocool671",
@@ -1356,6 +1271,11 @@
    "discord": "hihl"
   },
   {
+   "name": "realaimbxtter",
+   "display": "silver",
+   "discord": "silver"
+  },
+  {
    "name": "RiftMaxPanda2009",
    "display": "justleavegng",
    "discord": "EuSla"
@@ -1439,6 +1359,11 @@
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
+  },
+  {
+   "name": "Tappzzzzzzz",
+   "display": "Mrcolor3",
+   "discord": "Tappz"
   },
   {
    "name": "ThatBoyHoddie",
@@ -1562,6 +1487,97 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797304466,
+   "date": "Dec 14",
+   "type": "Franchise",
+   "title": "Dallas Cowboys disbanded",
+   "body": "The Dallas Cowboys franchise was disbanded."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Wifebxater · Dallas Cowboys",
+   "body": "Wifebxater was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: EnvyLuxxx · Dallas Cowboys",
+   "body": "EnvyLuxxx was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: king2exclus1ve · Dallas Cowboys",
+   "body": "king2exclus1ve was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · Dallas Cowboys",
+   "body": "Ahmed_Alt17 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Elijahfanspys2 · Dallas Cowboys",
+   "body": "Elijahfanspys2 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Shinybacon07907 · Dallas Cowboys",
+   "body": "Shinybacon07907 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Pledgia · Dallas Cowboys",
+   "body": "Pledgia was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: realaimbxtter · Dallas Cowboys",
+   "body": "realaimbxtter was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: 06220511 · Dallas Cowboys",
+   "body": "06220511 was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: 850hitem · Dallas Cowboys",
+   "body": "850hitem was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Tappzzzzzzz · Dallas Cowboys",
+   "body": "Tappzzzzzzz was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1797304459,
+   "date": "Dec 14",
+   "type": "Franchise",
+   "title": "Dallas Cowboys disbanded",
+   "body": "The Dallas Cowboys franchise was disbanded."
+  },
   {
    "ts": 1797304145,
    "date": "Dec 14",
@@ -1890,100 +1906,9 @@
    "type": "Signing",
    "title": "Signing: Kingkrusher06 · Indianapolis Colts",
    "body": "Kingkrusher06 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797136035,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: 123Dontmindme12 · Indianapolis Colts",
-   "body": "123Dontmindme12 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797136017,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: 123Dontmindme12 · Tampa Bay Buccaneers",
-   "body": "123Dontmindme12 demanded out of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797135884,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · Tampa Bay Buccaneers",
-   "body": "deadlywombat4 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797135726,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: deadlywombat4 · Indianapolis Colts",
-   "body": "deadlywombat4 demanded out of the Indianapolis Colts."
-  },
-  {
-   "ts": 1797135325,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: kAi · Indianapolis Colts",
-   "body": "kAi (staticallylv1) signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797135071,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Dallas Cowboys",
-   "body": "Pledgia signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134868,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: PentUpSorrow · Indianapolis Colts",
-   "body": "PentUpSorrow signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797134716,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: realaimbxtter · Dallas Cowboys",
-   "body": "realaimbxtter signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134704,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: 850hitem · Dallas Cowboys",
-   "body": "850hitem was named General Manager of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134702,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: 06220511 · Dallas Cowboys",
-   "body": "06220511 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134663,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Dallas Cowboys",
-   "body": "850hitem signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134660,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz was named Head Coach of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134613,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://men-liability-pool-recipient.trycloudflare.com",
- "updated": "2026-12-15T03:09:35+00:00"
+ "updated": "2026-12-15T03:14:27+00:00"
 }
