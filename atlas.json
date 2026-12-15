@@ -193,101 +193,6 @@
    ]
   },
   {
-   "name": "Indianapolis Colts",
-   "color": "#002C5F",
-   "owner": "ayzum",
-   "user": "",
-   "roster": 12,
-   "w": 6,
-   "l": 2,
-   "players": [
-    {
-     "name": "ayzum",
-     "user": "",
-     "role": "FO",
-     "display": "armaaninibiggestfan",
-     "discord": "Static"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "GM",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "anti_warp",
-     "user": "",
-     "role": "",
-     "display": "anti",
-     "discord": "anti"
-    },
-    {
-     "name": "Rob_thundercat",
-     "user": "",
-     "role": "",
-     "display": "wsper",
-     "discord": "wsper (2015 is not when i born)"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "kAi",
-     "user": "staticallylv1",
-     "role": "",
-     "display": "",
-     "discord": "kAi"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "Kingkrusher06",
-     "user": "",
-     "role": "",
-     "display": "XO_Kingkrusher06",
-     "discord": "Kingkrusher"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Void"
-    },
-    {
-     "name": "Lilbaby2003",
-     "user": "",
-     "role": "",
-     "display": "Lilbaby2003",
-     "discord": "🫨"
-    }
-   ]
-  },
-  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "thugfcts",
@@ -886,6 +791,11 @@
    "discord": "MsFully"
   },
   {
+   "name": "123Dontmindme12",
+   "display": "Looping",
+   "discord": "Looping"
+  },
+  {
    "name": "13400asriel",
    "display": "TyroneTHE3rd",
    "discord": "Don"
@@ -981,6 +891,16 @@
    "discord": "DtB"
   },
   {
+   "name": "anti_warp",
+   "display": "anti",
+   "discord": "anti"
+  },
+  {
+   "name": "armaanini",
+   "display": "armaanini",
+   "discord": "armaanini"
+  },
+  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -989,6 +909,11 @@
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
+  },
+  {
+   "name": "ayzum",
+   "display": "armaaninibiggestfan",
+   "discord": "Static"
   },
   {
    "name": "b_ruh15",
@@ -1276,6 +1201,11 @@
    "discord": "Geo"
   },
   {
+   "name": "Kingkrusher06",
+   "display": "XO_Kingkrusher06",
+   "discord": "Kingkrusher"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1294,6 +1224,11 @@
    "name": "LightworkLaxo",
    "display": "拉克索達格雷特",
    "discord": "laxo"
+  },
+  {
+   "name": "Lilbaby2003",
+   "display": "Lilbaby2003",
+   "discord": "🫨"
   },
   {
    "name": "Limitless",
@@ -1396,6 +1331,11 @@
    "discord": "bobo"
   },
   {
+   "name": "PentUpSorrow",
+   "display": "pack",
+   "discord": "pack"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1419,6 +1359,11 @@
    "name": "RiftMaxPanda2009",
    "display": "justleavegng",
    "discord": "EuSla"
+  },
+  {
+   "name": "Rob_thundercat",
+   "display": "wsper",
+   "discord": "wsper (2015 is not when i born)"
   },
   {
    "name": "Ryryon98fps",
@@ -1516,6 +1461,11 @@
    "discord": "greatpower"
   },
   {
+   "name": "TheTrollageBoy",
+   "display": "Trollage",
+   "discord": "TheTrollage"
+  },
+  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓘𝓼𝓪𝓪𝓬"
@@ -1549,6 +1499,11 @@
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
+  },
+  {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
   },
   {
    "name": "V1vuk",
@@ -1599,9 +1554,98 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
+  },
+  {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Void"
   }
  ],
  "news": [
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Lilbaby2003 · Indianapolis Colts",
+   "body": "Lilbaby2003 was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Zazbug59 · Indianapolis Colts",
+   "body": "Zazbug59 was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Kingkrusher06 · Indianapolis Colts",
+   "body": "Kingkrusher06 was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: 123Dontmindme12 · Indianapolis Colts",
+   "body": "123Dontmindme12 was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: kAi · Indianapolis Colts",
+   "body": "kAi (staticallylv1) was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: PentUpSorrow · Indianapolis Colts",
+   "body": "PentUpSorrow was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: urcasualplayer0 · Indianapolis Colts",
+   "body": "urcasualplayer0 was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: Rob_thundercat · Indianapolis Colts",
+   "body": "Rob_thundercat was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: anti_warp · Indianapolis Colts",
+   "body": "anti_warp was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: TheTrollageBoy · Indianapolis Colts",
+   "body": "TheTrollageBoy was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Release",
+   "title": "Release: armaanini · Indianapolis Colts",
+   "body": "armaanini was released by the Indianapolis Colts."
+  },
+  {
+   "ts": 1797304145,
+   "date": "Dec 14",
+   "type": "Franchise",
+   "title": "Indianapolis Colts disbanded",
+   "body": "The Indianapolis Colts franchise was disbanded."
+  },
   {
    "ts": 1797215462,
    "date": "Dec 13",
@@ -1937,93 +1981,9 @@
    "type": "Signing",
    "title": "Signing: Tappzzzzzzz · Dallas Cowboys",
    "body": "Tappzzzzzzz signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797134533,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · Indianapolis Colts",
-   "body": "deadlywombat4 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797134501,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: deadlywombat4 · Tampa Bay Buccaneers",
-   "body": "deadlywombat4 demanded out of the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797134465,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Indianapolis Colts",
-   "body": "urcasualplayer0 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797134464,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Rob_thundercat · Indianapolis Colts",
-   "body": "Rob_thundercat signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797134348,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: superanima2012 · Tampa Bay Buccaneers",
-   "body": "superanima2012 signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797134078,
-   "date": "Dec 12",
-   "type": "Promotion",
-   "title": "Promotion: armaanini · Indianapolis Colts",
-   "body": "armaanini was named General Manager of the Indianapolis Colts."
-  },
-  {
-   "ts": 1797133867,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: anti_warp · Indianapolis Colts",
-   "body": "anti_warp signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797133864,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: TheTrollageBoy · Indianapolis Colts",
-   "body": "TheTrollageBoy signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797133841,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: armaanini · Indianapolis Colts",
-   "body": "armaanini signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797133820,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: armaanini · Tampa Bay Buccaneers",
-   "body": "armaanini was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797133746,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Indianapolis Colts claimed",
-   "body": "ayzum is the new Franchise Owner of the Indianapolis Colts."
-  },
-  {
-   "ts": 1797133590,
-   "date": "Dec 12",
-   "type": "Franchise",
-   "title": "Dallas Cowboys claimed",
-   "body": "benmosetablet is the new Franchise Owner of the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://men-liability-pool-recipient.trycloudflare.com",
- "updated": "2026-12-15T03:01:34+00:00"
+ "updated": "2026-12-15T03:09:35+00:00"
 }
