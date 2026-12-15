@@ -1286,11 +1286,6 @@
    "discord": "pack"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1975,5 +1970,5 @@
  ],
  "stream": null,
  "api": "https://relief-merge-match-exit.trycloudflare.com",
- "updated": "2026-12-15T14:59:38+00:00"
+ "updated": "2026-12-15T15:03:38+00:00"
 }
