@@ -671,8 +671,8 @@
     "date": "Dec 14 · 8:00 PM CT",
     "away": "Dallas Cowboys",
     "home": "Philadelphia Eagles",
-    "as": "",
-    "hs": "",
+    "as": 47,
+    "hs": 48,
     "po": 1
    },
    {
@@ -1950,5 +1950,5 @@
  ],
  "stream": null,
  "api": "https://men-liability-pool-recipient.trycloudflare.com",
- "updated": "2026-12-15T03:14:53+00:00"
+ "updated": "2026-12-15T03:21:34+00:00"
 }
