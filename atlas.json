@@ -7,7 +7,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -80,13 +80,6 @@
      "role": "",
      "display": "RED",
      "discord": "buzzball"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "rxhlurx",
@@ -1945,5 +1938,5 @@
  ],
  "stream": null,
  "api": "https://audience-focus-beijing-ride.trycloudflare.com",
- "updated": "2026-12-16T15:50:53+00:00"
+ "updated": "2026-12-16T16:02:53+00:00"
 }
