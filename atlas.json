@@ -1086,11 +1086,6 @@
    "discord": "King2exclusive"
   },
   {
-   "name": "KingGeoThe30th",
-   "display": "KingGeoThe30th",
-   "discord": "Geo"
-  },
-  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -1940,5 +1935,5 @@
  ],
  "stream": null,
  "api": "https://audience-focus-beijing-ride.trycloudflare.com",
- "updated": "2026-12-16T20:16:53+00:00"
+ "updated": "2026-12-16T20:46:53+00:00"
 }
