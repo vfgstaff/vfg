@@ -589,16 +589,6 @@
     "as": 0,
     "hs": 1,
     "po": 1
-   },
-   {
-    "id": 81,
-    "week": 91,
-    "date": "Dec 15 · 7:30 PM CT",
-    "away": "Philadelphia Eagles",
-    "home": "Las Vegas Raiders",
-    "as": "",
-    "hs": "",
-    "po": 2
    }
   ]
  },
@@ -1959,5 +1949,5 @@
   "at": 1797384673
  },
  "api": "",
- "updated": "2026-12-16T03:30:36+00:00"
+ "updated": "2026-12-16T03:31:51+00:00"
 }
