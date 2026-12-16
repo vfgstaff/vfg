@@ -177,101 +177,6 @@
      "discord": "xen"
     }
    ]
-  },
-  {
-   "name": "Philadelphia Eagles",
-   "color": "#004C54",
-   "owner": "xcalliussss",
-   "user": "",
-   "roster": 12,
-   "w": 7,
-   "l": 1,
-   "players": [
-    {
-     "name": "xcalliussss",
-     "user": "",
-     "role": "FO",
-     "display": "surge",
-     "discord": "mxy"
-    },
-    {
-     "name": "kennethyodiel",
-     "user": "",
-     "role": "GM",
-     "display": "K3NNETH",
-     "discord": "K3nneth"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "AC",
-     "display": "tinu",
-     "discord": "Tinu"
-    },
-    {
-     "name": "yoboicurry1",
-     "user": "",
-     "role": "",
-     "display": "GTR_matt",
-     "discord": "gtr_matt"
-    },
-    {
-     "name": "Lolprinceandking",
-     "user": "",
-     "role": "",
-     "display": "GTR_wraith",
-     "discord": "Wraburger"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": "",
-     "display": "BibiYahu271thousand",
-     "discord": "Big NM"
-    },
-    {
-     "name": "Mrcolor33",
-     "user": "",
-     "role": "",
-     "display": "Tappz",
-     "discord": "Mrcolor-3"
-    },
-    {
-     "name": "Deadgoofys9",
-     "user": "",
-     "role": "",
-     "display": "chucky",
-     "discord": "chucky"
-    },
-    {
-     "name": "EpiclyBaconHair1",
-     "user": "",
-     "role": "",
-     "display": "epicl",
-     "discord": "epiclylovesallraces"
-    },
-    {
-     "name": "king12de2",
-     "user": "",
-     "role": "",
-     "display": "DPTx2K_DDOT",
-     "discord": "ᵏᵃᶻᵉ 𓏵"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
-    },
-    {
-     "name": "Awesome635635",
-     "user": "",
-     "role": "",
-     "display": "sealio",
-     "discord": "sealio"
-    }
-   ]
   }
  ],
  "games": [
@@ -846,6 +751,11 @@
    "discord": "exo"
   },
   {
+   "name": "Awesome635635",
+   "display": "sealio",
+   "discord": "sealio"
+  },
+  {
    "name": "ayzum",
    "display": "armaaninibiggestfan",
    "discord": "a z"
@@ -889,6 +799,11 @@
    "name": "bIassic",
    "display": "bIassic",
    "discord": "bossupppp"
+  },
+  {
+   "name": "BibiYahu271thousand",
+   "display": "BibiYahu271thousand",
+   "discord": "Big NM"
   },
   {
    "name": "BigGbossMoney543",
@@ -971,6 +886,11 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
+   "name": "Deadgoofys9",
+   "display": "chucky",
+   "discord": "chucky"
+  },
+  {
    "name": "deadlywombat4",
    "display": "Trellypoo",
    "discord": "Looping"
@@ -984,6 +904,11 @@
    "name": "despairdom",
    "display": "despairdom",
    "discord": "doubled"
+  },
+  {
+   "name": "destrxyrxd",
+   "display": "Jay",
+   "discord": "desty"
   },
   {
    "name": "DiscoverSoul",
@@ -1019,6 +944,11 @@
    "name": "EnvyLuxxx",
    "display": "EnvyLuxxx",
    "discord": "EnvyLuxxx"
+  },
+  {
+   "name": "EpiclyBaconHair1",
+   "display": "epicl",
+   "discord": "epiclylovesallraces"
   },
   {
    "name": "EthanwitIce",
@@ -1151,6 +1081,16 @@
    "discord": "FATYY"
   },
   {
+   "name": "kennethyodiel",
+   "display": "K3NNETH",
+   "discord": "K3nneth"
+  },
+  {
+   "name": "king12de2",
+   "display": "DPTx2K_DDOT",
+   "discord": "ᵏᵃᶻᵉ 𓏵"
+  },
+  {
    "name": "king2exclus1ve",
    "display": "king2exclus1ve",
    "discord": "King2exclusive"
@@ -1201,6 +1141,11 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
+   "name": "Lolprinceandking",
+   "display": "GTR_wraith",
+   "discord": "Wraburger"
+  },
+  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -1249,6 +1194,11 @@
    "name": "MrBeastBoy58383",
    "display": "MrBeastBoy58383",
    "discord": "younghoekoolover"
+  },
+  {
+   "name": "Mrcolor33",
+   "display": "Tappz",
+   "discord": "Mrcolor-3"
   },
   {
    "name": "My53giy2",
@@ -1456,6 +1406,11 @@
    "discord": "Thizzinfu"
   },
   {
+   "name": "tinu",
+   "display": "tinu",
+   "discord": "Tinu"
+  },
+  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓘𝓼𝓪𝓪𝓬"
@@ -1536,6 +1491,11 @@
    "discord": "zxch"
   },
   {
+   "name": "xcalliussss",
+   "display": "surge",
+   "discord": "mxy"
+  },
+  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1549,6 +1509,11 @@
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
+  },
+  {
+   "name": "yoboicurry1",
+   "display": "GTR_matt",
+   "discord": "gtr_matt"
   },
   {
    "name": "YT_Raxy",
@@ -1567,6 +1532,90 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: Awesome635635 · Philadelphia Eagles",
+   "body": "Awesome635635 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: destrxyrxd · Philadelphia Eagles",
+   "body": "destrxyrxd was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: king12de2 · Philadelphia Eagles",
+   "body": "king12de2 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: EpiclyBaconHair1 · Philadelphia Eagles",
+   "body": "EpiclyBaconHair1 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: tinu · Philadelphia Eagles",
+   "body": "tinu was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: Deadgoofys9 · Philadelphia Eagles",
+   "body": "Deadgoofys9 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: Mrcolor33 · Philadelphia Eagles",
+   "body": "Mrcolor33 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: BibiYahu271thousand · Philadelphia Eagles",
+   "body": "BibiYahu271thousand was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: Lolprinceandking · Philadelphia Eagles",
+   "body": "Lolprinceandking was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: kennethyodiel · Philadelphia Eagles",
+   "body": "kennethyodiel was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Release",
+   "title": "Release: yoboicurry1 · Philadelphia Eagles",
+   "body": "yoboicurry1 was released by the Philadelphia Eagles."
+  },
+  {
+   "ts": 1797389557,
+   "date": "Dec 15",
+   "type": "Franchise",
+   "title": "Philadelphia Eagles disbanded",
+   "body": "The Philadelphia Eagles franchise was disbanded."
+  },
   {
    "ts": 1797304466,
    "date": "Dec 14",
@@ -1902,90 +1951,6 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Dallas Cowboys",
    "body": "Ahmed_Alt17 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797138917,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Elijahfanspys2 · Dallas Cowboys",
-   "body": "Elijahfanspys2 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797138916,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Dallas Cowboys",
-   "body": "Shinybacon07907 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797138058,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: king12de2 · Philadelphia Eagles",
-   "body": "king12de2 signed with the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797138049,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Indianapolis Colts",
-   "body": "Zazbug59 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797138042,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: LMXZC2 · Philadelphia Eagles",
-   "body": "LMXZC2 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797137936,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Atlanta Falcons",
-   "body": "rxhlurx signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797137613,
-   "date": "Dec 12",
-   "type": "Demand",
-   "title": "Demand: rxhlurx · Las Vegas Raiders",
-   "body": "rxhlurx demanded out of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797136990,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Las Vegas Raiders",
-   "body": "rxhlurx signed with the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797136845,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: flooduh · Las Vegas Raiders",
-   "body": "flooduh was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797136418,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: rxhlurx · Tampa Bay Buccaneers",
-   "body": "rxhlurx was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797136337,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Tampa Bay Buccaneers",
-   "body": "rxhlurx signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797136201,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Kingkrusher06 · Indianapolis Colts",
-   "body": "Kingkrusher06 signed with the Indianapolis Colts."
   }
  ],
  "stream": {
@@ -1994,5 +1959,5 @@
   "at": 1797384673
  },
  "api": "https://comparison-player-pictures-bass.trycloudflare.com",
- "updated": "2026-12-16T02:45:33+00:00"
+ "updated": "2026-12-16T02:53:09+00:00"
 }
