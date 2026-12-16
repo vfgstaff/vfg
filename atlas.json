@@ -589,6 +589,16 @@
     "as": 0,
     "hs": 1,
     "po": 1
+   },
+   {
+    "id": 82,
+    "week": 92,
+    "date": "By Dec 18",
+    "away": "Atlanta Falcons",
+    "home": "Las Vegas Raiders",
+    "as": "",
+    "hs": "",
+    "po": 3
    }
   ]
  },
@@ -1948,6 +1958,6 @@
   "title": "vfgstaff - Live on Twitch",
   "at": 1797384673
  },
- "api": "https://entertainment-monsters-clearance-water.trycloudflare.com",
- "updated": "2026-12-16T03:33:50+00:00"
+ "api": "",
+ "updated": "2026-12-16T03:34:54+00:00"
 }
