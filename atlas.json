@@ -1983,7 +1983,11 @@
    "body": "Kingkrusher06 signed with the Indianapolis Colts."
   }
  ],
- "stream": null,
+ "stream": {
+  "url": "https://www.twitch.tv/vfgstaff",
+  "title": "vfgstaff - Live on Twitch",
+  "at": 1797384673
+ },
  "api": "https://comparison-player-pictures-bass.trycloudflare.com",
- "updated": "2026-12-16T01:09:33+00:00"
+ "updated": "2026-12-16T01:31:33+00:00"
 }
