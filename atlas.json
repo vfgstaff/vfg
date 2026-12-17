@@ -300,7 +300,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -338,6 +338,13 @@
      "role": "",
      "display": "thugfcts",
      "discord": "Lefupajames"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
     }
    ]
   },
@@ -1617,11 +1624,6 @@
    "discord": "twenty"
   },
   {
-   "name": "Txulps",
-   "display": "Zonexrevamp",
-   "discord": "zonexGB"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1693,6 +1695,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797513917,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Txulps · Green Bay Packers",
+   "body": "Txulps signed with the Green Bay Packers."
+  },
   {
    "ts": 1797513789,
    "date": "Dec 17",
@@ -2105,16 +2114,9 @@
    "type": "Signing",
    "title": "Signing: Deadgoofys9 · Kansas City Chiefs",
    "body": "Deadgoofys9 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797478308,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Baltimore Ravens disbanded",
-   "body": "The Baltimore Ravens franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:24:17+00:00"
+ "updated": "2026-12-17T13:26:15+00:00"
 }
