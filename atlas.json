@@ -148,7 +148,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -179,6 +179,13 @@
      "role": "",
      "display": "zlssei",
      "discord": "zl"
+    },
+    {
+     "name": "GURAS",
+     "user": "",
+     "role": "",
+     "display": "KeyjourPruitt Daddy",
+     "discord": "foreignsluxs"
     }
    ]
   },
@@ -1243,11 +1250,6 @@
    "discord": "Taji"
   },
   {
-   "name": "GURAS",
-   "display": "KeyjourPruitt Daddy",
-   "discord": "foreignsluxs"
-  },
-  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -1690,6 +1692,13 @@
  ],
  "news": [
   {
+   "ts": 1797513285,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: GURAS · Carolina Panthers",
+   "body": "GURAS signed with the Carolina Panthers."
+  },
+  {
    "ts": 1797512993,
    "date": "Dec 17",
    "type": "Signing",
@@ -2101,16 +2110,9 @@
    "type": "Franchise",
    "title": "New York Jets disbanded",
    "body": "The New York Jets franchise was disbanded."
-  },
-  {
-   "ts": 1797478285,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Dudes_DaGoat72 · Chicago Bears",
-   "body": "Dudes_DaGoat72 signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:10:14+00:00"
+ "updated": "2026-12-17T13:16:14+00:00"
 }
