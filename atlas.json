@@ -452,7 +452,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -483,6 +483,13 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
     }
    ]
   },
@@ -1657,11 +1664,6 @@
    "discord": "denim"
   },
   {
-   "name": "ToxicJuice576",
-   "display": "Juice",
-   "discord": "Juice"
-  },
-  {
    "name": "Travishunter_15",
    "display": "Kam_100",
    "discord": "Kam"
@@ -1733,6 +1735,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797530035,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: ToxicJuice576 · Los Angeles Rams",
+   "body": "ToxicJuice576 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797529705,
    "date": "Dec 17",
@@ -2145,16 +2154,9 @@
    "type": "Signing",
    "title": "Signing: BibiYahu271thousand · Los Angeles Rams",
    "body": "BibiYahu271thousand signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797481911,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: jodee · Atlanta Falcons",
-   "body": "jodee signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:49:21+00:00"
+ "updated": "2026-12-17T17:55:21+00:00"
 }
