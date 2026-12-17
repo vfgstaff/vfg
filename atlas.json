@@ -420,7 +420,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -472,13 +472,6 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     },
     {
      "name": "hrzu",
@@ -1745,6 +1738,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1766,6 +1764,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797543267,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: Wifebxater · Kansas City Chiefs",
+   "body": "Wifebxater demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1797542733,
    "date": "Dec 17",
@@ -2178,16 +2183,9 @@
    "type": "Franchise",
    "title": "Minnesota Vikings disbanded",
    "body": "The Minnesota Vikings franchise was disbanded."
-  },
-  {
-   "ts": 1797516037,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Tayyy0009 · Pittsburgh Steelers",
-   "body": "Tayyy0009 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T21:26:36+00:00"
+ "updated": "2026-12-17T21:34:36+00:00"
 }
