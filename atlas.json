@@ -333,7 +333,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -350,6 +350,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": "",
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
     }
    ]
   },
@@ -1012,11 +1019,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BibiYahu271thousand",
-   "display": "BibiYahu271thousand",
-   "discord": "Big NM"
-  },
-  {
    "name": "BigGbossMoney543",
    "display": "toney",
    "discord": "toney"
@@ -1654,6 +1656,13 @@
  ],
  "news": [
   {
+   "ts": 1797481978,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: BibiYahu271thousand · Los Angeles Rams",
+   "body": "BibiYahu271thousand signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1797481911,
    "date": "Dec 16",
    "type": "Signing",
@@ -2065,16 +2074,9 @@
    "type": "Release",
    "title": "Release: hiiiii074 · Atlanta Falcons",
    "body": "hiiiii074 was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: rxhlurx · Atlanta Falcons",
-   "body": "rxhlurx was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:32:14+00:00"
+ "updated": "2026-12-17T04:34:14+00:00"
 }
