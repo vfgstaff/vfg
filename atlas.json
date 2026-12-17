@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -66,6 +66,13 @@
      "role": "",
      "display": "DPTx2K_DDOT",
      "discord": "ᵏᵃᶻᵉ 𓏵"
+    },
+    {
+     "name": "LMXZC2",
+     "user": "",
+     "role": "",
+     "display": "CertifiedZona",
+     "discord": "†𝓩𝓸𝓷𝓮𝓧†"
     }
    ]
   },
@@ -1478,11 +1485,6 @@
    "discord": "limltless🕊"
   },
   {
-   "name": "LMXZC2",
-   "display": "CertifiedZona",
-   "discord": "†𝓩𝓸𝓷𝓮𝓧†"
-  },
-  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -1754,6 +1756,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797533479,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: LMXZC2 · Arizona Cardinals",
+   "body": "LMXZC2 signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797532909,
    "date": "Dec 17",
@@ -2166,16 +2175,9 @@
    "type": "Signing",
    "title": "Signing: zlssei · Carolina Panthers",
    "body": "zlssei signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797511648,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Rea1M4drid · Carolina Panthers",
-   "body": "Rea1M4drid signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:43:20+00:00"
+ "updated": "2026-12-17T18:51:21+00:00"
 }
