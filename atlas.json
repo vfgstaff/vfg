@@ -459,7 +459,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -518,6 +518,13 @@
      "role": "",
      "display": "Noble_Mrstewey1236",
      "discord": "Mrstewey1236"
+    },
+    {
+     "name": "kconight1",
+     "user": "",
+     "role": "",
+     "display": "Sin",
+     "discord": "FATYY"
     }
    ]
   },
@@ -1432,11 +1439,6 @@
    "discord": "5ive"
   },
   {
-   "name": "kconight1",
-   "display": "Sin",
-   "discord": "FATYY"
-  },
-  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -1743,6 +1745,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797532045,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: kconight1 · Los Angeles Rams",
+   "body": "kconight1 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797531992,
    "date": "Dec 17",
@@ -2155,16 +2164,9 @@
    "type": "Signing",
    "title": "Signing: superanima2012 · Pittsburgh Steelers",
    "body": "superanima2012 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797509439,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Denver Broncos",
-   "body": "benmosetablet signed with the Denver Broncos."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:27:21+00:00"
+ "updated": "2026-12-17T18:29:21+00:00"
 }
