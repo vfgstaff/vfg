@@ -141,7 +141,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -165,6 +165,13 @@
      "role": "",
      "display": "jhl",
      "discord": "hihl"
+    },
+    {
+     "name": "zlssei",
+     "user": "",
+     "role": "",
+     "display": "zlssei",
+     "discord": "zl"
     }
    ]
   },
@@ -1677,14 +1684,16 @@
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
-  },
-  {
-   "name": "zlssei",
-   "display": "zlssei",
-   "discord": "zl"
   }
  ],
  "news": [
+  {
+   "ts": 1797511725,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: zlssei · Carolina Panthers",
+   "body": "zlssei signed with the Carolina Panthers."
+  },
   {
    "ts": 1797511648,
    "date": "Dec 17",
@@ -2097,16 +2106,9 @@
    "type": "Franchise",
    "title": "Pittsburgh Steelers claimed",
    "body": "Qd_zUUe is the new Franchise Owner of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797478208,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New York Jets claimed",
-   "body": "kaix27xfox is the new Franchise Owner of the New York Jets."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:48:15+00:00"
+ "updated": "2026-12-17T12:50:15+00:00"
 }
