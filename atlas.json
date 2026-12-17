@@ -411,7 +411,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -428,13 +428,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "HC",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "geek_67676767",
@@ -2086,5 +2079,5 @@
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T05:08:14+00:00"
+ "updated": "2026-12-17T05:10:15+00:00"
 }
