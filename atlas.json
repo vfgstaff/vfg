@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -17,6 +17,13 @@
      "role": "FO",
      "display": "surge",
      "discord": "mxy"
+    },
+    {
+     "name": "yoboicurry1",
+     "user": "",
+     "role": "",
+     "display": "GTR_matt",
+     "discord": "gtr_matt"
     }
    ]
   },
@@ -61,7 +68,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 1,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -71,6 +78,189 @@
      "role": "FO",
      "display": "Breezy",
      "discord": "DeezyBreezyStillBrazy"
+    },
+    {
+     "name": "king2exclus1ve",
+     "user": "",
+     "role": "",
+     "display": "king2exclus1ve",
+     "discord": "King2exclusive"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "",
+     "display": "creed",
+     "discord": "tee"
+    }
+   ]
+  },
+  {
+   "name": "Cincinnati Bengals",
+   "color": "#FB4F14",
+   "owner": "thefatalcena",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "thefatalcena",
+     "user": "",
+     "role": "FO",
+     "display": "thefatalcena",
+     "discord": "you jackin me rn?"
+    }
+   ]
+  },
+  {
+   "name": "Denver Broncos",
+   "color": "#FB4F14",
+   "owner": "47stars",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "FO",
+     "display": "raskal",
+     "discord": "raskal"
+    }
+   ]
+  },
+  {
+   "name": "Green Bay Packers",
+   "color": "#203731",
+   "owner": "flooduh",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "FO",
+     "display": "will",
+     "discord": "flood"
+    }
+   ]
+  },
+  {
+   "name": "Houston Texans",
+   "color": "#03202F",
+   "owner": "Tj_QB4life",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Tj_QB4life",
+     "user": "",
+     "role": "FO",
+     "display": "Sl33py_ISAAC",
+     "discord": "𝓘𝓼𝓪𝓪𝓬"
+    }
+   ]
+  },
+  {
+   "name": "Kansas City Chiefs",
+   "color": "#E31837",
+   "owner": "Awesome635635",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Awesome635635",
+     "user": "",
+     "role": "FO",
+     "display": "sealio",
+     "discord": "sealio"
+    }
+   ]
+  },
+  {
+   "name": "Los Angeles Rams",
+   "color": "#003594",
+   "owner": "Tappzzzzzzz",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "FO",
+     "display": "Mrcolor3",
+     "discord": "Tappz"
+    },
+    {
+     "name": "anti_warp",
+     "user": "",
+     "role": "",
+     "display": "anti",
+     "discord": "anti"
+    }
+   ]
+  },
+  {
+   "name": "Minnesota Vikings",
+   "color": "#4F2683",
+   "owner": "Pledgia",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "FO",
+     "display": "Pledgia",
+     "discord": "pledgia"
+    }
+   ]
+  },
+  {
+   "name": "New Orleans Saints",
+   "color": "#D3BC8D",
+   "owner": "ayzum",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "ayzum",
+     "user": "",
+     "role": "FO",
+     "display": "armaaninibiggestfan",
+     "discord": "a z"
+    }
+   ]
+  },
+  {
+   "name": "New York Jets",
+   "color": "#125740",
+   "owner": "kaix27xfox",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "FO",
+     "display": "Kai",
+     "discord": "kAi"
     }
    ]
   }
@@ -515,11 +705,6 @@
    "discord": "Jace"
   },
   {
-   "name": "47stars",
-   "display": "raskal",
-   "discord": "raskal"
-  },
-  {
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
@@ -585,11 +770,6 @@
    "discord": "DtB"
   },
   {
-   "name": "anti_warp",
-   "display": "anti",
-   "discord": "anti"
-  },
-  {
    "name": "armaanini",
    "display": "armaanini",
    "discord": "armaanini"
@@ -608,16 +788,6 @@
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
-  },
-  {
-   "name": "Awesome635635",
-   "display": "sealio",
-   "discord": "sealio"
-  },
-  {
-   "name": "ayzum",
-   "display": "armaaninibiggestfan",
-   "discord": "a z"
   },
   {
    "name": "b_ruh15",
@@ -845,16 +1015,6 @@
    "discord": "f"
   },
   {
-   "name": "flooduh",
-   "display": "will",
-   "discord": "flood"
-  },
-  {
-   "name": "FreezeMud",
-   "display": "creed",
-   "discord": "tee"
-  },
-  {
    "name": "fwly",
    "display": "zenko",
    "discord": "zenko"
@@ -950,11 +1110,6 @@
    "discord": "jodie"
   },
   {
-   "name": "kaix27xfox",
-   "display": "Kai",
-   "discord": "kAi"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -978,11 +1133,6 @@
    "name": "king12de2",
    "display": "DPTx2K_DDOT",
    "discord": "ᵏᵃᶻᵉ 𓏵"
-  },
-  {
-   "name": "king2exclus1ve",
-   "display": "king2exclus1ve",
-   "discord": "King2exclusive"
   },
   {
    "name": "Kingkrusher06",
@@ -1130,11 +1280,6 @@
    "discord": "pack"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1270,11 +1415,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tappzzzzzzz",
-   "display": "Mrcolor3",
-   "discord": "Tappz"
-  },
-  {
    "name": "Tayyy0009",
    "display": "Tay",
    "discord": "Tay"
@@ -1288,11 +1428,6 @@
    "name": "ThebignoobofPVP",
    "display": "isellyourpasses",
    "discord": "wbubby."
-  },
-  {
-   "name": "thefatalcena",
-   "display": "thefatalcena",
-   "discord": "you jackin me rn?"
   },
   {
    "name": "Therealfattah6",
@@ -1313,11 +1448,6 @@
    "name": "tinu",
    "display": "tinu",
    "discord": "Tinu"
-  },
-  {
-   "name": "Tj_QB4life",
-   "display": "Sl33py_ISAAC",
-   "discord": "𝓘𝓼𝓪𝓪𝓬"
   },
   {
    "name": "TOGOODLB",
@@ -1430,11 +1560,6 @@
    "discord": "miah"
   },
   {
-   "name": "yoboicurry1",
-   "display": "GTR_matt",
-   "discord": "gtr_matt"
-  },
-  {
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
@@ -1461,6 +1586,97 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478208,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New York Jets claimed",
+   "body": "kaix27xfox is the new Franchise Owner of the New York Jets."
+  },
+  {
+   "ts": 1797478198,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New Orleans Saints claimed",
+   "body": "ayzum is the new Franchise Owner of the New Orleans Saints."
+  },
+  {
+   "ts": 1797478195,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: yoboicurry1 · Arizona Cardinals",
+   "body": "yoboicurry1 signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1797478190,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: anti_warp · Los Angeles Rams",
+   "body": "anti_warp signed with the Los Angeles Rams."
+  },
+  {
+   "ts": 1797478181,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: FreezeMud · Chicago Bears",
+   "body": "FreezeMud signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797478173,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Minnesota Vikings claimed",
+   "body": "Pledgia is the new Franchise Owner of the Minnesota Vikings."
+  },
+  {
+   "ts": 1797478159,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Los Angeles Rams claimed",
+   "body": "Tappzzzzzzz is the new Franchise Owner of the Los Angeles Rams."
+  },
+  {
+   "ts": 1797478154,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: king2exclus1ve · Chicago Bears",
+   "body": "king2exclus1ve signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797478146,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs claimed",
+   "body": "Awesome635635 is the new Franchise Owner of the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797478134,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Houston Texans claimed",
+   "body": "Tj_QB4life is the new Franchise Owner of the Houston Texans."
+  },
+  {
+   "ts": 1797478123,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Green Bay Packers claimed",
+   "body": "flooduh is the new Franchise Owner of the Green Bay Packers."
+  },
+  {
+   "ts": 1797478111,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Denver Broncos claimed",
+   "body": "47stars is the new Franchise Owner of the Denver Broncos."
+  },
+  {
+   "ts": 1797478096,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals claimed",
+   "body": "thefatalcena is the new Franchise Owner of the Cincinnati Bengals."
+  },
   {
    "ts": 1797478087,
    "date": "Dec 16",
@@ -1789,100 +2005,9 @@
    "type": "Franchise",
    "title": "Arizona Cardinals disbanded",
    "body": "The Arizona Cardinals franchise was disbanded."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: snaples · Las Vegas Raiders",
-   "body": "snaples was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: MundoAlex08 · Las Vegas Raiders",
-   "body": "MundoAlex08 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: XenLorex · Las Vegas Raiders",
-   "body": "XenLorex was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Txulps · Las Vegas Raiders",
-   "body": "Txulps was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: DrD5p000 · Las Vegas Raiders",
-   "body": "DrD5p000 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Eli6is · Las Vegas Raiders",
-   "body": "Eli6is was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: loc_kk · Las Vegas Raiders",
-   "body": "loc_kk was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: prevested · Las Vegas Raiders",
-   "body": "prevested was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Tayyy0009 · Las Vegas Raiders",
-   "body": "Tayyy0009 was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: rook · Las Vegas Raiders",
-   "body": "rook (rookvq) was released by the Las Vegas Raiders."
-  },
-  {
-   "ts": 1797477105,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Las Vegas Raiders disbanded",
-   "body": "The Las Vegas Raiders franchise was disbanded."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: Awesome635635 · Philadelphia Eagles",
-   "body": "Awesome635635 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: destrxyrxd · Philadelphia Eagles",
-   "body": "destrxyrxd was released by the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:28:14+00:00"
+ "updated": "2026-12-17T03:30:14+00:00"
 }
