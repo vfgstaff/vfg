@@ -552,18 +552,18 @@
      "discord": "vrsz"
     },
     {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "HC",
+     "display": "Ryy",
+     "discord": "Ryy"
+    },
+    {
      "name": "superanima2012",
      "user": "",
      "role": "",
      "display": "Desire",
      "discord": "Desire 🎸"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
     },
     {
      "name": "Tayyy0009",
@@ -1702,6 +1702,13 @@
  ],
  "news": [
   {
+   "ts": 1797517981,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps was named Head Coach of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797516542,
    "date": "Dec 17",
    "type": "Franchise",
@@ -2113,16 +2120,9 @@
    "type": "Promotion",
    "title": "Promotion: TheTrollageBoy · Houston Texans",
    "body": "TheTrollageBoy was named General Manager of the Houston Texans."
-  },
-  {
-   "ts": 1797478540,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: kennethyodiel · Arizona Cardinals",
-   "body": "kennethyodiel signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:09:03+00:00"
+ "updated": "2026-12-17T14:34:15+00:00"
 }
