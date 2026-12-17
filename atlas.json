@@ -144,6 +144,31 @@
    ]
   },
   {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "47stars",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "FO",
+     "display": "raskal",
+     "discord": "raskal"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
+    }
+   ]
+  },
+  {
    "name": "Chicago Bears",
    "color": "#C83803",
    "owner": "MundoAlex08",
@@ -239,31 +264,6 @@
      "role": "FO",
      "display": "thefatalcena",
      "discord": "you jackin me rn?"
-    }
-   ]
-  },
-  {
-   "name": "Denver Broncos",
-   "color": "#FB4F14",
-   "owner": "47stars",
-   "user": "",
-   "roster": 2,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "FO",
-     "display": "raskal",
-     "discord": "raskal"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
     }
    ]
   },
@@ -543,7 +543,7 @@
    "week": 1,
    "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
-   "home": "Carolina Panthers",
+   "home": "Denver Broncos",
    "as": 12,
    "hs": 52
   },
@@ -587,7 +587,7 @@
    "id": 8,
    "week": 2,
    "date": "Dec 1 · 8:30 PM CT",
-   "away": "Carolina Panthers",
+   "away": "Denver Broncos",
    "home": "Jacksonville Jaguars",
    "as": 56,
    "hs": 65
@@ -642,7 +642,7 @@
    "week": 3,
    "date": "Dec 6 · 9:30 PM CT",
    "away": "New England Patriots",
-   "home": "Carolina Panthers",
+   "home": "Denver Broncos",
    "as": 52,
    "hs": 50
   },
@@ -704,7 +704,7 @@
    "id": 33,
    "week": 4,
    "date": "Dec 4 · 10:30 PM CT",
-   "away": "Carolina Panthers",
+   "away": "Denver Broncos",
    "home": "Las Vegas Raiders",
    "as": 38,
    "hs": 49
@@ -768,7 +768,7 @@
    "week": 5,
    "date": "Dec 8 · 7:00 PM CT",
    "away": "San Francisco 49ers",
-   "home": "Carolina Panthers",
+   "home": "Denver Broncos",
    "as": 1,
    "hs": 0
   },
@@ -812,7 +812,7 @@
    "id": 55,
    "week": 6,
    "date": "Dec 9 · 8:00 PM CT",
-   "away": "Carolina Panthers",
+   "away": "Denver Broncos",
    "home": "Philadelphia Eagles",
    "as": 57,
    "hs": 60
@@ -1227,6 +1227,11 @@
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
+  },
+  {
+   "name": "GURAS",
+   "display": "KeyjourPruitt Daddy",
+   "discord": "foreignsluxs"
   },
   {
    "name": "h2ba",
@@ -2103,5 +2108,5 @@
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:46:14+00:00"
+ "updated": "2026-12-17T12:46:27+00:00"
 }
