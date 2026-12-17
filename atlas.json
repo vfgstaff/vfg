@@ -74,7 +74,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -112,6 +112,13 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
+    },
+    {
+     "name": "jodee",
+     "user": "",
+     "role": "",
+     "display": "jodee",
+     "discord": "jodie"
     }
    ]
   },
@@ -1245,11 +1252,6 @@
    "discord": "Zxy"
   },
   {
-   "name": "jodee",
-   "display": "jodee",
-   "discord": "jodie"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -1651,6 +1653,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797481911,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: jodee · Atlanta Falcons",
+   "body": "jodee signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797481515,
    "date": "Dec 16",
@@ -2063,16 +2072,9 @@
    "type": "Release",
    "title": "Release: rxhlurx · Atlanta Falcons",
    "body": "rxhlurx was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Red123true · Atlanta Falcons",
-   "body": "Red123true was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:28:14+00:00"
+ "updated": "2026-12-17T04:32:14+00:00"
 }
