@@ -494,7 +494,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -532,13 +532,6 @@
      "role": "",
      "display": "Juice",
      "discord": "Juice"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
     },
     {
      "name": "6eekerr",
@@ -1730,6 +1723,11 @@
    "discord": "kxme"
   },
   {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
+  },
+  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -1766,6 +1764,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797542477,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: urcasualplayer0 · Los Angeles Rams",
+   "body": "urcasualplayer0 demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1797542017,
    "date": "Dec 17",
@@ -2178,16 +2183,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797514314,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Los Angeles Rams",
-   "body": "Shinybacon07907 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T21:14:36+00:00"
+ "updated": "2026-12-17T21:22:36+00:00"
 }
