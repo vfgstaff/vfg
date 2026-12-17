@@ -96,94 +96,6 @@
      "discord": "DK"
     }
    ]
-  },
-  {
-   "name": "Las Vegas Raiders",
-   "color": "#A5ACAF",
-   "owner": "thugfcts",
-   "user": "",
-   "roster": 11,
-   "w": 7,
-   "l": 1,
-   "players": [
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "FO",
-     "display": "thugfcts",
-     "discord": "Lefupajames"
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "GM",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "HC",
-     "display": "Breezy",
-     "discord": "DeezyBreezyStillBrazy"
-    },
-    {
-     "name": "rook",
-     "user": "rookvq",
-     "role": "",
-     "display": "",
-     "discord": "⃟"
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": "",
-     "display": "Tay",
-     "discord": "Tay"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "",
-     "display": "warstar",
-     "discord": "warstar"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "lOck"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": "",
-     "display": "snaples",
-     "discord": "vajy"
-    }
-   ]
   }
  ],
  "games": [
@@ -928,6 +840,11 @@
    "discord": "jayMzee"
   },
   {
+   "name": "DrD5p000",
+   "display": "DrD5p000",
+   "discord": "DrD5p000"
+  },
+  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -936,6 +853,11 @@
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
+  },
+  {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
   },
   {
    "name": "Elijahfanspys2",
@@ -1138,6 +1060,11 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
+   "name": "loc_kk",
+   "display": "loCK",
+   "discord": "lOck"
+  },
+  {
    "name": "Lolprinceandking",
    "display": "GTR_wraith",
    "discord": "Wraburger"
@@ -1198,6 +1125,11 @@
    "discord": "Mrcolor-3"
   },
   {
+   "name": "MundoAlex08",
+   "display": "Breezy",
+   "discord": "DeezyBreezyStillBrazy"
+  },
+  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -1246,6 +1178,11 @@
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
+  },
+  {
+   "name": "prevested",
+   "display": "warstar",
+   "discord": "warstar"
   },
   {
    "name": "q3tic",
@@ -1333,6 +1270,11 @@
    "discord": "⃟"
   },
   {
+   "name": "snaples",
+   "display": "snaples",
+   "discord": "vajy"
+  },
+  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -1366,6 +1308,11 @@
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
+  },
+  {
+   "name": "Tayyy0009",
+   "display": "Tay",
+   "discord": "Tay"
   },
   {
    "name": "ThatBoyHoddie",
@@ -1438,6 +1385,11 @@
    "discord": "twenty"
   },
   {
+   "name": "Txulps",
+   "display": "Zonexrevamp",
+   "discord": "zonexGB"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -1488,6 +1440,11 @@
    "discord": "mxy"
   },
   {
+   "name": "XenLorex",
+   "display": "SK Xen",
+   "discord": "xen"
+  },
+  {
    "name": "xXGamingwitAustinXx",
    "display": "crallyyislive",
    "discord": "twitch crallyy"
@@ -1524,6 +1481,83 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: snaples · Las Vegas Raiders",
+   "body": "snaples was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: MundoAlex08 · Las Vegas Raiders",
+   "body": "MundoAlex08 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: XenLorex · Las Vegas Raiders",
+   "body": "XenLorex was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Txulps · Las Vegas Raiders",
+   "body": "Txulps was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: DrD5p000 · Las Vegas Raiders",
+   "body": "DrD5p000 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Eli6is · Las Vegas Raiders",
+   "body": "Eli6is was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: loc_kk · Las Vegas Raiders",
+   "body": "loc_kk was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: prevested · Las Vegas Raiders",
+   "body": "prevested was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Tayyy0009 · Las Vegas Raiders",
+   "body": "Tayyy0009 was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: rook · Las Vegas Raiders",
+   "body": "rook (rookvq) was released by the Las Vegas Raiders."
+  },
+  {
+   "ts": 1797477105,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders disbanded",
+   "body": "The Las Vegas Raiders franchise was disbanded."
+  },
   {
    "ts": 1797389557,
    "date": "Dec 15",
@@ -1866,86 +1900,9 @@
    "type": "Signing",
    "title": "Signing: Lilbaby2003 · Indianapolis Colts",
    "body": "Lilbaby2003 signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797209597,
-   "date": "Dec 13",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Tampa Bay Buccaneers",
-   "body": "Idotsfrl signed with the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797209597,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Idotsfrl · Indianapolis Colts",
-   "body": "Idotsfrl was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797182220,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Missingspray · Atlanta Falcons",
-   "body": "Missingspray was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797143049,
-   "date": "Dec 13",
-   "type": "Signing",
-   "title": "Signing: Red123true · Atlanta Falcons",
-   "body": "Red123true signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797142955,
-   "date": "Dec 13",
-   "type": "Signing",
-   "title": "Signing: Red123true · Atlanta Falcons",
-   "body": "Red123true signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797141078,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Dallas Cowboys",
-   "body": "Wifebxater signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797139026,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: EnvyLuxxx · Dallas Cowboys",
-   "body": "EnvyLuxxx signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797139024,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Indianapolis Colts",
-   "body": "Idotsfrl signed with the Indianapolis Colts."
-  },
-  {
-   "ts": 1797139024,
-   "date": "Dec 12",
-   "type": "Release",
-   "title": "Release: Idotsfrl · Tampa Bay Buccaneers",
-   "body": "Idotsfrl was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797138918,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: king2exclus1ve · Dallas Cowboys",
-   "body": "king2exclus1ve signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797138918,
-   "date": "Dec 12",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Dallas Cowboys",
-   "body": "Ahmed_Alt17 signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://audience-focus-beijing-ride.trycloudflare.com",
- "updated": "2026-12-17T02:56:53+00:00"
+ "updated": "2026-12-17T03:12:17+00:00"
 }
