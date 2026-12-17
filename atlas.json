@@ -160,7 +160,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -170,6 +170,13 @@
      "role": "FO",
      "display": "will",
      "discord": "flood"
+    },
+    {
+     "name": "rook",
+     "user": "rookvq",
+     "role": "",
+     "display": "",
+     "discord": "⃟"
     }
    ]
   },
@@ -271,7 +278,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -323,6 +330,13 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "anti_warp",
+     "user": "",
+     "role": "",
+     "display": "anti",
+     "discord": "anti"
     }
    ]
   },
@@ -843,11 +857,6 @@
    "name": "Ant101yaknowytX2",
    "display": "DtB",
    "discord": "DtB"
-  },
-  {
-   "name": "anti_warp",
-   "display": "anti",
-   "discord": "anti"
   },
   {
    "name": "aro_real3",
@@ -1607,6 +1616,20 @@
  ],
  "news": [
   {
+   "ts": 1797479123,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: rook · Green Bay Packers",
+   "body": "rook (rookvq) signed with the Green Bay Packers."
+  },
+  {
+   "ts": 1797479086,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: anti_warp · New Orleans Saints",
+   "body": "anti_warp signed with the New Orleans Saints."
+  },
+  {
    "ts": 1797479012,
    "date": "Dec 16",
    "type": "Signing",
@@ -2011,23 +2034,9 @@
    "type": "Franchise",
    "title": "New York Jets disbanded",
    "body": "The New York Jets franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New York Giants disbanded",
-   "body": "The New York Giants franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New Orleans Saints disbanded",
-   "body": "The New Orleans Saints franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:44:15+00:00"
+ "updated": "2026-12-17T03:46:14+00:00"
 }
