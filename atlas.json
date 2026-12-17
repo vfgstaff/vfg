@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -31,13 +31,6 @@
      "role": "",
      "display": "GTR_matt",
      "discord": "gtr_matt"
-    },
-    {
-     "name": "fwly",
-     "user": "",
-     "role": "",
-     "display": "zenko",
-     "discord": "zenko"
     },
     {
      "name": "Mrcolor33",
@@ -148,7 +141,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -165,6 +158,13 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "Rea1M4drid",
+     "user": "",
+     "role": "",
+     "display": "jhl",
+     "discord": "hihl"
     }
    ]
   },
@@ -1209,6 +1209,11 @@
    "discord": "⃟"
   },
   {
+   "name": "fwly",
+   "display": "zenko",
+   "discord": "zenko"
+  },
+  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -1437,11 +1442,6 @@
    "name": "Qpka61",
    "display": "meonster",
    "discord": "⃟"
-  },
-  {
-   "name": "Rea1M4drid",
-   "display": "jhl",
-   "discord": "hihl"
   },
   {
    "name": "RiftMaxPanda2009",
@@ -1685,6 +1685,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797511648,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Rea1M4drid · Carolina Panthers",
+   "body": "Rea1M4drid signed with the Carolina Panthers."
+  },
+  {
+   "ts": 1797511625,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: fwly · Arizona Cardinals",
+   "body": "fwly demanded out of the Arizona Cardinals."
+  },
   {
    "ts": 1797511401,
    "date": "Dec 17",
@@ -2090,23 +2104,9 @@
    "type": "Franchise",
    "title": "New York Jets claimed",
    "body": "kaix27xfox is the new Franchise Owner of the New York Jets."
-  },
-  {
-   "ts": 1797478198,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Houston Texans claimed",
-   "body": "ayzum is the new Franchise Owner of the Houston Texans."
-  },
-  {
-   "ts": 1797478195,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: yoboicurry1 · Arizona Cardinals",
-   "body": "yoboicurry1 signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:46:27+00:00"
+ "updated": "2026-12-17T12:48:15+00:00"
 }
