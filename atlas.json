@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -45,6 +45,13 @@
      "role": "",
      "display": "Tappz",
      "discord": "Mrcolor-3"
+    },
+    {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "",
+     "display": "silver",
+     "discord": "silver"
     }
    ]
   },
@@ -971,6 +978,11 @@
    "discord": "Robert"
   },
   {
+   "name": "blues",
+   "display": "blues",
+   "discord": "f"
+  },
+  {
    "name": "bombird18",
    "display": "bombird18",
    "discord": "bombird18"
@@ -1371,11 +1383,6 @@
    "discord": "hihl"
   },
   {
-   "name": "realaimbxtter",
-   "display": "silver",
-   "discord": "silver"
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -1632,6 +1639,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797480310,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: realaimbxtter · Arizona Cardinals",
+   "body": "realaimbxtter signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797480220,
    "date": "Dec 16",
@@ -2044,16 +2058,9 @@
    "type": "Release",
    "title": "Release: fwly · Atlanta Falcons",
    "body": "fwly was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Washington Commanders disbanded",
-   "body": "The Washington Commanders franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:04:14+00:00"
+ "updated": "2026-12-17T04:06:15+00:00"
 }
