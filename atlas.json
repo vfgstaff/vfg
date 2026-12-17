@@ -473,7 +473,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -532,6 +532,13 @@
      "role": "",
      "display": "Sin",
      "discord": "FATYY"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -1160,11 +1167,6 @@
    "discord": "🇨🇱ャ"
   },
   {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1757,6 +1759,13 @@
  ],
  "news": [
   {
+   "ts": 1797533986,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Los Angeles Rams",
+   "body": "Ahmed_Alt17 signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1797533479,
    "date": "Dec 17",
    "type": "Signing",
@@ -2168,16 +2177,9 @@
    "type": "Signing",
    "title": "Signing: fwly · Atlanta Falcons",
    "body": "fwly signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797511725,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: zlssei · Carolina Panthers",
-   "body": "zlssei signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:51:21+00:00"
+ "updated": "2026-12-17T19:01:21+00:00"
 }
