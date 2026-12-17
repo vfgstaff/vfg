@@ -266,7 +266,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -311,6 +311,13 @@
      "role": "",
      "display": "warstar",
      "discord": "warstar"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "",
+     "display": "tinu",
+     "discord": "Tinu"
     }
    ]
   },
@@ -1533,11 +1540,6 @@
    "discord": "Thizzinfu"
   },
   {
-   "name": "tinu",
-   "display": "tinu",
-   "discord": "Tinu"
-  },
-  {
    "name": "TOGOODLB",
    "display": "coldhxrted",
    "discord": "Coldhearted🥶🥶"
@@ -1649,6 +1651,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797481152,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: tinu · Kansas City Chiefs",
+   "body": "tinu signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797480884,
    "date": "Dec 16",
@@ -2061,16 +2070,9 @@
    "type": "Release",
    "title": "Release: Kindfaze12 · Atlanta Falcons",
    "body": "Kindfaze12 was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:16:14+00:00"
+ "updated": "2026-12-17T04:20:14+00:00"
 }
