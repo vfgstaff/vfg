@@ -325,7 +325,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -349,13 +349,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "thugfcts",
@@ -1068,6 +1061,11 @@
    "discord": "Flynn"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1730,6 +1728,20 @@
  ],
  "news": [
   {
+   "ts": 1797527198,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: 850hitem · Green Bay Packers",
+   "body": "850hitem was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1797527164,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: thugfcts · Green Bay Packers",
+   "body": "thugfcts was named General Manager of the Green Bay Packers."
+  },
+  {
    "ts": 1797525438,
    "date": "Dec 17",
    "type": "Suspension",
@@ -2134,23 +2146,9 @@
    "type": "Signing",
    "title": "Signing: snaples · Green Bay Packers",
    "body": "snaples signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797479569,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Ybxkame · Kansas City Chiefs",
-   "body": "Ybxkame signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797479569,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: prevested · Kansas City Chiefs",
-   "body": "prevested signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T16:37:21+00:00"
+ "updated": "2026-12-17T17:07:21+00:00"
 }
