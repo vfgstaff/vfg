@@ -452,7 +452,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -511,6 +511,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "hrzu",
+     "user": "",
+     "role": "",
+     "display": "ready rightnauh",
+     "discord": "hrzu"
     }
    ]
   },
@@ -1313,11 +1320,6 @@
    "discord": "Vengeance"
   },
   {
-   "name": "hrzu",
-   "display": "ready rightnauh",
-   "discord": "hrzu"
-  },
-  {
    "name": "Idotsfrl",
    "display": "Drd1",
    "discord": "vrsz"
@@ -1714,6 +1716,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797519870,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: hrzu · Kansas City Chiefs",
+   "body": "hrzu signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797518523,
    "date": "Dec 17",
@@ -2126,16 +2135,9 @@
    "type": "Signing",
    "title": "Signing: fwly · Arizona Cardinals",
    "body": "fwly signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797478648,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Chicago Bears",
-   "body": "Mr_noobtotw signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:42:14+00:00"
+ "updated": "2026-12-17T15:06:15+00:00"
 }
