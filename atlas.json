@@ -466,7 +466,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -518,13 +518,6 @@
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
-    },
-    {
-     "name": "cuzofzeik",
-     "user": "",
-     "role": "",
-     "display": "Noble_Mrstewey1236",
-     "discord": "Mrstewey1236"
     },
     {
      "name": "kconight1",
@@ -1303,6 +1296,11 @@
    "discord": "Freebim"
   },
   {
+   "name": "cuzofzeik",
+   "display": "Noble_Mrstewey1236",
+   "discord": "Mrstewey1236"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1755,6 +1753,13 @@
  ],
  "news": [
   {
+   "ts": 1797532687,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: cuzofzeik · Los Angeles Rams",
+   "body": "cuzofzeik demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1797532346,
    "date": "Dec 17",
    "type": "Signing",
@@ -2166,16 +2171,9 @@
    "type": "Demand",
    "title": "Demand: fwly · Arizona Cardinals",
    "body": "fwly demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797511401,
-   "date": "Dec 17",
-   "type": "Franchise",
-   "title": "New Orleans Saints disbanded",
-   "body": "The New Orleans Saints franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:37:21+00:00"
+ "updated": "2026-12-17T18:39:20+00:00"
 }
