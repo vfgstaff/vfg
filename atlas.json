@@ -579,7 +579,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -589,6 +589,13 @@
      "role": "FO",
      "display": "neo",
      "discord": "vrsz"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "HC",
+     "display": "Ryy",
+     "discord": "Ryy"
     },
     {
      "name": "Idotsfrl",
@@ -1540,11 +1547,6 @@
    "discord": "rahbizzy"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1731,6 +1733,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797528217,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps was named Head Coach of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797528203,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797528140,
    "date": "Dec 17",
@@ -2136,23 +2152,9 @@
    "type": "Promotion",
    "title": "Promotion: reekz · Chicago Bears",
    "body": "reekz was named General Manager of the Chicago Bears."
-  },
-  {
-   "ts": 1797481152,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: tinu · Kansas City Chiefs",
-   "body": "tinu signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797480884,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs claimed",
-   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:23:21+00:00"
+ "updated": "2026-12-17T17:25:21+00:00"
 }
