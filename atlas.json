@@ -148,7 +148,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -214,6 +214,13 @@
      "role": "",
      "display": "drk",
      "discord": "Sorryforyourloss"
+    },
+    {
+     "name": "HxavenlyAce",
+     "user": "heavenlystar_.",
+     "role": "",
+     "display": "",
+     "discord": "HxavenlyAce"
     }
    ]
   },
@@ -1691,6 +1698,13 @@
  ],
  "news": [
   {
+   "ts": 1797508852,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: HxavenlyAce · Chicago Bears",
+   "body": "HxavenlyAce (heavenlystar_.) signed with the Chicago Bears."
+  },
+  {
    "ts": 1797508301,
    "date": "Dec 17",
    "type": "Signing",
@@ -2102,16 +2116,9 @@
    "type": "Franchise",
    "title": "Los Angeles Rams claimed",
    "body": "Tappzzzzzzz is the new Franchise Owner of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797478154,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: king2exclus1ve · Chicago Bears",
-   "body": "king2exclus1ve signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T11:52:15+00:00"
+ "updated": "2026-12-17T12:02:14+00:00"
 }
