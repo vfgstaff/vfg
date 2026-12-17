@@ -67,7 +67,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "RED",
      "discord": "buzzball"
+    },
+    {
+     "name": "fwly",
+     "user": "",
+     "role": "",
+     "display": "zenko",
+     "discord": "zenko"
     }
    ]
   },
@@ -1216,11 +1223,6 @@
    "discord": "⃟"
   },
   {
-   "name": "fwly",
-   "display": "zenko",
-   "discord": "zenko"
-  },
-  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -1688,6 +1690,13 @@
  ],
  "news": [
   {
+   "ts": 1797512993,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: fwly · Atlanta Falcons",
+   "body": "fwly signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797511725,
    "date": "Dec 17",
    "type": "Signing",
@@ -2099,16 +2108,9 @@
    "type": "Signing",
    "title": "Signing: Dudes_DaGoat72 · Chicago Bears",
    "body": "Dudes_DaGoat72 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797478223,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Pittsburgh Steelers claimed",
-   "body": "Qd_zUUe is the new Franchise Owner of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:50:15+00:00"
+ "updated": "2026-12-17T13:10:14+00:00"
 }
