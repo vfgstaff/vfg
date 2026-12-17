@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -59,6 +59,13 @@
      "role": "",
      "display": "GTR_wraith",
      "discord": "Wraburger"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -113,7 +120,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -158,6 +165,13 @@
      "role": "",
      "display": "",
      "discord": "reekz"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   },
@@ -1084,11 +1098,6 @@
    "discord": "doubled"
   },
   {
-   "name": "destrxyrxd",
-   "display": "Jay",
-   "discord": "desty"
-  },
-  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1549,11 +1558,6 @@
    "discord": "Kam"
   },
   {
-   "name": "Tripgeekkee",
-   "display": "Trip",
-   "discord": "KilleM"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -1645,6 +1649,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797480705,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Chicago Bears",
+   "body": "Tripgeekkee signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797480659,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Arizona Cardinals",
+   "body": "destrxyrxd signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797480598,
    "date": "Dec 16",
@@ -2050,23 +2068,9 @@
    "type": "Release",
    "title": "Release: Astro3goat · Atlanta Falcons",
    "body": "Astro3goat was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: veMir · Atlanta Falcons",
-   "body": "veMir was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: fakez_2x · Atlanta Falcons",
-   "body": "fakez_2x was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:10:14+00:00"
+ "updated": "2026-12-17T04:12:14+00:00"
 }
