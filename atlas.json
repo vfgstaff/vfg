@@ -261,7 +261,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -327,6 +327,13 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
+    },
+    {
+     "name": "2fast4_uinabmw",
+     "user": "",
+     "role": "",
+     "display": "Blizzxrd_wr",
+     "discord": "Blizzxrd"
     }
    ]
   },
@@ -1148,11 +1155,6 @@
    "discord": "konjure"
   },
   {
-   "name": "2fast4_uinabmw",
-   "display": "Blizzxrd_wr",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
@@ -1765,6 +1767,13 @@
  ],
  "news": [
   {
+   "ts": 1797540949,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: 2fast4_uinabmw · Chicago Bears",
+   "body": "2fast4_uinabmw signed with the Chicago Bears."
+  },
+  {
    "ts": 1797537294,
    "date": "Dec 17",
    "type": "Signing",
@@ -2176,16 +2185,9 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Kansas City Chiefs",
    "body": "Wifebxater signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797513758,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: Shinybacon07907 · Los Angeles Rams",
-   "body": "Shinybacon07907 demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T20:50:36+00:00"
+ "updated": "2026-12-17T20:56:36+00:00"
 }
