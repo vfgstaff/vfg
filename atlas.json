@@ -565,7 +565,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -596,6 +596,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "lOck"
     }
    ]
   }
@@ -1405,11 +1412,6 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
-   "name": "loc_kk",
-   "display": "loCK",
-   "discord": "lOck"
-  },
-  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -1716,6 +1718,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797520086,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: loc_kk · Pittsburgh Steelers",
+   "body": "loc_kk signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797519870,
    "date": "Dec 17",
@@ -2128,16 +2137,9 @@
    "type": "Promotion",
    "title": "Promotion: FreezeMud · Chicago Bears",
    "body": "FreezeMud was named Head Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797478663,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: fwly · Arizona Cardinals",
-   "body": "fwly signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T15:06:15+00:00"
+ "updated": "2026-12-17T15:08:14+00:00"
 }
