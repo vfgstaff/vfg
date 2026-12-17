@@ -337,6 +337,13 @@
      "discord": "flood"
     },
     {
+     "name": "thugfcts",
+     "user": "",
+     "role": "GM",
+     "display": "thugfcts",
+     "discord": "Lefupajames"
+    },
+    {
      "name": "rook",
      "user": "rookvq",
      "role": "",
@@ -349,13 +356,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "",
-     "display": "thugfcts",
-     "discord": "Lefupajames"
     },
     {
      "name": "Txulps",
@@ -1734,6 +1734,13 @@
  ],
  "news": [
   {
+   "ts": 1797529705,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: thugfcts · Green Bay Packers",
+   "body": "thugfcts was named General Manager of the Green Bay Packers."
+  },
+  {
    "ts": 1797528217,
    "date": "Dec 17",
    "type": "Promotion",
@@ -2145,16 +2152,9 @@
    "type": "Signing",
    "title": "Signing: jodee · Atlanta Falcons",
    "body": "jodee signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797481515,
-   "date": "Dec 16",
-   "type": "Promotion",
-   "title": "Promotion: reekz · Chicago Bears",
-   "body": "reekz was named General Manager of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:25:21+00:00"
+ "updated": "2026-12-17T17:49:21+00:00"
 }
