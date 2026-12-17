@@ -53,7 +53,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -70,6 +70,13 @@
      "role": "",
      "display": "alam",
      "discord": "ali"
+    },
+    {
+     "name": "fakez_2x",
+     "user": "",
+     "role": "",
+     "display": "fakez",
+     "discord": "f"
     }
    ]
   },
@@ -167,7 +174,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -184,6 +191,13 @@
      "role": "",
      "display": "",
      "discord": "⃟"
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": "",
+     "display": "snaples",
+     "discord": "vajy"
     }
    ]
   },
@@ -1107,11 +1121,6 @@
    "discord": "⃟"
   },
   {
-   "name": "fakez_2x",
-   "display": "fakez",
-   "discord": "f"
-  },
-  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -1437,11 +1446,6 @@
    "discord": "⃟"
   },
   {
-   "name": "snaples",
-   "display": "snaples",
-   "discord": "vajy"
-  },
-  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -1628,6 +1632,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797480220,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: fakez_2x · Atlanta Falcons",
+   "body": "fakez_2x signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797480170,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: snaples · Green Bay Packers",
+   "body": "snaples signed with the Green Bay Packers."
+  },
   {
    "ts": 1797479569,
    "date": "Dec 16",
@@ -2033,23 +2051,9 @@
    "type": "Franchise",
    "title": "Washington Commanders disbanded",
    "body": "The Washington Commanders franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Tennessee Titans disbanded",
-   "body": "The Tennessee Titans franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Tampa Bay Buccaneers disbanded",
-   "body": "The Tampa Bay Buccaneers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:54:15+00:00"
+ "updated": "2026-12-17T04:04:14+00:00"
 }
