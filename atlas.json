@@ -552,17 +552,17 @@
   {
    "name": "New York Giants",
    "color": "#0B2265",
-   "owner": "ayzum",
+   "owner": "VFGSUPERBOWL",
    "user": "",
    "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "ayzum",
+     "name": "VFGSUPERBOWL",
      "user": "",
      "role": "FO",
-     "display": "armaaninibiggestfan",
+     "display": "Ethan Wyler",
      "discord": "a z"
     },
     {
@@ -2185,5 +2185,5 @@
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T23:08:36+00:00"
+ "updated": "2026-12-17T23:10:36+00:00"
 }
