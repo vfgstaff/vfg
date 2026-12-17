@@ -633,7 +633,7 @@
      "user": "",
      "role": "",
      "display": "Void",
-     "discord": "Void"
+     "discord": "Val"
     },
     {
      "name": "123Dontmindme12",
@@ -2182,5 +2182,5 @@
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T21:50:36+00:00"
+ "updated": "2026-12-17T21:52:36+00:00"
 }
