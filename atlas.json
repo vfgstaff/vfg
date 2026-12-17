@@ -1702,6 +1702,13 @@
  ],
  "news": [
   {
+   "ts": 1797516542,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Minnesota Vikings disbanded",
+   "body": "The Minnesota Vikings franchise was disbanded."
+  },
+  {
    "ts": 1797516037,
    "date": "Dec 17",
    "type": "Signing",
@@ -2113,16 +2120,9 @@
    "type": "Signing",
    "title": "Signing: kennethyodiel · Arizona Cardinals",
    "body": "kennethyodiel signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797478432,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: kaix27xfox · New Orleans Saints",
-   "body": "kaix27xfox signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:02:14+00:00"
+ "updated": "2026-12-17T14:09:03+00:00"
 }
