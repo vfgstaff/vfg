@@ -148,7 +148,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -207,6 +207,13 @@
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
+    },
+    {
+     "name": "vTether",
+     "user": "",
+     "role": "",
+     "display": "drk",
+     "discord": "Sorryforyourloss"
     }
    ]
   },
@@ -1614,11 +1621,6 @@
    "discord": "Løst"
   },
   {
-   "name": "vTether",
-   "display": "drk",
-   "discord": "Sorryforyourloss"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1665,6 +1667,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797486780,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: vTether · Chicago Bears",
+   "body": "vTether signed with the Chicago Bears."
+  },
   {
    "ts": 1797485806,
    "date": "Dec 16",
@@ -2077,16 +2086,9 @@
    "type": "Franchise",
    "title": "Green Bay Packers claimed",
    "body": "flooduh is the new Franchise Owner of the Green Bay Packers."
-  },
-  {
-   "ts": 1797478111,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Denver Broncos claimed",
-   "body": "47stars is the new Franchise Owner of the Denver Broncos."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T05:38:14+00:00"
+ "updated": "2026-12-17T05:54:15+00:00"
 }
