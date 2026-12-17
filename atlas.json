@@ -173,7 +173,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -218,6 +218,13 @@
      "role": "",
      "display": "Pledgia",
      "discord": "pledgia"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1103,11 +1110,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1740,6 +1742,13 @@
  ],
  "news": [
   {
+   "ts": 1797530939,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Carolina Panthers",
+   "body": "850hitem signed with the Carolina Panthers."
+  },
+  {
    "ts": 1797530611,
    "date": "Dec 17",
    "type": "Signing",
@@ -2151,16 +2160,9 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · Los Angeles Rams",
    "body": "Shinybacon07907 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797497753,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · New Orleans Saints",
-   "body": "deadlywombat4 signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:05:20+00:00"
+ "updated": "2026-12-17T18:09:21+00:00"
 }
