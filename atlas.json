@@ -533,7 +533,7 @@
    "color": "#0B2265",
    "owner": "ayzum",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -613,6 +613,13 @@
      "role": "",
      "display": "Void",
      "discord": "Void"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
     }
    ]
   },
@@ -1089,11 +1096,6 @@
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
    "discord": "MsFully"
-  },
-  {
-   "name": "123Dontmindme12",
-   "display": "Looping",
-   "discord": "Looping"
   },
   {
    "name": "13400asriel",
@@ -1753,6 +1755,13 @@
  ],
  "news": [
   {
+   "ts": 1797532909,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: 123Dontmindme12 · New York Giants",
+   "body": "123Dontmindme12 signed with the New York Giants."
+  },
+  {
    "ts": 1797532687,
    "date": "Dec 17",
    "type": "Demand",
@@ -2164,16 +2173,9 @@
    "type": "Signing",
    "title": "Signing: Rea1M4drid · Carolina Panthers",
    "body": "Rea1M4drid signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797511625,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: fwly · Arizona Cardinals",
-   "body": "fwly demanded out of the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:39:20+00:00"
+ "updated": "2026-12-17T18:43:20+00:00"
 }
