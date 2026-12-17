@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -52,6 +52,13 @@
      "role": "",
      "display": "silver",
      "discord": "silver"
+    },
+    {
+     "name": "Lolprinceandking",
+     "user": "",
+     "role": "",
+     "display": "GTR_wraith",
+     "discord": "Wraburger"
     }
    ]
   },
@@ -60,7 +67,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -91,6 +98,13 @@
      "role": "",
      "display": "mirmir",
      "discord": "mir"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
     }
    ]
   },
@@ -236,17 +250,17 @@
   {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
-   "owner": "Awesome635635",
+   "owner": "master_workerback",
    "user": "",
    "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "Awesome635635",
+     "name": "master_workerback",
      "user": "",
      "role": "FO",
-     "display": "sealio",
+     "display": "master_workerback",
      "discord": "sealio"
     },
     {
@@ -1170,11 +1184,6 @@
    "discord": "Vengeance"
   },
   {
-   "name": "hiiiii074",
-   "display": "Glo DK",
-   "discord": "DK"
-  },
-  {
    "name": "hrzu",
    "display": "ready rightnauh",
    "discord": "hrzu"
@@ -1288,11 +1297,6 @@
    "name": "loc_kk",
    "display": "loCK",
    "discord": "lOck"
-  },
-  {
-   "name": "Lolprinceandking",
-   "display": "GTR_wraith",
-   "discord": "Wraburger"
   },
   {
    "name": "lukas1209765",
@@ -1642,6 +1646,20 @@
  ],
  "news": [
   {
+   "ts": 1797480598,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: hiiiii074 · Atlanta Falcons",
+   "body": "hiiiii074 signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797480560,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Lolprinceandking · Arizona Cardinals",
+   "body": "Lolprinceandking signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1797480421,
    "date": "Dec 16",
    "type": "Signing",
@@ -1933,7 +1951,7 @@
    "date": "Dec 16",
    "type": "Franchise",
    "title": "Kansas City Chiefs claimed",
-   "body": "Awesome635635 is the new Franchise Owner of the Kansas City Chiefs."
+   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
   },
   {
    "ts": 1797478134,
@@ -2046,23 +2064,9 @@
    "type": "Release",
    "title": "Release: fakez_2x · Atlanta Falcons",
    "body": "fakez_2x was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: wasoofs · Atlanta Falcons",
-   "body": "wasoofs was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: zerofearzzz7 · Atlanta Falcons",
-   "body": "zerofearzzz7 was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:08:14+00:00"
+ "updated": "2026-12-17T04:10:14+00:00"
 }
