@@ -1,7 +1,80 @@
 {
  "season": 2,
  "series_note": "",
- "teams": [],
+ "teams": [
+  {
+   "name": "Arizona Cardinals",
+   "color": "#97233F",
+   "owner": "xcalliussss",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "xcalliussss",
+     "user": "",
+     "role": "FO",
+     "display": "surge",
+     "discord": "mxy"
+    }
+   ]
+  },
+  {
+   "name": "Atlanta Falcons",
+   "color": "#A71930",
+   "owner": "Missingspray",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Missingspray",
+     "user": "",
+     "role": "FO",
+     "display": "spray",
+     "discord": "†"
+    }
+   ]
+  },
+  {
+   "name": "Baltimore Ravens",
+   "color": "#241773",
+   "owner": "prevested",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "FO",
+     "display": "warstar",
+     "discord": "warstar"
+    }
+   ]
+  },
+  {
+   "name": "Chicago Bears",
+   "color": "#C83803",
+   "owner": "MundoAlex08",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "MundoAlex08",
+     "user": "",
+     "role": "FO",
+     "display": "Breezy",
+     "discord": "DeezyBreezyStillBrazy"
+    }
+   ]
+  }
+ ],
  "games": [
   {
    "id": 1,
@@ -987,11 +1060,6 @@
    "discord": "PRoxY"
   },
   {
-   "name": "Missingspray",
-   "display": "spray",
-   "discord": "†"
-  },
-  {
    "name": "Mochi_isback1",
    "display": "Mochi",
    "discord": "Tobin"
@@ -1015,11 +1083,6 @@
    "name": "Mrcolor33",
    "display": "Tappz",
    "discord": "Mrcolor-3"
-  },
-  {
-   "name": "MundoAlex08",
-   "display": "Breezy",
-   "discord": "DeezyBreezyStillBrazy"
   },
   {
    "name": "My53giy2",
@@ -1070,11 +1133,6 @@
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
-  },
-  {
-   "name": "prevested",
-   "display": "warstar",
-   "discord": "warstar"
   },
   {
    "name": "q3tic",
@@ -1352,11 +1410,6 @@
    "discord": "zxch"
   },
   {
-   "name": "xcalliussss",
-   "display": "surge",
-   "discord": "mxy"
-  },
-  {
    "name": "XenLorex",
    "display": "SK Xen",
    "discord": "xen"
@@ -1408,6 +1461,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478087,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Chicago Bears claimed",
+   "body": "MundoAlex08 is the new Franchise Owner of the Chicago Bears."
+  },
+  {
+   "ts": 1797478073,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "prevested is the new Franchise Owner of the Baltimore Ravens."
+  },
+  {
+   "ts": 1797478066,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Atlanta Falcons claimed",
+   "body": "Missingspray is the new Franchise Owner of the Atlanta Falcons."
+  },
+  {
+   "ts": 1797478048,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Arizona Cardinals claimed",
+   "body": "xcalliussss is the new Franchise Owner of the Arizona Cardinals."
+  },
   {
    "ts": 1797477827,
    "date": "Dec 16",
@@ -1799,37 +1880,9 @@
    "type": "Release",
    "title": "Release: destrxyrxd · Philadelphia Eagles",
    "body": "destrxyrxd was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: king12de2 · Philadelphia Eagles",
-   "body": "king12de2 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: EpiclyBaconHair1 · Philadelphia Eagles",
-   "body": "EpiclyBaconHair1 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: tinu · Philadelphia Eagles",
-   "body": "tinu was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: Deadgoofys9 · Philadelphia Eagles",
-   "body": "Deadgoofys9 was released by the Philadelphia Eagles."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:24:14+00:00"
+ "updated": "2026-12-17T03:28:14+00:00"
 }
