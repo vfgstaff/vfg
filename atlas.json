@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -38,6 +38,13 @@
      "role": "",
      "display": "zenko",
      "discord": "zenko"
+    },
+    {
+     "name": "Mrcolor33",
+     "user": "",
+     "role": "",
+     "display": "Tappz",
+     "discord": "Mrcolor-3"
     }
    ]
   },
@@ -1268,11 +1275,6 @@
    "discord": "younghoekoolover"
   },
   {
-   "name": "Mrcolor33",
-   "display": "Tappz",
-   "discord": "Mrcolor-3"
-  },
-  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -1604,6 +1606,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478821,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Mrcolor33 · Arizona Cardinals",
+   "body": "Mrcolor33 signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797478805,
    "date": "Dec 16",
@@ -2016,16 +2025,9 @@
    "type": "Franchise",
    "title": "Minnesota Vikings disbanded",
    "body": "The Minnesota Vikings franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Miami Dolphins disbanded",
-   "body": "The Miami Dolphins franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:40:14+00:00"
+ "updated": "2026-12-17T03:42:14+00:00"
 }
