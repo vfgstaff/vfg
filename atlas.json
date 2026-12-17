@@ -670,7 +670,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -722,6 +722,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
     }
    ]
   }
@@ -1723,11 +1730,6 @@
    "discord": "kxme"
   },
   {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
-  },
-  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -1764,6 +1766,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797542733,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Pittsburgh Steelers",
+   "body": "urcasualplayer0 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797542477,
    "date": "Dec 17",
@@ -2176,16 +2185,9 @@
    "type": "Signing",
    "title": "Signing: Tayyy0009 · Pittsburgh Steelers",
    "body": "Tayyy0009 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797515763,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T21:22:36+00:00"
+ "updated": "2026-12-17T21:26:36+00:00"
 }
