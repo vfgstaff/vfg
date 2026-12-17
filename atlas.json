@@ -540,7 +540,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -571,6 +571,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
     }
    ]
   }
@@ -1670,11 +1677,6 @@
    "discord": "xen"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1701,6 +1703,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797518210,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Pittsburgh Steelers",
+   "body": "xXGamingwitAustinXx signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797517981,
    "date": "Dec 17",
@@ -2113,16 +2122,9 @@
    "type": "Signing",
    "title": "Signing: PentUpSorrow · New Orleans Saints",
    "body": "PentUpSorrow signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797478576,
-   "date": "Dec 16",
-   "type": "Promotion",
-   "title": "Promotion: TheTrollageBoy · Houston Texans",
-   "body": "TheTrollageBoy was named General Manager of the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:34:15+00:00"
+ "updated": "2026-12-17T14:38:14+00:00"
 }
