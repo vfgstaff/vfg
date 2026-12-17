@@ -314,6 +314,87 @@
    ]
   },
   {
+   "name": "Houston Texans",
+   "color": "#03202F",
+   "owner": "ayzum",
+   "user": "",
+   "roster": 10,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "ayzum",
+     "user": "",
+     "role": "FO",
+     "display": "armaaninibiggestfan",
+     "discord": "a z"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "GM",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "HC",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "Alphawolfgamer592",
+     "user": "",
+     "role": "",
+     "display": "Cara",
+     "discord": "Cara"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
+    },
+    {
+     "name": "anti_warp",
+     "user": "",
+     "role": "",
+     "display": "anti",
+     "discord": "anti"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Looping"
+    },
+    {
+     "name": "Colipba",
+     "user": "colipba",
+     "role": "",
+     "display": "",
+     "discord": "Colipba"
+    }
+   ]
+  },
+  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -413,87 +494,6 @@
    ]
   },
   {
-   "name": "New Orleans Saints",
-   "color": "#D3BC8D",
-   "owner": "ayzum",
-   "user": "",
-   "roster": 10,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "ayzum",
-     "user": "",
-     "role": "FO",
-     "display": "armaaninibiggestfan",
-     "discord": "a z"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "GM",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "HC",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "Alphawolfgamer592",
-     "user": "",
-     "role": "",
-     "display": "Cara",
-     "discord": "Cara"
-    },
-    {
-     "name": "kaix27xfox",
-     "user": "",
-     "role": "",
-     "display": "Kai",
-     "discord": "kAi"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "anti_warp",
-     "user": "",
-     "role": "",
-     "display": "anti",
-     "discord": "anti"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Looping"
-    },
-    {
-     "name": "Colipba",
-     "user": "colipba",
-     "role": "",
-     "display": "",
-     "discord": "Colipba"
-    }
-   ]
-  },
-  {
    "name": "Pittsburgh Steelers",
    "color": "#FFB612",
    "owner": "Qd_zUUe",
@@ -533,7 +533,7 @@
    "id": 2,
    "week": 1,
    "date": "By Dec 4",
-   "away": "Houston Texans",
+   "away": "New Orleans Saints",
    "home": "Jacksonville Jaguars",
    "as": 0,
    "hs": 40
@@ -606,7 +606,7 @@
    "week": 2,
    "date": "By Dec 4",
    "away": "Los Angeles Rams",
-   "home": "Houston Texans",
+   "home": "New Orleans Saints",
    "as": 1,
    "hs": 0
   },
@@ -660,7 +660,7 @@
    "week": 3,
    "date": "By Dec 8",
    "away": "Tampa Bay Buccaneers",
-   "home": "Houston Texans",
+   "home": "New Orleans Saints",
    "as": 1,
    "hs": 0
   },
@@ -695,7 +695,7 @@
    "id": 32,
    "week": 4,
    "date": "By Dec 8",
-   "away": "Houston Texans",
+   "away": "New Orleans Saints",
    "home": "Seattle Seahawks",
    "as": 0,
    "hs": 1
@@ -1672,6 +1672,11 @@
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
+  },
+  {
+   "name": "zlssei",
+   "display": "zlssei",
+   "discord": "zl"
   }
  ],
  "news": [
@@ -1679,8 +1684,8 @@
    "ts": 1797511401,
    "date": "Dec 17",
    "type": "Franchise",
-   "title": "Houston Texans disbanded",
-   "body": "The Houston Texans franchise was disbanded."
+   "title": "New Orleans Saints disbanded",
+   "body": "The New Orleans Saints franchise was disbanded."
   },
   {
    "ts": 1797511355,
@@ -1903,8 +1908,8 @@
    "ts": 1797479254,
    "date": "Dec 16",
    "type": "Promotion",
-   "title": "Promotion: armaanini · New Orleans Saints",
-   "body": "armaanini was named Head Coach of the New Orleans Saints."
+   "title": "Promotion: armaanini · Houston Texans",
+   "body": "armaanini was named Head Coach of the Houston Texans."
   },
   {
    "ts": 1797479123,
@@ -1994,8 +1999,8 @@
    "ts": 1797478576,
    "date": "Dec 16",
    "type": "Promotion",
-   "title": "Promotion: TheTrollageBoy · New Orleans Saints",
-   "body": "TheTrollageBoy was named General Manager of the New Orleans Saints."
+   "title": "Promotion: TheTrollageBoy · Houston Texans",
+   "body": "TheTrollageBoy was named General Manager of the Houston Texans."
   },
   {
    "ts": 1797478540,
@@ -2085,8 +2090,8 @@
    "ts": 1797478198,
    "date": "Dec 16",
    "type": "Franchise",
-   "title": "New Orleans Saints claimed",
-   "body": "ayzum is the new Franchise Owner of the New Orleans Saints."
+   "title": "Houston Texans claimed",
+   "body": "ayzum is the new Franchise Owner of the Houston Texans."
   },
   {
    "ts": 1797478195,
@@ -2098,5 +2103,5 @@
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:43:24+00:00"
+ "updated": "2026-12-17T12:46:14+00:00"
 }
