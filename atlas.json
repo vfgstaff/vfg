@@ -406,7 +406,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -465,6 +465,13 @@
      "role": "",
      "display": "ready rightnauh",
      "discord": "hrzu"
+    },
+    {
+     "name": "Travishunter_15",
+     "user": "",
+     "role": "",
+     "display": "Kam_100",
+     "discord": "Kam"
     }
    ]
   },
@@ -1696,11 +1703,6 @@
    "discord": "denim"
   },
   {
-   "name": "Travishunter_15",
-   "display": "Kam_100",
-   "discord": "Kam"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -1757,6 +1759,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797546916,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Travishunter_15 · Kansas City Chiefs",
+   "body": "Travishunter_15 signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797546419,
    "date": "Dec 17",
@@ -2169,16 +2178,9 @@
    "type": "Signing",
    "title": "Signing: loc_kk · Pittsburgh Steelers",
    "body": "loc_kk signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797519870,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: hrzu · Kansas City Chiefs",
-   "body": "hrzu signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T22:28:36+00:00"
+ "updated": "2026-12-17T22:36:36+00:00"
 }
