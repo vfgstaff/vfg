@@ -187,7 +187,7 @@
     {
      "name": "benmosetablet",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "Benmose",
      "discord": "Benmose"
     },
@@ -1738,6 +1738,13 @@
  ],
  "news": [
   {
+   "ts": 1797524522,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: benmosetablet · Carolina Panthers",
+   "body": "benmosetablet was named General Manager of the Carolina Panthers."
+  },
+  {
    "ts": 1797523501,
    "date": "Dec 17",
    "type": "Signing",
@@ -2149,16 +2156,9 @@
    "type": "Signing",
    "title": "Signing: rook · Green Bay Packers",
    "body": "rook (rookvq) signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797479086,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: anti_warp · New Orleans Saints",
-   "body": "anti_warp signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T16:05:20+00:00"
+ "updated": "2026-12-17T16:23:21+00:00"
 }
