@@ -226,7 +226,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -278,13 +278,6 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
-    },
-    {
-     "name": "6eekerr",
-     "user": "",
-     "role": "",
-     "display": "6eekerr",
-     "discord": "6eeker"
     },
     {
      "name": "vTether",
@@ -452,7 +445,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -497,6 +490,13 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
+    },
+    {
+     "name": "6eekerr",
+     "user": "",
+     "role": "",
+     "display": "6eekerr",
+     "discord": "6eeker"
     }
    ]
   },
@@ -1738,6 +1738,20 @@
  ],
  "news": [
   {
+   "ts": 1797530538,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: 6eekerr · Los Angeles Rams",
+   "body": "6eekerr signed with the Los Angeles Rams."
+  },
+  {
+   "ts": 1797530492,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: 6eekerr · Chicago Bears",
+   "body": "6eekerr demanded out of the Chicago Bears."
+  },
+  {
    "ts": 1797530394,
    "date": "Dec 17",
    "type": "Release",
@@ -2142,23 +2156,9 @@
    "type": "Signing",
    "title": "Signing: vTether · Chicago Bears",
    "body": "vTether signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797485806,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: thugfcts · Green Bay Packers",
-   "body": "thugfcts signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797485223,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Red123true · Atlanta Falcons",
-   "body": "Red123true signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:01:21+00:00"
+ "updated": "2026-12-17T18:03:21+00:00"
 }
