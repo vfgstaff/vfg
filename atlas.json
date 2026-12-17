@@ -579,7 +579,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -589,13 +589,6 @@
      "role": "FO",
      "display": "neo",
      "discord": "vrsz"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "GM",
-     "display": "wisn",
-     "discord": "rahbizzy"
     },
     {
      "name": "Ryryon98fps",
@@ -1011,17 +1004,6 @@
  "playoffs": null,
  "hall_of_fame": [],
  "contracts": [
-  {
-   "player": "rxhlurx",
-   "team": "Pittsburgh Steelers",
-   "by": "Qd_zUUe",
-   "pay": 20000,
-   "weeks": 52,
-   "role": "streak",
-   "terms": "lifetime contract",
-   "started": "Dec 17",
-   "ends": "Dec 16"
-  },
   {
    "player": "Idotsfrl",
    "team": "Pittsburgh Steelers",
@@ -1546,6 +1528,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1742,6 +1729,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797524993,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: rxhlurx · Pittsburgh Steelers",
+   "body": "rxhlurx demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797524741,
    "date": "Dec 17",
@@ -2154,16 +2148,9 @@
    "type": "Signing",
    "title": "Signing: reekz · Chicago Bears",
    "body": "reekz (reekzlurkin) signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797479328,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · Kansas City Chiefs",
-   "body": "DrD5p000 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T16:27:20+00:00"
+ "updated": "2026-12-17T16:31:21+00:00"
 }
