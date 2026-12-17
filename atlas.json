@@ -1328,11 +1328,6 @@
    "discord": "laxo"
   },
   {
-   "name": "Lilbaby2003",
-   "display": "Lilbaby2003",
-   "discord": "🫨"
-  },
-  {
    "name": "Limitless",
    "display": "Limitless",
    "discord": "limltless🕊"
@@ -1506,6 +1501,11 @@
    "name": "sinsession",
    "display": "sinsession",
    "discord": "⃟"
+  },
+  {
+   "name": "snoceany",
+   "display": "blassic",
+   "discord": "🫨"
   },
   {
    "name": "snowcutiee0",
@@ -2097,5 +2097,5 @@
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T05:58:14+00:00"
+ "updated": "2026-12-17T06:30:15+00:00"
 }
