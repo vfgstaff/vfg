@@ -46,24 +46,6 @@
    ]
   },
   {
-   "name": "Baltimore Ravens",
-   "color": "#241773",
-   "owner": "prevested",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "FO",
-     "display": "warstar",
-     "discord": "warstar"
-    }
-   ]
-  },
-  {
    "name": "Chicago Bears",
    "color": "#C83803",
    "owner": "MundoAlex08",
@@ -197,7 +179,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -214,6 +196,13 @@
      "role": "",
      "display": "anti",
      "discord": "anti"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
     }
    ]
   },
@@ -240,7 +229,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -250,6 +239,13 @@
      "role": "FO",
      "display": "armaaninibiggestfan",
      "discord": "a z"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "",
+     "display": "Trollage",
+     "discord": "TheTrollage"
     }
    ]
   },
@@ -700,11 +696,6 @@
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
-  },
-  {
-   "name": "31M1RI",
-   "display": "rem",
-   "discord": "rem"
   },
   {
    "name": "3slasherjace",
@@ -1292,6 +1283,11 @@
    "discord": "pack"
   },
   {
+   "name": "prevested",
+   "display": "warstar",
+   "discord": "warstar"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1442,11 +1438,6 @@
    "discord": "greatpower"
   },
   {
-   "name": "TheTrollageBoy",
-   "display": "Trollage",
-   "discord": "TheTrollage"
-  },
-  {
    "name": "Thizzboy9",
    "display": "a_Irongod",
    "discord": "Thizzinfu"
@@ -1593,6 +1584,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478308,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Baltimore Ravens disbanded",
+   "body": "The Baltimore Ravens franchise was disbanded."
+  },
+  {
+   "ts": 1797478301,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: TheTrollageBoy · New Orleans Saints",
+   "body": "TheTrollageBoy signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478296,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: 31M1RI · Los Angeles Rams",
+   "body": "31M1RI signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797478286,
    "date": "Dec 16",
@@ -1991,30 +2003,9 @@
    "type": "Franchise",
    "title": "Cincinnati Bengals disbanded",
    "body": "The Cincinnati Bengals franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Chicago Bears disbanded",
-   "body": "The Chicago Bears franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Carolina Panthers disbanded",
-   "body": "The Carolina Panthers franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Buffalo Bills disbanded",
-   "body": "The Buffalo Bills franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:31:28+00:00"
+ "updated": "2026-12-17T03:31:50+00:00"
 }
