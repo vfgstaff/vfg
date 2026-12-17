@@ -427,7 +427,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -479,6 +479,13 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -487,7 +494,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 4,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -511,13 +518,6 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "90cent"
     }
    ]
   },
@@ -1497,6 +1497,11 @@
    "discord": "†BUGG†"
   },
   {
+   "name": "Shinybacon07907",
+   "display": "Epicly",
+   "discord": "90cent"
+  },
+  {
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
@@ -1652,11 +1657,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "XenLorex",
    "display": "SK Xen",
    "discord": "xen"
@@ -1693,6 +1693,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797513789,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Kansas City Chiefs",
+   "body": "Wifebxater signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797513758,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: Shinybacon07907 · Los Angeles Rams",
+   "body": "Shinybacon07907 demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1797513575,
    "date": "Dec 17",
@@ -2098,23 +2112,9 @@
    "type": "Franchise",
    "title": "Baltimore Ravens disbanded",
    "body": "The Baltimore Ravens franchise was disbanded."
-  },
-  {
-   "ts": 1797478301,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: TheTrollageBoy · New Orleans Saints",
-   "body": "TheTrollageBoy signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797478296,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · Los Angeles Rams",
-   "body": "31M1RI signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:20:14+00:00"
+ "updated": "2026-12-17T13:24:17+00:00"
 }
