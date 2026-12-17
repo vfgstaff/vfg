@@ -1321,6 +1321,11 @@
    "discord": "𝓜ᥫ᭡."
   },
   {
+   "name": "cja_u",
+   "display": "cehant",
+   "discord": "lord"
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -1758,6 +1763,13 @@
  ],
  "news": [
   {
+   "ts": 1797548879,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: cja_u · Jacksonville Jaguars",
+   "body": "cja_u was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1797547237,
    "date": "Dec 17",
    "type": "Release",
@@ -2169,16 +2181,9 @@
    "type": "Signing",
    "title": "Signing: loc_kk · Houston Texans",
    "body": "loc_kk signed with the Houston Texans."
-  },
-  {
-   "ts": 1797520258,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: loc_kk · Pittsburgh Steelers",
-   "body": "loc_kk was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T23:00:36+00:00"
+ "updated": "2026-12-17T23:08:36+00:00"
 }
