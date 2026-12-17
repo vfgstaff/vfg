@@ -1650,6 +1650,13 @@
  ],
  "news": [
   {
+   "ts": 1797480884,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs claimed",
+   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
+  },
+  {
    "ts": 1797480705,
    "date": "Dec 16",
    "type": "Signing",
@@ -2061,16 +2068,9 @@
    "type": "Release",
    "title": "Release: Diztancedd · Atlanta Falcons",
    "body": "Diztancedd was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: Astro3goat · Atlanta Falcons",
-   "body": "Astro3goat was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:12:14+00:00"
+ "updated": "2026-12-17T04:16:14+00:00"
 }
