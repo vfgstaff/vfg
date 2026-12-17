@@ -545,6 +545,13 @@
      "discord": "Tappz"
     },
     {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "GM",
+     "display": "Epicly",
+     "discord": "90cent"
+    },
+    {
      "name": "31M1RI",
      "user": "",
      "role": "",
@@ -557,13 +564,6 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "90cent"
     }
    ]
   },
@@ -1714,6 +1714,13 @@
  ],
  "news": [
   {
+   "ts": 1797521625,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Shinybacon07907 · Los Angeles Rams",
+   "body": "Shinybacon07907 was named General Manager of the Los Angeles Rams."
+  },
+  {
    "ts": 1797521403,
    "date": "Dec 17",
    "type": "Signing",
@@ -2125,16 +2132,9 @@
    "type": "Signing",
    "title": "Signing: Mrcolor33 · Arizona Cardinals",
    "body": "Mrcolor33 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797478805,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: zupmuk · Atlanta Falcons",
-   "body": "zupmuk signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T15:33:20+00:00"
+ "updated": "2026-12-17T15:35:20+00:00"
 }
