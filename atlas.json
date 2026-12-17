@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -19,6 +19,13 @@
      "discord": "mxy"
     },
     {
+     "name": "kennethyodiel",
+     "user": "",
+     "role": "GM",
+     "display": "K3NNETH",
+     "discord": "K3nneth"
+    },
+    {
      "name": "yoboicurry1",
      "user": "",
      "role": "",
@@ -26,11 +33,11 @@
      "discord": "gtr_matt"
     },
     {
-     "name": "kennethyodiel",
+     "name": "fwly",
      "user": "",
      "role": "",
-     "display": "K3NNETH",
-     "discord": "K3nneth"
+     "display": "zenko",
+     "discord": "zenko"
     }
    ]
   },
@@ -57,7 +64,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -88,6 +95,13 @@
      "role": "",
      "display": "Dudes_DaGoat72",
      "discord": "dudes_the_goat72"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "GodOfWar"
     }
    ]
   },
@@ -243,7 +257,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -257,7 +271,7 @@
     {
      "name": "TheTrollageBoy",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
     },
@@ -281,6 +295,13 @@
      "role": "",
      "display": "Kai",
      "discord": "kAi"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
     }
    ]
   },
@@ -1038,11 +1059,6 @@
    "discord": "f"
   },
   {
-   "name": "fwly",
-   "display": "zenko",
-   "discord": "zenko"
-  },
-  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -1233,11 +1249,6 @@
    "discord": "kam"
   },
   {
-   "name": "Mr_noobtotw",
-   "display": "Gl0ck",
-   "discord": "GodOfWar"
-  },
-  {
    "name": "MrBeastBoy58383",
    "display": "MrBeastBoy58383",
    "discord": "younghoekoolover"
@@ -1286,11 +1297,6 @@
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
-  },
-  {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "pack"
   },
   {
    "name": "prevested",
@@ -1594,6 +1600,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478663,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: fwly · Arizona Cardinals",
+   "body": "fwly signed with the Arizona Cardinals."
+  },
+  {
+   "ts": 1797478648,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Chicago Bears",
+   "body": "Mr_noobtotw signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797478635,
+   "date": "Dec 16",
+   "type": "Promotion",
+   "title": "Promotion: kennethyodiel · Arizona Cardinals",
+   "body": "kennethyodiel was named General Manager of the Arizona Cardinals."
+  },
+  {
+   "ts": 1797478628,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: PentUpSorrow · New Orleans Saints",
+   "body": "PentUpSorrow signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478576,
+   "date": "Dec 16",
+   "type": "Promotion",
+   "title": "Promotion: TheTrollageBoy · New Orleans Saints",
+   "body": "TheTrollageBoy was named General Manager of the New Orleans Saints."
+  },
   {
    "ts": 1797478540,
    "date": "Dec 16",
@@ -1978,44 +2019,9 @@
    "type": "Franchise",
    "title": "Las Vegas Raiders disbanded",
    "body": "The Las Vegas Raiders franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs disbanded",
-   "body": "The Kansas City Chiefs franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Jacksonville Jaguars disbanded",
-   "body": "The Jacksonville Jaguars franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Indianapolis Colts disbanded",
-   "body": "The Indianapolis Colts franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Houston Texans disbanded",
-   "body": "The Houston Texans franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Green Bay Packers disbanded",
-   "body": "The Green Bay Packers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:36:14+00:00"
+ "updated": "2026-12-17T03:38:14+00:00"
 }
