@@ -1633,7 +1633,7 @@
   {
    "name": "sinsession",
    "display": "sinsession",
-   "discord": "120765397"
+   "discord": "⃟"
   },
   {
    "name": "snoceany",
@@ -2180,5 +2180,5 @@
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T22:42:36+00:00"
+ "updated": "2026-12-17T23:00:36+00:00"
 }
