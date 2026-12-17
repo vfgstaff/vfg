@@ -161,7 +161,7 @@
    "color": "#E31837",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -171,6 +171,13 @@
      "role": "FO",
      "display": "sealio",
      "discord": "sealio"
+    },
+    {
+     "name": "Deadgoofys9",
+     "user": "",
+     "role": "",
+     "display": "chucky",
+     "discord": "chucky"
     }
    ]
   },
@@ -229,7 +236,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 2,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -246,6 +253,27 @@
      "role": "",
      "display": "Trollage",
      "discord": "TheTrollage"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "Alphawolfgamer592",
+     "user": "",
+     "role": "",
+     "display": "Cara",
+     "discord": "Cara"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
     }
    ]
   },
@@ -758,11 +786,6 @@
    "discord": "maoW"
   },
   {
-   "name": "Alphawolfgamer592",
-   "display": "Cara",
-   "discord": "Cara"
-  },
-  {
    "name": "AmyIsCool475",
    "display": "Tay",
    "discord": "timmy"
@@ -913,11 +936,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "Deadgoofys9",
-   "display": "chucky",
-   "discord": "chucky"
-  },
-  {
    "name": "deadlywombat4",
    "display": "Trellypoo",
    "discord": "Looping"
@@ -1023,11 +1041,6 @@
    "discord": "frq"
   },
   {
-   "name": "geek_67676767",
-   "display": "goop",
-   "discord": "veryproandyes"
-  },
-  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -1106,11 +1119,6 @@
    "name": "jodee",
    "display": "jodee",
    "discord": "jodie"
-  },
-  {
-   "name": "kaix27xfox",
-   "display": "Kai",
-   "discord": "kAi"
   },
   {
    "name": "kayd0h",
@@ -1585,6 +1593,34 @@
  ],
  "news": [
   {
+   "ts": 1797478432,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: kaix27xfox · New Orleans Saints",
+   "body": "kaix27xfox signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478394,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Alphawolfgamer592 · New Orleans Saints",
+   "body": "Alphawolfgamer592 signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478354,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · New Orleans Saints",
+   "body": "geek_67676767 signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478334,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Deadgoofys9 · Kansas City Chiefs",
+   "body": "Deadgoofys9 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797478308,
    "date": "Dec 16",
    "type": "Franchise",
@@ -1975,37 +2011,9 @@
    "type": "Franchise",
    "title": "Detroit Lions disbanded",
    "body": "The Detroit Lions franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Denver Broncos disbanded",
-   "body": "The Denver Broncos franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Dallas Cowboys disbanded",
-   "body": "The Dallas Cowboys franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Cleveland Browns disbanded",
-   "body": "The Cleveland Browns franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals disbanded",
-   "body": "The Cincinnati Bengals franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:31:50+00:00"
+ "updated": "2026-12-17T03:34:15+00:00"
 }
