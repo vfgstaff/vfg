@@ -151,6 +151,24 @@
    ]
   },
   {
+   "name": "Baltimore Ravens",
+   "color": "#241773",
+   "owner": "xXGamingwitAustinXx",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "FO",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
+    }
+   ]
+  },
+  {
    "name": "Carolina Panthers",
    "color": "#0085CA",
    "owner": "47stars",
@@ -1670,11 +1688,6 @@
    "discord": "xen"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1701,6 +1714,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797518523,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "xXGamingwitAustinXx is the new Franchise Owner of the Baltimore Ravens."
+  },
   {
    "ts": 1797518302,
    "date": "Dec 17",
@@ -2113,16 +2133,9 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Chicago Bears",
    "body": "Mr_noobtotw signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797478635,
-   "date": "Dec 16",
-   "type": "Promotion",
-   "title": "Promotion: kennethyodiel · Arizona Cardinals",
-   "body": "kennethyodiel was named General Manager of the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:40:14+00:00"
+ "updated": "2026-12-17T14:42:14+00:00"
 }
