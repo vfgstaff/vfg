@@ -670,7 +670,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -722,13 +722,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     }
    ]
   }
@@ -1370,6 +1363,11 @@
    "discord": "Ego"
   },
   {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
+  },
+  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -1766,6 +1764,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797541910,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: Eli6is · Pittsburgh Steelers",
+   "body": "Eli6is was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1797540949,
    "date": "Dec 17",
@@ -2178,16 +2183,9 @@
    "type": "Signing",
    "title": "Signing: Txulps · Green Bay Packers",
    "body": "Txulps signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797513789,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Kansas City Chiefs",
-   "body": "Wifebxater signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T20:56:36+00:00"
+ "updated": "2026-12-17T21:12:36+00:00"
 }
