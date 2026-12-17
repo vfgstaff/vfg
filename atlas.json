@@ -297,6 +297,13 @@
      "discord": "TheTrollage"
     },
     {
+     "name": "armaanini",
+     "user": "",
+     "role": "HC",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
      "name": "geek_67676767",
      "user": "",
      "role": "",
@@ -323,13 +330,6 @@
      "role": "",
      "display": "pack",
      "discord": "pack"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "anti_warp",
@@ -1616,6 +1616,13 @@
  ],
  "news": [
   {
+   "ts": 1797479254,
+   "date": "Dec 16",
+   "type": "Promotion",
+   "title": "Promotion: armaanini · New Orleans Saints",
+   "body": "armaanini was named Head Coach of the New Orleans Saints."
+  },
+  {
    "ts": 1797479123,
    "date": "Dec 16",
    "type": "Signing",
@@ -2027,16 +2034,9 @@
    "type": "Franchise",
    "title": "Philadelphia Eagles disbanded",
    "body": "The Philadelphia Eagles franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New York Jets disbanded",
-   "body": "The New York Jets franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:46:14+00:00"
+ "updated": "2026-12-17T03:48:14+00:00"
 }
