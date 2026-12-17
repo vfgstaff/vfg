@@ -247,7 +247,7 @@
    "color": "#FB4F14",
    "owner": "47stars",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -257,6 +257,13 @@
      "role": "FO",
      "display": "raskal",
      "discord": "raskal"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -527,7 +534,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -537,6 +544,13 @@
      "role": "FO",
      "display": "neo",
      "discord": "vrsz"
+    },
+    {
+     "name": "superanima2012",
+     "user": "",
+     "role": "",
+     "display": "Desire",
+     "discord": "Desire 🎸"
     }
    ]
   }
@@ -1066,11 +1080,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
@@ -1551,11 +1560,6 @@
    "discord": "v"
   },
   {
-   "name": "superanima2012",
-   "display": "Desire",
-   "discord": "Desire 🎸"
-  },
-  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -1697,6 +1701,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797509514,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: superanima2012 · Pittsburgh Steelers",
+   "body": "superanima2012 signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797509439,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Denver Broncos",
+   "body": "benmosetablet signed with the Denver Broncos."
+  },
   {
    "ts": 1797508852,
    "date": "Dec 17",
@@ -2102,23 +2120,9 @@
    "type": "Signing",
    "title": "Signing: FreezeMud · Chicago Bears",
    "body": "FreezeMud signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797478173,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Minnesota Vikings claimed",
-   "body": "Pledgia is the new Franchise Owner of the Minnesota Vikings."
-  },
-  {
-   "ts": 1797478159,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Los Angeles Rams claimed",
-   "body": "Tappzzzzzzz is the new Franchise Owner of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:02:14+00:00"
+ "updated": "2026-12-17T12:12:14+00:00"
 }
