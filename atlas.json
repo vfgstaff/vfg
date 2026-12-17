@@ -431,24 +431,6 @@
    ]
   },
   {
-   "name": "Minnesota Vikings",
-   "color": "#4F2683",
-   "owner": "Pledgia",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "FO",
-     "display": "Pledgia",
-     "discord": "pledgia"
-    }
-   ]
-  },
-  {
    "name": "New Orleans Saints",
    "color": "#D3BC8D",
    "owner": "ayzum",
@@ -1455,6 +1437,11 @@
    "discord": "bobo"
   },
   {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1701,6 +1688,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797511355,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Minnesota Vikings disbanded",
+   "body": "The Minnesota Vikings franchise was disbanded."
+  },
   {
    "ts": 1797509514,
    "date": "Dec 17",
@@ -2113,16 +2107,9 @@
    "type": "Signing",
    "title": "Signing: anti_warp · Los Angeles Rams",
    "body": "anti_warp signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797478181,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: FreezeMud · Chicago Bears",
-   "body": "FreezeMud signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:42:15+00:00"
+ "updated": "2026-12-17T12:42:39+00:00"
 }
