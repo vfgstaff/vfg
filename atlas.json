@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -73,6 +73,13 @@
      "role": "",
      "display": "CertifiedZona",
      "discord": "†𝓩𝓸𝓷𝓮𝓧†"
+    },
+    {
+     "name": "cuzofzeik",
+     "user": "",
+     "role": "",
+     "display": "Noble_Mrstewey1236",
+     "discord": "Mrstewey1236"
     }
    ]
   },
@@ -1307,11 +1314,6 @@
    "discord": "Freebim"
   },
   {
-   "name": "cuzofzeik",
-   "display": "Noble_Mrstewey1236",
-   "discord": "Mrstewey1236"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1759,6 +1761,13 @@
  ],
  "news": [
   {
+   "ts": 1797534438,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: cuzofzeik · Arizona Cardinals",
+   "body": "cuzofzeik signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1797533986,
    "date": "Dec 17",
    "type": "Signing",
@@ -2170,16 +2179,9 @@
    "type": "Signing",
    "title": "Signing: GURAS · Carolina Panthers",
    "body": "GURAS signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797512993,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: fwly · Atlanta Falcons",
-   "body": "fwly signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T19:01:21+00:00"
+ "updated": "2026-12-17T19:07:21+00:00"
 }
