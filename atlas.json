@@ -572,7 +572,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -603,6 +603,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   }
@@ -989,7 +996,19 @@
  ],
  "playoffs": null,
  "hall_of_fame": [],
- "contracts": [],
+ "contracts": [
+  {
+   "player": "rxhlurx",
+   "team": "Pittsburgh Steelers",
+   "by": "Qd_zUUe",
+   "pay": 20000,
+   "weeks": 52,
+   "role": "streak",
+   "terms": "lifetime contract",
+   "started": "Dec 17",
+   "ends": "Dec 16"
+  }
+ ],
  "free_agents": [
   {
    "name": "06220511",
@@ -1512,11 +1531,6 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
-   "name": "rxhlurx",
-   "display": "wisn",
-   "discord": "rahbizzy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1713,6 +1727,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797522192,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · Pittsburgh Steelers",
+   "body": "rxhlurx signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797521625,
    "date": "Dec 17",
@@ -2125,16 +2146,9 @@
    "type": "Demand",
    "title": "Demand: anti_warp · Los Angeles Rams",
    "body": "anti_warp demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797478821,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Mrcolor33 · Arizona Cardinals",
-   "body": "Mrcolor33 signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T15:35:20+00:00"
+ "updated": "2026-12-17T15:43:21+00:00"
 }
