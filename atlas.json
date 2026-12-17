@@ -452,7 +452,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -490,6 +490,13 @@
      "role": "",
      "display": "Juice",
      "discord": "Juice"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
     }
    ]
   },
@@ -498,7 +505,7 @@
    "color": "#0B2265",
    "owner": "ayzum",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -578,6 +585,13 @@
      "role": "",
      "display": "loCK",
      "discord": "lOck"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Void"
     }
    ]
   },
@@ -1684,11 +1698,6 @@
    "discord": "kxme"
   },
   {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
-  },
-  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -1724,17 +1733,26 @@
    "discord": "⃟"
   },
   {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Void"
-  },
-  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
   }
  ],
  "news": [
+  {
+   "ts": 1797530205,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · New York Giants",
+   "body": "Zazbug59 signed with the New York Giants."
+  },
+  {
+   "ts": 1797530131,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Los Angeles Rams",
+   "body": "urcasualplayer0 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797530035,
    "date": "Dec 17",
@@ -2140,23 +2158,9 @@
    "type": "Signing",
    "title": "Signing: 6eekerr · Chicago Bears",
    "body": "6eekerr signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797482074,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Green Bay Packers",
-   "body": "850hitem signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797481978,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: BibiYahu271thousand · Los Angeles Rams",
-   "body": "BibiYahu271thousand signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:55:21+00:00"
+ "updated": "2026-12-17T17:57:21+00:00"
 }
