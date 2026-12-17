@@ -565,7 +565,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -596,13 +596,6 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "lOck"
     }
    ]
   }
@@ -1412,6 +1405,11 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
+   "name": "loc_kk",
+   "display": "loCK",
+   "discord": "lOck"
+  },
+  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -1718,6 +1716,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797520258,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: loc_kk · Pittsburgh Steelers",
+   "body": "loc_kk was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1797520086,
    "date": "Dec 17",
@@ -2130,16 +2135,9 @@
    "type": "Signing",
    "title": "Signing: wasoofs · Kansas City Chiefs",
    "body": "wasoofs signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797478749,
-   "date": "Dec 16",
-   "type": "Promotion",
-   "title": "Promotion: FreezeMud · Chicago Bears",
-   "body": "FreezeMud was named Head Coach of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T15:08:14+00:00"
+ "updated": "2026-12-17T15:12:15+00:00"
 }
