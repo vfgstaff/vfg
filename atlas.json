@@ -579,7 +579,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -617,6 +617,13 @@
      "role": "",
      "display": "wisn",
      "discord": "rahbizzy"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "vrsz"
     }
    ]
   }
@@ -1014,6 +1021,17 @@
    "terms": "lifetime contract",
    "started": "Dec 17",
    "ends": "Dec 16"
+  },
+  {
+   "player": "Idotsfrl",
+   "team": "Pittsburgh Steelers",
+   "by": "Qd_zUUe",
+   "pay": 10000,
+   "weeks": 52,
+   "role": "streak",
+   "terms": "lifetime contract",
+   "started": "Dec 17",
+   "ends": "Dec 16"
   }
  ],
  "free_agents": [
@@ -1346,11 +1364,6 @@
    "name": "HallowVengeance",
    "display": "LateNightInCali",
    "discord": "Vengeance"
-  },
-  {
-   "name": "Idotsfrl",
-   "display": "Drd1",
-   "discord": "vrsz"
   },
   {
    "name": "ineed_comp5",
@@ -1724,6 +1737,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797523501,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797522304,
    "date": "Dec 17",
@@ -2136,16 +2156,9 @@
    "type": "Signing",
    "title": "Signing: anti_warp · New Orleans Saints",
    "body": "anti_warp signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797479012,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: armaanini · New Orleans Saints",
-   "body": "armaanini signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T15:53:20+00:00"
+ "updated": "2026-12-17T16:05:20+00:00"
 }
