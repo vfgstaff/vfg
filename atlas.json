@@ -591,6 +591,13 @@
      "discord": "vrsz"
     },
     {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "HC",
+     "display": "Ryy",
+     "discord": "Ryy"
+    },
+    {
      "name": "Idotsfrl",
      "user": "",
      "role": "AC",
@@ -624,13 +631,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
     }
    ]
   }
@@ -1734,6 +1734,13 @@
  ],
  "news": [
   {
+   "ts": 1797527811,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps was named Head Coach of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797527773,
    "date": "Dec 17",
    "type": "Signing",
@@ -2145,16 +2152,9 @@
    "type": "Signing",
    "title": "Signing: hiiiii074 · Atlanta Falcons",
    "body": "hiiiii074 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797480560,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Lolprinceandking · Arizona Cardinals",
-   "body": "Lolprinceandking signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:16:37+00:00"
+ "updated": "2026-12-17T17:17:20+00:00"
 }
