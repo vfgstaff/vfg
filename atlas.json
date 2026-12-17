@@ -374,94 +374,6 @@
    ]
   },
   {
-   "name": "Houston Texans",
-   "color": "#03202F",
-   "owner": "ayzum",
-   "user": "",
-   "roster": 11,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "ayzum",
-     "user": "",
-     "role": "FO",
-     "display": "armaaninibiggestfan",
-     "discord": "a z"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "GM",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "HC",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "Alphawolfgamer592",
-     "user": "",
-     "role": "",
-     "display": "Cara",
-     "discord": "Cara"
-    },
-    {
-     "name": "kaix27xfox",
-     "user": "",
-     "role": "",
-     "display": "Kai",
-     "discord": "kAi"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "anti_warp",
-     "user": "",
-     "role": "",
-     "display": "anti",
-     "discord": "anti"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Looping"
-    },
-    {
-     "name": "Colipba",
-     "user": "colipba",
-     "role": "",
-     "display": "",
-     "discord": "Colipba"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "lOck"
-    }
-   ]
-  },
-  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -575,11 +487,99 @@
    ]
   },
   {
+   "name": "New York Giants",
+   "color": "#0B2265",
+   "owner": "ayzum",
+   "user": "",
+   "roster": 11,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "ayzum",
+     "user": "",
+     "role": "FO",
+     "display": "armaaninibiggestfan",
+     "discord": "a z"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "GM",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "HC",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "Alphawolfgamer592",
+     "user": "",
+     "role": "",
+     "display": "Cara",
+     "discord": "Cara"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
+    },
+    {
+     "name": "anti_warp",
+     "user": "",
+     "role": "",
+     "display": "anti",
+     "discord": "anti"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Looping"
+    },
+    {
+     "name": "Colipba",
+     "user": "colipba",
+     "role": "",
+     "display": "",
+     "discord": "Colipba"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "lOck"
+    }
+   ]
+  },
+  {
    "name": "Pittsburgh Steelers",
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -624,6 +624,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   }
@@ -1540,11 +1547,6 @@
    "discord": "rahbizzy"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1731,6 +1733,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797527773,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797527568,
    "date": "Dec 17",
@@ -2143,16 +2152,9 @@
    "type": "Signing",
    "title": "Signing: Lolprinceandking · Arizona Cardinals",
    "body": "Lolprinceandking signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797480421,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: veMir · Atlanta Falcons",
-   "body": "veMir signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:13:22+00:00"
+ "updated": "2026-12-17T17:16:37+00:00"
 }
