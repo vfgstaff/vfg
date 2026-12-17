@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "zenko",
      "discord": "zenko"
+    },
+    {
+     "name": "StBreeezy",
+     "user": "",
+     "role": "",
+     "display": "St Breezy",
+     "discord": "St Breezy"
     }
    ]
   },
@@ -1649,11 +1656,6 @@
    "discord": "vortex"
   },
   {
-   "name": "StBreeezy",
-   "display": "St Breezy",
-   "discord": "St Breezy"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -1760,6 +1762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797536715,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: StBreeezy · Atlanta Falcons",
+   "body": "StBreeezy signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797534438,
    "date": "Dec 17",
@@ -2172,16 +2181,9 @@
    "type": "Signing",
    "title": "Signing: king12de2 · Arizona Cardinals",
    "body": "king12de2 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797513285,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: GURAS · Carolina Panthers",
-   "body": "GURAS signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T19:39:20+00:00"
+ "updated": "2026-12-17T19:45:21+00:00"
 }
