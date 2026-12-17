@@ -314,24 +314,6 @@
    ]
   },
   {
-   "name": "Houston Texans",
-   "color": "#03202F",
-   "owner": "Tj_QB4life",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "Tj_QB4life",
-     "user": "",
-     "role": "FO",
-     "display": "Sl33py_ISAAC",
-     "discord": "𝓘𝓼𝓪𝓪𝓬"
-    }
-   ]
-  },
-  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -1582,6 +1564,11 @@
    "discord": "Thizzinfu"
   },
   {
+   "name": "Tj_QB4life",
+   "display": "Sl33py_ISAAC",
+   "discord": "𝓘𝓼𝓪𝓪𝓬"
+  },
+  {
    "name": "TOGOODLB",
    "display": "coldhxrted",
    "discord": "Coldhearted🥶🥶"
@@ -1688,6 +1675,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797511401,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Houston Texans disbanded",
+   "body": "The Houston Texans franchise was disbanded."
+  },
   {
    "ts": 1797511355,
    "date": "Dec 17",
@@ -2100,16 +2094,9 @@
    "type": "Signing",
    "title": "Signing: yoboicurry1 · Arizona Cardinals",
    "body": "yoboicurry1 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797478190,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: anti_warp · Los Angeles Rams",
-   "body": "anti_warp signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:42:39+00:00"
+ "updated": "2026-12-17T12:43:24+00:00"
 }
