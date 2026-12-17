@@ -501,7 +501,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -525,6 +525,13 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "90cent"
     }
    ]
   },
@@ -1504,11 +1511,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "90cent"
-  },
-  {
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
@@ -1695,6 +1697,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797514314,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Los Angeles Rams",
+   "body": "Shinybacon07907 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797513917,
    "date": "Dec 17",
@@ -2107,16 +2116,9 @@
    "type": "Signing",
    "title": "Signing: geek_67676767 · New Orleans Saints",
    "body": "geek_67676767 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797478334,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Kansas City Chiefs",
-   "body": "Deadgoofys9 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:26:15+00:00"
+ "updated": "2026-12-17T13:32:15+00:00"
 }
