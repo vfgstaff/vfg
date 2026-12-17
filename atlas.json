@@ -74,7 +74,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 6,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -119,6 +119,20 @@
      "role": "",
      "display": "jodee",
      "discord": "jodie"
+    },
+    {
+     "name": "Kindfaze12",
+     "user": "",
+     "role": "",
+     "display": "mega",
+     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Ron stoofs"
     }
    ]
   },
@@ -973,11 +987,6 @@
    "discord": "aro"
   },
   {
-   "name": "Astro3goat",
-   "display": "Miles",
-   "discord": "Ron stoofs"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -1266,11 +1275,6 @@
    "name": "kconight1",
    "display": "Sin",
    "discord": "FATYY"
-  },
-  {
-   "name": "Kindfaze12",
-   "display": "mega",
-   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
   },
   {
    "name": "king12de2",
@@ -1659,6 +1663,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797484058,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Atlanta Falcons",
+   "body": "Astro3goat signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797484046,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Kindfaze12 · Atlanta Falcons",
+   "body": "Kindfaze12 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797482440,
    "date": "Dec 16",
@@ -2064,23 +2082,9 @@
    "type": "Franchise",
    "title": "Chicago Bears claimed",
    "body": "MundoAlex08 is the new Franchise Owner of the Chicago Bears."
-  },
-  {
-   "ts": 1797478073,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Baltimore Ravens claimed",
-   "body": "prevested is the new Franchise Owner of the Baltimore Ravens."
-  },
-  {
-   "ts": 1797478066,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Atlanta Falcons claimed",
-   "body": "Missingspray is the new Franchise Owner of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:42:14+00:00"
+ "updated": "2026-12-17T05:08:14+00:00"
 }
