@@ -439,7 +439,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -505,6 +505,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping"
+    },
+    {
+     "name": "Colipba",
+     "user": "colipba",
+     "role": "",
+     "display": "",
+     "discord": "Colipba"
     }
    ]
   },
@@ -1684,6 +1691,13 @@
  ],
  "news": [
   {
+   "ts": 1797508301,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Colipba · New Orleans Saints",
+   "body": "Colipba signed with the New Orleans Saints."
+  },
+  {
    "ts": 1797503827,
    "date": "Dec 17",
    "type": "Signing",
@@ -2095,16 +2109,9 @@
    "type": "Signing",
    "title": "Signing: king2exclus1ve · Chicago Bears",
    "body": "king2exclus1ve signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797478146,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs claimed",
-   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T11:42:14+00:00"
+ "updated": "2026-12-17T11:52:15+00:00"
 }
