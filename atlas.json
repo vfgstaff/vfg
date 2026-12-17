@@ -487,7 +487,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -553,6 +553,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "shroioa",
+     "user": "",
+     "role": "",
+     "display": "shroioa",
+     "discord": "ida."
     }
    ]
   },
@@ -1621,11 +1628,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "shroioa",
-   "display": "shroioa",
-   "discord": "ida."
-  },
-  {
    "name": "silentvetements",
    "display": "072",
    "discord": "reapwatusow072"
@@ -1762,6 +1764,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797537294,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: shroioa · Los Angeles Rams",
+   "body": "shroioa signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797536715,
    "date": "Dec 17",
@@ -2174,16 +2183,9 @@
    "type": "Demand",
    "title": "Demand: Shinybacon07907 · Los Angeles Rams",
    "body": "Shinybacon07907 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797513575,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: king12de2 · Arizona Cardinals",
-   "body": "king12de2 signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T19:45:21+00:00"
+ "updated": "2026-12-17T19:55:21+00:00"
 }
