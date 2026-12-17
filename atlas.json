@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -59,6 +59,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "king12de2",
+     "user": "",
+     "role": "",
+     "display": "DPTx2K_DDOT",
+     "discord": "ᵏᵃᶻᵉ 𓏵"
     }
    ]
   },
@@ -1315,11 +1322,6 @@
    "discord": "FATYY"
   },
   {
-   "name": "king12de2",
-   "display": "DPTx2K_DDOT",
-   "discord": "ᵏᵃᶻᵉ 𓏵"
-  },
-  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -1691,6 +1693,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797513575,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: king12de2 · Arizona Cardinals",
+   "body": "king12de2 signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797513285,
    "date": "Dec 17",
@@ -2103,16 +2112,9 @@
    "type": "Signing",
    "title": "Signing: 31M1RI · Los Angeles Rams",
    "body": "31M1RI signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797478286,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New York Jets disbanded",
-   "body": "The New York Jets franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:16:14+00:00"
+ "updated": "2026-12-17T13:20:14+00:00"
 }
