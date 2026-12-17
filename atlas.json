@@ -325,7 +325,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -370,6 +370,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "Bestwillwillpebblerwebblerbubuh"
     }
    ]
   },
@@ -1703,11 +1710,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vBestwill",
-   "display": "Bestwill",
-   "discord": "Bestwillwillpebblerwebblerbubuh"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1739,6 +1741,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797530260,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: vBestwill · Green Bay Packers",
+   "body": "vBestwill signed with the Green Bay Packers."
+  },
   {
    "ts": 1797530205,
    "date": "Dec 17",
@@ -2151,16 +2160,9 @@
    "type": "Signing",
    "title": "Signing: Kindfaze12 · Atlanta Falcons",
    "body": "Kindfaze12 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797482440,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: 6eekerr · Chicago Bears",
-   "body": "6eekerr signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:57:21+00:00"
+ "updated": "2026-12-17T17:59:21+00:00"
 }
