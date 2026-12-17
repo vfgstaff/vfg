@@ -192,7 +192,7 @@
      "user": "",
      "role": "",
      "display": "KeyjourPruitt Daddy",
-     "discord": "•_•"
+     "discord": "private pure love train"
     }
    ]
   },
@@ -540,7 +540,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -564,6 +564,13 @@
      "role": "",
      "display": "Ryy",
      "discord": "Ryy"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
     }
    ]
   }
@@ -1573,11 +1580,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tayyy0009",
-   "display": "Tay",
-   "discord": "Tay"
-  },
-  {
    "name": "ThatBoyHoddie",
    "display": "GTR_Hoodie",
    "discord": "GTR_Hoodie"
@@ -1699,6 +1701,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797516037,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Tayyy0009 · Pittsburgh Steelers",
+   "body": "Tayyy0009 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797515763,
    "date": "Dec 17",
@@ -2111,16 +2120,9 @@
    "type": "Signing",
    "title": "Signing: kaix27xfox · New Orleans Saints",
    "body": "kaix27xfox signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797478394,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Alphawolfgamer592 · New Orleans Saints",
-   "body": "Alphawolfgamer592 signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:56:14+00:00"
+ "updated": "2026-12-17T14:02:14+00:00"
 }
