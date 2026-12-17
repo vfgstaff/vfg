@@ -591,11 +591,25 @@
      "discord": "vrsz"
     },
     {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "GM",
+     "display": "wisn",
+     "discord": "rahbizzy"
+    },
+    {
      "name": "Ryryon98fps",
      "user": "",
      "role": "HC",
      "display": "Ryy",
      "discord": "Ryy"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "AC",
+     "display": "Drd1",
+     "discord": "vrsz"
     },
     {
      "name": "superanima2012",
@@ -610,20 +624,6 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "vrsz"
     }
    ]
   }
@@ -1743,6 +1743,20 @@
  ],
  "news": [
   {
+   "ts": 1797524741,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl was named Assistant Coach of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797524732,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: rxhlurx · Pittsburgh Steelers",
+   "body": "rxhlurx was named General Manager of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797524522,
    "date": "Dec 17",
    "type": "Promotion",
@@ -2147,23 +2161,9 @@
    "type": "Signing",
    "title": "Signing: DrD5p000 · Kansas City Chiefs",
    "body": "DrD5p000 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797479254,
-   "date": "Dec 16",
-   "type": "Promotion",
-   "title": "Promotion: armaanini · Houston Texans",
-   "body": "armaanini was named Head Coach of the Houston Texans."
-  },
-  {
-   "ts": 1797479123,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: rook · Green Bay Packers",
-   "body": "rook (rookvq) signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T16:25:21+00:00"
+ "updated": "2026-12-17T16:27:20+00:00"
 }
