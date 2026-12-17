@@ -46,7 +46,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -56,6 +56,13 @@
      "role": "FO",
      "display": "spray",
      "discord": "†"
+    },
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "",
+     "display": "alam",
+     "discord": "ali"
     }
    ]
   },
@@ -76,18 +83,18 @@
      "discord": "DeezyBreezyStillBrazy"
     },
     {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "HC",
+     "display": "creed",
+     "discord": "tee"
+    },
+    {
      "name": "king2exclus1ve",
      "user": "",
      "role": "",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
     },
     {
      "name": "Dudes_DaGoat72",
@@ -182,7 +189,7 @@
    "color": "#E31837",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -199,6 +206,13 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -1539,11 +1553,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1592,14 +1601,30 @@
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
-  },
-  {
-   "name": "zupmuk",
-   "display": "alam",
-   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1797478805,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: zupmuk · Atlanta Falcons",
+   "body": "zupmuk signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797478776,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Kansas City Chiefs",
+   "body": "wasoofs signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797478749,
+   "date": "Dec 16",
+   "type": "Promotion",
+   "title": "Promotion: FreezeMud · Chicago Bears",
+   "body": "FreezeMud was named Head Coach of the Chicago Bears."
+  },
   {
    "ts": 1797478663,
    "date": "Dec 16",
@@ -1998,30 +2023,9 @@
    "type": "Franchise",
    "title": "Miami Dolphins disbanded",
    "body": "The Miami Dolphins franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Los Angeles Rams disbanded",
-   "body": "The Los Angeles Rams franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Los Angeles Chargers disbanded",
-   "body": "The Los Angeles Chargers franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Las Vegas Raiders disbanded",
-   "body": "The Las Vegas Raiders franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:38:14+00:00"
+ "updated": "2026-12-17T03:40:14+00:00"
 }
