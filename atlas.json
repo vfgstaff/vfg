@@ -1730,6 +1730,13 @@
  ],
  "news": [
   {
+   "ts": 1797525438,
+   "date": "Dec 17",
+   "type": "Suspension",
+   "title": "Suspension: thugfcts",
+   "body": "thugfcts was suspended indefinitely."
+  },
+  {
    "ts": 1797524993,
    "date": "Dec 17",
    "type": "Demand",
@@ -2141,16 +2148,9 @@
    "type": "Signing",
    "title": "Signing: prevested · Kansas City Chiefs",
    "body": "prevested signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797479543,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T16:31:21+00:00"
+ "updated": "2026-12-17T16:37:21+00:00"
 }
