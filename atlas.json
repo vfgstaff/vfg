@@ -325,7 +325,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -363,6 +363,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -584,13 +591,6 @@
      "discord": "vrsz"
     },
     {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "HC",
-     "display": "Ryy",
-     "discord": "Ryy"
-    },
-    {
      "name": "Idotsfrl",
      "user": "",
      "role": "AC",
@@ -610,6 +610,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "Therealfattah6",
+     "user": "",
+     "role": "",
+     "display": "Greatpower",
+     "discord": "greatpower"
     }
    ]
   }
@@ -1059,11 +1066,6 @@
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
-  },
-  {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
   },
   {
    "name": "Acetocool671",
@@ -1531,6 +1533,11 @@
    "discord": "rahbizzy"
   },
   {
+   "name": "Ryryon98fps",
+   "display": "Ryy",
+   "discord": "Ryy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1619,11 +1626,6 @@
    "name": "ThebignoobofPVP",
    "display": "isellyourpasses",
    "discord": "wbubby."
-  },
-  {
-   "name": "Therealfattah6",
-   "display": "Greatpower",
-   "discord": "greatpower"
   },
   {
    "name": "Thizzboy9",
@@ -1727,6 +1729,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797527349,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797527339,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Therealfattah6 · Pittsburgh Steelers",
+   "body": "Therealfattah6 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797527198,
    "date": "Dec 17",
@@ -2132,23 +2148,9 @@
    "type": "Signing",
    "title": "Signing: realaimbxtter · Arizona Cardinals",
    "body": "realaimbxtter signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797480220,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: fakez_2x · Atlanta Falcons",
-   "body": "fakez_2x signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797480170,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: snaples · Green Bay Packers",
-   "body": "snaples signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:07:21+00:00"
+ "updated": "2026-12-17T17:09:21+00:00"
 }
