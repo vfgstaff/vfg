@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -161,6 +161,13 @@
      "role": "",
      "display": "St Breezy",
      "discord": "St Breezy"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
     }
    ]
   },
@@ -1356,11 +1363,6 @@
    "discord": "Nova"
   },
   {
-   "name": "Diztancedd",
-   "display": "NOVA",
-   "discord": "ᴰᶻ"
-  },
-  {
    "name": "DPT_Z34",
    "display": "DPT_Z34",
    "discord": "jayMzee"
@@ -1762,6 +1764,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797549781,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797548879,
    "date": "Dec 17",
@@ -2174,16 +2183,9 @@
    "type": "Promotion",
    "title": "Promotion: Shinybacon07907 · Los Angeles Rams",
    "body": "Shinybacon07907 was named General Manager of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797521403,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: loc_kk · Houston Texans",
-   "body": "loc_kk signed with the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T23:10:36+00:00"
+ "updated": "2026-12-17T23:24:36+00:00"
 }
