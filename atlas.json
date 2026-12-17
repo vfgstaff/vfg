@@ -432,7 +432,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -491,6 +491,13 @@
      "role": "",
      "display": "anti",
      "discord": "anti"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Looping"
     }
    ]
   },
@@ -1133,11 +1140,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "deadlywombat4",
-   "display": "Trellypoo",
-   "discord": "Looping"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1680,6 +1682,13 @@
  ],
  "news": [
   {
+   "ts": 1797497753,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · New Orleans Saints",
+   "body": "deadlywombat4 signed with the New Orleans Saints."
+  },
+  {
    "ts": 1797486780,
    "date": "Dec 16",
    "type": "Signing",
@@ -2091,16 +2100,9 @@
    "type": "Franchise",
    "title": "Houston Texans claimed",
    "body": "Tj_QB4life is the new Franchise Owner of the Houston Texans."
-  },
-  {
-   "ts": 1797478123,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Green Bay Packers claimed",
-   "body": "flooduh is the new Franchise Owner of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T08:30:14+00:00"
+ "updated": "2026-12-17T08:56:14+00:00"
 }
