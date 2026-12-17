@@ -382,7 +382,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -406,6 +406,13 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "90cent"
     }
    ]
   },
@@ -1480,11 +1487,6 @@
    "discord": "†BUGG†"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "90cent"
-  },
-  {
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
@@ -1681,6 +1683,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797503827,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Los Angeles Rams",
+   "body": "Shinybacon07907 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797497753,
    "date": "Dec 17",
@@ -2093,16 +2102,9 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs claimed",
    "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797478134,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Houston Texans claimed",
-   "body": "Tj_QB4life is the new Franchise Owner of the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T10:32:14+00:00"
+ "updated": "2026-12-17T10:38:14+00:00"
 }
