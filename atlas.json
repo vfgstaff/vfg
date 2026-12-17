@@ -203,7 +203,7 @@
    "color": "#E31837",
    "owner": "Awesome635635",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -227,6 +227,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     }
    ]
   },
@@ -1034,11 +1041,6 @@
    "discord": "jayMzee"
   },
   {
-   "name": "DrD5p000",
-   "display": "DrD5p000",
-   "discord": "DrD5p000"
-  },
-  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -1616,6 +1618,13 @@
  ],
  "news": [
   {
+   "ts": 1797479328,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · Kansas City Chiefs",
+   "body": "DrD5p000 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797479254,
    "date": "Dec 16",
    "type": "Promotion",
@@ -2027,16 +2036,9 @@
    "type": "Franchise",
    "title": "Pittsburgh Steelers disbanded",
    "body": "The Pittsburgh Steelers franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Philadelphia Eagles disbanded",
-   "body": "The Philadelphia Eagles franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:48:14+00:00"
+ "updated": "2026-12-17T03:50:14+00:00"
 }
