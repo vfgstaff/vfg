@@ -228,7 +228,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -238,13 +238,6 @@
      "role": "FO",
      "display": "Mrcolor3",
      "discord": "Tappz"
-    },
-    {
-     "name": "anti_warp",
-     "user": "",
-     "role": "",
-     "display": "anti",
-     "discord": "anti"
     },
     {
      "name": "31M1RI",
@@ -278,7 +271,7 @@
    "color": "#D3BC8D",
    "owner": "ayzum",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -323,6 +316,13 @@
      "role": "",
      "display": "pack",
      "discord": "pack"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
     }
    ]
   },
@@ -845,9 +845,9 @@
    "discord": "DtB"
   },
   {
-   "name": "armaanini",
-   "display": "armaanini",
-   "discord": "armaanini"
+   "name": "anti_warp",
+   "display": "anti",
+   "discord": "anti"
   },
   {
    "name": "aro_real3",
@@ -1607,6 +1607,20 @@
  ],
  "news": [
   {
+   "ts": 1797479012,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: armaanini · New Orleans Saints",
+   "body": "armaanini signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1797478938,
+   "date": "Dec 16",
+   "type": "Demand",
+   "title": "Demand: anti_warp · Los Angeles Rams",
+   "body": "anti_warp demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1797478821,
    "date": "Dec 16",
    "type": "Signing",
@@ -2011,23 +2025,9 @@
    "type": "Franchise",
    "title": "New Orleans Saints disbanded",
    "body": "The New Orleans Saints franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "New England Patriots disbanded",
-   "body": "The New England Patriots franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Minnesota Vikings disbanded",
-   "body": "The Minnesota Vikings franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:42:14+00:00"
+ "updated": "2026-12-17T03:44:15+00:00"
 }
