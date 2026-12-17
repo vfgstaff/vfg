@@ -480,7 +480,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -532,13 +532,6 @@
      "role": "",
      "display": "Sin",
      "discord": "FATYY"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
     },
     {
      "name": "shroioa",
@@ -1188,6 +1181,11 @@
    "discord": "🇨🇱ャ"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1760,6 +1758,13 @@
  ],
  "news": [
   {
+   "ts": 1797547237,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · Los Angeles Rams",
+   "body": "Ahmed_Alt17 was released by the Los Angeles Rams."
+  },
+  {
    "ts": 1797546916,
    "date": "Dec 17",
    "type": "Signing",
@@ -2171,16 +2176,9 @@
    "type": "Release",
    "title": "Release: loc_kk · Pittsburgh Steelers",
    "body": "loc_kk was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797520086,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: loc_kk · Pittsburgh Steelers",
-   "body": "loc_kk signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T22:36:36+00:00"
+ "updated": "2026-12-17T22:42:36+00:00"
 }
