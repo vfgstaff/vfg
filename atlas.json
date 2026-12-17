@@ -1732,6 +1732,20 @@
  ],
  "news": [
   {
+   "ts": 1797528140,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps demanded out of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797528108,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797527988,
    "date": "Dec 17",
    "type": "Demand",
@@ -2136,23 +2150,9 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs claimed",
    "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797480705,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Tripgeekkee · Chicago Bears",
-   "body": "Tripgeekkee signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797480659,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: destrxyrxd · Arizona Cardinals",
-   "body": "destrxyrxd signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:21:21+00:00"
+ "updated": "2026-12-17T17:23:21+00:00"
 }
