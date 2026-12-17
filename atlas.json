@@ -325,7 +325,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -363,13 +363,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "vBestwill",
@@ -512,7 +505,7 @@
    "color": "#0B2265",
    "owner": "ayzum",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -571,13 +564,6 @@
      "role": "",
      "display": "anti",
      "discord": "anti"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Looping"
     },
     {
      "name": "Colipba",
@@ -1110,6 +1096,11 @@
    "discord": "Flynn"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1283,6 +1274,11 @@
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
+  },
+  {
+   "name": "deadlywombat4",
+   "display": "Trellypoo",
+   "discord": "Looping"
   },
   {
    "name": "Desiredbottega",
@@ -1742,6 +1738,20 @@
  ],
  "news": [
   {
+   "ts": 1797530394,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: deadlywombat4 · New York Giants",
+   "body": "deadlywombat4 was released by the New York Giants."
+  },
+  {
+   "ts": 1797530366,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: 850hitem · Green Bay Packers",
+   "body": "850hitem was released by the Green Bay Packers."
+  },
+  {
    "ts": 1797530260,
    "date": "Dec 17",
    "type": "Signing",
@@ -2146,23 +2156,9 @@
    "type": "Signing",
    "title": "Signing: Red123true · Atlanta Falcons",
    "body": "Red123true signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797484058,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Atlanta Falcons",
-   "body": "Astro3goat signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797484046,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: Kindfaze12 · Atlanta Falcons",
-   "body": "Kindfaze12 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T17:59:21+00:00"
+ "updated": "2026-12-17T18:01:21+00:00"
 }
