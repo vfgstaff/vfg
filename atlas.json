@@ -540,7 +540,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -557,6 +557,13 @@
      "role": "",
      "display": "Desire",
      "discord": "Desire 🎸"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   }
@@ -1486,11 +1493,6 @@
    "discord": "rahbizzy"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1697,6 +1699,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797515763,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797514314,
    "date": "Dec 17",
@@ -2109,16 +2118,9 @@
    "type": "Signing",
    "title": "Signing: Alphawolfgamer592 · New Orleans Saints",
    "body": "Alphawolfgamer592 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797478354,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · New Orleans Saints",
-   "body": "geek_67676767 signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T13:46:15+00:00"
+ "updated": "2026-12-17T13:56:14+00:00"
 }
