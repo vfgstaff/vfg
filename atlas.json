@@ -74,7 +74,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "Miles",
      "discord": "Ron stoofs"
+    },
+    {
+     "name": "Red123true",
+     "user": "",
+     "role": "",
+     "display": "RED",
+     "discord": "buzzball"
     }
    ]
   },
@@ -1415,11 +1422,6 @@
    "discord": "hihl"
   },
   {
-   "name": "Red123true",
-   "display": "RED",
-   "discord": "buzzball"
-  },
-  {
    "name": "RiftMaxPanda2009",
    "display": "justleavegng",
    "discord": "EuSla"
@@ -1661,6 +1663,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797485223,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Red123true · Atlanta Falcons",
+   "body": "Red123true signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797484058,
    "date": "Dec 16",
@@ -2073,16 +2082,9 @@
    "type": "Franchise",
    "title": "Cincinnati Bengals claimed",
    "body": "thefatalcena is the new Franchise Owner of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1797478087,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Chicago Bears claimed",
-   "body": "MundoAlex08 is the new Franchise Owner of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T05:14:14+00:00"
+ "updated": "2026-12-17T05:28:14+00:00"
 }
