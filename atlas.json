@@ -223,7 +223,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -247,6 +247,13 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -907,11 +914,6 @@
    "name": "6eekerr",
    "display": "6eekerr",
    "discord": "6eeker"
-  },
-  {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
   },
   {
    "name": "Acetocool671",
@@ -1656,6 +1658,13 @@
  ],
  "news": [
   {
+   "ts": 1797482074,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Green Bay Packers",
+   "body": "850hitem signed with the Green Bay Packers."
+  },
+  {
    "ts": 1797481978,
    "date": "Dec 16",
    "type": "Signing",
@@ -2067,16 +2076,9 @@
    "type": "Franchise",
    "title": "Arizona Cardinals claimed",
    "body": "xcalliussss is the new Franchise Owner of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Release",
-   "title": "Release: hiiiii074 · Atlanta Falcons",
-   "body": "hiiiii074 was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:34:14+00:00"
+ "updated": "2026-12-17T04:36:14+00:00"
 }
