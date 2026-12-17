@@ -261,7 +261,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -327,13 +327,6 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
-    },
-    {
-     "name": "2fast4_uinabmw",
-     "user": "",
-     "role": "",
-     "display": "Blizzxrd_wr",
-     "discord": "Blizzxrd"
     }
    ]
   },
@@ -1148,6 +1141,11 @@
    "discord": "konjure"
   },
   {
+   "name": "2fast4_uinabmw",
+   "display": "Blizzxrd_wr",
+   "discord": "Blizzxrd"
+  },
+  {
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
@@ -1760,6 +1758,13 @@
  ],
  "news": [
   {
+   "ts": 1797546419,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: 2fast4_uinabmw · Chicago Bears",
+   "body": "2fast4_uinabmw was released by the Chicago Bears."
+  },
+  {
    "ts": 1797543978,
    "date": "Dec 17",
    "type": "Signing",
@@ -2171,16 +2176,9 @@
    "type": "Signing",
    "title": "Signing: hrzu · Kansas City Chiefs",
    "body": "hrzu signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797518523,
-   "date": "Dec 17",
-   "type": "Franchise",
-   "title": "Baltimore Ravens claimed",
-   "body": "xXGamingwitAustinXx is the new Franchise Owner of the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T22:00:36+00:00"
+ "updated": "2026-12-17T22:28:36+00:00"
 }
