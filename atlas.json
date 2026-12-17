@@ -1,103 +1,7 @@
 {
- "season": 1,
+ "season": 2,
  "series_note": "",
- "teams": [
-  {
-   "name": "Atlanta Falcons",
-   "color": "#A71930",
-   "owner": "zupmuk",
-   "user": "",
-   "roster": 12,
-   "w": 7,
-   "l": 1,
-   "players": [
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "FO",
-     "display": "alam",
-     "discord": "ali"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "HC",
-     "display": "wasef",
-     "discord": "wasef"
-    },
-    {
-     "name": "fwly",
-     "user": "",
-     "role": "",
-     "display": "zenko",
-     "discord": "zenko"
-    },
-    {
-     "name": "zerofearzzz7",
-     "user": "",
-     "role": "",
-     "display": "jgkdfapwpqzz",
-     "discord": "apolo"
-    },
-    {
-     "name": "fakez_2x",
-     "user": "",
-     "role": "",
-     "display": "fakez",
-     "discord": "f"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "",
-     "display": "mirmir",
-     "discord": "mir"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Ron stoofs"
-    },
-    {
-     "name": "Diztancedd",
-     "user": "",
-     "role": "",
-     "display": "NOVA",
-     "discord": "ᴰᶻ"
-    },
-    {
-     "name": "Kindfaze12",
-     "user": "",
-     "role": "",
-     "display": "mega",
-     "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
-    },
-    {
-     "name": "Red123true",
-     "user": "",
-     "role": "",
-     "display": "RED",
-     "discord": "buzzball"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
-    }
-   ]
-  }
- ],
+ "teams": [],
  "games": [
   {
    "id": 1,
@@ -478,49 +382,7 @@
    "hs": 0
   }
  ],
- "playoffs": {
-  "seeds": [
-   "Las Vegas Raiders",
-   "Atlanta Falcons",
-   "Philadelphia Eagles",
-   "Indianapolis Colts",
-   "Dallas Cowboys",
-   "Tampa Bay Buccaneers"
-  ],
-  "champion": "",
-  "games": [
-   {
-    "id": 77,
-    "week": 90,
-    "date": "Dec 14 · 8:00 PM CT",
-    "away": "Dallas Cowboys",
-    "home": "Philadelphia Eagles",
-    "as": 47,
-    "hs": 48,
-    "po": 1
-   },
-   {
-    "id": 78,
-    "week": 90,
-    "date": "By Dec 16",
-    "away": "Tampa Bay Buccaneers",
-    "home": "Indianapolis Colts",
-    "as": 0,
-    "hs": 1,
-    "po": 1
-   },
-   {
-    "id": 82,
-    "week": 92,
-    "date": "By Dec 18",
-    "away": "Atlanta Falcons",
-    "home": "Las Vegas Raiders",
-    "as": "",
-    "hs": "",
-    "po": 3
-   }
-  ]
- },
+ "playoffs": null,
  "hall_of_fame": [],
  "contracts": [],
  "free_agents": [
@@ -663,6 +525,11 @@
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
+  },
+  {
+   "name": "Astro3goat",
+   "display": "Miles",
+   "discord": "Ron stoofs"
   },
   {
    "name": "autoheaIerzz",
@@ -835,6 +702,11 @@
    "discord": "Nova"
   },
   {
+   "name": "Diztancedd",
+   "display": "NOVA",
+   "discord": "ᴰᶻ"
+  },
+  {
    "name": "DPT_Z34",
    "display": "DPT_Z34",
    "discord": "jayMzee"
@@ -895,6 +767,11 @@
    "discord": "⃟"
   },
   {
+   "name": "fakez_2x",
+   "display": "fakez",
+   "discord": "f"
+  },
+  {
    "name": "flooduh",
    "display": "will",
    "discord": "flood"
@@ -903,6 +780,11 @@
    "name": "FreezeMud",
    "display": "creed",
    "discord": "tee"
+  },
+  {
+   "name": "fwly",
+   "display": "zenko",
+   "discord": "zenko"
   },
   {
    "name": "Fygo",
@@ -938,6 +820,11 @@
    "name": "HallowVengeance",
    "display": "LateNightInCali",
    "discord": "Vengeance"
+  },
+  {
+   "name": "hiiiii074",
+   "display": "Glo DK",
+   "discord": "DK"
   },
   {
    "name": "hrzu",
@@ -1008,6 +895,11 @@
    "name": "kennethyodiel",
    "display": "K3NNETH",
    "discord": "K3nneth"
+  },
+  {
+   "name": "Kindfaze12",
+   "display": "mega",
+   "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
   },
   {
    "name": "king12de2",
@@ -1210,6 +1102,11 @@
    "discord": "silver"
   },
   {
+   "name": "Red123true",
+   "display": "RED",
+   "discord": "buzzball"
+  },
+  {
    "name": "RiftMaxPanda2009",
    "display": "justleavegng",
    "discord": "EuSla"
@@ -1218,6 +1115,11 @@
    "name": "Rob_thundercat",
    "display": "wsper",
    "discord": "wsper (2015 is not when i born)"
+  },
+  {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
   },
   {
    "name": "Ryryon98fps",
@@ -1308,6 +1210,11 @@
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
+  },
+  {
+   "name": "Tappzzzzzzz",
+   "display": "Mrcolor3",
+   "discord": "Tappz"
   },
   {
    "name": "Tayyy0009",
@@ -1415,6 +1322,11 @@
    "discord": "Bestwillwillpebblerwebblerbubuh"
   },
   {
+   "name": "veMir",
+   "display": "mirmir",
+   "discord": "mir"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1423,6 +1335,11 @@
    "name": "vTether",
    "display": "drk",
    "discord": "Sorryforyourloss"
+  },
+  {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
   },
   {
    "name": "we_lovebaconzz",
@@ -1478,9 +1395,320 @@
    "name": "Zazbug59",
    "display": "Void",
    "discord": "Void"
+  },
+  {
+   "name": "zerofearzzz7",
+   "display": "jgkdfapwpqzz",
+   "discord": "apolo"
+  },
+  {
+   "name": "zupmuk",
+   "display": "alam",
+   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: hiiiii074 · Atlanta Falcons",
+   "body": "hiiiii074 was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: rxhlurx · Atlanta Falcons",
+   "body": "rxhlurx was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Red123true · Atlanta Falcons",
+   "body": "Red123true was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Kindfaze12 · Atlanta Falcons",
+   "body": "Kindfaze12 was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: Astro3goat · Atlanta Falcons",
+   "body": "Astro3goat was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: veMir · Atlanta Falcons",
+   "body": "veMir was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: fakez_2x · Atlanta Falcons",
+   "body": "fakez_2x was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: wasoofs · Atlanta Falcons",
+   "body": "wasoofs was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: zerofearzzz7 · Atlanta Falcons",
+   "body": "zerofearzzz7 was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Release",
+   "title": "Release: fwly · Atlanta Falcons",
+   "body": "fwly was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Washington Commanders disbanded",
+   "body": "The Washington Commanders franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Tennessee Titans disbanded",
+   "body": "The Tennessee Titans franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Tampa Bay Buccaneers disbanded",
+   "body": "The Tampa Bay Buccaneers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Seattle Seahawks disbanded",
+   "body": "The Seattle Seahawks franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "San Francisco 49ers disbanded",
+   "body": "The San Francisco 49ers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers disbanded",
+   "body": "The Pittsburgh Steelers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Philadelphia Eagles disbanded",
+   "body": "The Philadelphia Eagles franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New York Jets disbanded",
+   "body": "The New York Jets franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New York Giants disbanded",
+   "body": "The New York Giants franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New Orleans Saints disbanded",
+   "body": "The New Orleans Saints franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New England Patriots disbanded",
+   "body": "The New England Patriots franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Minnesota Vikings disbanded",
+   "body": "The Minnesota Vikings franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Miami Dolphins disbanded",
+   "body": "The Miami Dolphins franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Los Angeles Rams disbanded",
+   "body": "The Los Angeles Rams franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Los Angeles Chargers disbanded",
+   "body": "The Los Angeles Chargers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders disbanded",
+   "body": "The Las Vegas Raiders franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs disbanded",
+   "body": "The Kansas City Chiefs franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Jacksonville Jaguars disbanded",
+   "body": "The Jacksonville Jaguars franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Indianapolis Colts disbanded",
+   "body": "The Indianapolis Colts franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Houston Texans disbanded",
+   "body": "The Houston Texans franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Green Bay Packers disbanded",
+   "body": "The Green Bay Packers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Detroit Lions disbanded",
+   "body": "The Detroit Lions franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Denver Broncos disbanded",
+   "body": "The Denver Broncos franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Dallas Cowboys disbanded",
+   "body": "The Dallas Cowboys franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Cleveland Browns disbanded",
+   "body": "The Cleveland Browns franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals disbanded",
+   "body": "The Cincinnati Bengals franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Chicago Bears disbanded",
+   "body": "The Chicago Bears franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Carolina Panthers disbanded",
+   "body": "The Carolina Panthers franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Buffalo Bills disbanded",
+   "body": "The Buffalo Bills franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Baltimore Ravens disbanded",
+   "body": "The Baltimore Ravens franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Atlanta Falcons disbanded",
+   "body": "The Atlanta Falcons franchise was disbanded."
+  },
+  {
+   "ts": 1797477827,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Arizona Cardinals disbanded",
+   "body": "The Arizona Cardinals franchise was disbanded."
+  },
   {
    "ts": 1797477105,
    "date": "Dec 16",
@@ -1599,310 +1827,9 @@
    "type": "Release",
    "title": "Release: Deadgoofys9 · Philadelphia Eagles",
    "body": "Deadgoofys9 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: Mrcolor33 · Philadelphia Eagles",
-   "body": "Mrcolor33 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: BibiYahu271thousand · Philadelphia Eagles",
-   "body": "BibiYahu271thousand was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: Lolprinceandking · Philadelphia Eagles",
-   "body": "Lolprinceandking was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: kennethyodiel · Philadelphia Eagles",
-   "body": "kennethyodiel was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Release",
-   "title": "Release: yoboicurry1 · Philadelphia Eagles",
-   "body": "yoboicurry1 was released by the Philadelphia Eagles."
-  },
-  {
-   "ts": 1797389557,
-   "date": "Dec 15",
-   "type": "Franchise",
-   "title": "Philadelphia Eagles disbanded",
-   "body": "The Philadelphia Eagles franchise was disbanded."
-  },
-  {
-   "ts": 1797304466,
-   "date": "Dec 14",
-   "type": "Franchise",
-   "title": "Dallas Cowboys disbanded",
-   "body": "The Dallas Cowboys franchise was disbanded."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Wifebxater · Dallas Cowboys",
-   "body": "Wifebxater was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: EnvyLuxxx · Dallas Cowboys",
-   "body": "EnvyLuxxx was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: king2exclus1ve · Dallas Cowboys",
-   "body": "king2exclus1ve was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · Dallas Cowboys",
-   "body": "Ahmed_Alt17 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Elijahfanspys2 · Dallas Cowboys",
-   "body": "Elijahfanspys2 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Shinybacon07907 · Dallas Cowboys",
-   "body": "Shinybacon07907 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Pledgia · Dallas Cowboys",
-   "body": "Pledgia was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: realaimbxtter · Dallas Cowboys",
-   "body": "realaimbxtter was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: 06220511 · Dallas Cowboys",
-   "body": "06220511 was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: 850hitem · Dallas Cowboys",
-   "body": "850hitem was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Tappzzzzzzz · Dallas Cowboys",
-   "body": "Tappzzzzzzz was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1797304459,
-   "date": "Dec 14",
-   "type": "Franchise",
-   "title": "Dallas Cowboys disbanded",
-   "body": "The Dallas Cowboys franchise was disbanded."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Lilbaby2003 · Indianapolis Colts",
-   "body": "Lilbaby2003 was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Zazbug59 · Indianapolis Colts",
-   "body": "Zazbug59 was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Kingkrusher06 · Indianapolis Colts",
-   "body": "Kingkrusher06 was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: 123Dontmindme12 · Indianapolis Colts",
-   "body": "123Dontmindme12 was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: kaix27xfox · Indianapolis Colts",
-   "body": "kaix27xfox was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: PentUpSorrow · Indianapolis Colts",
-   "body": "PentUpSorrow was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: urcasualplayer0 · Indianapolis Colts",
-   "body": "urcasualplayer0 was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: Rob_thundercat · Indianapolis Colts",
-   "body": "Rob_thundercat was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: anti_warp · Indianapolis Colts",
-   "body": "anti_warp was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: TheTrollageBoy · Indianapolis Colts",
-   "body": "TheTrollageBoy was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Release",
-   "title": "Release: armaanini · Indianapolis Colts",
-   "body": "armaanini was released by the Indianapolis Colts."
-  },
-  {
-   "ts": 1797304145,
-   "date": "Dec 14",
-   "type": "Franchise",
-   "title": "Indianapolis Colts disbanded",
-   "body": "The Indianapolis Colts franchise was disbanded."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Idotsfrl · Tampa Bay Buccaneers",
-   "body": "Idotsfrl was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: deadlywombat4 · Tampa Bay Buccaneers",
-   "body": "deadlywombat4 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: superanima2012 · Tampa Bay Buccaneers",
-   "body": "superanima2012 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: FreezeMud · Tampa Bay Buccaneers",
-   "body": "FreezeMud was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Ryryon98fps · Tampa Bay Buccaneers",
-   "body": "Ryryon98fps was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: geek_67676767 · Tampa Bay Buccaneers",
-   "body": "geek_67676767 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: lukas1209765 · Tampa Bay Buccaneers",
-   "body": "lukas1209765 was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Tranxction · Tampa Bay Buccaneers",
-   "body": "Tranxction was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: Tripgeekkee · Tampa Bay Buccaneers",
-   "body": "Tripgeekkee was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Release",
-   "title": "Release: 31M1RI · Tampa Bay Buccaneers",
-   "body": "31M1RI was released by the Tampa Bay Buccaneers."
-  },
-  {
-   "ts": 1797215462,
-   "date": "Dec 13",
-   "type": "Franchise",
-   "title": "Tampa Bay Buccaneers disbanded",
-   "body": "The Tampa Bay Buccaneers franchise was disbanded."
-  },
-  {
-   "ts": 1797211564,
-   "date": "Dec 13",
-   "type": "Signing",
-   "title": "Signing: Lilbaby2003 · Indianapolis Colts",
-   "body": "Lilbaby2003 signed with the Indianapolis Colts."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-17T03:22:15+00:00"
+ "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
+ "updated": "2026-12-17T03:24:14+00:00"
 }
