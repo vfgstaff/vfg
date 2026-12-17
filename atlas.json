@@ -227,10 +227,10 @@
      "discord": "DK"
     },
     {
-     "name": "truk",
-     "user": "trukanator",
+     "name": "ysrs",
+     "user": "",
      "role": "",
-     "display": "",
+     "display": "ysrs",
      "discord": "truk"
     }
    ]
@@ -1765,8 +1765,8 @@
    "ts": 1797532312,
    "date": "Dec 17",
    "type": "Signing",
-   "title": "Signing: truk · Carolina Panthers",
-   "body": "truk (trukanator) signed with the Carolina Panthers."
+   "title": "Signing: ysrs · Carolina Panthers",
+   "body": "ysrs signed with the Carolina Panthers."
   },
   {
    "ts": 1797532045,
@@ -2177,5 +2177,5 @@
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:33:20+00:00"
+ "updated": "2026-12-17T18:37:21+00:00"
 }
