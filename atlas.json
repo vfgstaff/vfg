@@ -459,7 +459,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -511,6 +511,13 @@
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
+    },
+    {
+     "name": "cuzofzeik",
+     "user": "",
+     "role": "",
+     "display": "Noble_Mrstewey1236",
+     "discord": "Mrstewey1236"
     }
    ]
   },
@@ -1275,11 +1282,6 @@
    "discord": "Freebim"
   },
   {
-   "name": "cuzofzeik",
-   "display": "Noble_Mrstewey1236",
-   "discord": "Mrstewey1236"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1742,6 +1744,13 @@
  ],
  "news": [
   {
+   "ts": 1797531375,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: cuzofzeik · Los Angeles Rams",
+   "body": "cuzofzeik signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1797530939,
    "date": "Dec 17",
    "type": "Signing",
@@ -2153,16 +2162,9 @@
    "type": "Signing",
    "title": "Signing: Colipba · New Orleans Saints",
    "body": "Colipba signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797503827,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Shinybacon07907 · Los Angeles Rams",
-   "body": "Shinybacon07907 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:09:21+00:00"
+ "updated": "2026-12-17T18:17:20+00:00"
 }
