@@ -371,7 +371,7 @@
    "color": "#03202F",
    "owner": "ayzum",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -444,6 +444,13 @@
      "role": "",
      "display": "",
      "discord": "Colipba"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "lOck"
     }
    ]
   },
@@ -1400,11 +1407,6 @@
    "discord": "†𝓩𝓸𝓷𝓮𝓧†"
   },
   {
-   "name": "loc_kk",
-   "display": "loCK",
-   "discord": "lOck"
-  },
-  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -1711,6 +1713,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797521403,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: loc_kk · Houston Texans",
+   "body": "loc_kk signed with the Houston Texans."
+  },
   {
    "ts": 1797520258,
    "date": "Dec 17",
@@ -2123,16 +2132,9 @@
    "type": "Signing",
    "title": "Signing: zupmuk · Atlanta Falcons",
    "body": "zupmuk signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797478776,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Kansas City Chiefs",
-   "body": "wasoofs signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T15:20:14+00:00"
+ "updated": "2026-12-17T15:30:14+00:00"
 }
