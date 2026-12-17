@@ -102,7 +102,7 @@
    "color": "#A5ACAF",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 7,
    "l": 1,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": "",
+     "display": "snaples",
+     "discord": "vajy"
     }
    ]
   }
@@ -1930,5 +1937,5 @@
  ],
  "stream": null,
  "api": "https://audience-focus-beijing-ride.trycloudflare.com",
- "updated": "2026-12-17T00:40:53+00:00"
+ "updated": "2026-12-17T00:50:53+00:00"
 }
