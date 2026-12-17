@@ -161,10 +161,10 @@
     },
     {
      "name": "reekz",
-     "user": "actualreekz",
+     "user": "reekzlurkin",
      "role": "GM",
      "display": "",
-     "discord": "reekz"
+     "discord": "reekzlurkin"
     },
     {
      "name": "FreezeMud",
@@ -1902,7 +1902,7 @@
    "date": "Dec 16",
    "type": "Signing",
    "title": "Signing: reekz · Chicago Bears",
-   "body": "reekz (actualreekz) signed with the Chicago Bears."
+   "body": "reekz (reekzlurkin) signed with the Chicago Bears."
   },
   {
    "ts": 1797479328,
@@ -2124,5 +2124,5 @@
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T12:28:14+00:00"
+ "updated": "2026-12-17T12:38:14+00:00"
 }
