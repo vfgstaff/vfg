@@ -127,7 +127,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -179,6 +179,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "6eekerr",
+     "user": "",
+     "role": "",
+     "display": "6eekerr",
+     "discord": "6eeker"
     }
    ]
   },
@@ -911,11 +918,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "6eekerr",
-   "display": "6eekerr",
-   "discord": "6eeker"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1288,7 +1290,7 @@
   {
    "name": "LethalHasJoined",
    "display": "amr",
-   "discord": "12/16"
+   "discord": "amr"
   },
   {
    "name": "LettuceDealer13",
@@ -1657,6 +1659,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797482440,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: 6eekerr · Chicago Bears",
+   "body": "6eekerr signed with the Chicago Bears."
+  },
   {
    "ts": 1797482074,
    "date": "Dec 16",
@@ -2069,16 +2078,9 @@
    "type": "Franchise",
    "title": "Atlanta Falcons claimed",
    "body": "Missingspray is the new Franchise Owner of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797478048,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Arizona Cardinals claimed",
-   "body": "xcalliussss is the new Franchise Owner of the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T04:36:14+00:00"
+ "updated": "2026-12-17T04:42:14+00:00"
 }
