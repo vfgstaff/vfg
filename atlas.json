@@ -494,7 +494,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -567,6 +567,13 @@
      "role": "",
      "display": "shroioa",
      "discord": "ida."
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "",
+     "display": "the booler",
+     "discord": "barney"
     }
    ]
   },
@@ -1363,11 +1370,6 @@
    "discord": "Ego"
   },
   {
-   "name": "Eli6is",
-   "display": "the booler",
-   "discord": "barney"
-  },
-  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -1764,6 +1766,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797542017,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Los Angeles Rams",
+   "body": "Eli6is signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797541910,
    "date": "Dec 17",
@@ -2176,16 +2185,9 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · Los Angeles Rams",
    "body": "Shinybacon07907 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797513917,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Txulps · Green Bay Packers",
-   "body": "Txulps signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-17T21:12:36+00:00"
+ "updated": "2026-12-17T21:14:36+00:00"
 }
