@@ -251,7 +251,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -282,6 +282,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "thugfcts",
+     "user": "",
+     "role": "",
+     "display": "thugfcts",
+     "discord": "Lefupajames"
     }
    ]
   },
@@ -1547,11 +1554,6 @@
    "discord": "Thizzinfu"
   },
   {
-   "name": "thugfcts",
-   "display": "thugfcts",
-   "discord": "Lefupajames"
-  },
-  {
    "name": "TOGOODLB",
    "display": "coldhxrted",
    "discord": "Coldhearted🥶🥶"
@@ -1663,6 +1665,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797485806,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: thugfcts · Green Bay Packers",
+   "body": "thugfcts signed with the Green Bay Packers."
+  },
   {
    "ts": 1797485223,
    "date": "Dec 16",
@@ -2075,16 +2084,9 @@
    "type": "Franchise",
    "title": "Denver Broncos claimed",
    "body": "47stars is the new Franchise Owner of the Denver Broncos."
-  },
-  {
-   "ts": 1797478096,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals claimed",
-   "body": "thefatalcena is the new Franchise Owner of the Cincinnati Bengals."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T05:28:14+00:00"
+ "updated": "2026-12-17T05:38:14+00:00"
 }
