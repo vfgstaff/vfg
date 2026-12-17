@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -24,6 +24,13 @@
      "role": "",
      "display": "GTR_matt",
      "discord": "gtr_matt"
+    },
+    {
+     "name": "kennethyodiel",
+     "user": "",
+     "role": "",
+     "display": "K3NNETH",
+     "discord": "K3nneth"
     }
    ]
   },
@@ -1131,11 +1138,6 @@
    "discord": "FATYY"
   },
   {
-   "name": "kennethyodiel",
-   "display": "K3NNETH",
-   "discord": "K3nneth"
-  },
-  {
    "name": "Kindfaze12",
    "display": "mega",
    "discord": "𝒎𝒆𝒈𝒂𝒃𝒂𝒍𝒍𝒛"
@@ -1593,6 +1595,13 @@
  ],
  "news": [
   {
+   "ts": 1797478540,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: kennethyodiel · Arizona Cardinals",
+   "body": "kennethyodiel signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1797478432,
    "date": "Dec 16",
    "type": "Signing",
@@ -2004,16 +2013,9 @@
    "type": "Franchise",
    "title": "Green Bay Packers disbanded",
    "body": "The Green Bay Packers franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Detroit Lions disbanded",
-   "body": "The Detroit Lions franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:34:15+00:00"
+ "updated": "2026-12-17T03:36:14+00:00"
 }
