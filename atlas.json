@@ -540,7 +540,7 @@
    "color": "#FFB612",
    "owner": "Qd_zUUe",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -571,13 +571,6 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
     }
    ]
   }
@@ -1677,6 +1670,11 @@
    "discord": "xen"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1703,6 +1701,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797518302,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: xXGamingwitAustinXx · Pittsburgh Steelers",
+   "body": "xXGamingwitAustinXx demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797518210,
    "date": "Dec 17",
@@ -2115,16 +2120,9 @@
    "type": "Promotion",
    "title": "Promotion: kennethyodiel · Arizona Cardinals",
    "body": "kennethyodiel was named General Manager of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797478628,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: PentUpSorrow · New Orleans Saints",
-   "body": "PentUpSorrow signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T14:38:14+00:00"
+ "updated": "2026-12-17T14:40:14+00:00"
 }
