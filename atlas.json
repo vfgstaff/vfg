@@ -68,7 +68,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -92,6 +92,13 @@
      "role": "",
      "display": "creed",
      "discord": "tee"
+    },
+    {
+     "name": "Dudes_DaGoat72",
+     "user": "",
+     "role": "",
+     "display": "Dudes_DaGoat72",
+     "discord": "dudes_the_goat72"
     }
    ]
   },
@@ -247,20 +254,20 @@
    ]
   },
   {
-   "name": "New York Jets",
-   "color": "#125740",
-   "owner": "kaix27xfox",
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "Qd_zUUe",
    "user": "",
    "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "kaix27xfox",
+     "name": "Qd_zUUe",
      "user": "",
      "role": "FO",
-     "display": "Kai",
-     "discord": "kAi"
+     "display": "neo",
+     "discord": "vrsz"
     }
    ]
   }
@@ -760,6 +767,11 @@
    "discord": "maoW"
   },
   {
+   "name": "Alphawolfgamer592",
+   "display": "Cara",
+   "discord": "Cara"
+  },
+  {
    "name": "AmyIsCool475",
    "display": "Tay",
    "discord": "timmy"
@@ -960,11 +972,6 @@
    "discord": "DrD5p000"
   },
   {
-   "name": "Dudes_DaGoat72",
-   "display": "Dudes_DaGoat72",
-   "discord": "dudes_the_goat72"
-  },
-  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -1108,6 +1115,11 @@
    "name": "jodee",
    "display": "jodee",
    "discord": "jodie"
+  },
+  {
+   "name": "kaix27xfox",
+   "display": "Kai",
+   "discord": "kAi"
   },
   {
    "name": "kayd0h",
@@ -1283,11 +1295,6 @@
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
-  },
-  {
-   "name": "Qd_zUUe",
-   "display": "neo",
-   "discord": "vrsz"
   },
   {
    "name": "Qpka61",
@@ -1586,6 +1593,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797478286,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "New York Jets disbanded",
+   "body": "The New York Jets franchise was disbanded."
+  },
+  {
+   "ts": 1797478285,
+   "date": "Dec 16",
+   "type": "Signing",
+   "title": "Signing: Dudes_DaGoat72 · Chicago Bears",
+   "body": "Dudes_DaGoat72 signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797478223,
+   "date": "Dec 16",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers claimed",
+   "body": "Qd_zUUe is the new Franchise Owner of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797478208,
    "date": "Dec 16",
@@ -1984,30 +2012,9 @@
    "type": "Franchise",
    "title": "Buffalo Bills disbanded",
    "body": "The Buffalo Bills franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Baltimore Ravens disbanded",
-   "body": "The Baltimore Ravens franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Atlanta Falcons disbanded",
-   "body": "The Atlanta Falcons franchise was disbanded."
-  },
-  {
-   "ts": 1797477827,
-   "date": "Dec 16",
-   "type": "Franchise",
-   "title": "Arizona Cardinals disbanded",
-   "body": "The Arizona Cardinals franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://compatible-fair-gaming-astronomy.trycloudflare.com",
- "updated": "2026-12-17T03:30:14+00:00"
+ "updated": "2026-12-17T03:31:28+00:00"
 }
