@@ -318,7 +318,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -363,6 +363,13 @@
      "role": "",
      "display": "Bestwill",
      "discord": "Bestwillwillpebblerwebblerbubuh"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Looping"
     }
    ]
   },
@@ -1276,11 +1283,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "deadlywombat4",
-   "display": "Trellypoo",
-   "discord": "Looping"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "vant"
@@ -1738,6 +1740,13 @@
  ],
  "news": [
   {
+   "ts": 1797530611,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Green Bay Packers",
+   "body": "deadlywombat4 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1797530538,
    "date": "Dec 17",
    "type": "Signing",
@@ -2149,16 +2158,9 @@
    "type": "Signing",
    "title": "Signing: deadlywombat4 · New Orleans Saints",
    "body": "deadlywombat4 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1797486780,
-   "date": "Dec 16",
-   "type": "Signing",
-   "title": "Signing: vTether · Chicago Bears",
-   "body": "vTether signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://harry-stages-richard-suggested.trycloudflare.com",
- "updated": "2026-12-17T18:03:21+00:00"
+ "updated": "2026-12-17T18:05:20+00:00"
 }
