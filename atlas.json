@@ -451,7 +451,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -517,6 +517,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "snoceany",
+     "user": "",
+     "role": "",
+     "display": "blassic",
+     "discord": "🫨"
     }
    ]
   },
@@ -1772,11 +1779,6 @@
    "discord": "⃟"
   },
   {
-   "name": "snoceany",
-   "display": "blassic",
-   "discord": "🫨"
-  },
-  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -1908,6 +1910,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797618490,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: snoceany · Kansas City Chiefs",
+   "body": "snoceany signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797616931,
    "date": "Dec 18",
@@ -2320,16 +2329,9 @@
    "type": "Demand",
    "title": "Demand: hiiiii074 · Atlanta Falcons",
    "body": "hiiiii074 demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797531375,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: cuzofzeik · Los Angeles Rams",
-   "body": "cuzofzeik signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T18:04:42+00:00"
+ "updated": "2026-12-18T18:28:41+00:00"
 }
