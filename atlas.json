@@ -895,7 +895,7 @@
   {
    "id": 88,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "Dec 18 · 9:30 PM CT",
    "away": "New York Giants",
    "home": "Los Angeles Rams",
    "as": "",
@@ -1931,6 +1931,13 @@
  ],
  "news": [
   {
+   "ts": 1797637241,
+   "date": "Dec 18",
+   "type": "Gametime",
+   "title": "Gametime: New York Giants vs Los Angeles Rams",
+   "body": "Week 1 kicks off Dec 18 · 9:30 PM CT."
+  },
+  {
    "ts": 1797635587,
    "date": "Dec 18",
    "type": "Signing",
@@ -2342,16 +2349,9 @@
    "type": "Signing",
    "title": "Signing: 123Dontmindme12 · New York Giants",
    "body": "123Dontmindme12 signed with the New York Giants."
-  },
-  {
-   "ts": 1797532687,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: cuzofzeik · Los Angeles Rams",
-   "body": "cuzofzeik demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T23:18:41+00:00"
+ "updated": "2026-12-18T23:40:41+00:00"
 }
