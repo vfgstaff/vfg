@@ -356,6 +356,24 @@
    ]
   },
   {
+   "name": "Dallas Cowboys",
+   "color": "#003594",
+   "owner": "tezslar",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "tezslar",
+     "user": "",
+     "role": "FO",
+     "display": "tezslar",
+     "discord": "tezslar"
+    }
+   ]
+  },
+  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "flooduh",
@@ -1760,6 +1778,13 @@
  ],
  "news": [
   {
+   "ts": 1797555247,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Dallas Cowboys claimed",
+   "body": "tezslar is the new Franchise Owner of the Dallas Cowboys."
+  },
+  {
    "ts": 1797549781,
    "date": "Dec 17",
    "type": "Signing",
@@ -2171,16 +2196,9 @@
    "type": "Signing",
    "title": "Signing: rxhlurx · Pittsburgh Steelers",
    "body": "rxhlurx signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797521625,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: Shinybacon07907 · Los Angeles Rams",
-   "body": "Shinybacon07907 was named General Manager of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-18T00:38:36+00:00"
+ "updated": "2026-12-18T00:54:36+00:00"
 }
