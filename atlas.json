@@ -378,7 +378,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -430,6 +430,13 @@
      "role": "",
      "display": "vevoyn",
      "discord": "Yama"
+    },
+    {
+     "name": "Jlixkz",
+     "user": "",
+     "role": "",
+     "display": "Yama",
+     "discord": "koda"
     }
    ]
   },
@@ -1493,11 +1500,6 @@
    "discord": "аіﱞmеr"
   },
   {
-   "name": "Jlixkz",
-   "display": "Yama",
-   "discord": "koda"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -1789,6 +1791,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797557717,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Jlixkz · Green Bay Packers",
+   "body": "Jlixkz signed with the Green Bay Packers."
+  },
   {
    "ts": 1797557620,
    "date": "Dec 17",
@@ -2201,16 +2210,9 @@
    "type": "Promotion",
    "title": "Promotion: rxhlurx · Pittsburgh Steelers",
    "body": "rxhlurx was named General Manager of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797524522,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: benmosetablet · Carolina Panthers",
-   "body": "benmosetablet was named General Manager of the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-18T01:34:36+00:00"
+ "updated": "2026-12-18T01:36:36+00:00"
 }
