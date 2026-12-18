@@ -378,7 +378,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -416,13 +416,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
-    },
-    {
-     "name": "vBestwill",
-     "user": "",
-     "role": "",
-     "display": "Bestwill",
-     "discord": "Bestwillwillpebblerwebblerbubuh"
     },
     {
      "name": "vevoyn",
@@ -1863,6 +1856,11 @@
    "discord": "Tyrone💢"
   },
   {
+   "name": "vBestwill",
+   "display": "Bestwill",
+   "discord": "Bestwillwillpebblerwebblerbubuh"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1899,6 +1897,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797559259,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: vBestwill · Green Bay Packers",
+   "body": "vBestwill demanded out of the Green Bay Packers."
+  },
   {
    "ts": 1797558790,
    "date": "Dec 17",
@@ -2311,16 +2316,9 @@
    "type": "Demand",
    "title": "Demand: rxhlurx · Pittsburgh Steelers",
    "body": "rxhlurx demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797524741,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl was named Assistant Coach of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-18T01:59:12+00:00"
+ "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
+ "updated": "2026-12-18T02:01:11+00:00"
 }
