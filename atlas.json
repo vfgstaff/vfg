@@ -458,7 +458,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -517,13 +517,6 @@
      "role": "",
      "display": "Kam_100",
      "discord": "Kam"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     },
     {
      "name": "snoceany",
@@ -1886,6 +1879,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "XenLorex",
    "display": "SK Xen",
    "discord": "xen"
@@ -1912,6 +1910,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797631925,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: Wifebxater · Kansas City Chiefs",
+   "body": "Wifebxater demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1797629759,
    "date": "Dec 18",
@@ -2324,16 +2329,9 @@
    "type": "Signing",
    "title": "Signing: ysrs · Carolina Panthers",
    "body": "ysrs signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797532045,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: kconight1 · Los Angeles Rams",
-   "body": "kconight1 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T21:44:42+00:00"
+ "updated": "2026-12-18T22:12:41+00:00"
 }
