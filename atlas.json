@@ -280,9 +280,16 @@
      "discord": "reekz"
     },
     {
-     "name": "FreezeMud",
+     "name": "850hitem",
      "user": "",
      "role": "HC",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "AC",
      "display": "creed",
      "discord": "tee"
     },
@@ -327,13 +334,6 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -1902,6 +1902,20 @@
  ],
  "news": [
   {
+   "ts": 1797560291,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: FreezeMud · Chicago Bears",
+   "body": "FreezeMud was named Assistant Coach of the Chicago Bears."
+  },
+  {
+   "ts": 1797560280,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Chicago Bears",
+   "body": "850hitem was named Head Coach of the Chicago Bears."
+  },
+  {
    "ts": 1797560127,
    "date": "Dec 17",
    "type": "Signing",
@@ -2306,23 +2320,9 @@
    "type": "Release",
    "title": "Release: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527339,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Therealfattah6 · Pittsburgh Steelers",
-   "body": "Therealfattah6 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527198,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: 850hitem · Green Bay Packers",
-   "body": "850hitem was released by the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:17:12+00:00"
+ "updated": "2026-12-18T02:19:11+00:00"
 }
