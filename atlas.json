@@ -213,6 +213,13 @@
      "discord": "Benmose"
     },
     {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "HC",
+     "display": "Glo DK",
+     "discord": "DK"
+    },
+    {
      "name": "Rea1M4drid",
      "user": "",
      "role": "",
@@ -239,13 +246,6 @@
      "role": "",
      "display": "Pledgia",
      "discord": "pledgia"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "ysrs",
@@ -1900,6 +1900,13 @@
  ],
  "news": [
   {
+   "ts": 1797559973,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: hiiiii074 · Carolina Panthers",
+   "body": "hiiiii074 was named Head Coach of the Carolina Panthers."
+  },
+  {
    "ts": 1797559465,
    "date": "Dec 17",
    "type": "Signing",
@@ -2311,16 +2318,9 @@
    "type": "Promotion",
    "title": "Promotion: thugfcts · Green Bay Packers",
    "body": "thugfcts was named General Manager of the Green Bay Packers."
-  },
-  {
-   "ts": 1797525438,
-   "date": "Dec 17",
-   "type": "Suspension",
-   "title": "Suspension: thugfcts",
-   "body": "thugfcts was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:05:11+00:00"
+ "updated": "2026-12-18T02:13:11+00:00"
 }
