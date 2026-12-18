@@ -451,7 +451,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -510,6 +510,13 @@
      "role": "",
      "display": "Kam_100",
      "discord": "Kam"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1860,11 +1867,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "XenLorex",
    "display": "SK Xen",
    "discord": "xen"
@@ -1891,6 +1893,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797610100,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Kansas City Chiefs",
+   "body": "Wifebxater signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797609705,
    "date": "Dec 18",
@@ -2303,16 +2312,9 @@
    "type": "Signing",
    "title": "Signing: deadlywombat4 · Green Bay Packers",
    "body": "deadlywombat4 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797530538,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: 6eekerr · Los Angeles Rams",
-   "body": "6eekerr signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T16:02:42+00:00"
+ "updated": "2026-12-18T16:08:41+00:00"
 }
