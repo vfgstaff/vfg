@@ -1,6 +1,6 @@
 {
  "season": 2,
- "series_note": "",
+ "series_note": "Series 1 (Weeks 1 and 2) must be played by December 4, 11:59 PM CT.",
  "teams": [
   {
    "name": "Arizona Cardinals",
@@ -814,6 +814,60 @@
    "hs": 0
   },
   {
+   "id": 83,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Chicago Bears",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 84,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Cincinnati Bengals",
+   "home": "Arizona Cardinals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 85,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Kansas City Chiefs",
+   "home": "Baltimore Ravens",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 86,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Pittsburgh Steelers",
+   "home": "Carolina Panthers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 87,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "Green Bay Packers",
+   "home": "Dallas Cowboys",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 88,
+   "week": 1,
+   "date": "By Dec 4",
+   "away": "New York Giants",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
+  },
+  {
    "id": 7,
    "week": 2,
    "date": "By Dec 4",
@@ -866,6 +920,60 @@
    "home": "Philadelphia Eagles",
    "as": 30,
    "hs": 71
+  },
+  {
+   "id": 89,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 90,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Dallas Cowboys",
+   "home": "Baltimore Ravens",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 91,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Carolina Panthers",
+   "home": "Green Bay Packers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 92,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Los Angeles Rams",
+   "home": "Pittsburgh Steelers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 93,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "Arizona Cardinals",
+   "home": "Kansas City Chiefs",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 94,
+   "week": 2,
+   "date": "By Dec 4",
+   "away": "New York Giants",
+   "home": "Chicago Bears",
+   "as": "",
+   "hs": ""
   },
   {
    "id": 25,
@@ -2214,5 +2322,5 @@
  ],
  "stream": null,
  "api": "https://brochure-owners-molecular-west.trycloudflare.com",
- "updated": "2026-12-18T01:53:25+00:00"
+ "updated": "2026-12-18T01:57:25+00:00"
 }
