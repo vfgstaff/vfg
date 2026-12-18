@@ -713,17 +713,17 @@
   {
    "name": "Pittsburgh Steelers",
    "color": "#FFB612",
-   "owner": "Qd_zUUe",
+   "owner": "l24h",
    "user": "",
    "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "Qd_zUUe",
+     "name": "l24h",
      "user": "",
      "role": "FO",
-     "display": "neo",
+     "display": "vrsz",
      "discord": "vrsz"
     },
     {
@@ -1270,7 +1270,7 @@
   {
    "player": "Idotsfrl",
    "team": "Pittsburgh Steelers",
-   "by": "Qd_zUUe",
+   "by": "l24h",
    "pay": 10000,
    "weeks": 52,
    "role": "streak",
@@ -1281,7 +1281,7 @@
   {
    "player": "Wifebxater",
    "team": "Pittsburgh Steelers",
-   "by": "Qd_zUUe",
+   "by": "l24h",
    "pay": 4000,
    "weeks": 30,
    "role": "fold",
@@ -2346,5 +2346,5 @@
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T22:58:41+00:00"
+ "updated": "2026-12-18T23:04:42+00:00"
 }
