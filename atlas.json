@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -80,6 +80,13 @@
      "role": "",
      "display": "Noble_Mrstewey1236",
      "discord": "Mrstewey1236"
+    },
+    {
+     "name": "yunoo_geek",
+     "user": "",
+     "role": "",
+     "display": "geek",
+     "discord": "⃟"
     }
    ]
   },
@@ -1869,17 +1876,19 @@
    "discord": "rhory dingleberry"
   },
   {
-   "name": "yunoo_geek",
-   "display": "geek",
-   "discord": "⃟"
-  },
-  {
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
   }
  ],
  "news": [
+  {
+   "ts": 1797570530,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: yunoo_geek · Arizona Cardinals",
+   "body": "yunoo_geek signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797569156,
    "date": "Dec 17",
@@ -2292,16 +2301,9 @@
    "type": "Signing",
    "title": "Signing: urcasualplayer0 · Los Angeles Rams",
    "body": "urcasualplayer0 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797530035,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Los Angeles Rams",
-   "body": "ToxicJuice576 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T04:46:41+00:00"
+ "updated": "2026-12-18T05:10:41+00:00"
 }
