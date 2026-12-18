@@ -264,7 +264,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -344,6 +344,13 @@
      "role": "",
      "display": "bombird18",
      "discord": "bombird18"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -1344,11 +1351,6 @@
    "discord": "🇨🇱ャ"
   },
   {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1911,6 +1913,13 @@
  ],
  "news": [
   {
+   "ts": 1797629759,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Chicago Bears",
+   "body": "Ahmed_Alt17 signed with the Chicago Bears."
+  },
+  {
    "ts": 1797628001,
    "date": "Dec 18",
    "type": "Gametime",
@@ -2322,16 +2331,9 @@
    "type": "Signing",
    "title": "Signing: kconight1 · Los Angeles Rams",
    "body": "kconight1 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797531992,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: hiiiii074 · Carolina Panthers",
-   "body": "hiiiii074 signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T21:06:41+00:00"
+ "updated": "2026-12-18T21:36:41+00:00"
 }
