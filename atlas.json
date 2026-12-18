@@ -715,7 +715,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -781,6 +781,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "lukas1209765",
+     "user": "",
+     "role": "",
+     "display": "LukasTheOneAndONLY",
+     "discord": "LukasDaPukas"
     }
    ]
   }
@@ -1657,11 +1664,6 @@
    "discord": "saint🕊"
   },
   {
-   "name": "lukas1209765",
-   "display": "LukasTheOneAndONLY",
-   "discord": "LukasDaPukas"
-  },
-  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1923,6 +1925,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797635587,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: lukas1209765 · Pittsburgh Steelers",
+   "body": "lukas1209765 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797634686,
    "date": "Dec 18",
@@ -2335,16 +2344,9 @@
    "type": "Demand",
    "title": "Demand: cuzofzeik · Los Angeles Rams",
    "body": "cuzofzeik demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797532346,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Pittsburgh Steelers",
-   "body": "Eli6is signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T23:04:42+00:00"
+ "updated": "2026-12-18T23:14:41+00:00"
 }
