@@ -1883,6 +1883,13 @@
  ],
  "news": [
   {
+   "ts": 1797603912,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: blanna · Houston Texans",
+   "body": "blanna was released by the Houston Texans."
+  },
+  {
    "ts": 1797595160,
    "date": "Dec 18",
    "type": "Promotion",
@@ -2294,16 +2301,9 @@
    "type": "Release",
    "title": "Release: deadlywombat4 · New York Giants",
    "body": "deadlywombat4 was released by the New York Giants."
-  },
-  {
-   "ts": 1797530366,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: 850hitem · Green Bay Packers",
-   "body": "850hitem was released by the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T14:08:41+00:00"
+ "updated": "2026-12-18T14:26:41+00:00"
 }
