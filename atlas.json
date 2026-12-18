@@ -613,7 +613,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -693,13 +693,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping"
-    },
-    {
-     "name": "Colipba",
-     "user": "colipba",
-     "role": "",
-     "display": "",
-     "discord": "Colipba"
     }
    ]
   },
@@ -1904,6 +1897,13 @@
  ],
  "news": [
   {
+   "ts": 1797616598,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: Colipba · New York Giants",
+   "body": "Colipba was released by the New York Giants."
+  },
+  {
    "ts": 1797610100,
    "date": "Dec 18",
    "type": "Signing",
@@ -2315,16 +2315,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Carolina Panthers",
    "body": "850hitem signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797530611,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · Green Bay Packers",
-   "body": "deadlywombat4 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T17:54:41+00:00"
+ "updated": "2026-12-18T17:56:41+00:00"
 }
