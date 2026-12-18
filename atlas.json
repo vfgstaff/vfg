@@ -345,7 +345,7 @@
    "color": "#003594",
    "owner": "tezslar",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -355,6 +355,13 @@
      "role": "FO",
      "display": "tezslar",
      "discord": "tezslar"
+    },
+    {
+     "name": "2222222222222222223s",
+     "user": "",
+     "role": "",
+     "display": "BOXBOX",
+     "discord": "BOXBOX"
     }
    ]
   },
@@ -1259,11 +1266,6 @@
    "discord": "VYNツ"
   },
   {
-   "name": "2222222222222222223s",
-   "display": "BOXBOX",
-   "discord": "BOXBOX"
-  },
-  {
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
@@ -1881,6 +1883,13 @@
  ],
  "news": [
   {
+   "ts": 1797591101,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: 2222222222222222223s · Dallas Cowboys",
+   "body": "2222222222222222223s signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1797578576,
    "date": "Dec 18",
    "type": "Demand",
@@ -2292,16 +2301,9 @@
    "type": "Signing",
    "title": "Signing: vBestwill · Green Bay Packers",
    "body": "vBestwill signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797530205,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · New York Giants",
-   "body": "Zazbug59 signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T10:36:41+00:00"
+ "updated": "2026-12-18T10:52:41+00:00"
 }
