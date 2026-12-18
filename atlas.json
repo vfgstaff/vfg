@@ -512,7 +512,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -585,6 +585,13 @@
      "role": "",
      "display": "jgkdfapwpqzz",
      "discord": "apolo"
+    },
+    {
+     "name": "Kingkrusher06",
+     "user": "",
+     "role": "",
+     "display": "XO_Kingkrusher06",
+     "discord": "Kingkrusher"
     }
    ]
   },
@@ -1613,11 +1620,6 @@
    "discord": "5ive"
   },
   {
-   "name": "Kingkrusher06",
-   "display": "XO_Kingkrusher06",
-   "discord": "Kingkrusher"
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Tee"
@@ -1899,6 +1901,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797560127,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: Kingkrusher06 · Los Angeles Rams",
+   "body": "Kingkrusher06 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797559973,
    "date": "Dec 17",
@@ -2311,16 +2320,9 @@
    "type": "Release",
    "title": "Release: 850hitem · Green Bay Packers",
    "body": "850hitem was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1797527164,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: thugfcts · Green Bay Packers",
-   "body": "thugfcts was named General Manager of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:13:11+00:00"
+ "updated": "2026-12-18T02:17:12+00:00"
 }
