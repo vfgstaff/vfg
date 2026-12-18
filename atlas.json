@@ -392,7 +392,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -444,6 +444,13 @@
      "role": "",
      "display": "Yama",
      "discord": "koda"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -1877,11 +1884,6 @@
    "discord": "Løst"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1908,6 +1910,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797563147,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Green Bay Packers",
+   "body": "wasoofs signed with the Green Bay Packers."
+  },
   {
    "ts": 1797562865,
    "date": "Dec 17",
@@ -2320,16 +2329,9 @@
    "type": "Demand",
    "title": "Demand: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527811,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps was named Head Coach of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T03:01:11+00:00"
+ "updated": "2026-12-18T03:07:11+00:00"
 }
