@@ -980,7 +980,7 @@
   {
    "id": 94,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "Dec 18 · 8:00 PM CT",
    "away": "New York Giants",
    "home": "Chicago Bears",
    "as": "",
@@ -1911,6 +1911,13 @@
  ],
  "news": [
   {
+   "ts": 1797628001,
+   "date": "Dec 18",
+   "type": "Gametime",
+   "title": "Gametime: New York Giants vs Chicago Bears",
+   "body": "Week 2 kicks off Dec 18 · 8:00 PM CT."
+  },
+  {
    "ts": 1797618490,
    "date": "Dec 18",
    "type": "Signing",
@@ -2322,16 +2329,9 @@
    "type": "Signing",
    "title": "Signing: hiiiii074 · Carolina Panthers",
    "body": "hiiiii074 signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1797531973,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: hiiiii074 · Atlanta Falcons",
-   "body": "hiiiii074 demanded out of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T20:40:41+00:00"
+ "updated": "2026-12-18T21:06:41+00:00"
 }
