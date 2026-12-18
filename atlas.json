@@ -261,7 +261,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -327,6 +327,13 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1179,11 +1186,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1744,6 +1746,11 @@
    "discord": "Tyrone💢"
   },
   {
+   "name": "vevoyn",
+   "display": "vevoyn",
+   "discord": "Yama"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1780,6 +1787,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797557480,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Chicago Bears",
+   "body": "850hitem signed with the Chicago Bears."
+  },
   {
    "ts": 1797557426,
    "date": "Dec 17",
@@ -2192,16 +2206,9 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797522304,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Carolina Panthers",
-   "body": "Pledgia signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-18T01:30:36+00:00"
+ "updated": "2026-12-18T01:32:36+00:00"
 }
