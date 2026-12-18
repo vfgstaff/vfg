@@ -613,7 +613,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -693,6 +693,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping"
+    },
+    {
+     "name": "chnuia",
+     "user": "",
+     "role": "",
+     "display": "Chinchilla",
+     "discord": "ᥫ᭡."
     }
    ]
   },
@@ -1460,11 +1467,6 @@
    "discord": "ky"
   },
   {
-   "name": "chnuia",
-   "display": "Chinchilla",
-   "discord": "ᥫ᭡."
-  },
-  {
    "name": "cja_u",
    "display": "cehant",
    "discord": "lord"
@@ -1907,6 +1909,13 @@
  ],
  "news": [
   {
+   "ts": 1797616931,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: chnuia · New York Giants",
+   "body": "chnuia signed with the New York Giants."
+  },
+  {
    "ts": 1797616598,
    "date": "Dec 18",
    "type": "Release",
@@ -2318,16 +2327,9 @@
    "type": "Signing",
    "title": "Signing: cuzofzeik · Los Angeles Rams",
    "body": "cuzofzeik signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797530939,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Carolina Panthers",
-   "body": "850hitem signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T18:00:41+00:00"
+ "updated": "2026-12-18T18:02:42+00:00"
 }
