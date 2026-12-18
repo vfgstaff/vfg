@@ -179,24 +179,6 @@
    ]
   },
   {
-   "name": "Baltimore Ravens",
-   "color": "#241773",
-   "owner": "xXGamingwitAustinXx",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "FO",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
-    }
-   ]
-  },
-  {
    "name": "Carolina Panthers",
    "color": "#0085CA",
    "owner": "47stars",
@@ -341,31 +323,6 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
-    }
-   ]
-  },
-  {
-   "name": "Cincinnati Bengals",
-   "color": "#FB4F14",
-   "owner": "thefatalcena",
-   "user": "",
-   "roster": 2,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "thefatalcena",
-     "user": "",
-     "role": "FO",
-     "display": "thefatalcena",
-     "discord": "you jackin me rn?"
-    },
-    {
-     "name": "ty453521",
-     "user": "",
-     "role": "",
-     "display": "gtr_x2Jay",
-     "discord": "X2Jay"
     }
    ]
   },
@@ -1839,6 +1796,11 @@
    "discord": "wbubby."
   },
   {
+   "name": "thefatalcena",
+   "display": "thefatalcena",
+   "discord": "you jackin me rn?"
+  },
+  {
    "name": "Thizzboy9",
    "display": "a_Irongod",
    "discord": "Thizzinfu"
@@ -1862,6 +1824,11 @@
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
+  },
+  {
+   "name": "ty453521",
+   "display": "gtr_x2Jay",
+   "discord": "X2Jay"
   },
   {
    "name": "tylilshow2",
@@ -1894,6 +1861,11 @@
    "discord": "zxch"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1915,6 +1887,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797564379,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Baltimore Ravens disbanded",
+   "body": "The Baltimore Ravens franchise was disbanded."
+  },
+  {
+   "ts": 1797564378,
+   "date": "Dec 17",
+   "type": "Release",
+   "title": "Release: ty453521 · Cincinnati Bengals",
+   "body": "ty453521 was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1797564378,
+   "date": "Dec 17",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals disbanded",
+   "body": "The Cincinnati Bengals franchise was disbanded."
+  },
   {
    "ts": 1797563147,
    "date": "Dec 17",
@@ -2313,30 +2306,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797528140,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797528108,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527988,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T03:23:11+00:00"
+ "updated": "2026-12-18T03:26:22+00:00"
 }
