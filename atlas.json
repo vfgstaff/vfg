@@ -699,6 +699,13 @@
      "discord": "vrsz"
     },
     {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "GM",
+     "display": "wisn",
+     "discord": "rahbizzy"
+    },
+    {
      "name": "Ryryon98fps",
      "user": "",
      "role": "HC",
@@ -739,13 +746,6 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   }
@@ -1883,6 +1883,13 @@
  ],
  "news": [
   {
+   "ts": 1797595160,
+   "date": "Dec 18",
+   "type": "Promotion",
+   "title": "Promotion: rxhlurx · Pittsburgh Steelers",
+   "body": "rxhlurx was named General Manager of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797591101,
    "date": "Dec 18",
    "type": "Signing",
@@ -2294,16 +2301,9 @@
    "type": "Release",
    "title": "Release: 850hitem · Green Bay Packers",
    "body": "850hitem was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1797530260,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: vBestwill · Green Bay Packers",
-   "body": "vBestwill signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T11:38:42+00:00"
+ "updated": "2026-12-18T12:00:41+00:00"
 }
