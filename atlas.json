@@ -445,7 +445,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -462,13 +462,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "DrD5p000",
@@ -1877,6 +1870,11 @@
    "discord": "Løst"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1903,6 +1901,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797560737,
+   "date": "Dec 17",
+   "type": "Demand",
+   "title": "Demand: wasoofs · Kansas City Chiefs",
+   "body": "wasoofs demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1797560483,
    "date": "Dec 17",
@@ -2315,16 +2320,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527568,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Pittsburgh Steelers",
-   "body": "XenLorex signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:23:11+00:00"
+ "updated": "2026-12-18T02:27:11+00:00"
 }
