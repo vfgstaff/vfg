@@ -538,6 +538,13 @@
      "discord": "90cent"
     },
     {
+     "name": "Eli6is",
+     "user": "",
+     "role": "HC",
+     "display": "the booler",
+     "discord": "barney"
+    },
+    {
      "name": "31M1RI",
      "user": "",
      "role": "",
@@ -578,13 +585,6 @@
      "role": "",
      "display": "shroioa",
      "discord": "ida."
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     }
    ]
   },
@@ -1792,6 +1792,13 @@
  ],
  "news": [
   {
+   "ts": 1797558790,
+   "date": "Dec 17",
+   "type": "Promotion",
+   "title": "Promotion: Eli6is · Los Angeles Rams",
+   "body": "Eli6is was named Head Coach of the Los Angeles Rams."
+  },
+  {
    "ts": 1797557717,
    "date": "Dec 17",
    "type": "Signing",
@@ -2203,16 +2210,9 @@
    "type": "Promotion",
    "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl was named Assistant Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797524732,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: rxhlurx · Pittsburgh Steelers",
-   "body": "rxhlurx was named General Manager of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://brochure-owners-molecular-west.trycloudflare.com",
- "updated": "2026-12-18T01:47:25+00:00"
+ "updated": "2026-12-18T01:53:25+00:00"
 }
