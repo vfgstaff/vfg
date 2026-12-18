@@ -342,7 +342,7 @@
    "color": "#FB4F14",
    "owner": "thefatalcena",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -352,6 +352,13 @@
      "role": "FO",
      "display": "thefatalcena",
      "discord": "you jackin me rn?"
+    },
+    {
+     "name": "ty453521",
+     "user": "",
+     "role": "",
+     "display": "gtr_x2Jay",
+     "discord": "X2Jay"
     }
    ]
   },
@@ -1850,11 +1857,6 @@
    "discord": "twenty"
   },
   {
-   "name": "ty453521",
-   "display": "gtr_x2Jay",
-   "discord": "X2Jay"
-  },
-  {
    "name": "tylilshow2",
    "display": "atoshi",
    "discord": "kxme"
@@ -1901,6 +1903,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797560483,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: ty453521 · Cincinnati Bengals",
+   "body": "ty453521 signed with the Cincinnati Bengals."
+  },
   {
    "ts": 1797560291,
    "date": "Dec 17",
@@ -2313,16 +2322,9 @@
    "type": "Signing",
    "title": "Signing: XenLorex · Pittsburgh Steelers",
    "body": "XenLorex signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527349,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:19:11+00:00"
+ "updated": "2026-12-18T02:23:11+00:00"
 }
