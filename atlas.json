@@ -512,7 +512,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -578,6 +578,13 @@
      "role": "",
      "display": "shroioa",
      "discord": "ida."
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
+     "role": "",
+     "display": "jgkdfapwpqzz",
+     "discord": "apolo"
     }
    ]
   },
@@ -1889,14 +1896,16 @@
    "name": "yunoo_geek",
    "display": "geek",
    "discord": "⃟"
-  },
-  {
-   "name": "zerofearzzz7",
-   "display": "jgkdfapwpqzz",
-   "discord": "apolo"
   }
  ],
  "news": [
+  {
+   "ts": 1797559465,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · Los Angeles Rams",
+   "body": "zerofearzzz7 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797559259,
    "date": "Dec 17",
@@ -2309,16 +2318,9 @@
    "type": "Suspension",
    "title": "Suspension: thugfcts",
    "body": "thugfcts was suspended indefinitely."
-  },
-  {
-   "ts": 1797524993,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: rxhlurx · Pittsburgh Steelers",
-   "body": "rxhlurx demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:01:11+00:00"
+ "updated": "2026-12-18T02:05:11+00:00"
 }
