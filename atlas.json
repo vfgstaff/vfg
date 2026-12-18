@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -168,6 +168,13 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
+    },
+    {
+     "name": "googIing",
+     "user": "",
+     "role": "",
+     "display": "googling",
+     "discord": "e"
     }
    ]
   },
@@ -1570,11 +1577,6 @@
    "discord": "Quan"
   },
   {
-   "name": "googIing",
-   "display": "googling",
-   "discord": "e"
-  },
-  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
@@ -1906,6 +1908,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797562865,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: googIing · Atlanta Falcons",
+   "body": "googIing signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797560737,
    "date": "Dec 17",
@@ -2318,16 +2327,9 @@
    "type": "Promotion",
    "title": "Promotion: Ryryon98fps · Pittsburgh Steelers",
    "body": "Ryryon98fps was named Head Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797527773,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://oklahoma-hey-pink-involvement.trycloudflare.com",
- "updated": "2026-12-18T02:47:11+00:00"
+ "updated": "2026-12-18T03:01:11+00:00"
 }
