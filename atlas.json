@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "geek",
      "discord": "⃟"
+    },
+    {
+     "name": "EnvyLuxxx",
+     "user": "",
+     "role": "",
+     "display": "EnvyLuxxx",
+     "discord": "EnvyLuxxx"
     }
    ]
   },
@@ -599,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -679,6 +686,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping"
+    },
+    {
+     "name": "Colipba",
+     "user": "colipba",
+     "role": "",
+     "display": "",
+     "discord": "Colipba"
     }
    ]
   },
@@ -1496,11 +1510,6 @@
    "discord": "Dpt_eli"
   },
   {
-   "name": "EnvyLuxxx",
-   "display": "EnvyLuxxx",
-   "discord": "EnvyLuxxx"
-  },
-  {
    "name": "EpiclyBaconHair1",
    "display": "epicl",
    "discord": "epiclylovesallraces"
@@ -1882,6 +1891,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797609705,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Colipba · New York Giants",
+   "body": "Colipba signed with the New York Giants."
+  },
+  {
+   "ts": 1797609648,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: EnvyLuxxx · Arizona Cardinals",
+   "body": "EnvyLuxxx signed with the Arizona Cardinals."
+  },
   {
    "ts": 1797603912,
    "date": "Dec 18",
@@ -2287,23 +2310,9 @@
    "type": "Signing",
    "title": "Signing: 6eekerr · Los Angeles Rams",
    "body": "6eekerr signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797530492,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: 6eekerr · Chicago Bears",
-   "body": "6eekerr demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797530394,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: deadlywombat4 · New York Giants",
-   "body": "deadlywombat4 was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T15:30:41+00:00"
+ "updated": "2026-12-18T16:02:42+00:00"
 }
