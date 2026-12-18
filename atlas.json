@@ -378,7 +378,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -423,6 +423,13 @@
      "role": "",
      "display": "Bestwill",
      "discord": "Bestwillwillpebblerwebblerbubuh"
+    },
+    {
+     "name": "vevoyn",
+     "user": "",
+     "role": "",
+     "display": "vevoyn",
+     "discord": "Yama"
     }
    ]
   },
@@ -1746,11 +1753,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vevoyn",
-   "display": "vevoyn",
-   "discord": "Yama"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -1787,6 +1789,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797557620,
+   "date": "Dec 17",
+   "type": "Signing",
+   "title": "Signing: vevoyn · Green Bay Packers",
+   "body": "vevoyn signed with the Green Bay Packers."
+  },
   {
    "ts": 1797557480,
    "date": "Dec 17",
@@ -2199,16 +2208,9 @@
    "type": "Promotion",
    "title": "Promotion: benmosetablet · Carolina Panthers",
    "body": "benmosetablet was named General Manager of the Carolina Panthers."
-  },
-  {
-   "ts": 1797523501,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://florence-fired-periodic-gym.trycloudflare.com",
- "updated": "2026-12-18T01:32:36+00:00"
+ "updated": "2026-12-18T01:34:36+00:00"
 }
