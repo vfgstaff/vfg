@@ -193,59 +193,6 @@
    ]
   },
   {
-   "name": "Carolina Panthers",
-   "color": "#0085CA",
-   "owner": "47stars",
-   "user": "",
-   "roster": 6,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "FO",
-     "display": "raskal",
-     "discord": "suzuya"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "GM",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "Rea1M4drid",
-     "user": "",
-     "role": "",
-     "display": "jhl",
-     "discord": "hihl"
-    },
-    {
-     "name": "zlssei",
-     "user": "",
-     "role": "",
-     "display": "zlssei",
-     "discord": "z"
-    },
-    {
-     "name": "GURAS",
-     "user": "",
-     "role": "",
-     "display": "KeyjourPruitt Daddy",
-     "discord": "Love (MKB)"
-    },
-    {
-     "name": "ysrs",
-     "user": "",
-     "role": "",
-     "display": "ysrs",
-     "discord": "truk"
-    }
-   ]
-  },
-  {
    "name": "Chicago Bears",
    "color": "#C83803",
    "owner": "MundoAlex08",
@@ -1390,6 +1337,11 @@
    "discord": "ace"
   },
   {
+   "name": "47stars",
+   "display": "raskal",
+   "discord": "suzuya"
+  },
+  {
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
@@ -1493,6 +1445,11 @@
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
+  },
+  {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
   },
   {
    "name": "BepdidntTan",
@@ -1643,6 +1600,11 @@
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
+  },
+  {
+   "name": "GURAS",
+   "display": "KeyjourPruitt Daddy",
+   "discord": "Love (MKB)"
   },
   {
    "name": "h2ba",
@@ -1815,6 +1777,11 @@
    "discord": "⃟"
   },
   {
+   "name": "Rea1M4drid",
+   "display": "jhl",
+   "discord": "hihl"
+  },
+  {
    "name": "Rob_thundercat",
    "display": "wsper",
    "discord": "wsper (2015 is not when i born)"
@@ -1985,9 +1952,19 @@
    "discord": "miah"
   },
   {
+   "name": "ysrs",
+   "display": "ysrs",
+   "discord": "truk"
+  },
+  {
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
+  },
+  {
+   "name": "zlssei",
+   "display": "zlssei",
+   "discord": "z"
   },
   {
    "name": "zqwer999",
@@ -1996,6 +1973,55 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797706748,
+   "date": "Dec 19",
+   "type": "Suspension",
+   "title": "Suspension: 47stars",
+   "body": "47stars was suspended indefinitely."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: ysrs · Carolina Panthers",
+   "body": "ysrs was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: GURAS · Carolina Panthers",
+   "body": "GURAS was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: zlssei · Carolina Panthers",
+   "body": "zlssei was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: Rea1M4drid · Carolina Panthers",
+   "body": "Rea1M4drid was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: benmosetablet · Carolina Panthers",
+   "body": "benmosetablet was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1797706728,
+   "date": "Dec 19",
+   "type": "Franchise",
+   "title": "Carolina Panthers disbanded",
+   "body": "The Carolina Panthers franchise was disbanded."
+  },
   {
    "ts": 1797706649,
    "date": "Dec 19",
@@ -2366,58 +2392,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · Los Angeles Rams",
    "body": "Ryryon98fps signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797650081,
-   "date": "Dec 18",
-   "type": "Final",
-   "title": "Final: New York Giants 55-44 Chicago Bears",
-   "body": "Week 2. The New York Giants win."
-  },
-  {
-   "ts": 1797650070,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: cccmario · Pittsburgh Steelers",
-   "body": "cccmario signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797649529,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: Ryryon98fps · Pittsburgh Steelers",
-   "body": "Ryryon98fps was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797649001,
-   "date": "Dec 18",
-   "type": "Final",
-   "title": "Final: Los Angeles Rams 50-15 Pittsburgh Steelers",
-   "body": "Week 2. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1797635587,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: lukas1209765 · Pittsburgh Steelers",
-   "body": "lukas1209765 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797634686,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Pittsburgh Steelers",
-   "body": "Wifebxater signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797631925,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: Wifebxater · Kansas City Chiefs",
-   "body": "Wifebxater demanded out of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T18:58:17+00:00"
+ "updated": "2026-12-19T18:59:08+00:00"
 }
