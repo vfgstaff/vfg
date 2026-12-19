@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -686,6 +686,13 @@
      "role": "",
      "display": "Chinchilla",
      "discord": "ᥫ᭡."
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   },
@@ -1793,11 +1800,6 @@
    "discord": "ライカー"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1974,6 +1976,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797658096,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · New York Giants",
+   "body": "Ryryon98fps signed with the New York Giants."
+  },
   {
    "ts": 1797657890,
    "date": "Dec 18",
@@ -2386,13 +2395,6 @@
    "type": "Demand",
    "title": "Demand: vBestwill · Green Bay Packers",
    "body": "vBestwill demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1797558790,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: Eli6is · Los Angeles Rams",
-   "body": "Eli6is was named Head Coach of the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2401,5 +2403,5 @@
   "at": 1797647118
  },
  "api": "https://findarticles-soonest-thriller-irrigation.trycloudflare.com",
- "updated": "2026-12-19T05:27:18+00:00"
+ "updated": "2026-12-19T05:29:18+00:00"
 }
