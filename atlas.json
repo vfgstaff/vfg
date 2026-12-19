@@ -701,7 +701,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 1,
    "players": [
@@ -718,13 +718,6 @@
      "role": "GM",
      "display": "wisn",
      "discord": "rahbizzy"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "HC",
-     "display": "Ryy",
-     "discord": "Ryy"
     },
     {
      "name": "Idotsfrl",
@@ -1760,6 +1753,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "Ryryon98fps",
+   "display": "Ryy",
+   "discord": "Ryy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1936,6 +1934,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797649529,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: Ryryon98fps · Pittsburgh Steelers",
+   "body": "Ryryon98fps was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1797649001,
    "date": "Dec 18",
@@ -2348,13 +2353,6 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Los Angeles Rams",
    "body": "Ahmed_Alt17 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797533479,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: LMXZC2 · Arizona Cardinals",
-   "body": "LMXZC2 signed with the Arizona Cardinals."
   }
  ],
  "stream": {
@@ -2363,5 +2361,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T02:56:41+00:00"
+ "updated": "2026-12-19T03:06:41+00:00"
 }
