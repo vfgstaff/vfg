@@ -1580,6 +1580,11 @@
    "discord": "Evolution_97"
   },
   {
+   "name": "ExaltedExalo",
+   "display": "exalo",
+   "discord": "Exalo"
+  },
+  {
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
@@ -2389,5 +2394,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:45:07+00:00"
+ "updated": "2026-12-19T22:47:07+00:00"
 }
