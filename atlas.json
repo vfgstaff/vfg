@@ -1588,6 +1588,11 @@
    "discord": "Quan"
   },
   {
+   "name": "gnoobers",
+   "display": "gnoober",
+   "discord": "𝗴𝗻𝗼𝗼𝗯𝗲𝗿"
+  },
+  {
    "name": "godbless_mari",
    "display": "mari",
    "discord": "mari"
@@ -2401,5 +2406,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T05:04:41+00:00"
+ "updated": "2026-12-19T05:08:41+00:00"
 }
