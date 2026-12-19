@@ -257,7 +257,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -330,6 +330,13 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Robert Dicka"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -430,7 +437,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -489,6 +496,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "l0ck"
     }
    ]
   },
@@ -1379,11 +1393,6 @@
    "discord": "6eeker"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1709,11 +1718,6 @@
    "discord": "saint🕊"
   },
   {
-   "name": "loc_kk",
-   "display": "loCK",
-   "discord": "l0ck"
-  },
-  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1990,6 +1994,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797702543,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Chicago Bears",
+   "body": "850hitem signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797702505,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: loc_kk · Green Bay Packers",
+   "body": "loc_kk signed with the Green Bay Packers."
+  },
   {
    "ts": 1797702455,
    "date": "Dec 19",
@@ -2395,23 +2413,9 @@
    "type": "Signing",
    "title": "Signing: chnuia · New York Giants",
    "body": "chnuia signed with the New York Giants."
-  },
-  {
-   "ts": 1797616598,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: Colipba · New York Giants",
-   "body": "Colipba was released by the New York Giants."
-  },
-  {
-   "ts": 1797610100,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Kansas City Chiefs",
-   "body": "Wifebxater signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:47:39+00:00"
+ "updated": "2026-12-19T17:50:16+00:00"
 }
