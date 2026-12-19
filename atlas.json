@@ -526,7 +526,7 @@
    "owner": "Tappzzzzzzz",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -703,7 +703,7 @@
    "user": "",
    "roster": 10,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "l24h",
@@ -965,8 +965,8 @@
    "date": "Dec 18 · 8:00 PM CT",
    "away": "Los Angeles Rams",
    "home": "Pittsburgh Steelers",
-   "as": "",
-   "hs": ""
+   "as": 50,
+   "hs": 15
   },
   {
    "id": 93,
@@ -1937,11 +1937,11 @@
  ],
  "news": [
   {
-   "ts": 1797638921,
+   "ts": 1797649001,
    "date": "Dec 18",
-   "type": "Gametime",
-   "title": "Gametime: Los Angeles Rams vs Pittsburgh Steelers",
-   "body": "Week 2 kicks off Dec 18 · 8:00 PM CT."
+   "type": "Final",
+   "title": "Final: Los Angeles Rams 50-15 Pittsburgh Steelers",
+   "body": "Week 2. The Los Angeles Rams win."
   },
   {
    "ts": 1797637241,
@@ -2363,5 +2363,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T02:46:41+00:00"
+ "updated": "2026-12-19T02:56:41+00:00"
 }
