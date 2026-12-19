@@ -518,7 +518,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -591,6 +591,13 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -1555,11 +1562,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "cja_u",
-   "display": "cehant",
-   "discord": "lord"
-  },
-  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -1997,6 +1999,13 @@
  ],
  "news": [
   {
+   "ts": 1797705178,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: cja_u · Kansas City Chiefs",
+   "body": "cja_u signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797703236,
    "date": "Dec 19",
    "type": "Signing",
@@ -2408,16 +2417,9 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Chicago Bears",
    "body": "Ahmed_Alt17 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797618490,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: snoceany · Kansas City Chiefs",
-   "body": "snoceany signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T18:02:16+00:00"
+ "updated": "2026-12-19T18:34:16+00:00"
 }
