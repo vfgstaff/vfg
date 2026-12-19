@@ -451,7 +451,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -531,6 +531,13 @@
      "role": "",
      "display": "cehant",
      "discord": "lord"
+    },
+    {
+     "name": "jakethesavage_agent",
+     "user": "",
+     "role": "",
+     "display": "Slimereborn",
+     "discord": "Slime"
     }
    ]
   },
@@ -1621,11 +1628,6 @@
    "discord": "Sarurn"
   },
   {
-   "name": "jakethesavage_agent",
-   "display": "Slimereborn",
-   "discord": "Slime"
-  },
-  {
    "name": "JAMElSWINSTON",
    "display": "skyler",
    "discord": "skyler"
@@ -1778,7 +1780,7 @@
   {
    "name": "Rob_thundercat",
    "display": "wsper",
-   "discord": "wsper (2015 is not when i born)"
+   "discord": "wsper"
   },
   {
    "name": "rykur0",
@@ -1962,6 +1964,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797711657,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: jakethesavage_agent · Kansas City Chiefs",
+   "body": "jakethesavage_agent signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797710771,
    "date": "Dec 19",
@@ -2374,16 +2383,9 @@
    "type": "Demand",
    "title": "Demand: prevested · Kansas City Chiefs",
    "body": "prevested demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797650865,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: cheese_idk2 · Pittsburgh Steelers",
-   "body": "cheese_idk2 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T20:07:07+00:00"
+ "updated": "2026-12-19T20:21:07+00:00"
 }
