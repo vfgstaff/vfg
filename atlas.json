@@ -264,7 +264,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -337,6 +337,13 @@
      "role": "",
      "display": "bombird18",
      "discord": "bombird18"
+    },
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "",
+     "display": "warstar",
+     "discord": "war"
     }
    ]
   },
@@ -1762,11 +1769,6 @@
    "discord": "bobo"
   },
   {
-   "name": "prevested",
-   "display": "warstar",
-   "discord": "war"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1968,6 +1970,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797653741,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: prevested · Chicago Bears",
+   "body": "prevested signed with the Chicago Bears."
+  },
   {
    "ts": 1797653459,
    "date": "Dec 18",
@@ -2380,13 +2389,6 @@
    "type": "Signing",
    "title": "Signing: urcasualplayer0 · Pittsburgh Steelers",
    "body": "urcasualplayer0 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797542477,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: urcasualplayer0 · Los Angeles Rams",
-   "body": "urcasualplayer0 demanded out of the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2395,5 +2397,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:12:41+00:00"
+ "updated": "2026-12-19T04:16:41+00:00"
 }
