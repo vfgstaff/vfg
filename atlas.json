@@ -310,7 +310,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -369,6 +369,13 @@
      "role": "",
      "display": "AccusedsaV",
      "discord": "丂ﾑ√"
+    },
+    {
+     "name": "Alise1517",
+     "user": "",
+     "role": "",
+     "display": "TAF",
+     "discord": "Josh Allen 17🦬"
     }
    ]
   },
@@ -1375,11 +1382,6 @@
    "discord": "☛$𝖀𝖐𝕬𝖈𝖙$ッ☚"
   },
   {
-   "name": "Alise1517",
-   "display": "TAF",
-   "discord": "Josh Allen 17🦬"
-  },
-  {
    "name": "Almighty",
    "display": "Almighty",
    "discord": "maoW"
@@ -1967,6 +1969,13 @@
  ],
  "news": [
   {
+   "ts": 1797719441,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Alise1517 · Detroit Lions",
+   "body": "Alise1517 signed with the Detroit Lions."
+  },
+  {
    "ts": 1797718821,
    "date": "Dec 19",
    "type": "Signing",
@@ -2378,16 +2387,9 @@
    "type": "Demand",
    "title": "Demand: armaanini · New York Giants",
    "body": "armaanini demanded out of the New York Giants."
-  },
-  {
-   "ts": 1797655356,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
-   "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:21:07+00:00"
+ "updated": "2026-12-19T22:31:07+00:00"
 }
