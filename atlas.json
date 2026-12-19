@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -623,13 +623,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
     },
     {
      "name": "Alphawolfgamer592",
@@ -1583,6 +1576,11 @@
    "discord": "kozy"
   },
   {
+   "name": "geek_67676767",
+   "display": "goop",
+   "discord": "veryproandyes"
+  },
+  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -1974,6 +1972,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797656330,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: geek_67676767 · New York Giants",
+   "body": "geek_67676767 was released by the New York Giants."
+  },
   {
    "ts": 1797656295,
    "date": "Dec 18",
@@ -2386,13 +2391,6 @@
    "type": "Franchise",
    "title": "Dallas Cowboys claimed",
    "body": "tezslar is the new Franchise Owner of the Dallas Cowboys."
-  },
-  {
-   "ts": 1797549781,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2401,5 +2399,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:58:41+00:00"
+ "updated": "2026-12-19T05:00:41+00:00"
 }
