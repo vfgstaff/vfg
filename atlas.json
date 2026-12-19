@@ -723,11 +723,11 @@
      "discord": "Ahmed"
     },
     {
-     "name": "ZoroTheGreen",
+     "name": "47stars",
      "user": "",
      "role": "",
-     "display": "keephauntinggalice",
-     "discord": "(¬_¬)"
+     "display": "raskal",
+     "discord": "suzuya"
     }
    ]
   },
@@ -1333,11 +1333,6 @@
    "name": "3slasherjace",
    "display": "xzq",
    "discord": "ace"
-  },
-  {
-   "name": "47stars",
-   "display": "raskal",
-   "discord": "suzuya"
   },
   {
    "name": "5A1vS",
@@ -1960,12 +1955,31 @@
    "discord": "rhory dingleberry"
   },
   {
+   "name": "ZoroTheGreen",
+   "display": "keephauntinggalice",
+   "discord": "(¬_¬)"
+  },
+  {
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
   }
  ],
  "news": [
+  {
+   "ts": 1797718821,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: 47stars · New York Giants",
+   "body": "47stars signed with the New York Giants."
+  },
+  {
+   "ts": 1797718791,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: ZoroTheGreen · New York Giants",
+   "body": "ZoroTheGreen was released by the New York Giants."
+  },
   {
    "ts": 1797718253,
    "date": "Dec 19",
@@ -2371,23 +2385,9 @@
    "type": "Signing",
    "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
    "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797655325,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Binarytoucher · Chicago Bears",
-   "body": "Binarytoucher signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797655301,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: Ryryon98fps · Los Angeles Rams",
-   "body": "Ryryon98fps was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:11:07+00:00"
+ "updated": "2026-12-19T22:21:07+00:00"
 }
