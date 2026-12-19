@@ -627,7 +627,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -707,6 +707,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "ZoroTheGreen",
+     "user": "",
+     "role": "",
+     "display": "keephauntinggalice",
+     "discord": "(¬_¬)"
     }
    ]
   },
@@ -1949,17 +1956,19 @@
    "discord": "z"
   },
   {
-   "name": "ZoroTheGreen",
-   "display": "keephauntinggalice",
-   "discord": "(¬_¬)"
-  },
-  {
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
   }
  ],
  "news": [
+  {
+   "ts": 1797710771,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: ZoroTheGreen · New York Giants",
+   "body": "ZoroTheGreen signed with the New York Giants."
+  },
   {
    "ts": 1797708492,
    "date": "Dec 19",
@@ -2372,16 +2381,9 @@
    "type": "Signing",
    "title": "Signing: cheese_idk2 · Pittsburgh Steelers",
    "body": "cheese_idk2 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797650454,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · New York Giants",
-   "body": "Ahmed_Alt17 signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T19:55:07+00:00"
+ "updated": "2026-12-19T20:07:07+00:00"
 }
