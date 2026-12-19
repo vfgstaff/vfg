@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -679,6 +679,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
     }
    ]
   },
@@ -1576,11 +1583,6 @@
    "discord": "kozy"
   },
   {
-   "name": "geek_67676767",
-   "display": "goop",
-   "discord": "veryproandyes"
-  },
-  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -1972,6 +1974,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797656619,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · New York Giants",
+   "body": "geek_67676767 signed with the New York Giants."
+  },
   {
    "ts": 1797656478,
    "date": "Dec 18",
@@ -2384,13 +2393,6 @@
    "type": "Signing",
    "title": "Signing: vevoyn · Green Bay Packers",
    "body": "vevoyn signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797557480,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Chicago Bears",
-   "body": "850hitem signed with the Chicago Bears."
   }
  ],
  "stream": {
@@ -2399,5 +2401,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T05:02:41+00:00"
+ "updated": "2026-12-19T05:04:41+00:00"
 }
