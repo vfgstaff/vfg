@@ -1589,6 +1589,11 @@
    "discord": "Quan"
   },
   {
+   "name": "godbless_mari",
+   "display": "mari",
+   "discord": "mari"
+  },
+  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
@@ -1722,6 +1727,11 @@
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
+  },
+  {
+   "name": "Normal_Player3476",
+   "display": "Gussens",
+   "discord": "Flop Dawg"
   },
   {
    "name": "onperc1",
@@ -2377,5 +2387,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:28:41+00:00"
+ "updated": "2026-12-19T03:54:43+00:00"
 }
