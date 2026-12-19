@@ -197,7 +197,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -249,6 +249,13 @@
      "role": "",
      "display": "ysrs",
      "discord": "truk"
+    },
+    {
+     "name": "tiffanyvq",
+     "user": "",
+     "role": "",
+     "display": "tiffany",
+     "discord": "Yui"
     }
    ]
   },
@@ -257,7 +264,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -316,13 +323,6 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
-    },
-    {
-     "name": "vTether",
-     "user": "",
-     "role": "",
-     "display": "drk",
-     "discord": "Sorryforyourloss"
     },
     {
      "name": "HxavenlyAce",
@@ -1907,6 +1907,11 @@
    "discord": "Løst"
   },
   {
+   "name": "vTether",
+   "display": "drk",
+   "discord": "Sorryforyourloss"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -1938,6 +1943,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797650244,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: vTether · Chicago Bears",
+   "body": "vTether was released by the Chicago Bears."
+  },
   {
    "ts": 1797650168,
    "date": "Dec 18",
@@ -2350,13 +2362,6 @@
    "type": "Signing",
    "title": "Signing: shroioa · Los Angeles Rams",
    "body": "shroioa signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797536715,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: StBreeezy · Atlanta Falcons",
-   "body": "StBreeezy signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2365,5 +2370,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:16:41+00:00"
+ "updated": "2026-12-19T03:18:41+00:00"
 }
