@@ -437,7 +437,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -503,6 +503,13 @@
      "role": "",
      "display": "loCK",
      "discord": "l0ck"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -1968,11 +1975,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "XenLorex",
    "display": "SK Xen",
    "discord": "xen"
@@ -1994,6 +1996,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797703236,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · Green Bay Packers",
+   "body": "Wifebxater signed with the Green Bay Packers."
+  },
   {
    "ts": 1797702543,
    "date": "Dec 19",
@@ -2406,16 +2415,9 @@
    "type": "Signing",
    "title": "Signing: snoceany · Kansas City Chiefs",
    "body": "snoceany signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797616931,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: chnuia · New York Giants",
-   "body": "chnuia signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:50:16+00:00"
+ "updated": "2026-12-19T18:02:16+00:00"
 }
