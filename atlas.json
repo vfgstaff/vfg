@@ -156,13 +156,6 @@
      "discord": "Ron stoofs"
     },
     {
-     "name": "Red123true",
-     "user": "",
-     "role": "",
-     "display": "RED",
-     "discord": "buzzball"
-    },
-    {
      "name": "fwly",
      "user": "",
      "role": "",
@@ -189,6 +182,13 @@
      "role": "",
      "display": "googling",
      "discord": "e"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
     }
    ]
   },
@@ -1608,11 +1608,6 @@
    "discord": "Vengeance"
   },
   {
-   "name": "hiiiii074",
-   "display": "Glo DK",
-   "discord": "DK"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -1771,6 +1766,11 @@
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
+  },
+  {
+   "name": "Red123true",
+   "display": "RED",
+   "discord": "buzzball"
   },
   {
    "name": "Rob_thundercat",
@@ -1964,6 +1964,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797707496,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: hiiiii074 · Atlanta Falcons",
+   "body": "hiiiii074 signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797707441,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: Red123true · Atlanta Falcons",
+   "body": "Red123true was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797706748,
    "date": "Dec 19",
@@ -2369,23 +2383,9 @@
    "type": "Demand",
    "title": "Demand: Ahmed_Alt17 · Chicago Bears",
    "body": "Ahmed_Alt17 demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797650244,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: vTether · Chicago Bears",
-   "body": "vTether was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797650168,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · Los Angeles Rams",
-   "body": "Ryryon98fps signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
- "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T19:04:16+00:00"
+ "api": "",
+ "updated": "2026-12-19T19:11:59+00:00"
 }
