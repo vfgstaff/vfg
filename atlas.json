@@ -1399,6 +1399,11 @@
    "discord": "DtB"
   },
   {
+   "name": "armaanini",
+   "display": "armaanini",
+   "discord": "armaanini"
+  },
+  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -1976,6 +1981,13 @@
  ],
  "news": [
   {
+   "ts": 1797655511,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: armaanini · New York Giants",
+   "body": "armaanini demanded out of the New York Giants."
+  },
+  {
    "ts": 1797655356,
    "date": "Dec 18",
    "type": "Signing",
@@ -2387,13 +2399,6 @@
    "type": "Signing",
    "title": "Signing: deadlywombat4 · New York Giants",
    "body": "deadlywombat4 signed with the New York Giants."
-  },
-  {
-   "ts": 1797543935,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: Colipba · New York Giants",
-   "body": "Colipba was released by the New York Giants."
   }
  ],
  "stream": {
@@ -2402,5 +2407,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:42:42+00:00"
+ "updated": "2026-12-19T04:46:41+00:00"
 }
