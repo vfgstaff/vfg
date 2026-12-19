@@ -997,7 +997,7 @@
   {
    "id": 93,
    "week": 2,
-   "date": "By Dec 23",
+   "date": "Dec 19 · 7:00 PM CT",
    "away": "Arizona Cardinals",
    "home": "Kansas City Chiefs",
    "as": "",
@@ -1972,6 +1972,13 @@
  ],
  "news": [
   {
+   "ts": 1797724506,
+   "date": "Dec 19",
+   "type": "Gametime",
+   "title": "Gametime: Arizona Cardinals vs Kansas City Chiefs",
+   "body": "Week 2 kicks off Dec 19 · 7:00 PM CT."
+  },
+  {
    "ts": 1797721492,
    "date": "Dec 19",
    "type": "Signing",
@@ -2383,16 +2390,9 @@
    "type": "Demand",
    "title": "Demand: urcasualplayer0 · Pittsburgh Steelers",
    "body": "urcasualplayer0 demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797655835,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: flfw · Los Angeles Rams",
-   "body": "flfw signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T23:51:07+00:00"
+ "updated": "2026-12-19T23:55:07+00:00"
 }
