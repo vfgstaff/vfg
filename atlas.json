@@ -257,7 +257,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -330,13 +330,6 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
-    },
-    {
-     "name": "bombird18",
-     "user": "",
-     "role": "",
-     "display": "bombird18",
-     "discord": "bombird18"
     },
     {
      "name": "Binarytoucher",
@@ -1459,6 +1452,11 @@
    "discord": "f"
   },
   {
+   "name": "bombird18",
+   "display": "bombird18",
+   "discord": "bombird18"
+  },
+  {
    "name": "Boung21",
    "display": "Bounce",
    "discord": "Bounce_123"
@@ -1981,6 +1979,13 @@
  ],
  "news": [
   {
+   "ts": 1797655706,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: bombird18 · Chicago Bears",
+   "body": "bombird18 was released by the Chicago Bears."
+  },
+  {
    "ts": 1797655511,
    "date": "Dec 18",
    "type": "Demand",
@@ -2392,13 +2397,6 @@
    "type": "Release",
    "title": "Release: 2fast4_uinabmw · Chicago Bears",
    "body": "2fast4_uinabmw was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797543978,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · New York Giants",
-   "body": "deadlywombat4 signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2407,5 +2405,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:46:41+00:00"
+ "updated": "2026-12-19T04:48:42+00:00"
 }
