@@ -558,13 +558,6 @@
      "discord": "Juice"
     },
     {
-     "name": "6eekerr",
-     "user": "",
-     "role": "",
-     "display": "6eekerr",
-     "discord": "6eeker"
-    },
-    {
      "name": "kconight1",
      "user": "",
      "role": "",
@@ -598,6 +591,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "flfw",
+     "user": "",
+     "role": "",
+     "display": "flfw",
+     "discord": "jaydenthebest"
     }
    ]
   },
@@ -1337,6 +1337,11 @@
    "discord": "Flynn"
   },
   {
+   "name": "6eekerr",
+   "display": "6eekerr",
+   "discord": "6eeker"
+  },
+  {
    "name": "accidxx",
    "display": "accidx",
    "discord": "accidx ♱"
@@ -1575,11 +1580,6 @@
    "name": "flashgohan77",
    "display": "zephuz",
    "discord": "zephuz"
-  },
-  {
-   "name": "flfw",
-   "display": "flfw",
-   "discord": "jaydenthebest"
   },
   {
    "name": "Fygo",
@@ -1978,6 +1978,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797655835,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: flfw · Los Angeles Rams",
+   "body": "flfw signed with the Los Angeles Rams."
+  },
+  {
+   "ts": 1797655744,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: 6eekerr · Los Angeles Rams",
+   "body": "6eekerr was released by the Los Angeles Rams."
+  },
   {
    "ts": 1797655706,
    "date": "Dec 18",
@@ -2383,20 +2397,6 @@
    "type": "Release",
    "title": "Release: Ahmed_Alt17 · Los Angeles Rams",
    "body": "Ahmed_Alt17 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1797546916,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Travishunter_15 · Kansas City Chiefs",
-   "body": "Travishunter_15 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797546419,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: 2fast4_uinabmw · Chicago Bears",
-   "body": "2fast4_uinabmw was released by the Chicago Bears."
   }
  ],
  "stream": {
@@ -2405,5 +2405,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:48:42+00:00"
+ "updated": "2026-12-19T04:50:42+00:00"
 }
