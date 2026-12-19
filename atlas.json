@@ -511,7 +511,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -535,13 +535,6 @@
      "role": "HC",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "31M1RI",
-     "user": "",
-     "role": "",
-     "display": "rem",
-     "discord": "rem"
     },
     {
      "name": "BibiYahu271thousand",
@@ -701,7 +694,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -774,6 +767,13 @@
      "role": "",
      "display": "cheese_idk2",
      "discord": "ky"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
     }
    ]
   }
@@ -1972,6 +1972,20 @@
  ],
  "news": [
   {
+   "ts": 1797689719,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: 31M1RI · Pittsburgh Steelers",
+   "body": "31M1RI signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797689696,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: 31M1RI · Los Angeles Rams",
+   "body": "31M1RI demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1797658096,
    "date": "Dec 18",
    "type": "Signing",
@@ -2376,23 +2390,9 @@
    "type": "Promotion",
    "title": "Promotion: hiiiii074 · Carolina Panthers",
    "body": "hiiiii074 was named Head Coach of the Carolina Panthers."
-  },
-  {
-   "ts": 1797559465,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: zerofearzzz7 · Los Angeles Rams",
-   "body": "zerofearzzz7 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797559259,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: vBestwill · Green Bay Packers",
-   "body": "vBestwill demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T13:44:16+00:00"
+ "updated": "2026-12-19T14:16:17+00:00"
 }
