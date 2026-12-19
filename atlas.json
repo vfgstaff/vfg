@@ -493,24 +493,6 @@
    ]
   },
   {
-   "name": "Houston Texans",
-   "color": "#03202F",
-   "owner": "loc_kk",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "FO",
-     "display": "loCK",
-     "discord": "l0ck"
-    }
-   ]
-  },
-  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -1727,6 +1709,11 @@
    "discord": "saint🕊"
   },
   {
+   "name": "loc_kk",
+   "display": "loCK",
+   "discord": "l0ck"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -2003,6 +1990,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797702455,
+   "date": "Dec 19",
+   "type": "Franchise",
+   "title": "Houston Texans disbanded",
+   "body": "The Houston Texans franchise was disbanded."
+  },
   {
    "ts": 1797702234,
    "date": "Dec 19",
@@ -2415,16 +2409,9 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Kansas City Chiefs",
    "body": "Wifebxater signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797609705,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Colipba · New York Giants",
-   "body": "Colipba signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:44:16+00:00"
+ "updated": "2026-12-19T17:47:39+00:00"
 }
