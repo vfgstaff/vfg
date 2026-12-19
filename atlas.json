@@ -1,6 +1,6 @@
 {
  "season": 5,
- "series_note": "Series 1 (Weeks 1 and 2) must be played by December 21, 11:59 PM CT.",
+ "series_note": "Series 1 (Weeks 1 and 2) must be played by December 23, 11:59 PM CT.",
  "teams": [
   {
    "name": "Arizona Cardinals",
@@ -791,7 +791,7 @@
   {
    "id": 2,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "New Orleans Saints",
    "home": "Jacksonville Jaguars",
    "as": 0,
@@ -827,7 +827,7 @@
   {
    "id": 6,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Tampa Bay Buccaneers",
    "home": "Pittsburgh Steelers",
    "as": 21,
@@ -836,7 +836,7 @@
   {
    "id": 83,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Chicago Bears",
    "home": "Atlanta Falcons",
    "as": "",
@@ -845,7 +845,7 @@
   {
    "id": 84,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Cincinnati Bengals",
    "home": "Arizona Cardinals",
    "as": "",
@@ -854,7 +854,7 @@
   {
    "id": 85,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Kansas City Chiefs",
    "home": "Baltimore Ravens",
    "as": "",
@@ -863,7 +863,7 @@
   {
    "id": 86,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Pittsburgh Steelers",
    "home": "Carolina Panthers",
    "as": "",
@@ -872,7 +872,7 @@
   {
    "id": 87,
    "week": 1,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Green Bay Packers",
    "home": "Dallas Cowboys",
    "as": "",
@@ -890,7 +890,7 @@
   {
    "id": 7,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Arizona Cardinals",
    "home": "New England Patriots",
    "as": 0,
@@ -908,7 +908,7 @@
   {
    "id": 9,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Atlanta Falcons",
    "home": "San Francisco 49ers",
    "as": 21,
@@ -917,7 +917,7 @@
   {
    "id": 10,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Los Angeles Rams",
    "home": "New Orleans Saints",
    "as": 1,
@@ -926,7 +926,7 @@
   {
    "id": 11,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Las Vegas Raiders",
    "home": "Washington Commanders",
    "as": 1,
@@ -944,7 +944,7 @@
   {
    "id": 89,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Atlanta Falcons",
    "home": "Dallas Cowboys",
    "as": "",
@@ -953,7 +953,7 @@
   {
    "id": 91,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Carolina Panthers",
    "home": "Green Bay Packers",
    "as": "",
@@ -971,7 +971,7 @@
   {
    "id": 93,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "By Dec 23",
    "away": "Arizona Cardinals",
    "home": "Kansas City Chiefs",
    "as": "",
@@ -2393,6 +2393,6 @@
   }
  ],
  "stream": null,
- "api": "https://gasoline-wondering-tue-civilization.trycloudflare.com",
- "updated": "2026-12-19T07:22:56+00:00"
+ "api": "",
+ "updated": "2026-12-19T07:28:19+00:00"
 }
