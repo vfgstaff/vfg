@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -686,6 +686,13 @@
      "role": "",
      "display": "goop",
      "discord": "veryproandyes"
+    },
+    {
+     "name": "chnuia",
+     "user": "",
+     "role": "",
+     "display": "Chinchilla",
+     "discord": "ᥫ᭡."
     }
    ]
   },
@@ -1483,11 +1490,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "chnuia",
-   "display": "Chinchilla",
-   "discord": "ᥫ᭡."
-  },
-  {
    "name": "cja_u",
    "display": "cehant",
    "discord": "lord"
@@ -1980,6 +1982,13 @@
  ],
  "news": [
   {
+   "ts": 1797657613,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: chnuia · New York Giants",
+   "body": "chnuia signed with the New York Giants."
+  },
+  {
    "ts": 1797656619,
    "date": "Dec 18",
    "type": "Signing",
@@ -2391,13 +2400,6 @@
    "type": "Signing",
    "title": "Signing: Jlixkz · Green Bay Packers",
    "body": "Jlixkz signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797557620,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: vevoyn · Green Bay Packers",
-   "body": "vevoyn signed with the Green Bay Packers."
   }
  ],
  "stream": {
@@ -2406,5 +2408,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T05:14:41+00:00"
+ "updated": "2026-12-19T05:20:41+00:00"
 }
