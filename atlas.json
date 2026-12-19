@@ -366,6 +366,24 @@
    ]
   },
   {
+   "name": "Detroit Lions",
+   "color": "#0076B6",
+   "owner": "RiftMaxPanda2009",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "RiftMaxPanda2009",
+     "user": "",
+     "role": "FO",
+     "display": "justleavegng",
+     "discord": "EuSla"
+    }
+   ]
+  },
+  {
    "name": "Green Bay Packers",
    "color": "#203731",
    "owner": "flooduh",
@@ -1778,11 +1796,6 @@
    "discord": "⃟"
   },
   {
-   "name": "RiftMaxPanda2009",
-   "display": "justleavegng",
-   "discord": "EuSla"
-  },
-  {
    "name": "Rob_thundercat",
    "display": "wsper",
    "discord": "wsper (2015 is not when i born)"
@@ -1969,6 +1982,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797696167,
+   "date": "Dec 19",
+   "type": "Franchise",
+   "title": "Detroit Lions claimed",
+   "body": "RiftMaxPanda2009 is the new Franchise Owner of the Detroit Lions."
+  },
   {
    "ts": 1797692112,
    "date": "Dec 19",
@@ -2381,16 +2401,9 @@
    "type": "Promotion",
    "title": "Promotion: 850hitem · Chicago Bears",
    "body": "850hitem was named Head Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797560127,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Kingkrusher06 · Los Angeles Rams",
-   "body": "Kingkrusher06 signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T15:32:16+00:00"
+ "updated": "2026-12-19T16:04:16+00:00"
 }
