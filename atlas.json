@@ -370,7 +370,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -429,13 +429,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "l0ck"
     }
    ]
   },
@@ -1690,6 +1683,11 @@
    "discord": "saint🕊"
   },
   {
+   "name": "loc_kk",
+   "display": "loCK",
+   "discord": "l0ck"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1971,6 +1969,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797692112,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: loc_kk · Green Bay Packers",
+   "body": "loc_kk demanded out of the Green Bay Packers."
+  },
   {
    "ts": 1797689719,
    "date": "Dec 19",
@@ -2383,16 +2388,9 @@
    "type": "Signing",
    "title": "Signing: Kingkrusher06 · Los Angeles Rams",
    "body": "Kingkrusher06 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797559973,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: hiiiii074 · Carolina Panthers",
-   "body": "hiiiii074 was named Head Coach of the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T14:40:16+00:00"
+ "updated": "2026-12-19T14:56:16+00:00"
 }
