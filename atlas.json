@@ -444,7 +444,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -475,13 +475,6 @@
      "role": "",
      "display": "Che",
      "discord": "݁ᛪ༙"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "",
-     "display": "warstar",
-     "discord": "war"
     },
     {
      "name": "tinu",
@@ -1769,6 +1762,11 @@
    "discord": "bobo"
   },
   {
+   "name": "prevested",
+   "display": "warstar",
+   "discord": "war"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -1970,6 +1968,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797653459,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: prevested · Kansas City Chiefs",
+   "body": "prevested demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1797650865,
    "date": "Dec 18",
@@ -2382,13 +2387,6 @@
    "type": "Demand",
    "title": "Demand: urcasualplayer0 · Los Angeles Rams",
    "body": "urcasualplayer0 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797542017,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Los Angeles Rams",
-   "body": "Eli6is signed with the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2397,5 +2395,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:06:41+00:00"
+ "updated": "2026-12-19T04:12:41+00:00"
 }
