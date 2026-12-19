@@ -458,7 +458,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -496,13 +496,6 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
-    },
-    {
-     "name": "hrzu",
-     "user": "",
-     "role": "",
-     "display": "ready rightnauh",
-     "discord": "hrzu"
     },
     {
      "name": "Travishunter_15",
@@ -1635,6 +1628,11 @@
    "discord": "Vengeance"
   },
   {
+   "name": "hrzu",
+   "display": "ready rightnauh",
+   "discord": "hrzu"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -1971,6 +1969,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797721025,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: hrzu · Kansas City Chiefs",
+   "body": "hrzu was released by the Kansas City Chiefs."
+  },
   {
    "ts": 1797720261,
    "date": "Dec 19",
@@ -2383,16 +2388,9 @@
    "type": "Release",
    "title": "Release: 6eekerr · Los Angeles Rams",
    "body": "6eekerr was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1797655706,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: bombird18 · Chicago Bears",
-   "body": "bombird18 was released by the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:47:07+00:00"
+ "updated": "2026-12-19T22:57:07+00:00"
 }
