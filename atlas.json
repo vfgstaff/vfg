@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
+    },
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "",
+     "display": "FaKeZ",
+     "discord": "fakez"
     }
    ]
   },
@@ -1588,11 +1595,6 @@
    "discord": "⃟"
   },
   {
-   "name": "FaKeZ",
-   "display": "FaKeZ",
-   "discord": "fakez"
-  },
-  {
    "name": "Ffvbhfgvhggf3",
    "display": "King",
    "discord": "Joshallen🔥🔥🔥"
@@ -1964,6 +1966,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797718253,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: FaKeZ · Atlanta Falcons",
+   "body": "FaKeZ signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797713577,
    "date": "Dec 19",
@@ -2376,16 +2385,9 @@
    "type": "Release",
    "title": "Release: Ryryon98fps · Los Angeles Rams",
    "body": "Ryryon98fps was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1797654979,
-   "date": "Dec 18",
-   "type": "Promotion",
-   "title": "Promotion: prevested · Chicago Bears",
-   "body": "prevested was named Assistant Coach of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:07:07+00:00"
+ "updated": "2026-12-19T22:11:07+00:00"
 }
