@@ -708,7 +708,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -781,6 +781,13 @@
      "role": "",
      "display": "TTG_GIBBZCXMPWR",
      "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+    },
+    {
+     "name": "cheese_idk2",
+     "user": "",
+     "role": "",
+     "display": "cheese_idk2",
+     "discord": "ky"
     }
    ]
   }
@@ -1487,11 +1494,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "cheese_idk2",
-   "display": "cheese_idk2",
-   "discord": "ky"
-  },
-  {
    "name": "cja_u",
    "display": "cehant",
    "discord": "lord"
@@ -1949,6 +1951,13 @@
  ],
  "news": [
   {
+   "ts": 1797650865,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: cheese_idk2 · Pittsburgh Steelers",
+   "body": "cheese_idk2 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797650454,
    "date": "Dec 18",
    "type": "Signing",
@@ -2360,13 +2369,6 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Los Angeles Rams",
    "body": "Eli6is signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797541910,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: Eli6is · Pittsburgh Steelers",
-   "body": "Eli6is was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2375,5 +2377,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:22:41+00:00"
+ "updated": "2026-12-19T03:28:41+00:00"
 }
