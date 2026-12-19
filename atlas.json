@@ -513,7 +513,7 @@
    "user": "",
    "roster": 12,
    "w": 1,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Tappzzzzzzz",
@@ -607,7 +607,7 @@
    "owner": "VFGSUPERBOWL",
    "user": "",
    "roster": 12,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -884,8 +884,8 @@
    "date": "Dec 18 · 9:30 PM CT",
    "away": "New York Giants",
    "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
+   "as": 65,
+   "hs": 54
   },
   {
    "id": 7,
@@ -1977,6 +1977,13 @@
  ],
  "news": [
   {
+   "ts": 1797656081,
+   "date": "Dec 18",
+   "type": "Final",
+   "title": "Final: New York Giants 65-54 Los Angeles Rams",
+   "body": "Week 1. The New York Giants win."
+  },
+  {
    "ts": 1797655878,
    "date": "Dec 18",
    "type": "Demand",
@@ -2115,13 +2122,6 @@
    "type": "Final",
    "title": "Final: Los Angeles Rams 50-15 Pittsburgh Steelers",
    "body": "Week 2. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1797637241,
-   "date": "Dec 18",
-   "type": "Gametime",
-   "title": "Gametime: New York Giants vs Los Angeles Rams",
-   "body": "Week 1 kicks off Dec 18 · 9:30 PM CT."
   },
   {
    "ts": 1797635587,
@@ -2403,5 +2403,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:52:41+00:00"
+ "updated": "2026-12-19T04:54:41+00:00"
 }
