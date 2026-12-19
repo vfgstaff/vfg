@@ -602,6 +602,94 @@
    ]
   },
   {
+   "name": "Los Angeles Rams",
+   "color": "#003594",
+   "owner": "Tappzzzzzzz",
+   "user": "",
+   "roster": 11,
+   "w": 1,
+   "l": 1,
+   "players": [
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "FO",
+     "display": "Mrcolor3",
+     "discord": "Tappz"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "GM",
+     "display": "Epicly",
+     "discord": "90cent"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "HC",
+     "display": "the booler",
+     "discord": "barney"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": "",
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
+    },
+    {
+     "name": "kconight1",
+     "user": "",
+     "role": "",
+     "display": "Sin",
+     "discord": "FATYY"
+    },
+    {
+     "name": "shroioa",
+     "user": "",
+     "role": "",
+     "display": "shroioa",
+     "discord": "ida."
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
+     "role": "",
+     "display": "jgkdfapwpqzz",
+     "discord": "apolo"
+    },
+    {
+     "name": "Kingkrusher06",
+     "user": "",
+     "role": "",
+     "display": "XO_Kingkrusher06",
+     "discord": "Kingkrusher"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
+    },
+    {
+     "name": "flfw",
+     "user": "",
+     "role": "",
+     "display": "flfw",
+     "discord": "jaydenthebest"
+    }
+   ]
+  },
+  {
    "name": "New York Giants",
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
@@ -2333,5 +2421,5 @@
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T18:44:16+00:00"
+ "updated": "2026-12-19T18:46:16+00:00"
 }
