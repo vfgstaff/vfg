@@ -308,7 +308,7 @@
      "user": "",
      "role": "",
      "display": "Gl0ck",
-     "discord": "mr_n00b35712"
+     "discord": "\"-\""
     },
     {
      "name": "Tripgeekkee",
@@ -703,13 +703,6 @@
      "discord": "pack"
     },
     {
-     "name": "anti_warp",
-     "user": "",
-     "role": "",
-     "display": "anti",
-     "discord": "anti"
-    },
-    {
      "name": "Zazbug59",
      "user": "",
      "role": "",
@@ -750,6 +743,13 @@
      "role": "",
      "display": "Ryy",
      "discord": "Ryy"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -1414,11 +1414,6 @@
    "discord": "🇨🇱ャ"
   },
   {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1447,6 +1442,11 @@
    "name": "Ant101yaknowytX2",
    "display": "DtB",
    "discord": "DtB"
+  },
+  {
+   "name": "anti_warp",
+   "display": "anti",
+   "discord": "anti"
   },
   {
    "name": "armaanini",
@@ -2006,6 +2006,20 @@
  ],
  "news": [
   {
+   "ts": 1797697408,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 signed with the New York Giants."
+  },
+  {
+   "ts": 1797697375,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: anti_warp · New York Giants",
+   "body": "anti_warp was released by the New York Giants."
+  },
+  {
    "ts": 1797697212,
    "date": "Dec 19",
    "type": "Signing",
@@ -2410,23 +2424,9 @@
    "type": "Signing",
    "title": "Signing: yunoo_geek · Arizona Cardinals",
    "body": "yunoo_geek signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797569156,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: bombird18 · Chicago Bears",
-   "body": "bombird18 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797567373,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: loc_kk · Green Bay Packers",
-   "body": "loc_kk signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:22:16+00:00"
+ "updated": "2026-12-19T16:24:16+00:00"
 }
