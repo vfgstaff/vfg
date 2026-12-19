@@ -363,7 +363,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -415,6 +415,13 @@
      "role": "",
      "display": "truyz",
      "discord": "truyz."
+    },
+    {
+     "name": "Sob_393",
+     "user": "",
+     "role": "",
+     "display": "AccusedsaV",
+     "discord": "丂ﾑ√"
     }
    ]
   },
@@ -1866,11 +1873,6 @@
    "discord": "snow"
   },
   {
-   "name": "Sob_393",
-   "display": "AccusedsaV",
-   "discord": "丂ﾑ√"
-  },
-  {
    "name": "sp_loom",
    "display": "sploom",
    "discord": "vortex"
@@ -2007,6 +2009,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797697968,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Sob_393 · Detroit Lions",
+   "body": "Sob_393 signed with the Detroit Lions."
+  },
   {
    "ts": 1797697919,
    "date": "Dec 19",
@@ -2419,16 +2428,9 @@
    "type": "Promotion",
    "title": "Promotion: rxhlurx · Pittsburgh Steelers",
    "body": "rxhlurx was named General Manager of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797591101,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: 2222222222222222223s · Dallas Cowboys",
-   "body": "2222222222222222223s signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:32:16+00:00"
+ "updated": "2026-12-19T16:34:16+00:00"
 }
