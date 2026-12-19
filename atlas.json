@@ -613,7 +613,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -630,13 +630,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "HC",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "geek_67676767",
@@ -2349,7 +2342,11 @@
    "body": "LMXZC2 signed with the Arizona Cardinals."
   }
  ],
- "stream": null,
+ "stream": {
+  "url": "https://www.tiktok.com/t/ZP9aasjsRtQNd-VDENZ/",
+  "title": "Streamed by The FL Dreadhead",
+  "at": 1797647118
+ },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T02:20:42+00:00"
+ "updated": "2026-12-19T02:26:42+00:00"
 }
