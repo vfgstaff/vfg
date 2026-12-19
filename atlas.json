@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -168,13 +168,6 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
-    },
-    {
-     "name": "googIing",
-     "user": "",
-     "role": "",
-     "display": "googling",
-     "discord": "e"
     },
     {
      "name": "hiiiii074",
@@ -1612,6 +1605,11 @@
    "discord": "Quan"
   },
   {
+   "name": "googIing",
+   "display": "googling",
+   "discord": "e"
+  },
+  {
    "name": "gorilla9quanquan",
    "display": "Cheerios",
    "discord": "Taji"
@@ -1968,6 +1966,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797720261,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: googIing · Atlanta Falcons",
+   "body": "googIing was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797719441,
    "date": "Dec 19",
@@ -2380,16 +2385,9 @@
    "type": "Release",
    "title": "Release: bombird18 · Chicago Bears",
    "body": "bombird18 was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797655511,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: armaanini · New York Giants",
-   "body": "armaanini demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T22:31:07+00:00"
+ "updated": "2026-12-19T22:45:07+00:00"
 }
