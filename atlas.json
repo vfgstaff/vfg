@@ -257,7 +257,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -274,13 +274,6 @@
      "role": "GM",
      "display": "",
      "discord": "reekz"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "HC",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "prevested",
@@ -382,18 +375,18 @@
      "discord": "EuSla"
     },
     {
+     "name": "2fast4_uinabmw",
+     "user": "",
+     "role": "GM",
+     "display": "Blizzxrd_wr",
+     "discord": "Blizzxrd"
+    },
+    {
      "name": "gnoobers",
      "user": "",
      "role": "",
      "display": "gnoober",
      "discord": "𝗴𝗻𝗼𝗼𝗯𝗲𝗿"
-    },
-    {
-     "name": "2fast4_uinabmw",
-     "user": "",
-     "role": "",
-     "display": "Blizzxrd_wr",
-     "discord": "Blizzxrd"
     },
     {
      "name": "flashgohan77",
@@ -476,7 +469,7 @@
    "color": "#03202F",
    "owner": "loc_kk",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -486,6 +479,13 @@
      "role": "FO",
      "display": "loCK",
      "discord": "l0ck"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "GM",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -2002,6 +2002,34 @@
  ],
  "news": [
   {
+   "ts": 1797697080,
+   "date": "Dec 19",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Houston Texans",
+   "body": "850hitem was named General Manager of the Houston Texans."
+  },
+  {
+   "ts": 1797697056,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Houston Texans",
+   "body": "850hitem signed with the Houston Texans."
+  },
+  {
+   "ts": 1797697042,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: 850hitem · Chicago Bears",
+   "body": "850hitem demanded out of the Chicago Bears."
+  },
+  {
+   "ts": 1797697010,
+   "date": "Dec 19",
+   "type": "Promotion",
+   "title": "Promotion: 2fast4_uinabmw · Detroit Lions",
+   "body": "2fast4_uinabmw was named General Manager of the Detroit Lions."
+  },
+  {
    "ts": 1797696967,
    "date": "Dec 19",
    "type": "Signing",
@@ -2392,37 +2420,9 @@
    "type": "Franchise",
    "title": "Baltimore Ravens disbanded",
    "body": "The Baltimore Ravens franchise was disbanded."
-  },
-  {
-   "ts": 1797564378,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: ty453521 · Cincinnati Bengals",
-   "body": "ty453521 was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1797564378,
-   "date": "Dec 17",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals disbanded",
-   "body": "The Cincinnati Bengals franchise was disbanded."
-  },
-  {
-   "ts": 1797563147,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Green Bay Packers",
-   "body": "wasoofs signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797562865,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: googIing · Atlanta Falcons",
-   "body": "googIing signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:16:16+00:00"
+ "updated": "2026-12-19T16:18:16+00:00"
 }
