@@ -1743,11 +1743,6 @@
    "discord": "Flop Dawg"
   },
   {
-   "name": "onperc1",
-   "display": "Perc",
-   "discord": "perc"
-  },
-  {
    "name": "OOsamudiamen3",
    "display": "N00B",
    "discord": "N00B_"
@@ -2387,5 +2382,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T21:33:07+00:00"
+ "updated": "2026-12-19T21:49:07+00:00"
 }
