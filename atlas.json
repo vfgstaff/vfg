@@ -1355,17 +1355,6 @@
    "terms": "lifetime contract",
    "started": "Dec 17",
    "ends": "Dec 16"
-  },
-  {
-   "player": "Wifebxater",
-   "team": "Pittsburgh Steelers",
-   "by": "l24h",
-   "pay": 4000,
-   "weeks": 30,
-   "role": "fold",
-   "terms": "",
-   "started": "Dec 18",
-   "ends": "Jul 16"
   }
  ],
  "free_agents": [
@@ -2439,5 +2428,5 @@
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:14:16+00:00"
+ "updated": "2026-12-19T17:28:16+00:00"
 }
