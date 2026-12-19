@@ -451,7 +451,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -531,6 +531,13 @@
      "role": "",
      "display": "Slimereborn",
      "discord": "Slime"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
     }
    ]
   },
@@ -1396,11 +1403,6 @@
    "discord": "anti"
   },
   {
-   "name": "armaanini",
-   "display": "armaanini",
-   "discord": "armaanini"
-  },
-  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -1968,6 +1970,13 @@
  ],
  "news": [
   {
+   "ts": 1797713577,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: armaanini · Kansas City Chiefs",
+   "body": "armaanini signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797712218,
    "date": "Dec 19",
    "type": "Release",
@@ -2379,16 +2388,9 @@
    "type": "Promotion",
    "title": "Promotion: prevested · Chicago Bears",
    "body": "prevested was named Assistant Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797653741,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: prevested · Chicago Bears",
-   "body": "prevested signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T20:47:07+00:00"
+ "updated": "2026-12-19T20:53:07+00:00"
 }
