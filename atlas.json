@@ -290,11 +290,11 @@
      "discord": "Darnell"
     },
     {
-     "name": "FreezeMud",
+     "name": "prevested",
      "user": "",
      "role": "AC",
-     "display": "creed",
-     "discord": "tee"
+     "display": "warstar",
+     "discord": "war"
     },
     {
      "name": "king2exclus1ve",
@@ -302,6 +302,13 @@
      "role": "",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "",
+     "display": "creed",
+     "discord": "tee"
     },
     {
      "name": "Dudes_DaGoat72",
@@ -337,13 +344,6 @@
      "role": "",
      "display": "bombird18",
      "discord": "bombird18"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "",
-     "display": "warstar",
-     "discord": "war"
     }
    ]
   },
@@ -1589,6 +1589,11 @@
    "discord": "frq"
   },
   {
+   "name": "gameplay122348",
+   "display": "kozyy",
+   "discord": "kozy"
+  },
+  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -1789,6 +1794,11 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
+   "name": "rykur0",
+   "display": "ライカー",
+   "discord": "ライカー"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1970,6 +1980,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797654979,
+   "date": "Dec 18",
+   "type": "Promotion",
+   "title": "Promotion: prevested · Chicago Bears",
+   "body": "prevested was named Assistant Coach of the Chicago Bears."
+  },
   {
    "ts": 1797653741,
    "date": "Dec 18",
@@ -2382,13 +2399,6 @@
    "type": "Demand",
    "title": "Demand: Wifebxater · Kansas City Chiefs",
    "body": "Wifebxater demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797542733,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Pittsburgh Steelers",
-   "body": "urcasualplayer0 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2397,5 +2407,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:16:41+00:00"
+ "updated": "2026-12-19T04:36:41+00:00"
 }
