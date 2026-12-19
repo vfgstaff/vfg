@@ -197,7 +197,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -249,13 +249,6 @@
      "role": "",
      "display": "ysrs",
      "discord": "truk"
-    },
-    {
-     "name": "tiffanyvq",
-     "user": "",
-     "role": "",
-     "display": "tiffany",
-     "discord": "Yui"
     }
    ]
   },
@@ -264,7 +257,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -344,6 +337,13 @@
      "role": "",
      "display": "bombird18",
      "discord": "bombird18"
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": "",
+     "display": "Binarytoucher",
+     "discord": "Robert"
     }
    ]
   },
@@ -600,11 +600,11 @@
      "discord": "Kingkrusher"
     },
     {
-     "name": "Ryryon98fps",
+     "name": "xXGamingwitAustinXx",
      "user": "",
      "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
     }
    ]
   },
@@ -1449,11 +1449,6 @@
    "discord": "toney"
   },
   {
-   "name": "Binarytoucher",
-   "display": "Binarytoucher",
-   "discord": "Robert"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -1799,6 +1794,11 @@
    "discord": "ライカー"
   },
   {
+   "name": "Ryryon98fps",
+   "display": "Ryy",
+   "discord": "Ryy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1959,11 +1959,6 @@
    "discord": "xen"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -1980,6 +1975,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797655356,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Los Angeles Rams",
+   "body": "xXGamingwitAustinXx signed with the Los Angeles Rams."
+  },
+  {
+   "ts": 1797655325,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Binarytoucher · Chicago Bears",
+   "body": "Binarytoucher signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797655301,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: Ryryon98fps · Los Angeles Rams",
+   "body": "Ryryon98fps was released by the Los Angeles Rams."
+  },
   {
    "ts": 1797654979,
    "date": "Dec 18",
@@ -2378,27 +2394,6 @@
    "type": "Release",
    "title": "Release: Colipba · New York Giants",
    "body": "Colipba was released by the New York Giants."
-  },
-  {
-   "ts": 1797543610,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: deadlywombat4 · Green Bay Packers",
-   "body": "deadlywombat4 demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1797543599,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · Pittsburgh Steelers",
-   "body": "rxhlurx signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797543267,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: Wifebxater · Kansas City Chiefs",
-   "body": "Wifebxater demanded out of the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2407,5 +2402,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:36:41+00:00"
+ "updated": "2026-12-19T04:42:42+00:00"
 }
