@@ -522,7 +522,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -588,6 +588,13 @@
      "role": "",
      "display": "King",
      "discord": "Joshallen🔥🔥🔥"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
     }
    ]
   },
@@ -1958,11 +1965,6 @@
    "discord": "ultracorebloxXD"
   },
   {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
-  },
-  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -2014,6 +2016,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797700360,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Kansas City Chiefs",
+   "body": "urcasualplayer0 signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797699609,
    "date": "Dec 19",
@@ -2426,16 +2435,9 @@
    "type": "Signing",
    "title": "Signing: EnvyLuxxx · Arizona Cardinals",
    "body": "EnvyLuxxx signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797603912,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: blanna · Houston Texans",
-   "body": "blanna was released by the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:00:16+00:00"
+ "updated": "2026-12-19T17:14:16+00:00"
 }
