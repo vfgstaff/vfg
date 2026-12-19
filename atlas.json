@@ -508,7 +508,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -567,6 +567,13 @@
      "role": "",
      "display": "blassic",
      "discord": "snowceany"
+    },
+    {
+     "name": "Ffvbhfgvhggf3",
+     "user": "",
+     "role": "",
+     "display": "King",
+     "discord": "Joshallen🔥🔥🔥"
     }
    ]
   },
@@ -1624,11 +1631,6 @@
    "discord": "⃟"
   },
   {
-   "name": "Ffvbhfgvhggf3",
-   "display": "King",
-   "discord": "Joshallen🔥🔥🔥"
-  },
-  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -2005,6 +2007,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797697512,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Ffvbhfgvhggf3 · Kansas City Chiefs",
+   "body": "Ffvbhfgvhggf3 signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797697408,
    "date": "Dec 19",
@@ -2417,16 +2426,9 @@
    "type": "Demand",
    "title": "Demand: XenLorex · Pittsburgh Steelers",
    "body": "XenLorex demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797570530,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: yunoo_geek · Arizona Cardinals",
-   "body": "yunoo_geek signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:24:16+00:00"
+ "updated": "2026-12-19T16:26:16+00:00"
 }
