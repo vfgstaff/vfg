@@ -451,7 +451,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -510,13 +510,6 @@
      "role": "",
      "display": "blassic",
      "discord": "snowceany"
-    },
-    {
-     "name": "Ffvbhfgvhggf3",
-     "user": "",
-     "role": "",
-     "display": "King",
-     "discord": "Joshallen🔥🔥🔥"
     },
     {
      "name": "urcasualplayer0",
@@ -685,7 +678,7 @@
      "user": "",
      "role": "",
      "display": "Trellypoo",
-     "discord": "a   z"
+     "discord": "Loop"
     },
     {
      "name": "geek_67676767",
@@ -1513,6 +1506,11 @@
    "discord": "C A R T I E R"
   },
   {
+   "name": "CoinCurrencyIsMine",
+   "display": "ty balla",
+   "discord": "cc"
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -1581,6 +1579,11 @@
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
+  },
+  {
+   "name": "Ffvbhfgvhggf3",
+   "display": "King",
+   "discord": "Joshallen🔥🔥🔥"
   },
   {
    "name": "Fygo",
@@ -1964,6 +1967,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797712218,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: Ffvbhfgvhggf3 · Kansas City Chiefs",
+   "body": "Ffvbhfgvhggf3 was released by the Kansas City Chiefs."
+  },
   {
    "ts": 1797711657,
    "date": "Dec 19",
@@ -2376,16 +2386,9 @@
    "type": "Signing",
    "title": "Signing: prevested · Chicago Bears",
    "body": "prevested signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797653459,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: prevested · Kansas City Chiefs",
-   "body": "prevested demanded out of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T20:27:07+00:00"
+ "updated": "2026-12-19T20:31:07+00:00"
 }
