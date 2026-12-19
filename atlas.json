@@ -884,16 +884,7 @@
    "week": 1,
    "date": "By Dec 23",
    "away": "Kansas City Chiefs",
-   "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 86,
-   "week": 1,
-   "date": "By Dec 23",
-   "away": "Pittsburgh Steelers",
-   "home": "Carolina Panthers",
+   "home": "Pittsburgh Steelers",
    "as": "",
    "hs": ""
   },
@@ -2396,5 +2387,5 @@
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T18:59:08+00:00"
+ "updated": "2026-12-19T18:59:49+00:00"
 }
