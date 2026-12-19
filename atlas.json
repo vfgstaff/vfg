@@ -370,7 +370,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -380,6 +380,13 @@
      "role": "FO",
      "display": "justleavegng",
      "discord": "EuSla"
+    },
+    {
+     "name": "gnoobers",
+     "user": "",
+     "role": "",
+     "display": "gnoober",
+     "discord": "𝗴𝗻𝗼𝗼𝗯𝗲𝗿"
     }
    ]
   },
@@ -1624,11 +1631,6 @@
    "discord": "Quan"
   },
   {
-   "name": "gnoobers",
-   "display": "gnoober",
-   "discord": "𝗴𝗻𝗼𝗼𝗯𝗲𝗿"
-  },
-  {
    "name": "godbless_mari",
    "display": "mari",
    "discord": "mari"
@@ -1995,6 +1997,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797696791,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: gnoobers · Detroit Lions",
+   "body": "gnoobers signed with the Detroit Lions."
+  },
   {
    "ts": 1797696337,
    "date": "Dec 19",
@@ -2407,16 +2416,9 @@
    "type": "Signing",
    "title": "Signing: ty453521 · Cincinnati Bengals",
    "body": "ty453521 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1797560291,
-   "date": "Dec 17",
-   "type": "Promotion",
-   "title": "Promotion: FreezeMud · Chicago Bears",
-   "body": "FreezeMud was named Assistant Coach of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:06:16+00:00"
+ "updated": "2026-12-19T16:14:16+00:00"
 }
