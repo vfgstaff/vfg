@@ -1973,6 +1973,20 @@
  ],
  "news": [
   {
+   "ts": 1797656478,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: geek_67676767 · Chicago Bears",
+   "body": "geek_67676767 demanded out of the Chicago Bears."
+  },
+  {
+   "ts": 1797656457,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · Chicago Bears",
+   "body": "geek_67676767 signed with the Chicago Bears."
+  },
+  {
    "ts": 1797656330,
    "date": "Dec 18",
    "type": "Release",
@@ -2377,20 +2391,6 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Chicago Bears",
    "body": "850hitem signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797557426,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: 850hitem · Carolina Panthers",
-   "body": "850hitem demanded out of the Carolina Panthers."
-  },
-  {
-   "ts": 1797555247,
-   "date": "Dec 17",
-   "type": "Franchise",
-   "title": "Dallas Cowboys claimed",
-   "body": "tezslar is the new Franchise Owner of the Dallas Cowboys."
   }
  ],
  "stream": {
@@ -2399,5 +2399,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T05:00:41+00:00"
+ "updated": "2026-12-19T05:02:41+00:00"
 }
