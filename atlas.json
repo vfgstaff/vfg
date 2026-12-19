@@ -634,7 +634,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -651,13 +651,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "Alphawolfgamer592",
-     "user": "",
-     "role": "",
-     "display": "Cara",
-     "discord": "Cara"
     },
     {
      "name": "kaix27xfox",
@@ -1383,6 +1376,11 @@
    "discord": "maoW"
   },
   {
+   "name": "Alphawolfgamer592",
+   "display": "Cara",
+   "discord": "Cara"
+  },
+  {
    "name": "AmyIsCool475",
    "display": "Tay",
    "discord": "timmy"
@@ -1975,6 +1973,13 @@
  ],
  "news": [
   {
+   "ts": 1797708492,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: Alphawolfgamer592 · New York Giants",
+   "body": "Alphawolfgamer592 demanded out of the New York Giants."
+  },
+  {
    "ts": 1797707496,
    "date": "Dec 19",
    "type": "Signing",
@@ -2386,16 +2391,9 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · New York Giants",
    "body": "Ahmed_Alt17 signed with the New York Giants."
-  },
-  {
-   "ts": 1797650406,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: Ahmed_Alt17 · Chicago Bears",
-   "body": "Ahmed_Alt17 demanded out of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T19:23:07+00:00"
+ "updated": "2026-12-19T19:29:07+00:00"
 }
