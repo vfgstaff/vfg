@@ -197,7 +197,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -214,13 +214,6 @@
      "role": "GM",
      "display": "Benmose",
      "discord": "Benmose"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "HC",
-     "display": "Glo DK",
-     "discord": "DK"
     },
     {
      "name": "Rea1M4drid",
@@ -1662,6 +1655,11 @@
    "discord": "Vengeance"
   },
   {
+   "name": "hiiiii074",
+   "display": "Glo DK",
+   "discord": "DK"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -1998,6 +1996,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797706649,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: hiiiii074 · Carolina Panthers",
+   "body": "hiiiii074 was released by the Carolina Panthers."
+  },
   {
    "ts": 1797705178,
    "date": "Dec 19",
@@ -2410,16 +2415,9 @@
    "type": "Demand",
    "title": "Demand: Wifebxater · Kansas City Chiefs",
    "body": "Wifebxater demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797629759,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Chicago Bears",
-   "body": "Ahmed_Alt17 signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T18:46:16+00:00"
+ "updated": "2026-12-19T18:58:17+00:00"
 }
