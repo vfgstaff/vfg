@@ -525,7 +525,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -605,6 +605,13 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   },
@@ -1755,11 +1762,6 @@
    "discord": "wsper (2015 is not when i born)"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -1936,6 +1938,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797650168,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · Los Angeles Rams",
+   "body": "Ryryon98fps signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797650081,
    "date": "Dec 18",
@@ -2348,13 +2357,6 @@
    "type": "Signing",
    "title": "Signing: StBreeezy · Atlanta Falcons",
    "body": "StBreeezy signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797534438,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: cuzofzeik · Arizona Cardinals",
-   "body": "cuzofzeik signed with the Arizona Cardinals."
   }
  ],
  "stream": {
@@ -2363,5 +2365,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:14:42+00:00"
+ "updated": "2026-12-19T03:16:41+00:00"
 }
