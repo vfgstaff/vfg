@@ -336,7 +336,7 @@
      "user": "",
      "role": "",
      "display": "Binarytoucher",
-     "discord": "Robert"
+     "discord": "Robert Dicka"
     }
    ]
   },
@@ -701,7 +701,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -746,13 +746,6 @@
      "role": "",
      "display": "Greatpower",
      "discord": "greatpower"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
     },
     {
      "name": "Wifebxater",
@@ -1932,6 +1925,11 @@
    "discord": "ultracorebloxXD"
   },
   {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
+  },
+  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -1978,6 +1976,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797655878,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: urcasualplayer0 · Pittsburgh Steelers",
+   "body": "urcasualplayer0 demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797655835,
    "date": "Dec 18",
@@ -2390,13 +2395,6 @@
    "type": "Release",
    "title": "Release: cja_u · Jacksonville Jaguars",
    "body": "cja_u was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1797547237,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · Los Angeles Rams",
-   "body": "Ahmed_Alt17 was released by the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2405,5 +2403,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:50:42+00:00"
+ "updated": "2026-12-19T04:52:41+00:00"
 }
