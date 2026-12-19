@@ -497,7 +497,7 @@
    "color": "#03202F",
    "owner": "loc_kk",
    "user": "",
-   "roster": 2,
+   "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
@@ -507,13 +507,6 @@
      "role": "FO",
      "display": "loCK",
      "discord": "l0ck"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "GM",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -1404,6 +1397,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2006,6 +2004,13 @@
  ],
  "news": [
   {
+   "ts": 1797702234,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: 850hitem · Houston Texans",
+   "body": "850hitem was released by the Houston Texans."
+  },
+  {
    "ts": 1797700360,
    "date": "Dec 19",
    "type": "Signing",
@@ -2417,16 +2422,9 @@
    "type": "Signing",
    "title": "Signing: Colipba · New York Giants",
    "body": "Colipba signed with the New York Giants."
-  },
-  {
-   "ts": 1797609648,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: EnvyLuxxx · Arizona Cardinals",
-   "body": "EnvyLuxxx signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T17:28:16+00:00"
+ "updated": "2026-12-19T17:44:16+00:00"
 }
