@@ -1,5 +1,5 @@
 {
- "season": 2,
+ "season": 5,
  "series_note": "Series 1 (Weeks 1 and 2) must be played by December 21, 11:59 PM CT.",
  "teams": [
   {
@@ -2397,6 +2397,6 @@
   "title": "Streamed by The FL Dreadhead",
   "at": 1797647118
  },
- "api": "",
- "updated": "2026-12-19T05:29:58+00:00"
+ "api": "https://gasoline-wondering-tue-civilization.trycloudflare.com",
+ "updated": "2026-12-19T05:32:58+00:00"
 }
