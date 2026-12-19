@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -119,13 +119,6 @@
      "role": "",
      "display": "alam",
      "discord": "ali"
-    },
-    {
-     "name": "fakez_2x",
-     "user": "",
-     "role": "",
-     "display": "fakez",
-     "discord": "f"
     },
     {
      "name": "veMir",
@@ -2395,5 +2388,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-19T19:29:07+00:00"
+ "updated": "2026-12-19T19:37:07+00:00"
 }
