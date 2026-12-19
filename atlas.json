@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -672,13 +672,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "a   z"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
     },
     {
      "name": "geek_67676767",
@@ -1360,6 +1353,11 @@
    "discord": "🇨🇱ャ"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1977,6 +1975,13 @@
  ],
  "news": [
   {
+   "ts": 1797657890,
+   "date": "Dec 18",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 was released by the New York Giants."
+  },
+  {
    "ts": 1797657613,
    "date": "Dec 18",
    "type": "Signing",
@@ -2388,13 +2393,6 @@
    "type": "Promotion",
    "title": "Promotion: Eli6is · Los Angeles Rams",
    "body": "Eli6is was named Head Coach of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797557717,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Jlixkz · Green Bay Packers",
-   "body": "Jlixkz signed with the Green Bay Packers."
   }
  ],
  "stream": {
@@ -2402,6 +2400,6 @@
   "title": "Streamed by The FL Dreadhead",
   "at": 1797647118
  },
- "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T05:24:41+00:00"
+ "api": "",
+ "updated": "2026-12-19T05:25:18+00:00"
 }
