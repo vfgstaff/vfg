@@ -976,7 +976,7 @@
   {
    "id": 92,
    "week": 2,
-   "date": "By Dec 21",
+   "date": "Dec 18 · 8:00 PM CT",
    "away": "Los Angeles Rams",
    "home": "Pittsburgh Steelers",
    "as": "",
@@ -1936,6 +1936,13 @@
  ],
  "news": [
   {
+   "ts": 1797638921,
+   "date": "Dec 18",
+   "type": "Gametime",
+   "title": "Gametime: Los Angeles Rams vs Pittsburgh Steelers",
+   "body": "Week 2 kicks off Dec 18 · 8:00 PM CT."
+  },
+  {
    "ts": 1797637241,
    "date": "Dec 18",
    "type": "Gametime",
@@ -2347,16 +2354,9 @@
    "type": "Signing",
    "title": "Signing: LMXZC2 · Arizona Cardinals",
    "body": "LMXZC2 signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797532909,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: 123Dontmindme12 · New York Giants",
-   "body": "123Dontmindme12 signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-18T23:56:42+00:00"
+ "updated": "2026-12-19T00:08:42+00:00"
 }
