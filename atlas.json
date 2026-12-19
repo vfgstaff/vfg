@@ -259,7 +259,7 @@
    "user": "",
    "roster": 12,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "MundoAlex08",
@@ -614,7 +614,7 @@
    "owner": "VFGSUPERBOWL",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -701,7 +701,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -767,6 +767,13 @@
      "role": "",
      "display": "LukasTheOneAndONLY",
      "discord": "LukasDaPukas"
+    },
+    {
+     "name": "cccmario",
+     "user": "",
+     "role": "",
+     "display": "TTG_GIBBZCXMPWR",
+     "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
     }
    ]
   }
@@ -976,8 +983,8 @@
    "date": "Dec 18 · 8:00 PM CT",
    "away": "New York Giants",
    "home": "Chicago Bears",
-   "as": "",
-   "hs": ""
+   "as": 55,
+   "hs": 44
   },
   {
    "id": 25,
@@ -1468,11 +1475,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "cccmario",
-   "display": "TTG_GIBBZCXMPWR",
-   "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
-  },
-  {
    "name": "cheese_idk2",
    "display": "cheese_idk2",
    "discord": "ky"
@@ -1935,6 +1937,20 @@
  ],
  "news": [
   {
+   "ts": 1797650081,
+   "date": "Dec 18",
+   "type": "Final",
+   "title": "Final: New York Giants 55-44 Chicago Bears",
+   "body": "Week 2. The New York Giants win."
+  },
+  {
+   "ts": 1797650070,
+   "date": "Dec 18",
+   "type": "Signing",
+   "title": "Signing: cccmario · Pittsburgh Steelers",
+   "body": "cccmario signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797649529,
    "date": "Dec 18",
    "type": "Release",
@@ -1982,13 +1998,6 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Chicago Bears",
    "body": "Ahmed_Alt17 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797628001,
-   "date": "Dec 18",
-   "type": "Gametime",
-   "title": "Gametime: New York Giants vs Chicago Bears",
-   "body": "Week 2 kicks off Dec 18 · 8:00 PM CT."
   },
   {
    "ts": 1797618490,
@@ -2346,13 +2355,6 @@
    "type": "Signing",
    "title": "Signing: cuzofzeik · Arizona Cardinals",
    "body": "cuzofzeik signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797533986,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Los Angeles Rams",
-   "body": "Ahmed_Alt17 signed with the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2361,5 +2363,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:12:42+00:00"
+ "updated": "2026-12-19T03:14:42+00:00"
 }
