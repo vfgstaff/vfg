@@ -363,7 +363,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -408,6 +408,13 @@
      "role": "",
      "display": "accidx",
      "discord": "accidx ♱"
+    },
+    {
+     "name": "gritsnomnom",
+     "user": "",
+     "role": "",
+     "display": "truyz",
+     "discord": "truyz."
     }
    ]
   },
@@ -582,7 +589,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -592,13 +599,6 @@
      "role": "FO",
      "display": "Mrcolor3",
      "discord": "Tappz"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "GM",
-     "display": "Epicly",
-     "discord": "90cent"
     },
     {
      "name": "Eli6is",
@@ -1651,11 +1651,6 @@
    "discord": "Taji"
   },
   {
-   "name": "gritsnomnom",
-   "display": "truyz",
-   "discord": "truyz."
-  },
-  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -1871,6 +1866,11 @@
    "discord": "snow"
   },
   {
+   "name": "Sob_393",
+   "display": "AccusedsaV",
+   "discord": "丂ﾑ√"
+  },
+  {
    "name": "sp_loom",
    "display": "sploom",
    "discord": "vortex"
@@ -2007,6 +2007,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797697919,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: gritsnomnom · Detroit Lions",
+   "body": "gritsnomnom signed with the Detroit Lions."
+  },
   {
    "ts": 1797697512,
    "date": "Dec 19",
@@ -2419,16 +2426,9 @@
    "type": "Signing",
    "title": "Signing: 2222222222222222223s · Dallas Cowboys",
    "body": "2222222222222222223s signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1797578576,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: XenLorex · Pittsburgh Steelers",
-   "body": "XenLorex demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:26:16+00:00"
+ "updated": "2026-12-19T16:32:16+00:00"
 }
