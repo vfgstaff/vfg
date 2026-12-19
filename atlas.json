@@ -1579,6 +1579,11 @@
    "discord": "zephuz"
   },
   {
+   "name": "flfw",
+   "display": "flfw",
+   "discord": "jaydenthebest"
+  },
+  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -2387,5 +2392,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T03:54:43+00:00"
+ "updated": "2026-12-19T03:56:41+00:00"
 }
