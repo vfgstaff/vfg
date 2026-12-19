@@ -197,7 +197,7 @@
    "color": "#0085CA",
    "owner": "47stars",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -242,13 +242,6 @@
      "role": "",
      "display": "KeyjourPruitt Daddy",
      "discord": "Love (MKB)"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
     },
     {
      "name": "ysrs",
@@ -2358,5 +2351,5 @@
  ],
  "stream": null,
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T01:44:42+00:00"
+ "updated": "2026-12-19T01:48:41+00:00"
 }
