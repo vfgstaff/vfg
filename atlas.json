@@ -370,7 +370,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 2,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -387,6 +387,20 @@
      "role": "",
      "display": "gnoober",
      "discord": "𝗴𝗻𝗼𝗼𝗯𝗲𝗿"
+    },
+    {
+     "name": "2fast4_uinabmw",
+     "user": "",
+     "role": "",
+     "display": "Blizzxrd_wr",
+     "discord": "Blizzxrd"
+    },
+    {
+     "name": "flashgohan77",
+     "user": "",
+     "role": "",
+     "display": "zephuz",
+     "discord": "zephuz"
     }
    ]
   },
@@ -1346,11 +1360,6 @@
    "discord": "konjure"
   },
   {
-   "name": "2fast4_uinabmw",
-   "display": "Blizzxrd_wr",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
@@ -1609,11 +1618,6 @@
    "name": "Ffvbhfgvhggf3",
    "display": "King",
    "discord": "Joshallen🔥🔥🔥"
-  },
-  {
-   "name": "flashgohan77",
-   "display": "zephuz",
-   "discord": "zephuz"
   },
   {
    "name": "Fygo",
@@ -1997,6 +2001,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797696967,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: flashgohan77 · Detroit Lions",
+   "body": "flashgohan77 signed with the Detroit Lions."
+  },
+  {
+   "ts": 1797696929,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: 2fast4_uinabmw · Detroit Lions",
+   "body": "2fast4_uinabmw signed with the Detroit Lions."
+  },
   {
    "ts": 1797696791,
    "date": "Dec 19",
@@ -2402,23 +2420,9 @@
    "type": "Signing",
    "title": "Signing: googIing · Atlanta Falcons",
    "body": "googIing signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797560737,
-   "date": "Dec 17",
-   "type": "Demand",
-   "title": "Demand: wasoofs · Kansas City Chiefs",
-   "body": "wasoofs demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797560483,
-   "date": "Dec 17",
-   "type": "Signing",
-   "title": "Signing: ty453521 · Cincinnati Bengals",
-   "body": "ty453521 signed with the Cincinnati Bengals."
   }
  ],
  "stream": null,
  "api": "https://highs-employ-civil-discussed.trycloudflare.com",
- "updated": "2026-12-19T16:14:16+00:00"
+ "updated": "2026-12-19T16:16:16+00:00"
 }
