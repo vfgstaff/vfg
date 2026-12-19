@@ -606,7 +606,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -679,13 +679,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "a   z"
-    },
-    {
-     "name": "chnuia",
-     "user": "",
-     "role": "",
-     "display": "Chinchilla",
-     "discord": "ᥫ᭡."
     },
     {
      "name": "Ahmed_Alt17",
@@ -1490,6 +1483,11 @@
    "discord": "C A R T I E R"
   },
   {
+   "name": "chnuia",
+   "display": "Chinchilla",
+   "discord": "ᥫ᭡."
+  },
+  {
    "name": "cja_u",
    "display": "cehant",
    "discord": "lord"
@@ -1977,6 +1975,13 @@
  ],
  "news": [
   {
+   "ts": 1797656295,
+   "date": "Dec 18",
+   "type": "Demand",
+   "title": "Demand: chnuia · New York Giants",
+   "body": "chnuia demanded out of the New York Giants."
+  },
+  {
    "ts": 1797656081,
    "date": "Dec 18",
    "type": "Final",
@@ -2388,13 +2393,6 @@
    "type": "Signing",
    "title": "Signing: Diztancedd · Atlanta Falcons",
    "body": "Diztancedd signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797548879,
-   "date": "Dec 17",
-   "type": "Release",
-   "title": "Release: cja_u · Jacksonville Jaguars",
-   "body": "cja_u was released by the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2403,5 +2401,5 @@
   "at": 1797647118
  },
  "api": "https://baskets-answer-rainbow-getting.trycloudflare.com",
- "updated": "2026-12-19T04:54:41+00:00"
+ "updated": "2026-12-19T04:58:41+00:00"
 }
