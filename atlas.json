@@ -296,7 +296,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -362,6 +362,13 @@
      "role": "",
      "display": "TAF",
      "discord": "Josh Allen 17🦬"
+    },
+    {
+     "name": "Mewli777",
+     "user": "",
+     "role": "",
+     "display": "Duke",
+     "discord": "QX"
     }
    ]
   },
@@ -1716,11 +1723,6 @@
    "discord": "D5"
   },
   {
-   "name": "Mewli777",
-   "display": "Duke",
-   "discord": "QX"
-  },
-  {
    "name": "MikeSenju7",
    "display": "ily proxy",
    "discord": "PRoxY"
@@ -1977,6 +1979,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797745165,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Mewli777 · Detroit Lions",
+   "body": "Mewli777 signed with the Detroit Lions."
+  },
   {
    "ts": 1797733892,
    "date": "Dec 19",
@@ -2389,16 +2398,9 @@
    "type": "Demand",
    "title": "Demand: geek_67676767 · Chicago Bears",
    "body": "geek_67676767 demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797656457,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · Chicago Bears",
-   "body": "geek_67676767 signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T05:21:07+00:00"
+ "updated": "2026-12-20T05:41:07+00:00"
 }
