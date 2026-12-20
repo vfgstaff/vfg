@@ -750,7 +750,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -823,6 +823,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
+    },
+    {
+     "name": "06220511",
+     "user": "",
+     "role": "",
+     "display": "622 lolololol",
+     "discord": "⃟"
     }
    ]
   }
@@ -1313,11 +1320,6 @@
   }
  ],
  "free_agents": [
-  {
-   "name": "06220511",
-   "display": "622 lolololol",
-   "discord": "⃟"
-  },
   {
    "name": "0gemsto200b",
    "display": "GTR_MsFully",
@@ -1991,6 +1993,13 @@
  ],
  "news": [
   {
+   "ts": 1797784600,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: 06220511 · Pittsburgh Steelers",
+   "body": "06220511 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797783168,
    "date": "Dec 20",
    "type": "Release",
@@ -2402,16 +2411,9 @@
    "type": "Signing",
    "title": "Signing: 31M1RI · Pittsburgh Steelers",
    "body": "31M1RI signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797689696,
-   "date": "Dec 19",
-   "type": "Demand",
-   "title": "Demand: 31M1RI · Los Angeles Rams",
-   "body": "31M1RI demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T16:13:07+00:00"
+ "updated": "2026-12-20T16:37:07+00:00"
 }
