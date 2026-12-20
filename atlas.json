@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -52,13 +52,6 @@
      "role": "",
      "display": "GTR_wraith",
      "discord": "Wraburger"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
     },
     {
      "name": "king12de2",
@@ -1533,6 +1526,11 @@
    "discord": "doubled"
   },
   {
+   "name": "destrxyrxd",
+   "display": "Jay",
+   "discord": "desty"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1980,6 +1978,13 @@
  ],
  "news": [
   {
+   "ts": 1797733892,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: destrxyrxd · Arizona Cardinals",
+   "body": "destrxyrxd demanded out of the Arizona Cardinals."
+  },
+  {
    "ts": 1797732906,
    "date": "Dec 19",
    "type": "Final",
@@ -2391,16 +2396,9 @@
    "type": "Signing",
    "title": "Signing: geek_67676767 · Chicago Bears",
    "body": "geek_67676767 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797656330,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: geek_67676767 · New York Giants",
-   "body": "geek_67676767 was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T02:15:07+00:00"
+ "updated": "2026-12-20T02:33:07+00:00"
 }
