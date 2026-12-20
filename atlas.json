@@ -1465,6 +1465,11 @@
    "discord": "Ego"
   },
   {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
+  },
+  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -1892,6 +1897,13 @@
  ],
  "news": [
   {
+   "ts": 1797732361,
+   "date": "Dec 19",
+   "type": "Release",
+   "title": "Release: Eli6is · Los Angeles Rams",
+   "body": "Eli6is was released by the Los Angeles Rams."
+  },
+  {
    "ts": 1797729354,
    "date": "Dec 19",
    "type": "Demand",
@@ -2303,16 +2315,9 @@
    "type": "Demand",
    "title": "Demand: chnuia · New York Giants",
    "body": "chnuia demanded out of the New York Giants."
-  },
-  {
-   "ts": 1797656081,
-   "date": "Dec 18",
-   "type": "Final",
-   "title": "Final: New York Giants 65-54 Los Angeles Rams",
-   "body": "Week 1. The New York Giants win."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T02:05:07+00:00"
+ "updated": "2026-12-20T02:07:07+00:00"
 }
