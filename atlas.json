@@ -296,7 +296,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -376,6 +376,13 @@
      "role": "",
      "display": "King",
      "discord": "Joshallen🔥🔥🔥"
+    },
+    {
+     "name": "Chaseman0426",
+     "user": "",
+     "role": "",
+     "display": "Chaze",
+     "discord": "Chase 2.0"
     }
    ]
   },
@@ -1510,11 +1517,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "Chaseman0426",
-   "display": "Chaze",
-   "discord": "Chase 2.0"
-  },
-  {
    "name": "CoinCurrencyIsMine",
    "display": "ty balla",
    "discord": "cc"
@@ -1987,6 +1989,13 @@
  ],
  "news": [
   {
+   "ts": 1797749432,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: Chaseman0426 · Detroit Lions",
+   "body": "Chaseman0426 signed with the Detroit Lions."
+  },
+  {
    "ts": 1797745619,
    "date": "Dec 19",
    "type": "Signing",
@@ -2398,16 +2407,9 @@
    "type": "Signing",
    "title": "Signing: chnuia · New York Giants",
    "body": "chnuia signed with the New York Giants."
-  },
-  {
-   "ts": 1797656619,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · New York Giants",
-   "body": "geek_67676767 signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T06:45:07+00:00"
+ "updated": "2026-12-20T06:51:07+00:00"
 }
