@@ -750,7 +750,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -830,6 +830,13 @@
      "role": "",
      "display": "622 lolololol",
      "discord": "⃟"
+    },
+    {
+     "name": "zppat_12",
+     "user": "",
+     "role": "",
+     "display": "zppat_12",
+     "discord": "Cheri3shed"
     }
    ]
   }
@@ -1991,17 +1998,19 @@
    "discord": "(¬_¬)"
   },
   {
-   "name": "zppat_12",
-   "display": "zppat_12",
-   "discord": "Cheri3shed"
-  },
-  {
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
   }
  ],
  "news": [
+  {
+   "ts": 1797795938,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: zppat_12 · Pittsburgh Steelers",
+   "body": "zppat_12 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797793315,
    "date": "Dec 20",
@@ -2414,16 +2423,9 @@
    "type": "Franchise",
    "title": "Detroit Lions claimed",
    "body": "RiftMaxPanda2009 is the new Franchise Owner of the Detroit Lions."
-  },
-  {
-   "ts": 1797692112,
-   "date": "Dec 19",
-   "type": "Demand",
-   "title": "Demand: loc_kk · Green Bay Packers",
-   "body": "loc_kk demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T19:43:07+00:00"
+ "updated": "2026-12-20T19:47:07+00:00"
 }
