@@ -1510,6 +1510,11 @@
    "discord": "C A R T I E R"
   },
   {
+   "name": "Chaseman0426",
+   "display": "Chaze",
+   "discord": "Chase 2.0"
+  },
+  {
    "name": "CoinCurrencyIsMine",
    "display": "ty balla",
    "discord": "cc"
@@ -2404,5 +2409,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T06:19:08+00:00"
+ "updated": "2026-12-20T06:45:07+00:00"
 }
