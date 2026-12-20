@@ -1321,11 +1321,6 @@
  ],
  "free_agents": [
   {
-   "name": "0gemsto200b",
-   "display": "GTR_MsFully",
-   "discord": "MsFully"
-  },
-  {
    "name": "13400asriel",
    "display": "TyroneTHE3rd",
    "discord": "Don"
@@ -2415,5 +2410,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T17:09:07+00:00"
+ "updated": "2026-12-20T17:25:07+00:00"
 }
