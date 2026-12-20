@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "mirmir",
      "discord": "mir"
-    },
-    {
-     "name": "jodee",
-     "user": "",
-     "role": "",
-     "display": "jodee",
-     "discord": "jodie"
     },
     {
      "name": "Kindfaze12",
@@ -1691,6 +1684,11 @@
    "discord": "аіﱞmеr"
   },
   {
+   "name": "jodee",
+   "display": "jodee",
+   "discord": "jodie"
+  },
+  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -1997,6 +1995,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797801936,
+   "date": "Dec 20",
+   "type": "Release",
+   "title": "Release: jodee · Atlanta Falcons",
+   "body": "jodee was released by the Atlanta Falcons."
+  },
   {
    "ts": 1797798780,
    "date": "Dec 20",
@@ -2409,16 +2414,9 @@
    "type": "Signing",
    "title": "Signing: gnoobers · Detroit Lions",
    "body": "gnoobers signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797696337,
-   "date": "Dec 19",
-   "type": "Franchise",
-   "title": "Houston Texans claimed",
-   "body": "loc_kk is the new Franchise Owner of the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T21:01:07+00:00"
+ "updated": "2026-12-20T21:27:07+00:00"
 }
