@@ -479,7 +479,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -538,13 +538,6 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
     },
     {
      "name": "jakethesavage_agent",
@@ -648,7 +641,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -665,13 +658,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "kaix27xfox",
-     "user": "",
-     "role": "",
-     "display": "Kai",
-     "discord": "kAi"
     },
     {
      "name": "PentUpSorrow",
@@ -1516,6 +1502,11 @@
    "discord": "C A R T I E R"
   },
   {
+   "name": "cja_u",
+   "display": "cehant",
+   "discord": "lord"
+  },
+  {
    "name": "CoinCurrencyIsMine",
    "display": "ty balla",
    "discord": "cc"
@@ -1689,6 +1680,11 @@
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
+  },
+  {
+   "name": "kaix27xfox",
+   "display": "Kai",
+   "discord": "kAi"
   },
   {
    "name": "kayd0h",
@@ -1992,6 +1988,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797808467,
+   "date": "Dec 20",
+   "type": "Release",
+   "title": "Release: kaix27xfox · New York Giants",
+   "body": "kaix27xfox was released by the New York Giants."
+  },
+  {
+   "ts": 1797808429,
+   "date": "Dec 20",
+   "type": "Demand",
+   "title": "Demand: cja_u · Kansas City Chiefs",
+   "body": "cja_u demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1797802647,
    "date": "Dec 20",
@@ -2397,23 +2407,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Houston Texans",
    "body": "850hitem signed with the Houston Texans."
-  },
-  {
-   "ts": 1797697042,
-   "date": "Dec 19",
-   "type": "Demand",
-   "title": "Demand: 850hitem · Chicago Bears",
-   "body": "850hitem demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797697010,
-   "date": "Dec 19",
-   "type": "Promotion",
-   "title": "Promotion: 2fast4_uinabmw · Detroit Lions",
-   "body": "2fast4_uinabmw was named General Manager of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T22:43:07+00:00"
+ "updated": "2026-12-20T23:15:07+00:00"
 }
