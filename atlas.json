@@ -391,7 +391,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -464,6 +464,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -1547,11 +1554,6 @@
    "discord": "doubled"
   },
   {
-   "name": "destrxyrxd",
-   "display": "Jay",
-   "discord": "desty"
-  },
-  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -1989,6 +1991,13 @@
  ],
  "news": [
   {
+   "ts": 1797778704,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Green Bay Packers",
+   "body": "destrxyrxd signed with the Green Bay Packers."
+  },
+  {
    "ts": 1797749432,
    "date": "Dec 20",
    "type": "Signing",
@@ -2400,16 +2409,9 @@
    "type": "Release",
    "title": "Release: Ahmed_Alt17 · New York Giants",
    "body": "Ahmed_Alt17 was released by the New York Giants."
-  },
-  {
-   "ts": 1797657613,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: chnuia · New York Giants",
-   "body": "chnuia signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T14:57:07+00:00"
+ "updated": "2026-12-20T14:59:07+00:00"
 }
