@@ -1601,6 +1601,11 @@
    "discord": "⃟"
   },
   {
+   "name": "fakez_2x",
+   "display": "fakez",
+   "discord": "f"
+  },
+  {
    "name": "flfw",
    "display": "flfw",
    "discord": "jaydenthebest"
@@ -2410,5 +2415,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T18:29:07+00:00"
+ "updated": "2026-12-20T18:59:07+00:00"
 }
