@@ -567,7 +567,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -633,13 +633,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "flfw",
-     "user": "",
-     "role": "",
-     "display": "flfw",
-     "discord": "jaydenthebest"
     },
     {
      "name": "Eli6is",
@@ -1611,6 +1604,11 @@
    "discord": "⃟"
   },
   {
+   "name": "flfw",
+   "display": "flfw",
+   "discord": "jaydenthebest"
+  },
+  {
    "name": "fullyklw",
    "display": "sk fully",
    "discord": "Fully"
@@ -1992,6 +1990,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797783168,
+   "date": "Dec 20",
+   "type": "Release",
+   "title": "Release: flfw · Los Angeles Rams",
+   "body": "flfw was released by the Los Angeles Rams."
+  },
   {
    "ts": 1797782705,
    "date": "Dec 20",
@@ -2404,16 +2409,9 @@
    "type": "Demand",
    "title": "Demand: 31M1RI · Los Angeles Rams",
    "body": "31M1RI demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797658096,
-   "date": "Dec 18",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · New York Giants",
-   "body": "Ryryon98fps signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T16:05:08+00:00"
+ "updated": "2026-12-20T16:13:07+00:00"
 }
