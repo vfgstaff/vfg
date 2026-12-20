@@ -567,7 +567,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -633,13 +633,6 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     },
     {
      "name": "behfsnvh",
@@ -1573,6 +1566,11 @@
    "discord": "Ego"
   },
   {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
+  },
+  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -2005,6 +2003,13 @@
  ],
  "news": [
   {
+   "ts": 1797798780,
+   "date": "Dec 20",
+   "type": "Demand",
+   "title": "Demand: Eli6is · Los Angeles Rams",
+   "body": "Eli6is demanded out of the Los Angeles Rams."
+  },
+  {
    "ts": 1797795938,
    "date": "Dec 20",
    "type": "Signing",
@@ -2416,16 +2421,9 @@
    "type": "Franchise",
    "title": "Houston Texans claimed",
    "body": "loc_kk is the new Franchise Owner of the Houston Texans."
-  },
-  {
-   "ts": 1797696167,
-   "date": "Dec 19",
-   "type": "Franchise",
-   "title": "Detroit Lions claimed",
-   "body": "RiftMaxPanda2009 is the new Franchise Owner of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T20:19:07+00:00"
+ "updated": "2026-12-20T20:33:07+00:00"
 }
