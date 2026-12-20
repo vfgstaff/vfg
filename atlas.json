@@ -567,7 +567,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 1,
    "players": [
@@ -647,6 +647,13 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
+    },
+    {
+     "name": "behfsnvh",
+     "user": "",
+     "role": "",
+     "display": "GTR_Hayden",
+     "discord": "GTR_Hayden"
     }
    ]
   },
@@ -1449,11 +1456,6 @@
    "discord": "⃟"
   },
   {
-   "name": "behfsnvh",
-   "display": "GTR_Hayden",
-   "discord": "GTR_Hayden"
-  },
-  {
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
@@ -1991,6 +1993,13 @@
  ],
  "news": [
   {
+   "ts": 1797782705,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: behfsnvh · Los Angeles Rams",
+   "body": "behfsnvh signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1797778704,
    "date": "Dec 20",
    "type": "Signing",
@@ -2402,16 +2411,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · New York Giants",
    "body": "Ryryon98fps signed with the New York Giants."
-  },
-  {
-   "ts": 1797657890,
-   "date": "Dec 18",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · New York Giants",
-   "body": "Ahmed_Alt17 was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T15:43:07+00:00"
+ "updated": "2026-12-20T16:05:08+00:00"
 }
