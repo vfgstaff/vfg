@@ -1654,11 +1654,6 @@
    "discord": "Vengeance"
   },
   {
-   "name": "hrzu",
-   "display": "ready rightnauh",
-   "discord": "hrzu"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2418,5 +2413,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T21:27:07+00:00"
+ "updated": "2026-12-20T21:29:07+00:00"
 }
