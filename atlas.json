@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -73,13 +73,6 @@
      "role": "",
      "display": "CertifiedZona",
      "discord": "†𝓩𝓸𝓷𝓮𝓧†"
-    },
-    {
-     "name": "cuzofzeik",
-     "user": "",
-     "role": "",
-     "display": "Noble_Mrstewey1236",
-     "discord": "Mrstewey1236"
     },
     {
      "name": "yunoo_geek",
@@ -1520,6 +1513,11 @@
    "discord": "Freebim"
   },
   {
+   "name": "cuzofzeik",
+   "display": "Noble_Mrstewey1236",
+   "discord": "Mrstewey1236"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1977,6 +1975,13 @@
  ],
  "news": [
   {
+   "ts": 1797729354,
+   "date": "Dec 19",
+   "type": "Demand",
+   "title": "Demand: cuzofzeik · Arizona Cardinals",
+   "body": "cuzofzeik demanded out of the Arizona Cardinals."
+  },
+  {
    "ts": 1797724506,
    "date": "Dec 19",
    "type": "Gametime",
@@ -2388,16 +2393,9 @@
    "type": "Final",
    "title": "Final: New York Giants 65-54 Los Angeles Rams",
    "body": "Week 1. The New York Giants win."
-  },
-  {
-   "ts": 1797655878,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: urcasualplayer0 · Pittsburgh Steelers",
-   "body": "urcasualplayer0 demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T01:03:07+00:00"
+ "updated": "2026-12-20T01:17:07+00:00"
 }
