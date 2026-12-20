@@ -9,7 +9,7 @@
    "user": "",
    "roster": 11,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "xcalliussss",
@@ -459,7 +459,7 @@
    "owner": "master_workerback",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -546,7 +546,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -619,6 +619,13 @@
      "role": "",
      "display": "flfw",
      "discord": "jaydenthebest"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "",
+     "display": "the booler",
+     "discord": "barney"
     }
    ]
   },
@@ -986,8 +993,8 @@
    "date": "Dec 19 · 7:00 PM CT",
    "away": "Arizona Cardinals",
    "home": "Kansas City Chiefs",
-   "as": "",
-   "hs": ""
+   "as": 35,
+   "hs": 60
   },
   {
    "id": 94,
@@ -1546,11 +1553,6 @@
    "discord": "Ego"
   },
   {
-   "name": "Eli6is",
-   "display": "the booler",
-   "discord": "barney"
-  },
-  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -1978,6 +1980,20 @@
  ],
  "news": [
   {
+   "ts": 1797732906,
+   "date": "Dec 19",
+   "type": "Final",
+   "title": "Final: Arizona Cardinals 35-60 Kansas City Chiefs",
+   "body": "Week 2. The Kansas City Chiefs win."
+  },
+  {
+   "ts": 1797732796,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Eli6is · Los Angeles Rams",
+   "body": "Eli6is signed with the Los Angeles Rams."
+  },
+  {
    "ts": 1797732361,
    "date": "Dec 19",
    "type": "Release",
@@ -1990,13 +2006,6 @@
    "type": "Demand",
    "title": "Demand: cuzofzeik · Arizona Cardinals",
    "body": "cuzofzeik demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797724506,
-   "date": "Dec 19",
-   "type": "Gametime",
-   "title": "Gametime: Arizona Cardinals vs Kansas City Chiefs",
-   "body": "Week 2 kicks off Dec 19 · 7:00 PM CT."
   },
   {
    "ts": 1797721492,
@@ -2389,16 +2398,9 @@
    "type": "Release",
    "title": "Release: geek_67676767 · New York Giants",
    "body": "geek_67676767 was released by the New York Giants."
-  },
-  {
-   "ts": 1797656295,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: chnuia · New York Giants",
-   "body": "chnuia demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T02:09:07+00:00"
+ "updated": "2026-12-20T02:15:07+00:00"
 }
