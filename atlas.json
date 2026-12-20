@@ -539,7 +539,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -584,13 +584,6 @@
      "role": "",
      "display": "Looping",
      "discord": "Looping"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "Loop"
     },
     {
      "name": "geek_67676767",
@@ -2312,5 +2305,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T03:07:07+00:00"
+ "updated": "2026-12-20T03:15:07+00:00"
 }
