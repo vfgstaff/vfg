@@ -179,94 +179,6 @@
    ]
   },
   {
-   "name": "Chicago Bears",
-   "color": "#C83803",
-   "owner": "MundoAlex08",
-   "user": "",
-   "roster": 11,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "FO",
-     "display": "Breezy",
-     "discord": "DeezyBreezyStillBrazy"
-    },
-    {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "GM",
-     "display": "",
-     "discord": "reekz"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "AC",
-     "display": "warstar",
-     "discord": "war"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
-    },
-    {
-     "name": "Dudes_DaGoat72",
-     "user": "",
-     "role": "",
-     "display": "Dudes_DaGoat72",
-     "discord": "dudes_the_goat72"
-    },
-    {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "\"-\""
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
-    },
-    {
-     "name": "HxavenlyAce",
-     "user": "heavenlystar_.",
-     "role": "",
-     "display": "",
-     "discord": "HxavenlyAce"
-    },
-    {
-     "name": "Binarytoucher",
-     "user": "",
-     "role": "",
-     "display": "Binarytoucher",
-     "discord": "Robert Dicka"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
-    }
-   ]
-  },
-  {
    "name": "Dallas Cowboys",
    "color": "#003594",
    "owner": "tezslar",
@@ -2400,5 +2312,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T03:01:07+00:00"
+ "updated": "2026-12-20T03:07:07+00:00"
 }
