@@ -1911,6 +1911,11 @@
    "discord": "Thizzinfu"
   },
   {
+   "name": "tiffanyvq",
+   "display": "tiffany",
+   "discord": "yui"
+  },
+  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓘𝓼𝓪𝓪𝓬"
@@ -1992,6 +1997,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797793315,
+   "date": "Dec 20",
+   "type": "Release",
+   "title": "Release: tiffanyvq · Carolina Panthers",
+   "body": "tiffanyvq was released by the Carolina Panthers."
+  },
   {
    "ts": 1797784600,
    "date": "Dec 20",
@@ -2404,16 +2416,9 @@
    "type": "Demand",
    "title": "Demand: loc_kk · Green Bay Packers",
    "body": "loc_kk demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1797689719,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · Pittsburgh Steelers",
-   "body": "31M1RI signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T18:59:07+00:00"
+ "updated": "2026-12-20T19:03:07+00:00"
 }
