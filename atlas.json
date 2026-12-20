@@ -641,7 +641,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -721,6 +721,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Loop"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -1502,11 +1509,6 @@
    "discord": "C A R T I E R"
   },
   {
-   "name": "cja_u",
-   "display": "cehant",
-   "discord": "lord"
-  },
-  {
    "name": "CoinCurrencyIsMine",
    "display": "ty balla",
    "discord": "cc"
@@ -1989,6 +1991,13 @@
  ],
  "news": [
   {
+   "ts": 1797808510,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: cja_u · New York Giants",
+   "body": "cja_u signed with the New York Giants."
+  },
+  {
    "ts": 1797808467,
    "date": "Dec 20",
    "type": "Release",
@@ -2400,16 +2409,9 @@
    "type": "Promotion",
    "title": "Promotion: 850hitem · Houston Texans",
    "body": "850hitem was named General Manager of the Houston Texans."
-  },
-  {
-   "ts": 1797697056,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Houston Texans",
-   "body": "850hitem signed with the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T23:15:07+00:00"
+ "updated": "2026-12-20T23:17:07+00:00"
 }
