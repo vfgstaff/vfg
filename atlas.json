@@ -296,7 +296,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -369,6 +369,13 @@
      "role": "",
      "display": "Duke",
      "discord": "QX"
+    },
+    {
+     "name": "Ffvbhfgvhggf3",
+     "user": "",
+     "role": "",
+     "display": "King",
+     "discord": "Joshallen🔥🔥🔥"
     }
    ]
   },
@@ -1593,11 +1600,6 @@
    "discord": "⃟"
   },
   {
-   "name": "Ffvbhfgvhggf3",
-   "display": "King",
-   "discord": "Joshallen🔥🔥🔥"
-  },
-  {
    "name": "fullyklw",
    "display": "sk fully",
    "discord": "Fully"
@@ -1979,6 +1981,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797745619,
+   "date": "Dec 19",
+   "type": "Signing",
+   "title": "Signing: Ffvbhfgvhggf3 · Detroit Lions",
+   "body": "Ffvbhfgvhggf3 signed with the Detroit Lions."
+  },
   {
    "ts": 1797745165,
    "date": "Dec 19",
@@ -2391,16 +2400,9 @@
    "type": "Signing",
    "title": "Signing: geek_67676767 · New York Giants",
    "body": "geek_67676767 signed with the New York Giants."
-  },
-  {
-   "ts": 1797656478,
-   "date": "Dec 18",
-   "type": "Demand",
-   "title": "Demand: geek_67676767 · Chicago Bears",
-   "body": "geek_67676767 demanded out of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-20T05:41:07+00:00"
+ "updated": "2026-12-20T05:47:07+00:00"
 }
