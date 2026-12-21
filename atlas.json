@@ -479,7 +479,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -559,6 +559,13 @@
      "role": "",
      "display": "aSE Sin",
      "discord": "Sin"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
     }
    ]
   },
@@ -1686,11 +1693,6 @@
    "discord": "Juju"
   },
   {
-   "name": "kaix27xfox",
-   "display": "Kai",
-   "discord": "kAi"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -2002,6 +2004,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797817610,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: kaix27xfox · Kansas City Chiefs",
+   "body": "kaix27xfox signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797816040,
    "date": "Dec 20",
@@ -2414,16 +2423,9 @@
    "type": "Release",
    "title": "Release: anti_warp · New York Giants",
    "body": "anti_warp was released by the New York Giants."
-  },
-  {
-   "ts": 1797697212,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: accidxx · Detroit Lions",
-   "body": "accidxx signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T01:45:07+00:00"
+ "updated": "2026-12-21T01:47:07+00:00"
 }
