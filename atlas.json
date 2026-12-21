@@ -764,7 +764,7 @@
     {
      "name": "Idotsfrl",
      "user": "",
-     "role": "AC",
+     "role": "HC",
      "display": "Drd1",
      "discord": "Salt"
     },
@@ -1776,6 +1776,11 @@
    "discord": "Flop Dawg"
   },
   {
+   "name": "OfficialRTC1",
+   "display": "RTC",
+   "discord": "𝐑𝐓𝐂"
+  },
+  {
    "name": "OOsamudiamen3",
    "display": "N00B",
    "discord": "N00B_"
@@ -1992,6 +1997,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797816040,
+   "date": "Dec 20",
+   "type": "Promotion",
+   "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl was named Head Coach of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797811999,
    "date": "Dec 20",
@@ -2404,16 +2416,9 @@
    "type": "Signing",
    "title": "Signing: accidxx · Detroit Lions",
    "body": "accidxx signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797697147,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: godbless_mari · Detroit Lions",
-   "body": "godbless_mari signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T01:09:07+00:00"
+ "updated": "2026-12-21T01:21:07+00:00"
 }
