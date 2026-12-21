@@ -470,13 +470,6 @@
      "discord": "chucky"
     },
     {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
-    },
-    {
      "name": "tinu",
      "user": "",
      "role": "",
@@ -531,6 +524,13 @@
      "role": "",
      "display": "zenko",
      "discord": "zenko"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Ron stoofs"
     }
    ]
   },
@@ -1424,11 +1424,6 @@
    "discord": "aro"
   },
   {
-   "name": "Astro3goat",
-   "display": "Miles",
-   "discord": "Ron stoofs"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -1557,6 +1552,11 @@
    "name": "DPT_Z34",
    "display": "DPT_Z34",
    "discord": "jayMzee"
+  },
+  {
+   "name": "DrD5p000",
+   "display": "DrD5p000",
+   "discord": "DrD5p000"
   },
   {
    "name": "Egophonsee",
@@ -2026,6 +2026,20 @@
  ],
  "news": [
   {
+   "ts": 1797895979,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · Kansas City Chiefs",
+   "body": "Astro3goat signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797895930,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: DrD5p000 · Kansas City Chiefs",
+   "body": "DrD5p000 was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1797895723,
    "date": "Dec 21",
    "type": "Signing",
@@ -2430,23 +2444,9 @@
    "type": "Signing",
    "title": "Signing: cja_u · New York Giants",
    "body": "cja_u signed with the New York Giants."
-  },
-  {
-   "ts": 1797808467,
-   "date": "Dec 20",
-   "type": "Release",
-   "title": "Release: kaix27xfox · New York Giants",
-   "body": "kaix27xfox was released by the New York Giants."
-  },
-  {
-   "ts": 1797808429,
-   "date": "Dec 20",
-   "type": "Demand",
-   "title": "Demand: cja_u · Kansas City Chiefs",
-   "body": "cja_u demanded out of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T23:29:38+00:00"
+ "updated": "2026-12-21T23:33:38+00:00"
 }
