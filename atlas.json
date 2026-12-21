@@ -745,7 +745,7 @@
      "user": "",
      "role": "FO",
      "display": "vrsz",
-     "discord": "vrsz"
+     "discord": "undisputed"
     },
     {
      "name": "rxhlurx",
@@ -2471,5 +2471,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T16:47:07+00:00"
+ "updated": "2026-12-21T17:15:07+00:00"
 }
