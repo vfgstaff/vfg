@@ -183,7 +183,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -263,6 +263,13 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Robert Dicka"
+    },
+    {
+     "name": "Jujuking2k258",
+     "user": "",
+     "role": "",
+     "display": "Juju",
+     "discord": "Juju"
     }
    ]
   },
@@ -1722,11 +1729,6 @@
    "discord": "jodie"
   },
   {
-   "name": "Jujuking2k258",
-   "display": "Juju",
-   "discord": "Juju"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -2043,6 +2045,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797875936,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Jujuking2k258 · Chicago Bears",
+   "body": "Jujuking2k258 signed with the Chicago Bears."
+  },
   {
    "ts": 1797875373,
    "date": "Dec 21",
@@ -2455,16 +2464,9 @@
    "type": "Signing",
    "title": "Signing: hiiiii074 · Atlanta Falcons",
    "body": "hiiiii074 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797707441,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: Red123true · Atlanta Falcons",
-   "body": "Red123true was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T17:51:08+00:00"
+ "updated": "2026-12-21T17:59:07+00:00"
 }
