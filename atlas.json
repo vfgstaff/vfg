@@ -391,7 +391,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -443,13 +443,6 @@
      "role": "",
      "display": "Yama",
      "discord": "koda"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "loc_kk",
@@ -2004,6 +1997,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2035,6 +2033,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797885580,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: wasoofs · Green Bay Packers",
+   "body": "wasoofs demanded out of the Green Bay Packers."
+  },
   {
    "ts": 1797885421,
    "date": "Dec 21",
@@ -2447,16 +2452,9 @@
    "type": "Demand",
    "title": "Demand: destrxyrxd · Arizona Cardinals",
    "body": "destrxyrxd demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797732906,
-   "date": "Dec 19",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 35-60 Kansas City Chiefs",
-   "body": "Week 2. The Kansas City Chiefs win."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T20:39:38+00:00"
+ "updated": "2026-12-21T20:41:38+00:00"
 }
