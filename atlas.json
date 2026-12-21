@@ -952,7 +952,7 @@
   {
    "id": 83,
    "week": 1,
-   "date": "By Dec 23",
+   "date": "Dec 21 · 8:00 PM CT",
    "away": "Chicago Bears",
    "home": "Atlanta Falcons",
    "as": "",
@@ -2036,6 +2036,13 @@
  ],
  "news": [
   {
+   "ts": 1797880813,
+   "date": "Dec 21",
+   "type": "Gametime",
+   "title": "Gametime: Chicago Bears vs Atlanta Falcons",
+   "body": "Week 1 kicks off Dec 21 · 8:00 PM CT."
+  },
+  {
    "ts": 1797878268,
    "date": "Dec 21",
    "type": "Signing",
@@ -2447,16 +2454,9 @@
    "type": "Signing",
    "title": "Signing: 47stars · New York Giants",
    "body": "47stars signed with the New York Giants."
-  },
-  {
-   "ts": 1797718791,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: ZoroTheGreen · New York Giants",
-   "body": "ZoroTheGreen was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://institutional-investing-henderson-zealand.trycloudflare.com",
- "updated": "2026-12-21T19:00:14+00:00"
+ "updated": "2026-12-21T19:20:14+00:00"
 }
