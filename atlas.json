@@ -204,9 +204,16 @@
     {
      "name": "prevested",
      "user": "",
-     "role": "AC",
+     "role": "HC",
      "display": "warstar",
      "discord": "warstar"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "AC",
+     "display": "850",
+     "discord": "Darnell"
     },
     {
      "name": "king2exclus1ve",
@@ -256,13 +263,6 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Robert Dicka"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -2053,6 +2053,20 @@
  ],
  "news": [
   {
+   "ts": 1797831763,
+   "date": "Dec 20",
+   "type": "Promotion",
+   "title": "Promotion: 850hitem · Chicago Bears",
+   "body": "850hitem was named Assistant Coach of the Chicago Bears."
+  },
+  {
+   "ts": 1797831737,
+   "date": "Dec 20",
+   "type": "Promotion",
+   "title": "Promotion: prevested · Chicago Bears",
+   "body": "prevested was named Head Coach of the Chicago Bears."
+  },
+  {
    "ts": 1797827565,
    "date": "Dec 20",
    "type": "Signing",
@@ -2457,23 +2471,9 @@
    "type": "Release",
    "title": "Release: Rea1M4drid · Carolina Panthers",
    "body": "Rea1M4drid was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797706728,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: benmosetablet · Carolina Panthers",
-   "body": "benmosetablet was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797706728,
-   "date": "Dec 19",
-   "type": "Franchise",
-   "title": "Carolina Panthers disbanded",
-   "body": "The Carolina Panthers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T05:17:07+00:00"
+ "updated": "2026-12-21T05:43:07+00:00"
 }
