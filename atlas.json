@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -140,13 +140,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     }
    ]
   },
@@ -1553,6 +1546,11 @@
    "discord": "Ego"
   },
   {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
+  },
+  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -2015,6 +2013,13 @@
  ],
  "news": [
   {
+   "ts": 1797889036,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: Eli6is · Atlanta Falcons",
+   "body": "Eli6is demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1797888817,
    "date": "Dec 21",
    "type": "Gametime",
@@ -2426,16 +2431,9 @@
    "type": "Signing",
    "title": "Signing: 06220511 · Pittsburgh Steelers",
    "body": "06220511 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797783168,
-   "date": "Dec 20",
-   "type": "Release",
-   "title": "Release: flfw · Los Angeles Rams",
-   "body": "flfw was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:33:38+00:00"
+ "updated": "2026-12-21T21:37:38+00:00"
 }
