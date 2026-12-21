@@ -648,7 +648,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -665,13 +665,6 @@
      "role": "GM",
      "display": "Trollage",
      "discord": "TheTrollage"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "HC",
-     "display": "Ryy",
-     "discord": "Ryy"
     },
     {
      "name": "PentUpSorrow",
@@ -2468,5 +2461,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T17:59:07+00:00"
+ "updated": "2026-12-21T18:03:07+00:00"
 }
