@@ -363,7 +363,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -429,6 +429,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
     }
    ]
   },
@@ -1895,11 +1902,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tayyy0009",
-   "display": "Tay",
-   "discord": "Tay"
-  },
-  {
    "name": "ThatBoyHoddie",
    "display": "GTR_Hoodie",
    "discord": "GTR_Hoodie"
@@ -2016,6 +2018,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797892471,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Tayyy0009 · Green Bay Packers",
+   "body": "Tayyy0009 signed with the Green Bay Packers."
+  },
   {
    "ts": 1797890363,
    "date": "Dec 21",
@@ -2428,16 +2437,9 @@
    "type": "Release",
    "title": "Release: jodee · Atlanta Falcons",
    "body": "jodee was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797798780,
-   "date": "Dec 20",
-   "type": "Demand",
-   "title": "Demand: Eli6is · Los Angeles Rams",
-   "body": "Eli6is demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T22:31:38+00:00"
+ "updated": "2026-12-21T22:35:38+00:00"
 }
