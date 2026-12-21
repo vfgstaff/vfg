@@ -368,6 +368,13 @@
      "discord": "Nicky"
     },
     {
+     "name": "Txulps",
+     "user": "",
+     "role": "HC",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
+    },
+    {
      "name": "nicky = fake 🐍",
      "user": "rookvq",
      "role": "",
@@ -380,13 +387,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB"
     },
     {
      "name": "Jlixkz",
@@ -2013,6 +2013,13 @@
  ],
  "news": [
   {
+   "ts": 1797889678,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: Txulps · Green Bay Packers",
+   "body": "Txulps was named Head Coach of the Green Bay Packers."
+  },
+  {
    "ts": 1797889036,
    "date": "Dec 21",
    "type": "Demand",
@@ -2424,16 +2431,9 @@
    "type": "Release",
    "title": "Release: tiffanyvq · Carolina Panthers",
    "body": "tiffanyvq was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797784600,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: 06220511 · Pittsburgh Steelers",
-   "body": "06220511 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:47:38+00:00"
+ "updated": "2026-12-21T21:49:38+00:00"
 }
