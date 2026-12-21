@@ -183,7 +183,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -200,6 +200,13 @@
      "role": "GM",
      "display": "warstar",
      "discord": "warstar"
+    },
+    {
+     "name": "reekz",
+     "user": "reekzlurkin",
+     "role": "HC",
+     "display": "",
+     "discord": "reekz"
     },
     {
      "name": "850hitem",
@@ -1927,6 +1934,20 @@
  ],
  "news": [
   {
+   "ts": 1797877439,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: reekz · Chicago Bears",
+   "body": "reekz was named Head Coach of the Chicago Bears."
+  },
+  {
+   "ts": 1797877417,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: reekz · Chicago Bears",
+   "body": "reekz (reekzlurkin) signed with the Chicago Bears."
+  },
+  {
    "ts": 1797877362,
    "date": "Dec 21",
    "type": "Promotion",
@@ -2331,23 +2352,9 @@
    "type": "Signing",
    "title": "Signing: FaKeZ · Atlanta Falcons",
    "body": "FaKeZ signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797713577,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: armaanini · Kansas City Chiefs",
-   "body": "armaanini signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797712218,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: Ffvbhfgvhggf3 · Kansas City Chiefs",
-   "body": "Ffvbhfgvhggf3 was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:23:07+00:00"
+ "updated": "2026-12-21T18:25:07+00:00"
 }
