@@ -750,7 +750,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -830,6 +830,13 @@
      "role": "",
      "display": "tiffany",
      "discord": "yui"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "Salt"
     }
    ]
   },
@@ -1352,7 +1359,19 @@
  ],
  "playoffs": null,
  "hall_of_fame": [],
- "contracts": [],
+ "contracts": [
+  {
+   "player": "Idotsfrl",
+   "team": "Pittsburgh Steelers",
+   "by": "l24h",
+   "pay": 10000,
+   "weeks": 52,
+   "role": "streak",
+   "terms": "lifetime",
+   "started": "Dec 20",
+   "ends": "Dec 19"
+  }
+ ],
  "free_agents": [
   {
    "name": "13400asriel",
@@ -1678,11 +1697,6 @@
    "name": "HallowVengeance",
    "display": "LateNightInCali",
    "discord": "Vengeance"
-  },
-  {
-   "name": "Idotsfrl",
-   "display": "Drd1",
-   "discord": "Salt"
   },
   {
    "name": "ineed_comp5",
@@ -2026,6 +2040,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797824592,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1797822995,
    "date": "Dec 20",
@@ -2438,16 +2459,9 @@
    "type": "Release",
    "title": "Release: hiiiii074 · Carolina Panthers",
    "body": "hiiiii074 was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797705178,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: cja_u · Kansas City Chiefs",
-   "body": "cja_u signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T03:21:07+00:00"
+ "updated": "2026-12-21T03:45:07+00:00"
 }
