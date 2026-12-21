@@ -392,7 +392,7 @@
    "owner": "flooduh",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -1049,8 +1049,8 @@
    "date": "By Dec 23",
    "away": "Carolina Panthers",
    "home": "Green Bay Packers",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 92,
@@ -2039,6 +2039,13 @@
  ],
  "news": [
   {
+   "ts": 1797820869,
+   "date": "Dec 20",
+   "type": "Final",
+   "title": "Final: Carolina Panthers 0-1 Green Bay Packers",
+   "body": "Week 2. The Green Bay Packers win."
+  },
+  {
    "ts": 1797820295,
    "date": "Dec 20",
    "type": "Signing",
@@ -2450,16 +2457,9 @@
    "type": "Signing",
    "title": "Signing: urcasualplayer0 · Kansas City Chiefs",
    "body": "urcasualplayer0 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797699609,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: Wifebxater · Pittsburgh Steelers",
-   "body": "Wifebxater was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T02:33:07+00:00"
+ "updated": "2026-12-21T02:41:10+00:00"
 }
