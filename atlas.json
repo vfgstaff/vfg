@@ -750,7 +750,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -767,13 +767,6 @@
      "role": "GM",
      "display": "wisn",
      "discord": "rahbizzy"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "HC",
-     "display": "Drd1",
-     "discord": "Salt"
     },
     {
      "name": "Tayyy0009",
@@ -1699,6 +1692,11 @@
    "discord": "Vengeance"
   },
   {
+   "name": "Idotsfrl",
+   "display": "Drd1",
+   "discord": "Salt"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2040,6 +2038,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797822463,
+   "date": "Dec 20",
+   "type": "Demand",
+   "title": "Demand: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797821173,
    "date": "Dec 20",
@@ -2452,16 +2457,9 @@
    "type": "Franchise",
    "title": "Houston Texans disbanded",
    "body": "The Houston Texans franchise was disbanded."
-  },
-  {
-   "ts": 1797702234,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: 850hitem · Houston Texans",
-   "body": "850hitem was released by the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T02:47:07+00:00"
+ "updated": "2026-12-21T03:09:07+00:00"
 }
