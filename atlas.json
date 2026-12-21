@@ -456,6 +456,13 @@
      "discord": "2io8"
     },
     {
+     "name": "Ybxkame",
+     "user": "",
+     "role": "GM",
+     "display": "Che",
+     "discord": "݁ᛪ༙"
+    },
+    {
      "name": "Deadgoofys9",
      "user": "",
      "role": "",
@@ -468,13 +475,6 @@
      "role": "",
      "display": "DrD5p000",
      "discord": "DrD5p000"
-    },
-    {
-     "name": "Ybxkame",
-     "user": "",
-     "role": "",
-     "display": "Che",
-     "discord": "݁ᛪ༙"
     },
     {
      "name": "tinu",
@@ -2014,6 +2014,13 @@
  ],
  "news": [
   {
+   "ts": 1797894315,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: Ybxkame · Kansas City Chiefs",
+   "body": "Ybxkame was named General Manager of the Kansas City Chiefs."
+  },
+  {
    "ts": 1797892471,
    "date": "Dec 21",
    "type": "Signing",
@@ -2425,16 +2432,9 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Atlanta Falcons",
    "body": "Eli6is signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797801936,
-   "date": "Dec 20",
-   "type": "Release",
-   "title": "Release: jodee · Atlanta Falcons",
-   "body": "jodee was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T22:49:38+00:00"
+ "updated": "2026-12-21T23:05:38+00:00"
 }
