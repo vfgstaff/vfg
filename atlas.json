@@ -574,7 +574,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 1,
    "players": [
@@ -619,13 +619,6 @@
      "role": "",
      "display": "shroioa",
      "discord": "ida."
-    },
-    {
-     "name": "zerofearzzz7",
-     "user": "",
-     "role": "",
-     "display": "jgkdfapwpqzz",
-     "discord": "apolo"
     },
     {
      "name": "Kingkrusher06",
@@ -2041,6 +2034,11 @@
    "discord": "rhory dingleberry"
   },
   {
+   "name": "zerofearzzz7",
+   "display": "jgkdfapwpqzz",
+   "discord": "apolo"
+  },
+  {
    "name": "ZoroTheGreen",
    "display": "keephauntinggalice",
    "discord": "(¬_¬)"
@@ -2052,6 +2050,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797870924,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: zerofearzzz7 · Los Angeles Rams",
+   "body": "zerofearzzz7 demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1797831763,
    "date": "Dec 20",
@@ -2464,16 +2469,9 @@
    "type": "Release",
    "title": "Release: zlssei · Carolina Panthers",
    "body": "zlssei was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797706728,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: Rea1M4drid · Carolina Panthers",
-   "body": "Rea1M4drid was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T16:25:07+00:00"
+ "updated": "2026-12-21T16:37:08+00:00"
 }
