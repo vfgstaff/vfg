@@ -831,7 +831,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -876,6 +876,13 @@
      "role": "",
      "display": "pjzporter",
      "discord": "pj"
+    },
+    {
+     "name": "P8PSS",
+     "user": "",
+     "role": "",
+     "display": "pops",
+     "discord": "pops"
     }
    ]
   }
@@ -1827,11 +1834,6 @@
    "discord": "duuval"
   },
   {
-   "name": "P8PSS",
-   "display": "pops",
-   "discord": "pops"
-  },
-  {
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
@@ -2038,6 +2040,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797876189,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: P8PSS · Washington Commanders",
+   "body": "P8PSS signed with the Washington Commanders."
+  },
   {
    "ts": 1797875936,
    "date": "Dec 21",
@@ -2450,16 +2459,9 @@
    "type": "Demand",
    "title": "Demand: Alphawolfgamer592 · New York Giants",
    "body": "Alphawolfgamer592 demanded out of the New York Giants."
-  },
-  {
-   "ts": 1797707496,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: hiiiii074 · Atlanta Falcons",
-   "body": "hiiiii074 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:03:07+00:00"
+ "updated": "2026-12-21T18:05:07+00:00"
 }
