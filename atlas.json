@@ -845,7 +845,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -869,6 +869,13 @@
      "role": "",
      "display": "",
      "discord": "Smarter Than Smart."
+    },
+    {
+     "name": "kenami",
+     "user": "",
+     "role": "",
+     "display": "kenami",
+     "discord": "curq"
     }
    ]
   }
@@ -2032,6 +2039,13 @@
  ],
  "news": [
   {
+   "ts": 1797820295,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: kenami · Washington Commanders",
+   "body": "kenami signed with the Washington Commanders."
+  },
+  {
    "ts": 1797820231,
    "date": "Dec 20",
    "type": "Franchise",
@@ -2443,16 +2457,9 @@
    "type": "Release",
    "title": "Release: Wifebxater · Pittsburgh Steelers",
    "body": "Wifebxater was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797697968,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Sob_393 · Detroit Lions",
-   "body": "Sob_393 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T02:31:08+00:00"
+ "updated": "2026-12-21T02:33:07+00:00"
 }
