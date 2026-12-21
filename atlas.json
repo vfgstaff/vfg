@@ -2043,6 +2043,13 @@
  ],
  "news": [
   {
+   "ts": 1797885421,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: Kindfaze12",
+   "body": "Kindfaze12 was suspended indefinitely."
+  },
+  {
    "ts": 1797882080,
    "date": "Dec 21",
    "type": "Promotion",
@@ -2454,16 +2461,9 @@
    "type": "Final",
    "title": "Final: Arizona Cardinals 35-60 Kansas City Chiefs",
    "body": "Week 2. The Kansas City Chiefs win."
-  },
-  {
-   "ts": 1797732796,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Los Angeles Rams",
-   "body": "Eli6is signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T20:07:38+00:00"
+ "updated": "2026-12-21T20:37:38+00:00"
 }
