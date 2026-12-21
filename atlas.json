@@ -356,7 +356,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -394,13 +394,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB"
-    },
-    {
-     "name": "vevoyn",
-     "user": "",
-     "role": "",
-     "display": "vevoyn",
-     "discord": "Yama"
     },
     {
      "name": "Jlixkz",
@@ -1965,6 +1958,11 @@
    "discord": "Bestwillwillpebblerwebblerbubuh"
   },
   {
+   "name": "vevoyn",
+   "display": "vevoyn",
+   "discord": "Yama"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2016,6 +2014,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797888234,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: vevoyn · Green Bay Packers",
+   "body": "vevoyn was released by the Green Bay Packers."
+  },
   {
    "ts": 1797887869,
    "date": "Dec 21",
@@ -2428,16 +2433,9 @@
    "type": "Release",
    "title": "Release: flfw · Los Angeles Rams",
    "body": "flfw was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1797782705,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: behfsnvh · Los Angeles Rams",
-   "body": "behfsnvh signed with the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:19:38+00:00"
+ "updated": "2026-12-21T21:25:38+00:00"
 }
