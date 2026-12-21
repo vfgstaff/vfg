@@ -183,7 +183,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -195,16 +195,9 @@
      "discord": "DeezyBreezyStillBrazy"
     },
     {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "GM",
-     "display": "",
-     "discord": "reekz"
-    },
-    {
      "name": "prevested",
      "user": "",
-     "role": "HC",
+     "role": "GM",
      "display": "warstar",
      "discord": "warstar"
     },
@@ -1934,6 +1927,20 @@
  ],
  "news": [
   {
+   "ts": 1797877362,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: prevested · Chicago Bears",
+   "body": "prevested was named General Manager of the Chicago Bears."
+  },
+  {
+   "ts": 1797877293,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: reekz · Chicago Bears",
+   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
+  },
+  {
    "ts": 1797876899,
    "date": "Dec 21",
    "type": "Suspension",
@@ -2338,23 +2345,9 @@
    "type": "Release",
    "title": "Release: Ffvbhfgvhggf3 · Kansas City Chiefs",
    "body": "Ffvbhfgvhggf3 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797711657,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: jakethesavage_agent · Kansas City Chiefs",
-   "body": "jakethesavage_agent signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797710771,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: ZoroTheGreen · New York Giants",
-   "body": "ZoroTheGreen signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:21:07+00:00"
+ "updated": "2026-12-21T18:23:07+00:00"
 }
