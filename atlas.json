@@ -928,7 +928,7 @@
   {
    "id": 85,
    "week": 1,
-   "date": "By Dec 23",
+   "date": "Dec 21 · 8:00 PM CT",
    "away": "Kansas City Chiefs",
    "home": "Pittsburgh Steelers",
    "as": "",
@@ -1727,6 +1727,11 @@
    "discord": "saint🕊"
   },
   {
+   "name": "litdentherealone",
+   "display": "Overly_goateddd",
+   "discord": "𝓛𝓲𝓽𝓭𝓮𝓷⁵⁵⁶"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -1800,6 +1805,11 @@
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
+  },
+  {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
   },
   {
    "name": "q3tic",
@@ -2013,6 +2023,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797894577,
+   "date": "Dec 21",
+   "type": "Gametime",
+   "title": "Gametime: Kansas City Chiefs vs Pittsburgh Steelers",
+   "body": "Week 1 kicks off Dec 21 · 8:00 PM CT."
+  },
+  {
+   "ts": 1797894459,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: Pledgia · Carolina Panthers",
+   "body": "Pledgia was released by the Carolina Panthers."
+  },
   {
    "ts": 1797894315,
    "date": "Dec 21",
@@ -2418,23 +2442,9 @@
    "type": "Signing",
    "title": "Signing: tiffanyvq · Pittsburgh Steelers",
    "body": "tiffanyvq signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797802637,
-   "date": "Dec 20",
-   "type": "Release",
-   "title": "Release: superanima2012 · Pittsburgh Steelers",
-   "body": "superanima2012 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797802313,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Atlanta Falcons",
-   "body": "Eli6is signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T23:05:38+00:00"
+ "updated": "2026-12-21T23:09:39+00:00"
 }
