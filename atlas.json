@@ -209,13 +209,6 @@
      "discord": "Darnell"
     },
     {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "AC",
-     "display": "",
-     "discord": "reekz"
-    },
-    {
      "name": "king2exclus1ve",
      "user": "",
      "role": "",
@@ -270,6 +263,13 @@
      "role": "",
      "display": "Juju",
      "discord": "Juju"
+    },
+    {
+     "name": "reekz",
+     "user": "reekzlurkin",
+     "role": "",
+     "display": "",
+     "discord": "reekz"
     }
    ]
   },
@@ -2458,5 +2458,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T19:33:38+00:00"
+ "updated": "2026-12-21T19:35:39+00:00"
 }
