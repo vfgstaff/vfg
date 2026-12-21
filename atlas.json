@@ -2044,6 +2044,13 @@
  ],
  "news": [
   {
+   "ts": 1797875373,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: Idotsfrl",
+   "body": "Idotsfrl was suspended indefinitely."
+  },
+  {
    "ts": 1797871555,
    "date": "Dec 21",
    "type": "Release",
@@ -2455,16 +2462,9 @@
    "type": "Release",
    "title": "Release: Red123true · Atlanta Falcons",
    "body": "Red123true was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1797706748,
-   "date": "Dec 19",
-   "type": "Suspension",
-   "title": "Suspension: 47stars",
-   "body": "47stars was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T17:33:07+00:00"
+ "updated": "2026-12-21T17:51:08+00:00"
 }
