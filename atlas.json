@@ -845,7 +845,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -855,6 +855,13 @@
      "role": "FO",
      "display": "ty balla",
      "discord": "cc"
+    },
+    {
+     "name": "zb",
+     "user": "zachballa",
+     "role": "",
+     "display": "",
+     "discord": "zb"
     }
    ]
   }
@@ -2018,6 +2025,13 @@
  ],
  "news": [
   {
+   "ts": 1797818603,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: zb · Washington Commanders",
+   "body": "zb (zachballa) signed with the Washington Commanders."
+  },
+  {
    "ts": 1797818385,
    "date": "Dec 20",
    "type": "Franchise",
@@ -2429,16 +2443,9 @@
    "type": "Signing",
    "title": "Signing: Ffvbhfgvhggf3 · Kansas City Chiefs",
    "body": "Ffvbhfgvhggf3 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797697408,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · New York Giants",
-   "body": "Ahmed_Alt17 signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T02:01:07+00:00"
+ "updated": "2026-12-21T02:05:07+00:00"
 }
