@@ -648,7 +648,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -728,6 +728,13 @@
      "role": "",
      "display": "cehant",
      "discord": "lord"
+    },
+    {
+     "name": "blntnn",
+     "user": "",
+     "role": "",
+     "display": "blnt",
+     "discord": "blnt"
     }
    ]
   },
@@ -2029,6 +2036,13 @@
  ],
  "news": [
   {
+   "ts": 1797878268,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: blntnn · New York Giants",
+   "body": "blntnn signed with the New York Giants."
+  },
+  {
    "ts": 1797877439,
    "date": "Dec 21",
    "type": "Promotion",
@@ -2440,16 +2454,9 @@
    "type": "Release",
    "title": "Release: ZoroTheGreen · New York Giants",
    "body": "ZoroTheGreen was released by the New York Giants."
-  },
-  {
-   "ts": 1797718253,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: FaKeZ · Atlanta Falcons",
-   "body": "FaKeZ signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:35:07+00:00"
+ "updated": "2026-12-21T18:39:07+00:00"
 }
