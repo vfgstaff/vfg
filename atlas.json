@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "mirmir",
      "discord": "mir"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Ron stoofs"
     },
     {
      "name": "fwly",
@@ -1445,6 +1438,11 @@
    "discord": "aro"
   },
   {
+   "name": "Astro3goat",
+   "display": "Miles",
+   "discord": "Ron stoofs"
+  },
+  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -2032,6 +2030,13 @@
  ],
  "news": [
   {
+   "ts": 1797886440,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: Astro3goat · Atlanta Falcons",
+   "body": "Astro3goat demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1797886078,
    "date": "Dec 21",
    "type": "Demand",
@@ -2443,16 +2448,9 @@
    "type": "Signing",
    "title": "Signing: Ffvbhfgvhggf3 · Detroit Lions",
    "body": "Ffvbhfgvhggf3 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797745165,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Mewli777 · Detroit Lions",
-   "body": "Mewli777 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T20:49:38+00:00"
+ "updated": "2026-12-21T20:55:38+00:00"
 }
