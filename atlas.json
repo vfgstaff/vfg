@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "mirmir",
      "discord": "mir"
-    },
-    {
-     "name": "fwly",
-     "user": "",
-     "role": "",
-     "display": "zenko",
-     "discord": "zenko"
     },
     {
      "name": "StBreeezy",
@@ -1633,6 +1626,11 @@
    "discord": "fully"
   },
   {
+   "name": "fwly",
+   "display": "zenko",
+   "discord": "zenko"
+  },
+  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -2029,6 +2027,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797886804,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: fwly · Atlanta Falcons",
+   "body": "fwly demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1797886440,
    "date": "Dec 21",
@@ -2441,16 +2446,9 @@
    "type": "Signing",
    "title": "Signing: Chaseman0426 · Detroit Lions",
    "body": "Chaseman0426 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797745619,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Ffvbhfgvhggf3 · Detroit Lions",
-   "body": "Ffvbhfgvhggf3 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T20:55:38+00:00"
+ "updated": "2026-12-21T21:01:39+00:00"
 }
