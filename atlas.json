@@ -183,7 +183,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -200,13 +200,6 @@
      "role": "GM",
      "display": "warstar",
      "discord": "warstar"
-    },
-    {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "HC",
-     "display": "",
-     "discord": "reekz"
     },
     {
      "name": "850hitem",
@@ -2036,6 +2029,13 @@
  ],
  "news": [
   {
+   "ts": 1797881397,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: reekz · Chicago Bears",
+   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
+  },
+  {
    "ts": 1797880813,
    "date": "Dec 21",
    "type": "Gametime",
@@ -2447,16 +2447,9 @@
    "type": "Signing",
    "title": "Signing: Alise1517 · Detroit Lions",
    "body": "Alise1517 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797718821,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: 47stars · New York Giants",
-   "body": "47stars signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T19:27:38+00:00"
+ "updated": "2026-12-21T19:31:38+00:00"
 }
