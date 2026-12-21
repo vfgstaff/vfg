@@ -845,7 +845,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -862,6 +862,13 @@
      "role": "",
      "display": "",
      "discord": "zb"
+    },
+    {
+     "name": "Smarter Than Smart.",
+     "user": "383838383838383838",
+     "role": "",
+     "display": "",
+     "discord": "Smarter Than Smart."
     }
    ]
   }
@@ -2025,6 +2032,13 @@
  ],
  "news": [
   {
+   "ts": 1797818728,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: Smarter Than Smart. · Washington Commanders",
+   "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
+  },
+  {
    "ts": 1797818603,
    "date": "Dec 20",
    "type": "Signing",
@@ -2436,16 +2450,9 @@
    "type": "Signing",
    "title": "Signing: gritsnomnom · Detroit Lions",
    "body": "gritsnomnom signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797697512,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Ffvbhfgvhggf3 · Kansas City Chiefs",
-   "body": "Ffvbhfgvhggf3 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T02:05:07+00:00"
+ "updated": "2026-12-21T02:07:07+00:00"
 }
