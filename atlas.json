@@ -148,7 +148,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -221,6 +221,13 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": "",
+     "display": "Binarytoucher",
+     "discord": "Robert Dicka"
     }
    ]
   },
@@ -1451,11 +1458,6 @@
    "discord": "toney"
   },
   {
-   "name": "Binarytoucher",
-   "display": "Binarytoucher",
-   "discord": "Robert Dicka"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2013,6 +2015,13 @@
  ],
  "news": [
   {
+   "ts": 1797889800,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Binarytoucher · Chicago Bears",
+   "body": "Binarytoucher signed with the Chicago Bears."
+  },
+  {
    "ts": 1797889678,
    "date": "Dec 21",
    "type": "Promotion",
@@ -2424,16 +2433,9 @@
    "type": "Signing",
    "title": "Signing: zppat_12 · Pittsburgh Steelers",
    "body": "zppat_12 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797793315,
-   "date": "Dec 20",
-   "type": "Release",
-   "title": "Release: tiffanyvq · Carolina Panthers",
-   "body": "tiffanyvq was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:49:38+00:00"
+ "updated": "2026-12-21T21:51:38+00:00"
 }
