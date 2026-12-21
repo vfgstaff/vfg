@@ -2049,6 +2049,20 @@
  ],
  "news": [
   {
+   "ts": 1797871555,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: jakethesavage_agent · Green Bay Packers",
+   "body": "jakethesavage_agent was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1797871539,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: jakethesavage_agent · Green Bay Packers",
+   "body": "jakethesavage_agent signed with the Green Bay Packers."
+  },
+  {
    "ts": 1797871094,
    "date": "Dec 21",
    "type": "Release",
@@ -2453,23 +2467,9 @@
    "type": "Suspension",
    "title": "Suspension: 47stars",
    "body": "47stars was suspended indefinitely."
-  },
-  {
-   "ts": 1797706728,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: ysrs · Carolina Panthers",
-   "body": "ysrs was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797706728,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: GURAS · Carolina Panthers",
-   "body": "GURAS was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T16:39:07+00:00"
+ "updated": "2026-12-21T16:47:07+00:00"
 }
