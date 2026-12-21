@@ -479,7 +479,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -552,6 +552,13 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "ashblonyfr1",
+     "user": "",
+     "role": "",
+     "display": "aSE Sin",
+     "discord": "Sin"
     }
    ]
   },
@@ -1409,11 +1416,6 @@
    "discord": "aro"
   },
   {
-   "name": "ashblonyfr1",
-   "display": "aSE Sin",
-   "discord": "Sin"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -1996,6 +1998,13 @@
  ],
  "news": [
   {
+   "ts": 1797811999,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: ashblonyfr1 · Kansas City Chiefs",
+   "body": "ashblonyfr1 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797808510,
    "date": "Dec 20",
    "type": "Signing",
@@ -2407,16 +2416,9 @@
    "type": "Signing",
    "title": "Signing: godbless_mari · Detroit Lions",
    "body": "godbless_mari signed with the Detroit Lions."
-  },
-  {
-   "ts": 1797697080,
-   "date": "Dec 19",
-   "type": "Promotion",
-   "title": "Promotion: 850hitem · Houston Texans",
-   "body": "850hitem was named General Manager of the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T00:03:07+00:00"
+ "updated": "2026-12-21T00:15:07+00:00"
 }
