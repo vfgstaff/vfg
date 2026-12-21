@@ -674,6 +674,13 @@
      "discord": "TheTrollage"
     },
     {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "HC",
+     "display": "Ryy",
+     "discord": "Ryy"
+    },
+    {
      "name": "PentUpSorrow",
      "user": "",
      "role": "",
@@ -707,13 +714,6 @@
      "role": "",
      "display": "Chinchilla",
      "discord": "ᥫ᭡."
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
     },
     {
      "name": "Ahmed_Alt17",
@@ -2039,6 +2039,20 @@
  ],
  "news": [
   {
+   "ts": 1797822995,
+   "date": "Dec 20",
+   "type": "Suspension",
+   "title": "Suspension: Idotsfrl",
+   "body": "Idotsfrl was suspended indefinitely."
+  },
+  {
+   "ts": 1797822938,
+   "date": "Dec 20",
+   "type": "Promotion",
+   "title": "Promotion: Ryryon98fps · New York Giants",
+   "body": "Ryryon98fps was named Head Coach of the New York Giants."
+  },
+  {
    "ts": 1797822838,
    "date": "Dec 20",
    "type": "Suspension",
@@ -2443,23 +2457,9 @@
    "type": "Signing",
    "title": "Signing: cja_u · Kansas City Chiefs",
    "body": "cja_u signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797703236,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Green Bay Packers",
-   "body": "Wifebxater signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797702543,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Chicago Bears",
-   "body": "850hitem signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T03:15:07+00:00"
+ "updated": "2026-12-21T03:17:07+00:00"
 }
