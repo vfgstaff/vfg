@@ -732,6 +732,101 @@
    ]
   },
   {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "l24h",
+   "user": "",
+   "roster": 12,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "FO",
+     "display": "vrsz",
+     "discord": "lost in hope"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "GM",
+     "display": "wisn",
+     "discord": "rahbizzy"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
+    },
+    {
+     "name": "Therealfattah6",
+     "user": "",
+     "role": "",
+     "display": "Greatpower",
+     "discord": "greatpower"
+    },
+    {
+     "name": "lukas1209765",
+     "user": "",
+     "role": "",
+     "display": "LukasTheOneAndONLY",
+     "discord": "LukasDaPukas"
+    },
+    {
+     "name": "cccmario",
+     "user": "",
+     "role": "",
+     "display": "TTG_GIBBZCXMPWR",
+     "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+    },
+    {
+     "name": "cheese_idk2",
+     "user": "",
+     "role": "",
+     "display": "cheese_idk2",
+     "discord": "ky"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
+    },
+    {
+     "name": "06220511",
+     "user": "",
+     "role": "",
+     "display": "622 lolololol",
+     "discord": "⃟"
+    },
+    {
+     "name": "zppat_12",
+     "user": "",
+     "role": "",
+     "display": "zppat_12",
+     "discord": "Cheri3shed"
+    },
+    {
+     "name": "tiffanyvq",
+     "user": "",
+     "role": "",
+     "display": "tiffany",
+     "discord": "yui"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "Salt"
+    }
+   ]
+  },
+  {
    "name": "Washington Commanders",
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
@@ -2356,5 +2451,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:27:07+00:00"
+ "updated": "2026-12-21T18:35:07+00:00"
 }
