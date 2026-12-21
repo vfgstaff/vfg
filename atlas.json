@@ -2041,6 +2041,13 @@
  ],
  "news": [
   {
+   "ts": 1797876899,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: reekz",
+   "body": "reekz was suspended indefinitely."
+  },
+  {
    "ts": 1797876189,
    "date": "Dec 21",
    "type": "Signing",
@@ -2452,16 +2459,9 @@
    "type": "Signing",
    "title": "Signing: ZoroTheGreen · New York Giants",
    "body": "ZoroTheGreen signed with the New York Giants."
-  },
-  {
-   "ts": 1797708492,
-   "date": "Dec 19",
-   "type": "Demand",
-   "title": "Demand: Alphawolfgamer592 · New York Giants",
-   "body": "Alphawolfgamer592 demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T18:05:07+00:00"
+ "updated": "2026-12-21T18:15:07+00:00"
 }
