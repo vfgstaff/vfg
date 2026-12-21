@@ -1736,7 +1736,7 @@
   {
    "name": "LethalHasJoined",
    "display": "amr",
-   "discord": "amari"
+   "discord": "amr"
   },
   {
    "name": "LettuceDealer13",
@@ -2458,5 +2458,5 @@
  ],
  "stream": null,
  "api": "https://tennis-findings-waters-periodic.trycloudflare.com",
- "updated": "2026-12-21T18:52:58+00:00"
+ "updated": "2026-12-21T18:56:59+00:00"
 }
