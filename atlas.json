@@ -444,7 +444,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -524,6 +524,13 @@
      "role": "",
      "display": "Kai",
      "discord": "kAi"
+    },
+    {
+     "name": "fwly",
+     "user": "",
+     "role": "",
+     "display": "zenko",
+     "discord": "zenko"
     }
    ]
   },
@@ -1612,11 +1619,6 @@
    "discord": "fully"
   },
   {
-   "name": "fwly",
-   "display": "zenko",
-   "discord": "zenko"
-  },
-  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -2023,6 +2025,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797895723,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: fwly · Kansas City Chiefs",
+   "body": "fwly signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797894577,
    "date": "Dec 21",
@@ -2435,16 +2444,9 @@
    "type": "Demand",
    "title": "Demand: cja_u · Kansas City Chiefs",
    "body": "cja_u demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797802647,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: tiffanyvq · Pittsburgh Steelers",
-   "body": "tiffanyvq signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T23:09:39+00:00"
+ "updated": "2026-12-21T23:29:38+00:00"
 }
