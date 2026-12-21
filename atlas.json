@@ -1511,6 +1511,11 @@
    "discord": "C A R T I E R"
   },
   {
+   "name": "ComplicatedTana",
+   "display": "zurked",
+   "discord": "z"
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -2420,5 +2425,5 @@
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T01:21:07+00:00"
+ "updated": "2026-12-21T01:43:07+00:00"
 }
