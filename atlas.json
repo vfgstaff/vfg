@@ -174,11 +174,11 @@
      "discord": "Darnell"
     },
     {
-     "name": "reekz",
+     "name": "reekzlurkin",
      "user": "reekzlurkin",
      "role": "AC",
      "display": "",
-     "discord": "reekz"
+     "discord": "reekzlurkin"
     },
     {
      "name": "king2exclus1ve",
@@ -2086,15 +2086,15 @@
    "ts": 1797882080,
    "date": "Dec 21",
    "type": "Promotion",
-   "title": "Promotion: reekz · Chicago Bears",
-   "body": "reekz was named Assistant Coach of the Chicago Bears."
+   "title": "Promotion: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was named Assistant Coach of the Chicago Bears."
   },
   {
    "ts": 1797881973,
    "date": "Dec 21",
    "type": "Promotion",
-   "title": "Promotion: reekz · Chicago Bears",
-   "body": "reekz was named Assistant Coach of the Chicago Bears."
+   "title": "Promotion: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was named Assistant Coach of the Chicago Bears."
   },
   {
    "ts": 1797881951,
@@ -2107,8 +2107,8 @@
    "ts": 1797881574,
    "date": "Dec 21",
    "type": "Promotion",
-   "title": "Promotion: reekz · Chicago Bears",
-   "body": "reekz was named Assistant Coach of the Chicago Bears."
+   "title": "Promotion: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was named Assistant Coach of the Chicago Bears."
   },
   {
    "ts": 1797881562,
@@ -2121,15 +2121,15 @@
    "ts": 1797881530,
    "date": "Dec 21",
    "type": "Signing",
-   "title": "Signing: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) signed with the Chicago Bears."
+   "title": "Signing: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin signed with the Chicago Bears."
   },
   {
    "ts": 1797881397,
    "date": "Dec 21",
    "type": "Release",
-   "title": "Release: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
+   "title": "Release: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was released by the Chicago Bears."
   },
   {
    "ts": 1797878268,
@@ -2142,15 +2142,15 @@
    "ts": 1797877439,
    "date": "Dec 21",
    "type": "Promotion",
-   "title": "Promotion: reekz · Chicago Bears",
-   "body": "reekz was named Head Coach of the Chicago Bears."
+   "title": "Promotion: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was named Head Coach of the Chicago Bears."
   },
   {
    "ts": 1797877417,
    "date": "Dec 21",
    "type": "Signing",
-   "title": "Signing: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) signed with the Chicago Bears."
+   "title": "Signing: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin signed with the Chicago Bears."
   },
   {
    "ts": 1797877362,
@@ -2163,15 +2163,15 @@
    "ts": 1797877293,
    "date": "Dec 21",
    "type": "Release",
-   "title": "Release: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
+   "title": "Release: reekzlurkin · Chicago Bears",
+   "body": "reekzlurkin was released by the Chicago Bears."
   },
   {
    "ts": 1797876899,
    "date": "Dec 21",
    "type": "Suspension",
-   "title": "Suspension: reekz",
-   "body": "reekz was suspended indefinitely."
+   "title": "Suspension: reekzlurkin",
+   "body": "reekzlurkin was suspended indefinitely."
   },
   {
    "ts": 1797876189,
@@ -2435,5 +2435,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:37:38+00:00"
+ "updated": "2026-12-21T21:47:38+00:00"
 }
