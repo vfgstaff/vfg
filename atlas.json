@@ -845,7 +845,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -883,6 +883,13 @@
      "role": "",
      "display": "zurked",
      "discord": "z"
+    },
+    {
+     "name": "Lonley_xy",
+     "user": "",
+     "role": "",
+     "display": "pjzporter",
+     "discord": "pj"
     }
    ]
   }
@@ -2046,6 +2053,13 @@
  ],
  "news": [
   {
+   "ts": 1797827565,
+   "date": "Dec 20",
+   "type": "Signing",
+   "title": "Signing: Lonley_xy · Washington Commanders",
+   "body": "Lonley_xy signed with the Washington Commanders."
+  },
+  {
    "ts": 1797824592,
    "date": "Dec 20",
    "type": "Signing",
@@ -2457,16 +2471,9 @@
    "type": "Franchise",
    "title": "Carolina Panthers disbanded",
    "body": "The Carolina Panthers franchise was disbanded."
-  },
-  {
-   "ts": 1797706649,
-   "date": "Dec 19",
-   "type": "Release",
-   "title": "Release: hiiiii074 · Carolina Panthers",
-   "body": "hiiiii074 was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://bouquet-bat-arrested-routing.trycloudflare.com",
- "updated": "2026-12-21T04:09:07+00:00"
+ "updated": "2026-12-21T04:33:07+00:00"
 }
