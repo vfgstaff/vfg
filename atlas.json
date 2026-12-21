@@ -759,7 +759,7 @@
      "user": "",
      "role": "",
      "display": "tiffany",
-     "discord": "yui"
+     "discord": "rah’s dommy mommy"
     },
     {
      "name": "Idotsfrl",
@@ -896,7 +896,7 @@
   {
    "id": 83,
    "week": 1,
-   "date": "Dec 21 · 8:00 PM CT",
+   "date": "Dec 21 · 6:00 PM CT",
    "away": "Chicago Bears",
    "home": "Atlanta Falcons",
    "as": "",
@@ -2015,6 +2015,13 @@
  ],
  "news": [
   {
+   "ts": 1797888817,
+   "date": "Dec 21",
+   "type": "Gametime",
+   "title": "Gametime: Chicago Bears vs Atlanta Falcons",
+   "body": "Week 1 kicks off Dec 21 · 6:00 PM CT."
+  },
+  {
    "ts": 1797888234,
    "date": "Dec 21",
    "type": "Release",
@@ -2118,13 +2125,6 @@
    "type": "Release",
    "title": "Release: reekz · Chicago Bears",
    "body": "reekz (reekzlurkin) was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797880813,
-   "date": "Dec 21",
-   "type": "Gametime",
-   "title": "Gametime: Chicago Bears vs Atlanta Falcons",
-   "body": "Week 1 kicks off Dec 21 · 8:00 PM CT."
   },
   {
    "ts": 1797878268,
@@ -2437,5 +2437,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T21:25:38+00:00"
+ "updated": "2026-12-21T21:33:38+00:00"
 }
