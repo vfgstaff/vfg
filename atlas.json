@@ -644,101 +644,6 @@
    ]
   },
   {
-   "name": "New York Giants",
-   "color": "#0B2265",
-   "owner": "VFGSUPERBOWL",
-   "user": "",
-   "roster": 12,
-   "w": 2,
-   "l": 0,
-   "players": [
-    {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "Ethan Wyler",
-     "discord": "a z"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "GM",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "chnuia",
-     "user": "",
-     "role": "",
-     "display": "Chinchilla",
-     "discord": "ᥫ᭡."
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "",
-     "display": "raskal",
-     "discord": "suzuya"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "El trellypoo"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
-    },
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "",
-     "display": "blnt",
-     "discord": "blnt"
-    }
-   ]
-  },
-  {
    "name": "Pittsburgh Steelers",
    "color": "#FFB612",
    "owner": "l24h",
@@ -2465,5 +2370,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T19:41:38+00:00"
+ "updated": "2026-12-21T19:57:38+00:00"
 }
