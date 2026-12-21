@@ -209,6 +209,13 @@
      "discord": "Darnell"
     },
     {
+     "name": "reekz",
+     "user": "reekzlurkin",
+     "role": "AC",
+     "display": "",
+     "discord": "reekz"
+    },
+    {
      "name": "king2exclus1ve",
      "user": "",
      "role": "",
@@ -263,13 +270,6 @@
      "role": "",
      "display": "Juju",
      "discord": "Juju"
-    },
-    {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "",
-     "display": "",
-     "discord": "reekz"
     }
    ]
   },
@@ -838,7 +838,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -890,6 +890,13 @@
      "role": "",
      "display": "pops",
      "discord": "pops"
+    },
+    {
+     "name": "OfficialRTC1",
+     "user": "",
+     "role": "",
+     "display": "RTC",
+     "discord": "𝐑𝐓𝐂"
     }
    ]
   }
@@ -2036,6 +2043,20 @@
  ],
  "news": [
   {
+   "ts": 1797881973,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: reekz · Chicago Bears",
+   "body": "reekz was named Assistant Coach of the Chicago Bears."
+  },
+  {
+   "ts": 1797881951,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: OfficialRTC1 · Washington Commanders",
+   "body": "OfficialRTC1 signed with the Washington Commanders."
+  },
+  {
    "ts": 1797881574,
    "date": "Dec 21",
    "type": "Promotion",
@@ -2440,23 +2461,9 @@
    "type": "Release",
    "title": "Release: Eli6is · Los Angeles Rams",
    "body": "Eli6is was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1797729354,
-   "date": "Dec 19",
-   "type": "Demand",
-   "title": "Demand: cuzofzeik · Arizona Cardinals",
-   "body": "cuzofzeik demanded out of the Arizona Cardinals."
-  },
-  {
-   "ts": 1797721492,
-   "date": "Dec 19",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Atlanta Falcons",
-   "body": "XenLorex signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T19:35:39+00:00"
+ "updated": "2026-12-21T19:39:38+00:00"
 }
