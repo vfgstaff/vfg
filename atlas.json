@@ -173,7 +173,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 2,
    "players": [
@@ -253,13 +253,6 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
-    },
-    {
-     "name": "vBestwill",
-     "user": "",
-     "role": "",
-     "display": "Bestwill",
-     "discord": "Bestwillwillpebblerwebblerbubuh"
     }
    ]
   },
@@ -2092,6 +2085,11 @@
    "discord": "Tyrone💢"
   },
   {
+   "name": "vBestwill",
+   "display": "Bestwill",
+   "discord": "Bestwillwillpebblerwebblerbubuh"
+  },
+  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2153,6 +2151,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797966645,
+   "date": "Dec 22",
+   "type": "Demand",
+   "title": "Demand: vBestwill · Chicago Bears",
+   "body": "vBestwill demanded out of the Chicago Bears."
+  },
   {
    "ts": 1797965734,
    "date": "Dec 22",
@@ -2565,16 +2570,9 @@
    "type": "Signing",
    "title": "Signing: AzharJr_19 · Pittsburgh Steelers",
    "body": "AzharJr_19 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797895979,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · Kansas City Chiefs",
-   "body": "Astro3goat signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://border-fed-geometry-being.trycloudflare.com",
- "updated": "2026-12-22T19:01:01+00:00"
+ "updated": "2026-12-22T19:11:00+00:00"
 }
