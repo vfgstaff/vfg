@@ -148,7 +148,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -214,13 +214,6 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
-    },
-    {
-     "name": "HxavenlyAce",
-     "user": "heavenlystar_.",
-     "role": "",
-     "display": "",
-     "discord": "HxavenlyAce"
     },
     {
      "name": "Binarytoucher",
@@ -1706,6 +1699,11 @@
    "discord": "Noxify"
   },
   {
+   "name": "Leeland112233",
+   "display": "2xrichboyjay",
+   "discord": "2x5star"
+  },
+  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "amr"
@@ -2027,6 +2025,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797898400,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: HxavenlyAce · Chicago Bears",
+   "body": "HxavenlyAce (heavenlystar_.) demanded out of the Chicago Bears."
+  },
   {
    "ts": 1797897679,
    "date": "Dec 21",
@@ -2439,16 +2444,9 @@
    "type": "Promotion",
    "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl was named Head Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797811999,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: ashblonyfr1 · Kansas City Chiefs",
-   "body": "ashblonyfr1 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:01:38+00:00"
+ "updated": "2026-12-22T00:13:39+00:00"
 }
