@@ -141,7 +141,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +193,13 @@
      "role": "",
      "display": "digitals",
      "discord": "digital"
+    },
+    {
+     "name": "Nomphys",
+     "user": "",
+     "role": "",
+     "display": "Nomphys",
+     "discord": "phys"
     }
    ]
   },
@@ -1811,11 +1818,6 @@
    "discord": "youwhatbro3"
   },
   {
-   "name": "Nomphys",
-   "display": "Nomphys",
-   "discord": "phys"
-  },
-  {
    "name": "Normal_Player3476",
    "display": "Gussens",
    "discord": "Flop Dawg"
@@ -2102,6 +2104,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797983348,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Nomphys · Baltimore Ravens",
+   "body": "Nomphys signed with the Baltimore Ravens."
+  },
   {
    "ts": 1797983065,
    "date": "Dec 22",
@@ -2514,16 +2523,9 @@
    "type": "Suspension",
    "title": "Suspension: Idotsfrl",
    "body": "Idotsfrl was suspended indefinitely."
-  },
-  {
-   "ts": 1797905617,
-   "date": "Dec 21",
-   "type": "Final",
-   "title": "Final: New Orleans Saints 1-0 Dallas Cowboys",
-   "body": "Week 1. The New Orleans Saints win."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T23:48:10+00:00"
+ "updated": "2026-12-22T23:50:10+00:00"
 }
