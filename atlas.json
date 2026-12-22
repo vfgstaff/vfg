@@ -740,7 +740,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -764,13 +764,6 @@
      "role": "",
      "display": "Greatpower",
      "discord": "greatpower"
-    },
-    {
-     "name": "lukas1209765",
-     "user": "",
-     "role": "",
-     "display": "LukasTheOneAndONLY",
-     "discord": "LukasDaPukas"
     },
     {
      "name": "cccmario",
@@ -1763,6 +1756,11 @@
    "discord": "saint🕊"
   },
   {
+   "name": "lukas1209765",
+   "display": "LukasTheOneAndONLY",
+   "discord": "LukasDaPukas"
+  },
+  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -2074,6 +2072,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797904196,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: lukas1209765 · Pittsburgh Steelers",
+   "body": "lukas1209765 was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1797903890,
    "date": "Dec 21",
@@ -2486,16 +2491,9 @@
    "type": "Demand",
    "title": "Demand: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797821173,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: ComplicatedTana · Washington Commanders",
-   "body": "ComplicatedTana signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T01:45:40+00:00"
+ "updated": "2026-12-22T01:51:38+00:00"
 }
