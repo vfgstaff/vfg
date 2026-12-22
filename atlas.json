@@ -991,7 +991,7 @@
   {
    "id": 25,
    "week": 3,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "San Francisco 49ers",
    "home": "Baltimore Ravens",
    "as": 1,
@@ -1009,7 +1009,7 @@
   {
    "id": 27,
    "week": 3,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Miami Dolphins",
    "home": "New Orleans Saints",
    "as": 0,
@@ -1018,7 +1018,7 @@
   {
    "id": 28,
    "week": 3,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Tampa Bay Buccaneers",
    "home": "Green Bay Packers",
    "as": 1,
@@ -1036,7 +1036,7 @@
   {
    "id": 30,
    "week": 3,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Seattle Seahawks",
    "home": "Los Angeles Rams",
    "as": 0,
@@ -1052,9 +1052,54 @@
    "hs": 29
   },
   {
+   "id": 95,
+   "week": 3,
+   "date": "By Dec 25",
+   "away": "Washington Commanders",
+   "home": "New York Giants",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 96,
+   "week": 3,
+   "date": "By Dec 25",
+   "away": "Dallas Cowboys",
+   "home": "Arizona Cardinals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 97,
+   "week": 3,
+   "date": "By Dec 25",
+   "away": "Detroit Lions",
+   "home": "Baltimore Ravens",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 98,
+   "week": 3,
+   "date": "By Dec 25",
+   "away": "Kansas City Chiefs",
+   "home": "Chicago Bears",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 99,
+   "week": 3,
+   "date": "By Dec 25",
+   "away": "New Orleans Saints",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
+  },
+  {
    "id": 32,
    "week": 4,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Green Bay Packers",
    "home": "Seattle Seahawks",
    "as": 0,
@@ -1072,7 +1117,7 @@
   {
    "id": 34,
    "week": 4,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "New Orleans Saints",
    "home": "San Francisco 49ers",
    "as": 0,
@@ -1081,7 +1126,7 @@
   {
    "id": 35,
    "week": 4,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Los Angeles Rams",
    "home": "Jacksonville Jaguars",
    "as": 1,
@@ -1090,7 +1135,7 @@
   {
    "id": 36,
    "week": 4,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Baltimore Ravens",
    "home": "Tampa Bay Buccaneers",
    "as": 0,
@@ -1099,7 +1144,7 @@
   {
    "id": 37,
    "week": 4,
-   "date": "TBD",
+   "date": "By Dec 25",
    "away": "Philadelphia Eagles",
    "home": "Miami Dolphins",
    "as": 1,
@@ -1113,6 +1158,51 @@
    "home": "New England Patriots",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 100,
+   "week": 4,
+   "date": "By Dec 25",
+   "away": "Chicago Bears",
+   "home": "New Orleans Saints",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 101,
+   "week": 4,
+   "date": "By Dec 25",
+   "away": "Arizona Cardinals",
+   "home": "New York Giants",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 102,
+   "week": 4,
+   "date": "By Dec 25",
+   "away": "Baltimore Ravens",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 103,
+   "week": 4,
+   "date": "By Dec 25",
+   "away": "Dallas Cowboys",
+   "home": "Kansas City Chiefs",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 104,
+   "week": 4,
+   "date": "By Dec 25",
+   "away": "Los Angeles Rams",
+   "home": "Washington Commanders",
+   "as": "",
+   "hs": ""
   },
   {
    "id": 49,
@@ -2457,5 +2547,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T04:23:38+00:00"
+ "updated": "2026-12-22T04:27:38+00:00"
 }
