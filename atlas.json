@@ -476,7 +476,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 1,
    "players": [
@@ -549,13 +549,6 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
     }
    ]
   },
@@ -652,7 +645,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -697,13 +690,6 @@
      "role": "",
      "display": "Chinchilla",
      "discord": "ᥫ᭡."
-    },
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "",
-     "display": "raskal",
-     "discord": "suzuya"
     },
     {
      "name": "deadlywombat4",
@@ -1391,6 +1377,11 @@
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
+  },
+  {
+   "name": "47stars",
+   "display": "raskal",
+   "discord": "suzuya"
   },
   {
    "name": "5A1vS",
@@ -2113,6 +2104,11 @@
    "discord": "Blacktrunks"
   },
   {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Val"
+  },
+  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2129,6 +2125,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797924679,
+   "date": "Dec 22",
+   "type": "Release",
+   "title": "Release: 47stars · New York Giants",
+   "body": "47stars was released by the New York Giants."
+  },
+  {
+   "ts": 1797924665,
+   "date": "Dec 22",
+   "type": "Demand",
+   "title": "Demand: Zazbug59 · Los Angeles Rams",
+   "body": "Zazbug59 demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1797923394,
    "date": "Dec 22",
@@ -2534,23 +2544,9 @@
    "type": "Demand",
    "title": "Demand: fwly · Atlanta Falcons",
    "body": "fwly demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797886440,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: Astro3goat · Atlanta Falcons",
-   "body": "Astro3goat demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797886078,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: Tayyy0009 · Pittsburgh Steelers",
-   "body": "Tayyy0009 demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T07:11:38+00:00"
+ "updated": "2026-12-22T07:31:38+00:00"
 }
