@@ -388,7 +388,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 1,
    "l": 0,
    "players": [
@@ -405,6 +405,13 @@
      "role": "GM",
      "display": "Che",
      "discord": "݁ᛪ༙"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "HC",
+     "display": "the booler",
+     "discord": "barney"
     },
     {
      "name": "Deadgoofys9",
@@ -426,13 +433,6 @@
      "role": "",
      "display": "blassic",
      "discord": "snowceany"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
     },
     {
      "name": "armaanini",
@@ -461,13 +461,6 @@
      "role": "",
      "display": "Miles",
      "discord": "Ron stoofs"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "",
-     "display": "the booler",
-     "discord": "barney"
     }
    ]
   },
@@ -638,7 +631,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -692,13 +685,6 @@
      "discord": "ᥫ᭡."
     },
     {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
      "name": "47stars",
      "user": "",
      "role": "",
@@ -711,13 +697,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "El trellypoo"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
     },
     {
      "name": "blntnn",
@@ -1326,6 +1305,11 @@
    "discord": "adyy"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1464,6 +1448,11 @@
    "name": "cheese_idk2",
    "display": "cheese_idk2",
    "discord": "ky"
+  },
+  {
+   "name": "cja_u",
+   "display": "cehant",
+   "discord": "lord"
   },
   {
    "name": "CryingPlxsma",
@@ -1613,7 +1602,7 @@
   {
    "name": "Idotsfrl",
    "display": "Drd1",
-   "discord": "Salt"
+   "discord": "PEPPER PRIME"
   },
   {
    "name": "ineed_comp5",
@@ -1961,6 +1950,11 @@
    "discord": "kxme"
   },
   {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
+  },
+  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -2037,6 +2031,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797911056,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: urcasualplayer0 · Kansas City Chiefs",
+   "body": "urcasualplayer0 was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797911049,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: cja_u · New York Giants",
+   "body": "cja_u was released by the New York Giants."
+  },
+  {
+   "ts": 1797911048,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 was released by the New York Giants."
+  },
+  {
+   "ts": 1797911030,
+   "date": "Dec 21",
+   "type": "Promotion",
+   "title": "Promotion: Eli6is · Kansas City Chiefs",
+   "body": "Eli6is was named Head Coach of the Kansas City Chiefs."
+  },
   {
    "ts": 1797910951,
    "date": "Dec 21",
@@ -2428,34 +2450,6 @@
    "type": "Promotion",
    "title": "Promotion: reekzlurkin · Chicago Bears",
    "body": "reekzlurkin was named Head Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797877417,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797877362,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: prevested · Chicago Bears",
-   "body": "prevested was named General Manager of the Chicago Bears."
-  },
-  {
-   "ts": 1797877293,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797876899,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: reekzlurkin",
-   "body": "reekzlurkin was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2464,5 +2458,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:43:00+00:00"
+ "updated": "2026-12-22T03:45:38+00:00"
 }
