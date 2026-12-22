@@ -173,7 +173,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 2,
    "players": [
@@ -253,6 +253,13 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "Bestwillwillpebblerwebblerbubuh"
     }
    ]
   },
@@ -2049,11 +2056,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vBestwill",
-   "display": "Bestwill",
-   "discord": "Bestwillwillpebblerwebblerbubuh"
-  },
-  {
    "name": "vegafuz",
    "display": "YBG_Davido",
    "discord": "YBG davido"
@@ -2120,6 +2122,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797914515,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: vBestwill · Chicago Bears",
+   "body": "vBestwill signed with the Chicago Bears."
+  },
   {
    "ts": 1797912817,
    "date": "Dec 21",
@@ -2532,13 +2541,6 @@
    "type": "Demand",
    "title": "Demand: wasoofs · Green Bay Packers",
    "body": "wasoofs demanded out of the Green Bay Packers."
-  },
-  {
-   "ts": 1797885421,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: Kindfaze12",
-   "body": "Kindfaze12 was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2547,5 +2549,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T04:27:38+00:00"
+ "updated": "2026-12-22T04:43:38+00:00"
 }
