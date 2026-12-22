@@ -356,7 +356,7 @@
    "color": "#203731",
    "owner": "flooduh",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -429,6 +429,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     }
    ]
   },
@@ -1549,11 +1556,6 @@
    "discord": "jayMzee"
   },
   {
-   "name": "DrD5p000",
-   "display": "DrD5p000",
-   "discord": "DrD5p000"
-  },
-  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -2026,6 +2028,13 @@
  ],
  "news": [
   {
+   "ts": 1797898635,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · Green Bay Packers",
+   "body": "DrD5p000 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1797898400,
    "date": "Dec 21",
    "type": "Demand",
@@ -2437,16 +2446,9 @@
    "type": "Signing",
    "title": "Signing: kaix27xfox · Kansas City Chiefs",
    "body": "kaix27xfox signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797816040,
-   "date": "Dec 20",
-   "type": "Promotion",
-   "title": "Promotion: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl was named Head Coach of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:13:39+00:00"
+ "updated": "2026-12-22T00:17:38+00:00"
 }
