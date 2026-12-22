@@ -270,7 +270,7 @@
    "user": "",
    "roster": 2,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "tezslar",
@@ -558,7 +558,7 @@
    "owner": "flooduh",
    "user": "",
    "roster": 11,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -979,8 +979,8 @@
    "date": "By Dec 23",
    "away": "New Orleans Saints",
    "home": "Dallas Cowboys",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 88,
@@ -2073,6 +2073,13 @@
  ],
  "news": [
   {
+   "ts": 1797905617,
+   "date": "Dec 21",
+   "type": "Final",
+   "title": "Final: New Orleans Saints 1-0 Dallas Cowboys",
+   "body": "Week 1. The New Orleans Saints win."
+  },
+  {
    "ts": 1797904897,
    "date": "Dec 21",
    "type": "Final",
@@ -2484,16 +2491,9 @@
    "type": "Suspension",
    "title": "Suspension: l24h",
    "body": "l24h was suspended indefinitely."
-  },
-  {
-   "ts": 1797822463,
-   "date": "Dec 20",
-   "type": "Demand",
-   "title": "Demand: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T02:01:38+00:00"
+ "updated": "2026-12-22T02:13:38+00:00"
 }
