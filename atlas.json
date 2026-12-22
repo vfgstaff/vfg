@@ -194,7 +194,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 2,
    "players": [
@@ -274,6 +274,13 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "Pledgia",
+     "user": "",
+     "role": "",
+     "display": "Pledgia",
+     "discord": "pledgia"
     }
    ]
   },
@@ -1815,11 +1822,6 @@
    "discord": "bobo"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2081,6 +2083,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797978826,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Pledgia · Chicago Bears",
+   "body": "Pledgia signed with the Chicago Bears."
+  },
   {
    "ts": 1797978129,
    "date": "Dec 22",
@@ -2493,16 +2502,9 @@
    "type": "Release",
    "title": "Release: kaix27xfox · Kansas City Chiefs",
    "body": "kaix27xfox was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797903292,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Atlanta Falcons",
-   "body": "wasoofs signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T22:22:11+00:00"
+ "updated": "2026-12-22T22:34:10+00:00"
 }
