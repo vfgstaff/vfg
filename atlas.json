@@ -2078,6 +2078,13 @@
  ],
  "news": [
   {
+   "ts": 1797908638,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: l24h",
+   "body": "l24h was suspended indefinitely."
+  },
+  {
    "ts": 1797906637,
    "date": "Dec 21",
    "type": "Suspension",
@@ -2489,13 +2496,6 @@
    "type": "Promotion",
    "title": "Promotion: Ryryon98fps · New York Giants",
    "body": "Ryryon98fps was named Head Coach of the New York Giants."
-  },
-  {
-   "ts": 1797822838,
-   "date": "Dec 20",
-   "type": "Suspension",
-   "title": "Suspension: l24h",
-   "body": "l24h was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2504,5 +2504,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T02:41:38+00:00"
+ "updated": "2026-12-22T03:05:38+00:00"
 }
