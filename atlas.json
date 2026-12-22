@@ -1056,7 +1056,7 @@
   {
    "id": 98,
    "week": 3,
-   "date": "Dec 22 · 8:30 PM CT",
+   "date": "Dec 22 · 7:30 PM CT",
    "away": "Kansas City Chiefs",
    "home": "Chicago Bears",
    "as": "",
@@ -1137,7 +1137,7 @@
   {
    "id": 100,
    "week": 4,
-   "date": "By Dec 25",
+   "date": "Dec 22 · 8:30 PM CT",
    "away": "Chicago Bears",
    "home": "New Orleans Saints",
    "as": "",
@@ -2086,11 +2086,11 @@
  ],
  "news": [
   {
-   "ts": 1797982089,
+   "ts": 1797982209,
    "date": "Dec 22",
    "type": "Gametime",
-   "title": "Gametime: Kansas City Chiefs vs Chicago Bears",
-   "body": "Week 3 kicks off Dec 22 · 8:30 PM CT."
+   "title": "Gametime: Chicago Bears vs New Orleans Saints",
+   "body": "Week 4 kicks off Dec 22 · 8:30 PM CT."
   },
   {
    "ts": 1797981616,
@@ -2112,6 +2112,13 @@
    "type": "Signing",
    "title": "Signing: Pledgia · Chicago Bears",
    "body": "Pledgia signed with the Chicago Bears."
+  },
+  {
+   "ts": 1797978129,
+   "date": "Dec 22",
+   "type": "Gametime",
+   "title": "Gametime: Kansas City Chiefs vs Chicago Bears",
+   "body": "Week 3 kicks off Dec 22 · 7:30 PM CT."
   },
   {
    "ts": 1797977547,
@@ -2497,16 +2504,9 @@
    "type": "Final",
    "title": "Final: Chicago Bears 43-62 Atlanta Falcons",
    "body": "Week 1. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1797904196,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: lukas1209765 · Pittsburgh Steelers",
-   "body": "lukas1209765 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T23:28:10+00:00"
+ "updated": "2026-12-22T23:30:10+00:00"
 }
