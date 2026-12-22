@@ -352,94 +352,6 @@
    ]
   },
   {
-   "name": "Green Bay Packers",
-   "color": "#203731",
-   "owner": "flooduh",
-   "user": "",
-   "roster": 11,
-   "w": 1,
-   "l": 0,
-   "players": [
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": "FO",
-     "display": "will",
-     "discord": "flood"
-    },
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "GM",
-     "display": "thugfcts",
-     "discord": "Nicky"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "HC",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB"
-    },
-    {
-     "name": "nicky = fake 🐍",
-     "user": "rookvq",
-     "role": "",
-     "display": "",
-     "discord": "⃟"
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": "",
-     "display": "snaples",
-     "discord": "vajy"
-    },
-    {
-     "name": "Jlixkz",
-     "user": "",
-     "role": "",
-     "display": "Yama",
-     "discord": "koda"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "l0ck"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": "",
-     "display": "Tay",
-     "discord": "Tay"
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
-    }
-   ]
-  },
-  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -605,6 +517,94 @@
      "role": "",
      "display": "GTR_Hayden",
      "discord": "GTR_Hayden"
+    }
+   ]
+  },
+  {
+   "name": "New Orleans Saints",
+   "color": "#D3BC8D",
+   "owner": "flooduh",
+   "user": "",
+   "roster": 11,
+   "w": 1,
+   "l": 0,
+   "players": [
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "FO",
+     "display": "will",
+     "discord": "flood"
+    },
+    {
+     "name": "thugfcts",
+     "user": "",
+     "role": "GM",
+     "display": "thugfcts",
+     "discord": "Nicky"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "HC",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB"
+    },
+    {
+     "name": "nicky = fake 🐍",
+     "user": "rookvq",
+     "role": "",
+     "display": "",
+     "discord": "⃟"
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": "",
+     "display": "snaples",
+     "discord": "vajy"
+    },
+    {
+     "name": "Jlixkz",
+     "user": "",
+     "role": "",
+     "display": "Yama",
+     "discord": "koda"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "l0ck"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     }
    ]
   },
@@ -880,7 +880,7 @@
    "id": 2,
    "week": 1,
    "date": "By Dec 23",
-   "away": "New Orleans Saints",
+   "away": "Green Bay Packers",
    "home": "Jacksonville Jaguars",
    "as": 0,
    "hs": 40
@@ -952,7 +952,7 @@
    "id": 87,
    "week": 1,
    "date": "By Dec 23",
-   "away": "Green Bay Packers",
+   "away": "New Orleans Saints",
    "home": "Dallas Cowboys",
    "as": "",
    "hs": ""
@@ -998,7 +998,7 @@
    "week": 2,
    "date": "By Dec 23",
    "away": "Los Angeles Rams",
-   "home": "New Orleans Saints",
+   "home": "Green Bay Packers",
    "as": 1,
    "hs": 0
   },
@@ -1034,7 +1034,7 @@
    "week": 2,
    "date": "By Dec 23",
    "away": "Carolina Panthers",
-   "home": "Green Bay Packers",
+   "home": "New Orleans Saints",
    "as": 0,
    "hs": 1
   },
@@ -1088,7 +1088,7 @@
    "week": 3,
    "date": "TBD",
    "away": "Miami Dolphins",
-   "home": "Green Bay Packers",
+   "home": "New Orleans Saints",
    "as": 0,
    "hs": 21
   },
@@ -1097,7 +1097,7 @@
    "week": 3,
    "date": "TBD",
    "away": "Tampa Bay Buccaneers",
-   "home": "New Orleans Saints",
+   "home": "Green Bay Packers",
    "as": 1,
    "hs": 0
   },
@@ -1132,7 +1132,7 @@
    "id": 32,
    "week": 4,
    "date": "TBD",
-   "away": "New Orleans Saints",
+   "away": "Green Bay Packers",
    "home": "Seattle Seahawks",
    "as": 0,
    "hs": 1
@@ -1150,7 +1150,7 @@
    "id": 34,
    "week": 4,
    "date": "TBD",
-   "away": "Green Bay Packers",
+   "away": "New Orleans Saints",
    "home": "San Francisco 49ers",
    "as": 0,
    "hs": 1
@@ -2115,8 +2115,8 @@
    "ts": 1797889678,
    "date": "Dec 21",
    "type": "Promotion",
-   "title": "Promotion: Txulps · Green Bay Packers",
-   "body": "Txulps was named Head Coach of the Green Bay Packers."
+   "title": "Promotion: Txulps · New Orleans Saints",
+   "body": "Txulps was named Head Coach of the New Orleans Saints."
   },
   {
    "ts": 1797889036,
@@ -2402,8 +2402,8 @@
    "ts": 1797820869,
    "date": "Dec 20",
    "type": "Final",
-   "title": "Final: Carolina Panthers 0-1 Green Bay Packers",
-   "body": "Week 2. The Green Bay Packers win."
+   "title": "Final: Carolina Panthers 0-1 New Orleans Saints",
+   "body": "Week 2. The New Orleans Saints win."
   },
   {
    "ts": 1797820295,
@@ -2450,5 +2450,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:17:38+00:00"
+ "updated": "2026-12-22T00:32:15+00:00"
 }
