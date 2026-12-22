@@ -1040,7 +1040,7 @@
   {
    "id": 97,
    "week": 3,
-   "date": "By Dec 25",
+   "date": "Dec 22 · 6:00 PM CT",
    "away": "Detroit Lions",
    "home": "Baltimore Ravens",
    "as": "",
@@ -2084,6 +2084,13 @@
  ],
  "news": [
   {
+   "ts": 1797979689,
+   "date": "Dec 22",
+   "type": "Gametime",
+   "title": "Gametime: Detroit Lions vs Baltimore Ravens",
+   "body": "Week 3 kicks off Dec 22 · 6:00 PM CT."
+  },
+  {
    "ts": 1797978826,
    "date": "Dec 22",
    "type": "Signing",
@@ -2495,16 +2502,9 @@
    "type": "Signing",
    "title": "Signing: Eli6is · Kansas City Chiefs",
    "body": "Eli6is signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797903861,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: kaix27xfox · Kansas City Chiefs",
-   "body": "kaix27xfox was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T22:44:10+00:00"
+ "updated": "2026-12-22T22:48:10+00:00"
 }
