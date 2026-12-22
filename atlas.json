@@ -708,7 +708,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -788,6 +788,13 @@
      "role": "",
      "display": "Drd1",
      "discord": "Salt"
+    },
+    {
+     "name": "AzharJr_19",
+     "user": "",
+     "role": "",
+     "display": "noodles",
+     "discord": "noodleeeesssse"
     }
    ]
   },
@@ -1429,11 +1436,6 @@
    "discord": "exo"
   },
   {
-   "name": "AzharJr_19",
-   "display": "noodles",
-   "discord": "noodleeeesssse"
-  },
-  {
    "name": "b_ruh15",
    "display": "shades",
    "discord": "shades"
@@ -2026,6 +2028,13 @@
  ],
  "news": [
   {
+   "ts": 1797897679,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: AzharJr_19 · Pittsburgh Steelers",
+   "body": "AzharJr_19 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1797895979,
    "date": "Dec 21",
    "type": "Signing",
@@ -2437,16 +2446,9 @@
    "type": "Signing",
    "title": "Signing: ashblonyfr1 · Kansas City Chiefs",
    "body": "ashblonyfr1 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797808510,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: cja_u · New York Giants",
-   "body": "cja_u signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-21T23:49:38+00:00"
+ "updated": "2026-12-22T00:01:38+00:00"
 }
