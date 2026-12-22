@@ -740,7 +740,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -771,6 +771,13 @@
      "role": "",
      "display": "pjzporter",
      "discord": "pj"
+    },
+    {
+     "name": "OfficialRTC1",
+     "user": "",
+     "role": "",
+     "display": "RTC",
+     "discord": "𝐑𝐓𝐂"
     }
    ]
   }
@@ -2107,6 +2114,13 @@
  ],
  "news": [
   {
+   "ts": 1797942472,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: OfficialRTC1 · Washington Commanders",
+   "body": "OfficialRTC1 signed with the Washington Commanders."
+  },
+  {
    "ts": 1797937178,
    "date": "Dec 22",
    "type": "Release",
@@ -2518,16 +2532,9 @@
    "type": "Signing",
    "title": "Signing: benmosetablet · Chicago Bears",
    "body": "benmosetablet signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797889800,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Binarytoucher · Chicago Bears",
-   "body": "Binarytoucher signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://lecture-yacht-takes-contracting.trycloudflare.com",
- "updated": "2026-12-22T12:05:15+00:00"
+ "updated": "2026-12-22T12:29:14+00:00"
 }
