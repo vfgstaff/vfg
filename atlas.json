@@ -740,7 +740,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -785,6 +785,13 @@
      "role": "",
      "display": "",
      "discord": "zb"
+    },
+    {
+     "name": "bdot clapped",
+     "user": "scarredforeverr",
+     "role": "",
+     "display": "",
+     "discord": "bdot clapped"
     }
    ]
   }
@@ -2126,6 +2133,13 @@
  ],
  "news": [
   {
+   "ts": 1797949346,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: bdot clapped · Washington Commanders",
+   "body": "bdot clapped (scarredforeverr) signed with the Washington Commanders."
+  },
+  {
    "ts": 1797948678,
    "date": "Dec 22",
    "type": "Signing",
@@ -2537,16 +2551,9 @@
    "type": "Promotion",
    "title": "Promotion: Ybxkame · Kansas City Chiefs",
    "body": "Ybxkame was named General Manager of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797892471,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Tayyy0009 · Green Bay Packers",
-   "body": "Tayyy0009 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://lecture-yacht-takes-contracting.trycloudflare.com",
- "updated": "2026-12-22T14:13:15+00:00"
+ "updated": "2026-12-22T14:23:14+00:00"
 }
