@@ -144,6 +144,24 @@
    ]
   },
   {
+   "name": "Baltimore Ravens",
+   "color": "#241773",
+   "owner": "litdentherealone",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "litdentherealone",
+     "user": "",
+     "role": "FO",
+     "display": "Overly_goateddd",
+     "discord": "𝓛𝓲𝓽𝓭𝓮𝓷⁵⁵⁶"
+    }
+   ]
+  },
+  {
    "name": "Chicago Bears",
    "color": "#C83803",
    "owner": "MundoAlex08",
@@ -1731,11 +1749,6 @@
    "discord": "saint🕊"
   },
   {
-   "name": "litdentherealone",
-   "display": "Overly_goateddd",
-   "discord": "𝓛𝓲𝓽𝓭𝓮𝓷⁵⁵⁶"
-  },
-  {
    "name": "Manmanklod",
    "display": "Jdjxjae",
    "discord": "Manman"
@@ -2027,6 +2040,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797899637,
+   "date": "Dec 21",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "litdentherealone is the new Franchise Owner of the Baltimore Ravens."
+  },
   {
    "ts": 1797898635,
    "date": "Dec 21",
@@ -2439,16 +2459,9 @@
    "type": "Franchise",
    "title": "Washington Commanders claimed",
    "body": "CoinCurrencyIsMine is the new Franchise Owner of the Washington Commanders."
-  },
-  {
-   "ts": 1797817610,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: kaix27xfox · Kansas City Chiefs",
-   "body": "kaix27xfox signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:32:15+00:00"
+ "updated": "2026-12-22T00:35:38+00:00"
 }
