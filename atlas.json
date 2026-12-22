@@ -733,7 +733,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -799,6 +799,13 @@
      "role": "",
      "display": "pops",
      "discord": "pops"
+    },
+    {
+     "name": "Smarter Than Smart.",
+     "user": "383838383838383838",
+     "role": "",
+     "display": "",
+     "discord": "Smarter Than Smart."
     }
    ]
   }
@@ -2140,6 +2147,13 @@
  ],
  "news": [
   {
+   "ts": 1797963075,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Smarter Than Smart. · Washington Commanders",
+   "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
+  },
+  {
    "ts": 1797955556,
    "date": "Dec 22",
    "type": "Signing",
@@ -2551,16 +2565,9 @@
    "type": "Release",
    "title": "Release: DrD5p000 · Kansas City Chiefs",
    "body": "DrD5p000 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797895723,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: fwly · Kansas City Chiefs",
-   "body": "fwly signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://bailey-advice-cindy-usual.trycloudflare.com",
- "updated": "2026-12-22T18:07:37+00:00"
+ "updated": "2026-12-22T18:11:36+00:00"
 }
