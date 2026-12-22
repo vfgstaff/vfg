@@ -673,7 +673,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -753,6 +753,13 @@
      "role": "",
      "display": "Void",
      "discord": "Val"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   }
@@ -1370,11 +1377,6 @@
    "name": "Ady_WRLD",
    "display": "adyy",
    "discord": "adyy"
-  },
-  {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
   },
   {
    "name": "ailaissweet",
@@ -2084,6 +2086,13 @@
  ],
  "news": [
   {
+   "ts": 1797981616,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 signed with the New York Giants."
+  },
+  {
    "ts": 1797979689,
    "date": "Dec 22",
    "type": "Gametime",
@@ -2495,16 +2504,9 @@
    "type": "Release",
    "title": "Release: lukas1209765 · Pittsburgh Steelers",
    "body": "lukas1209765 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797903890,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Eli6is · Kansas City Chiefs",
-   "body": "Eli6is signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T23:20:10+00:00"
+ "updated": "2026-12-22T23:22:11+00:00"
 }
