@@ -141,7 +141,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -158,6 +158,13 @@
      "role": "",
      "display": "AGB_tfue",
      "discord": "🇨🇱ャ"
+    },
+    {
+     "name": "Leeland112233",
+     "user": "",
+     "role": "",
+     "display": "2xrichboyjay",
+     "discord": "2x5star"
     }
    ]
   },
@@ -1719,11 +1726,6 @@
    "discord": "Noxify"
   },
   {
-   "name": "Leeland112233",
-   "display": "2xrichboyjay",
-   "discord": "2x5star"
-  },
-  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "amr"
@@ -2040,6 +2042,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797900210,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Leeland112233 · Baltimore Ravens",
+   "body": "Leeland112233 signed with the Baltimore Ravens."
+  },
   {
    "ts": 1797899965,
    "date": "Dec 21",
@@ -2452,16 +2461,9 @@
    "type": "Franchise",
    "title": "Washington Commanders claimed",
    "body": "CoinCurrencyIsMine is the new Franchise Owner of the Washington Commanders."
-  },
-  {
-   "ts": 1797818728,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: Smarter Than Smart. · Washington Commanders",
-   "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:39:38+00:00"
+ "updated": "2026-12-22T00:43:38+00:00"
 }
