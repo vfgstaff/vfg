@@ -388,7 +388,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -419,13 +419,6 @@
      "role": "",
      "display": "tinu",
      "discord": "Tinu"
-    },
-    {
-     "name": "Travishunter_15",
-     "user": "",
-     "role": "",
-     "display": "Kam_100",
-     "discord": "Kam"
     },
     {
      "name": "snoceany",
@@ -1991,6 +1984,11 @@
    "discord": "70cent"
   },
   {
+   "name": "Travishunter_15",
+   "display": "Kam_100",
+   "discord": "Kam"
+  },
+  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2077,6 +2075,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797909329,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: Travishunter_15 · Kansas City Chiefs",
+   "body": "Travishunter_15 was released by the Kansas City Chiefs."
+  },
   {
    "ts": 1797909091,
    "date": "Dec 21",
@@ -2489,13 +2494,6 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797822995,
-   "date": "Dec 20",
-   "type": "Suspension",
-   "title": "Suspension: Idotsfrl",
-   "body": "Idotsfrl was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2504,5 +2502,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:11:38+00:00"
+ "updated": "2026-12-22T03:15:38+00:00"
 }
