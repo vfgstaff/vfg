@@ -2073,6 +2073,13 @@
  ],
  "news": [
   {
+   "ts": 1797906637,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: Idotsfrl",
+   "body": "Idotsfrl was suspended indefinitely."
+  },
+  {
    "ts": 1797905617,
    "date": "Dec 21",
    "type": "Final",
@@ -2484,13 +2491,6 @@
    "type": "Suspension",
    "title": "Suspension: l24h",
    "body": "l24h was suspended indefinitely."
-  },
-  {
-   "ts": 1797822776,
-   "date": "Dec 20",
-   "type": "Suspension",
-   "title": "Suspension: l24h",
-   "body": "l24h was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2499,5 +2499,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T02:15:38+00:00"
+ "updated": "2026-12-22T02:31:38+00:00"
 }
