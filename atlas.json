@@ -2078,6 +2078,13 @@
  ],
  "news": [
   {
+   "ts": 1797909091,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: AzharJr_19",
+   "body": "AzharJr_19 was suspended indefinitely."
+  },
+  {
    "ts": 1797908638,
    "date": "Dec 21",
    "type": "Suspension",
@@ -2489,13 +2496,6 @@
    "type": "Suspension",
    "title": "Suspension: Idotsfrl",
    "body": "Idotsfrl was suspended indefinitely."
-  },
-  {
-   "ts": 1797822938,
-   "date": "Dec 20",
-   "type": "Promotion",
-   "title": "Promotion: Ryryon98fps · New York Giants",
-   "body": "Ryryon98fps was named Head Coach of the New York Giants."
   }
  ],
  "stream": {
@@ -2504,5 +2504,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:09:38+00:00"
+ "updated": "2026-12-22T03:11:38+00:00"
 }
