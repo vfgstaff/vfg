@@ -476,7 +476,7 @@
    "color": "#003594",
    "owner": "Tappzzzzzzz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 1,
    "players": [
@@ -549,6 +549,13 @@
      "role": "",
      "display": "rem",
      "discord": "rem"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
     }
    ]
   },
@@ -2106,11 +2113,6 @@
    "discord": "Blacktrunks"
   },
   {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Val"
-  },
-  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2127,6 +2129,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797923394,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Los Angeles Rams",
+   "body": "Zazbug59 signed with the Los Angeles Rams."
+  },
   {
    "ts": 1797914515,
    "date": "Dec 21",
@@ -2539,16 +2548,9 @@
    "type": "Demand",
    "title": "Demand: Tayyy0009 · Pittsburgh Steelers",
    "body": "Tayyy0009 demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797885580,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: wasoofs · Green Bay Packers",
-   "body": "wasoofs demanded out of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T06:53:38+00:00"
+ "updated": "2026-12-22T07:11:38+00:00"
 }
