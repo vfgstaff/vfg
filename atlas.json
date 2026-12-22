@@ -740,7 +740,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -792,6 +792,13 @@
      "role": "",
      "display": "",
      "discord": "bdot clapped"
+    },
+    {
+     "name": "x_x",
+     "user": "sadboyvxvx",
+     "role": "",
+     "display": "",
+     "discord": "x_x"
     }
    ]
   }
@@ -2133,6 +2140,13 @@
  ],
  "news": [
   {
+   "ts": 1797952849,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: x_x · Washington Commanders",
+   "body": "x_x (sadboyvxvx) signed with the Washington Commanders."
+  },
+  {
    "ts": 1797949346,
    "date": "Dec 22",
    "type": "Signing",
@@ -2544,16 +2558,9 @@
    "type": "Release",
    "title": "Release: Pledgia · Carolina Panthers",
    "body": "Pledgia was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1797894315,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: Ybxkame · Kansas City Chiefs",
-   "body": "Ybxkame was named General Manager of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://lecture-yacht-takes-contracting.trycloudflare.com",
- "updated": "2026-12-22T14:55:14+00:00"
+ "updated": "2026-12-22T15:21:15+00:00"
 }
