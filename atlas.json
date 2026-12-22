@@ -641,94 +641,6 @@
    ]
   },
   {
-   "name": "New York Giants",
-   "color": "#0B2265",
-   "owner": "VFGSUPERBOWL",
-   "user": "",
-   "roster": 11,
-   "w": 2,
-   "l": 0,
-   "players": [
-    {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "Ethan Wyler",
-     "discord": "a z"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "GM",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "chnuia",
-     "user": "",
-     "role": "",
-     "display": "Chinchilla",
-     "discord": "ᥫ᭡."
-    },
-    {
-     "name": "47stars",
-     "user": "",
-     "role": "",
-     "display": "raskal",
-     "discord": "suzuya"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "El trellypoo"
-    },
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "",
-     "display": "blnt",
-     "discord": "blnt"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
-    },
-    {
-     "name": "tiffanyvq",
-     "user": "",
-     "role": "",
-     "display": "tiffany",
-     "discord": "yui"
-    }
-   ]
-  },
-  {
    "name": "Washington Commanders",
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
@@ -2086,6 +1998,11 @@
    "discord": "lazar"
   },
   {
+   "name": "XDSpaPark",
+   "display": "puerker",
+   "discord": "PUERKER"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2549,5 +2466,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T04:43:38+00:00"
+ "updated": "2026-12-22T04:45:38+00:00"
 }
