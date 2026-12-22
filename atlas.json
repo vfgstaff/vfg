@@ -381,7 +381,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -461,6 +461,13 @@
      "role": "",
      "display": "Drd1",
      "discord": "PEPPER PRIME"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "Bestwillwillpebblerwebblerbubuh"
     }
    ]
   },
@@ -2085,11 +2092,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vBestwill",
-   "display": "Bestwill",
-   "discord": "Bestwillwillpebblerwebblerbubuh"
-  },
-  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2151,6 +2153,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797966741,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: vBestwill · Kansas City Chiefs",
+   "body": "vBestwill signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1797966645,
    "date": "Dec 22",
@@ -2563,16 +2572,9 @@
    "type": "Demand",
    "title": "Demand: HxavenlyAce · Chicago Bears",
    "body": "HxavenlyAce (heavenlystar_.) demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797897679,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: AzharJr_19 · Pittsburgh Steelers",
-   "body": "AzharJr_19 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-22T19:12:11+00:00"
+ "api": "https://elder-dimension-amd-virtue.trycloudflare.com",
+ "updated": "2026-12-22T19:14:10+00:00"
 }
