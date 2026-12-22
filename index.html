@@ -1064,14 +1064,6 @@ const VFG = {
   ],
   games: [
     // {id:1, week:1, date:"Dec 2", away:"ABC", home:"XYZ", as:"", hs:""},
-    {id:1, week:1, date:"By Dec 4", away:"Arizona Cardinals", home:"Los Angeles Rams", as:"", hs:""},
-    {id:2, week:1, date:"By Dec 4", away:"Cincinnati Bengals", home:"Houston Texans", as:"", hs:""},
-    {id:4, week:1, date:"By Dec 4", away:"Las Vegas Raiders", home:"New England Patriots", as:"", hs:""},
-    {id:6, week:1, date:"By Dec 4", away:"Pittsburgh Steelers", home:"Tampa Bay Buccaneers", as:"", hs:""},
-    {id:7, week:2, date:"By Dec 4", away:"New England Patriots", home:"Arizona Cardinals", as:"", hs:""},
-    {id:8, week:2, date:"By Dec 4", away:"Cincinnati Bengals", home:"Kansas City Chiefs", as:"", hs:""},
-    {id:10, week:2, date:"By Dec 4", away:"Houston Texans", home:"Los Angeles Rams", as:"", hs:""},
-    {id:12, week:2, date:"By Dec 4", away:"Philadelphia Eagles", home:"Tampa Bay Buccaneers", as:"", hs:""},
   ],
   leaders: {QBs:[], WRs:[], TEs:[], DEFs:[], OLs:[], Kickers:[]},  // same row format as ALLTIME below
   // GFX: put image files in the gfx folder and add a line here (newest first).
@@ -1182,6 +1174,7 @@ const drawStand = () => {
 };
 
 const drawSched = () => {
+  if (!VFG.games.length && !window.__lastLive) { $("#sched").innerHTML = `<div class="empty">Loading the schedule…</div>`; return; }
   if (!VFG.games.length) { $("#sched").innerHTML = `<div class="empty"><h3>Week 1 matchups are coming</h3>The Season ${VFG.season} schedule will be posted here and in the Discord once all 16 franchises are set. Each game has a game number, which teams use when they report the final score.</div>`; return; }
   const weeks = [...new Set(VFG.games.map(g=>g.week))].sort((a,b)=>a-b);
   $("#sched").innerHTML = weeks.map(w=>`<h3 style="margin:24px 0 10px">Week ${esc(w)}</h3><div class="scroll"><table class="sch"><thead><tr><th>Game</th><th>Date</th><th>Away</th><th class="n">Score</th><th>Home</th></tr></thead><tbody>${VFG.games.filter(g=>g.week===w).map(g=>`<tr><td>#${esc(g.id)}</td><td>${esc(g.date)}</td><td>${schedTeam(g.away)}</td><td class="n">${g.ff?`<b title="${esc(g.ff)} win by forfeit">FF</b>`:g.hs!==""&&g.hs!=null?`${esc(g.as)} - ${esc(g.hs)}`:"vs"}</td><td>${schedTeam(g.home)}</td></tr>`).join("")}</tbody></table></div>`).join("");
