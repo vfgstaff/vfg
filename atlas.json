@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 1,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "",
+     "display": "raskal",
+     "discord": "suzuya"
     }
    ]
   },
@@ -1333,11 +1340,6 @@
    "discord": "alamsurbantrees"
   },
   {
-   "name": "47stars",
-   "display": "raskal",
-   "discord": "suzuya"
-  },
-  {
    "name": "5A1vS",
    "display": "Fylnnlee",
    "discord": "Flynn"
@@ -2090,6 +2092,13 @@
  ],
  "news": [
   {
+   "ts": 1797972907,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: 47stars · Atlanta Falcons",
+   "body": "47stars signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797971122,
    "date": "Dec 22",
    "type": "Signing",
@@ -2501,16 +2510,9 @@
    "type": "Signing",
    "title": "Signing: AGB_tfue · Baltimore Ravens",
    "body": "AGB_tfue signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1797899637,
-   "date": "Dec 21",
-   "type": "Franchise",
-   "title": "Baltimore Ravens claimed",
-   "body": "litdentherealone is the new Franchise Owner of the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T20:50:10+00:00"
+ "updated": "2026-12-22T20:56:10+00:00"
 }
