@@ -1271,6 +1271,11 @@
  "contracts": [],
  "free_agents": [
   {
+   "name": "06220511",
+   "display": "622 lolololol",
+   "discord": "⃟"
+  },
+  {
    "name": "13400asriel",
    "display": "TyroneTHE3rd",
    "discord": "Don"
@@ -1289,6 +1294,11 @@
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
+  },
+  {
+   "name": "31M1RI",
+   "display": "rem",
+   "discord": "rem"
   },
   {
    "name": "5A1vS",
@@ -1359,6 +1369,11 @@
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
+  },
+  {
+   "name": "AzharJr_19",
+   "display": "noodles",
+   "discord": "noodleeeesssse"
   },
   {
    "name": "b_ruh15",
@@ -1439,6 +1454,16 @@
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
+  },
+  {
+   "name": "cccmario",
+   "display": "TTG_GIBBZCXMPWR",
+   "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "cheese_idk2",
+   "display": "cheese_idk2",
+   "discord": "ky"
   },
   {
    "name": "CryingPlxsma",
@@ -1776,6 +1801,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "rykur0",
    "display": "ライカー",
    "discord": "ライカー"
@@ -1871,6 +1901,11 @@
    "discord": "you jackin me rn?"
   },
   {
+   "name": "Therealfattah6",
+   "display": "Greatpower",
+   "discord": "greatpower"
+  },
+  {
    "name": "Therealfoltynfan1432",
    "display": "UK haunted",
    "discord": "Uk haunted"
@@ -1879,6 +1914,11 @@
    "name": "Thizzboy9",
    "display": "a_Irongod",
    "discord": "Thizzinfu"
+  },
+  {
+   "name": "tiffanyvq",
+   "display": "tiffany",
+   "discord": "yui"
   },
   {
    "name": "Tj_QB4life",
@@ -1986,12 +2026,87 @@
    "discord": "(¬_¬)"
   },
   {
+   "name": "zppat_12",
+   "display": "zppat_12",
+   "discord": "Cheri3shed"
+  },
+  {
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
   }
  ],
  "news": [
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: AzharJr_19 · Pittsburgh Steelers",
+   "body": "AzharJr_19 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: tiffanyvq · Pittsburgh Steelers",
+   "body": "tiffanyvq was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: zppat_12 · Pittsburgh Steelers",
+   "body": "zppat_12 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: 06220511 · Pittsburgh Steelers",
+   "body": "06220511 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: 31M1RI · Pittsburgh Steelers",
+   "body": "31M1RI was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: cheese_idk2 · Pittsburgh Steelers",
+   "body": "cheese_idk2 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: cccmario · Pittsburgh Steelers",
+   "body": "cccmario was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: rxhlurx · Pittsburgh Steelers",
+   "body": "rxhlurx was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: Therealfattah6 · Pittsburgh Steelers",
+   "body": "Therealfattah6 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1797910951,
+   "date": "Dec 21",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers disbanded",
+   "body": "The Pittsburgh Steelers franchise was disbanded."
+  },
   {
    "ts": 1797910836,
    "date": "Dec 21",
@@ -2341,76 +2456,6 @@
    "type": "Suspension",
    "title": "Suspension: reekzlurkin",
    "body": "reekzlurkin was suspended indefinitely."
-  },
-  {
-   "ts": 1797876189,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: P8PSS · Washington Commanders",
-   "body": "P8PSS signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797875936,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Jujuking2k258 · Chicago Bears",
-   "body": "Jujuking2k258 signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797875373,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: Idotsfrl",
-   "body": "Idotsfrl was suspended indefinitely."
-  },
-  {
-   "ts": 1797871555,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: jakethesavage_agent · Green Bay Packers",
-   "body": "jakethesavage_agent was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1797871539,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: jakethesavage_agent · Green Bay Packers",
-   "body": "jakethesavage_agent signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1797871094,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: jakethesavage_agent · Kansas City Chiefs",
-   "body": "jakethesavage_agent was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797870924,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: zerofearzzz7 · Los Angeles Rams",
-   "body": "zerofearzzz7 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797831763,
-   "date": "Dec 20",
-   "type": "Promotion",
-   "title": "Promotion: 850hitem · Chicago Bears",
-   "body": "850hitem was named Assistant Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797831737,
-   "date": "Dec 20",
-   "type": "Promotion",
-   "title": "Promotion: prevested · Chicago Bears",
-   "body": "prevested was named Head Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797827565,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: Lonley_xy · Washington Commanders",
-   "body": "Lonley_xy signed with the Washington Commanders."
   }
  ],
  "stream": {
@@ -2419,5 +2464,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:41:39+00:00"
+ "updated": "2026-12-22T03:43:00+00:00"
 }
