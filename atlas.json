@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2041,11 +2048,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2077,6 +2079,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797903292,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Atlanta Falcons",
+   "body": "wasoofs signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797900210,
    "date": "Dec 21",
@@ -2489,16 +2498,9 @@
    "type": "Signing",
    "title": "Signing: kenami · Washington Commanders",
    "body": "kenami signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797820231,
-   "date": "Dec 20",
-   "type": "Franchise",
-   "title": "Washington Commanders claimed",
-   "body": "CoinCurrencyIsMine is the new Franchise Owner of the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T01:17:38+00:00"
+ "updated": "2026-12-22T01:35:38+00:00"
 }
