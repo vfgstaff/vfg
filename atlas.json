@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -121,13 +121,6 @@
      "discord": "ᴰᶻ"
     },
     {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
-    },
-    {
      "name": "FaKeZ",
      "user": "",
      "role": "",
@@ -148,7 +141,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -158,6 +151,13 @@
      "role": "FO",
      "display": "Overly_goateddd",
      "discord": "𝓛𝓲𝓽𝓭𝓮𝓷⁵⁵⁶"
+    },
+    {
+     "name": "AGB_tfue",
+     "user": "",
+     "role": "",
+     "display": "AGB_tfue",
+     "discord": "🇨🇱ャ"
     }
    ]
   },
@@ -1404,11 +1404,6 @@
    "discord": "adyy"
   },
   {
-   "name": "AGB_tfue",
-   "display": "AGB_tfue",
-   "discord": "🇨🇱ャ"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1672,6 +1667,11 @@
    "name": "HallowVengeance",
    "display": "LateNightInCali",
    "discord": "Vengeance"
+  },
+  {
+   "name": "hiiiii074",
+   "display": "Glo DK",
+   "discord": "DK"
   },
   {
    "name": "ineed_comp5",
@@ -2040,6 +2040,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797899965,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: hiiiii074 · Atlanta Falcons",
+   "body": "hiiiii074 demanded out of the Atlanta Falcons."
+  },
+  {
+   "ts": 1797899882,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: AGB_tfue · Baltimore Ravens",
+   "body": "AGB_tfue signed with the Baltimore Ravens."
+  },
   {
    "ts": 1797899637,
    "date": "Dec 21",
@@ -2445,23 +2459,9 @@
    "type": "Signing",
    "title": "Signing: Smarter Than Smart. · Washington Commanders",
    "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797818603,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: zb · Washington Commanders",
-   "body": "zb (zachballa) signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797818385,
-   "date": "Dec 20",
-   "type": "Franchise",
-   "title": "Washington Commanders claimed",
-   "body": "CoinCurrencyIsMine is the new Franchise Owner of the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T00:35:38+00:00"
+ "updated": "2026-12-22T00:39:38+00:00"
 }
