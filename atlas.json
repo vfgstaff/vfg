@@ -89,7 +89,7 @@
    "owner": "Missingspray",
    "user": "",
    "roster": 7,
-   "w": 0,
+   "w": 1,
    "l": 0,
    "players": [
     {
@@ -182,7 +182,7 @@
    "user": "",
    "roster": 11,
    "w": 0,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "MundoAlex08",
@@ -952,8 +952,8 @@
    "date": "Dec 21 · 6:00 PM CT",
    "away": "Chicago Bears",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 43,
+   "hs": 62
   },
   {
    "id": 84,
@@ -2073,6 +2073,13 @@
  ],
  "news": [
   {
+   "ts": 1797904897,
+   "date": "Dec 21",
+   "type": "Final",
+   "title": "Final: Chicago Bears 43-62 Atlanta Falcons",
+   "body": "Week 1. The Atlanta Falcons win."
+  },
+  {
    "ts": 1797904196,
    "date": "Dec 21",
    "type": "Release",
@@ -2225,13 +2232,6 @@
    "type": "Demand",
    "title": "Demand: Eli6is · Atlanta Falcons",
    "body": "Eli6is demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797888817,
-   "date": "Dec 21",
-   "type": "Gametime",
-   "title": "Gametime: Chicago Bears vs Atlanta Falcons",
-   "body": "Week 1 kicks off Dec 21 · 6:00 PM CT."
   },
   {
    "ts": 1797888234,
@@ -2495,5 +2495,5 @@
  ],
  "stream": null,
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T01:51:38+00:00"
+ "updated": "2026-12-22T02:01:38+00:00"
 }
