@@ -122,7 +122,9 @@ const want = decodeURIComponent((location.search.match(/[?&]t=([^&]*)/)||[])[1]|
   // standings rank, same order as the main site's standings
   const ranked = (A.teams || []).slice().sort((a,b) => (b.w-a.w) || (a.l-b.l) || a.name.localeCompare(b.name));
   const rank = ranked.indexOf(t) + 1;
-  const mine = [...(A.games || []), ...((A.playoffs && A.playoffs.games) || [])].filter(g => g.home === t.name || g.away === t.name);
+  /* first game number of each season: ATLAS keeps older seasons' games in its list */
+  const g0 = ({5:83})[A.season] || 0;
+  const mine = [...(A.games || []).filter(g => +g.id >= g0), ...((A.playoffs && A.playoffs.games) || [])].filter(g => g.home === t.name || g.away === t.name);
   let pf = 0, pa = 0, streak = "";
   const finals = mine.filter(g => g.hs !== "" && g.as !== "");
   for (const g of finals) { const home = g.home === t.name; pf += +(home ? g.hs : g.as); pa += +(home ? g.as : g.hs); }
