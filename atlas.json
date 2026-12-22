@@ -733,7 +733,7 @@
    "color": "#5A1414",
    "owner": "CoinCurrencyIsMine",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -792,6 +792,13 @@
      "role": "",
      "display": "",
      "discord": "x_x"
+    },
+    {
+     "name": "P8PSS",
+     "user": "",
+     "role": "",
+     "display": "pops",
+     "discord": "pops"
     }
    ]
   }
@@ -1866,11 +1873,6 @@
    "discord": "duuvals"
   },
   {
-   "name": "P8PSS",
-   "display": "pops",
-   "discord": "pops"
-  },
-  {
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
@@ -2127,6 +2129,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797955556,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: P8PSS · Washington Commanders",
+   "body": "P8PSS signed with the Washington Commanders."
+  },
   {
    "ts": 1797952849,
    "date": "Dec 22",
@@ -2539,16 +2548,9 @@
    "type": "Signing",
    "title": "Signing: fwly · Kansas City Chiefs",
    "body": "fwly signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797894459,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: Pledgia · Carolina Panthers",
-   "body": "Pledgia was released by the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://lecture-yacht-takes-contracting.trycloudflare.com",
- "updated": "2026-12-22T15:53:14+00:00"
+ "updated": "2026-12-22T16:07:15+00:00"
 }
