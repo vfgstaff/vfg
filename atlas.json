@@ -787,10 +787,10 @@
      "discord": "bdot clapped"
     },
     {
-     "name": "x_x",
-     "user": "sadboyvxvx",
+     "name": "remindmeofthelies",
+     "user": "",
      "role": "",
-     "display": "",
+     "display": "jace balla",
      "discord": "x_x"
     },
     {
@@ -1908,6 +1908,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "rxsend",
+   "display": "tay balla",
+   "discord": "po up"
+  },
+  {
    "name": "rykur0",
    "display": "ライカー",
    "discord": "ライカー"
@@ -2145,8 +2150,8 @@
    "ts": 1797952849,
    "date": "Dec 22",
    "type": "Signing",
-   "title": "Signing: x_x · Washington Commanders",
-   "body": "x_x (sadboyvxvx) signed with the Washington Commanders."
+   "title": "Signing: remindmeofthelies · Washington Commanders",
+   "body": "remindmeofthelies signed with the Washington Commanders."
   },
   {
    "ts": 1797949346,
@@ -2557,5 +2562,5 @@
  ],
  "stream": null,
  "api": "https://bailey-advice-cindy-usual.trycloudflare.com",
- "updated": "2026-12-22T17:51:36+00:00"
+ "updated": "2026-12-22T18:07:37+00:00"
 }
