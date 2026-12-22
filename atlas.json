@@ -88,7 +88,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 1,
    "l": 0,
    "players": [
@@ -126,13 +126,6 @@
      "role": "",
      "display": "FaKeZ",
      "discord": "fakez"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
     },
     {
      "name": "wasoofs",
@@ -388,7 +381,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -461,6 +454,13 @@
      "role": "",
      "display": "Miles",
      "discord": "Ron stoofs"
+    },
+    {
+     "name": "XenLorex",
+     "user": "",
+     "role": "",
+     "display": "SK Xen",
+     "discord": "xen"
     }
    ]
   },
@@ -631,7 +631,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -704,6 +704,13 @@
      "role": "",
      "display": "blnt",
      "discord": "blnt"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -1790,11 +1797,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "rxhlurx",
-   "display": "wisn",
-   "discord": "rahbizzy"
-  },
-  {
    "name": "rykur0",
    "display": "ライカー",
    "discord": "ライカー"
@@ -2031,6 +2033,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797911339,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: XenLorex · Kansas City Chiefs",
+   "body": "XenLorex signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1797911319,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: XenLorex · Atlanta Falcons",
+   "body": "XenLorex demanded out of the Atlanta Falcons."
+  },
+  {
+   "ts": 1797911287,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · New York Giants",
+   "body": "rxhlurx signed with the New York Giants."
+  },
   {
    "ts": 1797911056,
    "date": "Dec 21",
@@ -2429,27 +2452,6 @@
    "type": "Signing",
    "title": "Signing: reekzlurkin · Chicago Bears",
    "body": "reekzlurkin signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797881397,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797878268,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: blntnn · New York Giants",
-   "body": "blntnn signed with the New York Giants."
-  },
-  {
-   "ts": 1797877439,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin was named Head Coach of the Chicago Bears."
   }
  ],
  "stream": {
@@ -2458,5 +2460,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:45:38+00:00"
+ "updated": "2026-12-22T03:49:38+00:00"
 }
