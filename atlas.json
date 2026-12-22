@@ -141,7 +141,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -172,6 +172,13 @@
      "role": "",
      "display": "ToasterN00B2",
      "discord": "Masonisaneaglesfan🦅"
+    },
+    {
+     "name": "cheese_idk2",
+     "user": "",
+     "role": "",
+     "display": "cheese_idk2",
+     "discord": "ky"
     }
    ]
   },
@@ -1486,11 +1493,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "cheese_idk2",
-   "display": "cheese_idk2",
-   "discord": "ky"
-  },
-  {
    "name": "cja_u",
    "display": "cehant",
    "discord": "lord"
@@ -2088,6 +2090,13 @@
  ],
  "news": [
   {
+   "ts": 1797971122,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: cheese_idk2 · Baltimore Ravens",
+   "body": "cheese_idk2 signed with the Baltimore Ravens."
+  },
+  {
    "ts": 1797968085,
    "date": "Dec 22",
    "type": "Signing",
@@ -2499,16 +2508,9 @@
    "type": "Franchise",
    "title": "Baltimore Ravens claimed",
    "body": "litdentherealone is the new Franchise Owner of the Baltimore Ravens."
-  },
-  {
-   "ts": 1797898635,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · Green Bay Packers",
-   "body": "DrD5p000 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-22T20:24:10+00:00"
+ "updated": "2026-12-22T20:26:10+00:00"
 }
