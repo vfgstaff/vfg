@@ -381,7 +381,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 1,
    "l": 0,
    "players": [
@@ -440,13 +440,6 @@
      "role": "",
      "display": "aSE Sin",
      "discord": "Sin"
-    },
-    {
-     "name": "fwly",
-     "user": "",
-     "role": "",
-     "display": "zenko",
-     "discord": "zenko"
     },
     {
      "name": "Astro3goat",
@@ -725,6 +718,24 @@
      "role": "",
      "display": "tiffany",
      "discord": "yui"
+    }
+   ]
+  },
+  {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "l24h",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "FO",
+     "display": "vrsz",
+     "discord": "I swear ill kill them"
     }
    ]
   },
@@ -1571,6 +1582,11 @@
    "discord": "fully"
   },
   {
+   "name": "fwly",
+   "display": "zenko",
+   "discord": "zenko"
+  },
+  {
    "name": "Fygo",
    "display": "Fygo",
    "discord": "frq"
@@ -2038,6 +2054,20 @@
  ],
  "news": [
   {
+   "ts": 1797911808,
+   "date": "Dec 21",
+   "type": "Suspension",
+   "title": "Suspension: l24h",
+   "body": "l24h was suspended indefinitely."
+  },
+  {
+   "ts": 1797911776,
+   "date": "Dec 21",
+   "type": "Release",
+   "title": "Release: fwly · Kansas City Chiefs",
+   "body": "fwly was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1797911727,
    "date": "Dec 21",
    "type": "Signing",
@@ -2442,20 +2472,6 @@
    "type": "Suspension",
    "title": "Suspension: Kindfaze12",
    "body": "Kindfaze12 was suspended indefinitely."
-  },
-  {
-   "ts": 1797882080,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin was named Assistant Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797881973,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin was named Assistant Coach of the Chicago Bears."
   }
  ],
  "stream": {
@@ -2464,5 +2480,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:55:38+00:00"
+ "updated": "2026-12-22T03:57:38+00:00"
 }
