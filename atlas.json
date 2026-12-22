@@ -1586,6 +1586,11 @@
    "discord": "DK"
   },
   {
+   "name": "Idotsfrl",
+   "display": "Drd1",
+   "discord": "Salt"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -1987,6 +1992,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797910836,
+   "date": "Dec 21",
+   "type": "Demand",
+   "title": "Demand: Idotsfrl · Pittsburgh Steelers",
+   "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1797909329,
    "date": "Dec 21",
@@ -2399,13 +2411,6 @@
    "type": "Signing",
    "title": "Signing: Lonley_xy · Washington Commanders",
    "body": "Lonley_xy signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797824592,
-   "date": "Dec 20",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2414,5 +2419,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:39:39+00:00"
+ "updated": "2026-12-22T03:41:39+00:00"
 }
