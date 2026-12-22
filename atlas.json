@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "Missingspray",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 1,
    "l": 0,
    "players": [
@@ -112,13 +112,6 @@
      "role": "",
      "display": "alam",
      "discord": "ali"
-    },
-    {
-     "name": "StBreeezy",
-     "user": "",
-     "role": "",
-     "display": "St Breezy",
-     "discord": "St Breezy"
     },
     {
      "name": "Diztancedd",
@@ -2562,5 +2555,5 @@
  ],
  "stream": null,
  "api": "https://lecture-yacht-takes-contracting.trycloudflare.com",
- "updated": "2026-12-22T15:21:15+00:00"
+ "updated": "2026-12-22T15:45:15+00:00"
 }
