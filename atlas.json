@@ -381,7 +381,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 1,
    "l": 0,
    "players": [
@@ -461,6 +461,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "PEPPER PRIME"
     }
    ]
   },
@@ -1607,11 +1614,6 @@
    "discord": "DK"
   },
   {
-   "name": "Idotsfrl",
-   "display": "Drd1",
-   "discord": "PEPPER PRIME"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2034,6 +2036,13 @@
  ],
  "news": [
   {
+   "ts": 1797911460,
+   "date": "Dec 21",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Kansas City Chiefs",
+   "body": "Idotsfrl signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1797911339,
    "date": "Dec 21",
    "type": "Signing",
@@ -2445,13 +2454,6 @@
    "type": "Promotion",
    "title": "Promotion: 850hitem · Chicago Bears",
    "body": "850hitem was named Head Coach of the Chicago Bears."
-  },
-  {
-   "ts": 1797881530,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: reekzlurkin · Chicago Bears",
-   "body": "reekzlurkin signed with the Chicago Bears."
   }
  ],
  "stream": {
@@ -2460,5 +2462,5 @@
   "at": 1797905725
  },
  "api": "https://statistics-carbon-rand-infrared.trycloudflare.com",
- "updated": "2026-12-22T03:49:38+00:00"
+ "updated": "2026-12-22T03:51:38+00:00"
 }
