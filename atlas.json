@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "elx",
      "discord": "hp"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
     }
    ]
   },
@@ -1787,11 +1794,6 @@
    "discord": "Everyone hates jordy"
   },
   {
-   "name": "kaix27xfox",
-   "display": "Kai",
-   "discord": "kAi"
-  },
-  {
    "name": "kayd0h",
    "display": "kaydih",
    "discord": "5ive"
@@ -2229,6 +2231,13 @@
  ],
  "news": [
   {
+   "ts": 1798045605,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: kaix27xfox · Atlanta Falcons",
+   "body": "kaix27xfox signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798044947,
    "date": "Dec 23",
    "type": "Release",
@@ -2640,16 +2649,9 @@
    "type": "Signing",
    "title": "Signing: vegafuz · Washington Commanders",
    "body": "vegafuz signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797963075,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Smarter Than Smart. · Washington Commanders",
-   "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://actress-agree-necessity-lenses.trycloudflare.com",
- "updated": "2026-12-23T16:57:43+00:00"
+ "updated": "2026-12-23T17:07:43+00:00"
 }
