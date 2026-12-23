@@ -405,7 +405,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -436,6 +436,13 @@
      "role": "",
      "display": "Teagan",
      "discord": "Teagan"
+    },
+    {
+     "name": "R3L1VIN",
+     "user": "",
+     "role": "",
+     "display": "Xerated",
+     "discord": "mcbatman"
     }
    ]
   },
@@ -1948,11 +1955,6 @@
    "discord": "⃟"
   },
   {
-   "name": "R3L1VIN",
-   "display": "Xerated",
-   "discord": "mcbatman"
-  },
-  {
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
@@ -2239,6 +2241,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798051576,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: R3L1VIN · Cleveland Browns",
+   "body": "R3L1VIN signed with the Cleveland Browns."
+  },
   {
    "ts": 1798049575,
    "date": "Dec 23",
@@ -2651,16 +2660,9 @@
    "type": "Signing",
    "title": "Signing: Nomphys · Baltimore Ravens",
    "body": "Nomphys signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1797983065,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: D1G4TALS · Baltimore Ravens",
-   "body": "D1G4TALS signed with the Baltimore Ravens."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-23T18:44:26+00:00"
+ "api": "https://actors-permanent-adaptation-belong.trycloudflare.com",
+ "updated": "2026-12-23T18:46:25+00:00"
 }
