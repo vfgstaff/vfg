@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -309,6 +309,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "Jujuking2k258",
+     "user": "",
+     "role": "",
+     "display": "Juju",
+     "discord": "Juju"
     }
    ]
   },
@@ -1784,11 +1791,6 @@
    "discord": "jodie"
   },
   {
-   "name": "Jujuking2k258",
-   "display": "Juju",
-   "discord": "Juju"
-  },
-  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
@@ -2226,6 +2228,13 @@
  ],
  "news": [
   {
+   "ts": 1798047061,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Jujuking2k258 · Buffalo Bills",
+   "body": "Jujuking2k258 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798045605,
    "date": "Dec 23",
    "type": "Signing",
@@ -2637,16 +2646,9 @@
    "type": "Demand",
    "title": "Demand: vBestwill · Chicago Bears",
    "body": "vBestwill demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1797965734,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: vegafuz · Washington Commanders",
-   "body": "vegafuz signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://outsourcing-mainly-richard-markers.trycloudflare.com",
- "updated": "2026-12-23T17:25:37+00:00"
+ "updated": "2026-12-23T17:31:34+00:00"
 }
