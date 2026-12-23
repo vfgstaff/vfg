@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "elx",
      "discord": "hp"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "",
+     "display": "mirmir",
+     "discord": "vemirrrr"
     }
    ]
   },
@@ -229,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -274,6 +281,13 @@
      "role": "",
      "display": "Stephan",
      "discord": "Can’t m1ss3"
+    },
+    {
+     "name": "NKP_26",
+     "user": "",
+     "role": "",
+     "display": "Plain_kree",
+     "discord": "Chicblocko_noah"
     }
    ]
   },
@@ -1907,11 +1921,6 @@
    "discord": "Halioux"
   },
   {
-   "name": "NKP_26",
-   "display": "Plain_kree",
-   "discord": "Chicblocko_noah"
-  },
-  {
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
@@ -2213,6 +2222,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797996052,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: NKP_26 · Buffalo Bills",
+   "body": "NKP_26 signed with the Buffalo Bills."
+  },
   {
    "ts": 1797995649,
    "date": "Dec 22",
@@ -2625,13 +2641,6 @@
    "type": "Release",
    "title": "Release: Ahmed_Alt17 · New York Giants",
    "body": "Ahmed_Alt17 was released by the New York Giants."
-  },
-  {
-   "ts": 1797911030,
-   "date": "Dec 21",
-   "type": "Promotion",
-   "title": "Promotion: Eli6is · Kansas City Chiefs",
-   "body": "Eli6is was named Head Coach of the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2640,5 +2649,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:18:10+00:00"
+ "updated": "2026-12-23T03:22:10+00:00"
 }
