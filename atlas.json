@@ -1908,7 +1908,7 @@
   {
    "name": "LethalHasJoined",
    "display": "amr",
-   "discord": "loveport"
+   "discord": "amr"
   },
   {
    "name": "LettuceDealer13",
@@ -2720,5 +2720,5 @@
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:25:40+00:00"
+ "updated": "2026-12-23T22:27:40+00:00"
 }
