@@ -169,7 +169,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -235,6 +235,13 @@
      "role": "",
      "display": "OnirAhker",
      "discord": "Ahker_iiiii"
+    },
+    {
+     "name": "V1vuk",
+     "user": "",
+     "role": "",
+     "display": "JUMPPOWER",
+     "discord": "Tyrone💢"
     }
    ]
   },
@@ -2223,11 +2230,6 @@
    "discord": "ultracorebloxXD"
   },
   {
-   "name": "V1vuk",
-   "display": "JUMPPOWER",
-   "discord": "Tyrone💢"
-  },
-  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2299,6 +2301,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798065676,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: V1vuk · Baltimore Ravens",
+   "body": "V1vuk signed with the Baltimore Ravens."
+  },
   {
    "ts": 1798064982,
    "date": "Dec 23",
@@ -2711,16 +2720,9 @@
    "type": "Signing",
    "title": "Signing: NKP_26 · Buffalo Bills",
    "body": "NKP_26 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797995546,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Kingsteph97 · Buffalo Bills",
-   "body": "Kingsteph97 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:31:40+00:00"
+ "updated": "2026-12-23T22:41:39+00:00"
 }
