@@ -190,7 +190,7 @@
     {
      "name": "AGB_tfue",
      "user": "",
-     "role": "",
+     "role": "AC",
      "display": "AGB_tfue",
      "discord": "🇨🇱ャ"
     },
@@ -2244,6 +2244,13 @@
  ],
  "news": [
   {
+   "ts": 1798056109,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: AGB_tfue · Baltimore Ravens",
+   "body": "AGB_tfue was named Assistant Coach of the Baltimore Ravens."
+  },
+  {
    "ts": 1798053940,
    "date": "Dec 23",
    "type": "Signing",
@@ -2655,16 +2662,9 @@
    "type": "Signing",
    "title": "Signing: cja_u · Chicago Bears",
    "body": "cja_u signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797985820,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: Tripgeekkee · Chicago Bears",
-   "body": "Tripgeekkee was released by the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T19:35:28+00:00"
+ "updated": "2026-12-23T20:03:27+00:00"
 }
