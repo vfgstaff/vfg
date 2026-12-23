@@ -426,31 +426,6 @@
    ]
   },
   {
-   "name": "Dallas Cowboys",
-   "color": "#003594",
-   "owner": "tezslar",
-   "user": "",
-   "roster": 2,
-   "w": 0,
-   "l": 2,
-   "players": [
-    {
-     "name": "tezslar",
-     "user": "",
-     "role": "FO",
-     "display": "tezslar",
-     "discord": "tezslar"
-    },
-    {
-     "name": "2222222222222222223s",
-     "user": "",
-     "role": "",
-     "display": "BOXBOX",
-     "discord": "BOXBOX"
-    }
-   ]
-  },
-  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -1457,6 +1432,11 @@
    "discord": "VYNツ"
   },
   {
+   "name": "2222222222222222223s",
+   "display": "BOXBOX",
+   "discord": "BOXBOX"
+  },
+  {
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
@@ -2062,6 +2042,11 @@
    "discord": "Rxgret0"
   },
   {
+   "name": "tezslar",
+   "display": "tezslar",
+   "discord": "tezslar"
+  },
+  {
    "name": "thanosbiggistfan",
    "display": "bowlcut",
    "discord": "sararu"
@@ -2253,6 +2238,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798009772,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: 2222222222222222223s · Dallas Cowboys",
+   "body": "2222222222222222223s was released by the Dallas Cowboys."
+  },
+  {
+   "ts": 1798009772,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Dallas Cowboys disbanded",
+   "body": "The Dallas Cowboys franchise was disbanded."
+  },
   {
    "ts": 1798005719,
    "date": "Dec 23",
@@ -2658,20 +2657,6 @@
    "type": "Release",
    "title": "Release: P8PSS · Washington Commanders",
    "body": "P8PSS was released by the Washington Commanders."
-  },
-  {
-   "ts": 1797936663,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: fwly · Arizona Cardinals",
-   "body": "fwly signed with the Arizona Cardinals."
-  },
-  {
-   "ts": 1797924739,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · New York Giants",
-   "body": "Zazbug59 signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2680,5 +2665,5 @@
   "at": 1798003688
  },
  "api": "https://words-assigned-migration-implies.trycloudflare.com",
- "updated": "2026-12-23T06:55:37+00:00"
+ "updated": "2026-12-23T07:09:35+00:00"
 }
