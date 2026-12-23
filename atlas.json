@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -119,13 +119,6 @@
      "role": "",
      "display": "FaKeZ",
      "discord": "fakez"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "47stars",
@@ -243,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -323,6 +316,13 @@
      "role": "",
      "display": "yammy",
      "discord": "yammy💨"
+    },
+    {
+     "name": "21dollarsfornobody",
+     "user": "",
+     "role": "",
+     "display": "khan",
+     "discord": "khan"
     }
    ]
   },
@@ -729,7 +729,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 0,
    "players": [
@@ -802,6 +802,13 @@
      "role": "",
      "display": "DrD5p000",
      "discord": "DrD5p000"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -1515,11 +1522,6 @@
    "name": "13k_victor1",
    "display": "VLTOWNER_VYN",
    "discord": "VYNツ"
-  },
-  {
-   "name": "21dollarsfornobody",
-   "display": "khan",
-   "discord": "khan"
   },
   {
    "name": "2222222222222222223s",
@@ -2299,6 +2301,27 @@
  ],
  "news": [
   {
+   "ts": 1798063253,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: wasoofs · New Orleans Saints",
+   "body": "wasoofs signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1798063192,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: 21dollarsfornobody · Buffalo Bills",
+   "body": "21dollarsfornobody signed with the Buffalo Bills."
+  },
+  {
+   "ts": 1798063183,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: wasoofs · Atlanta Falcons",
+   "body": "wasoofs demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1798062491,
    "date": "Dec 23",
    "type": "Franchise",
@@ -2696,30 +2719,9 @@
    "type": "Signing",
    "title": "Signing: ArtfulCape4015 · Buffalo Bills",
    "body": "ArtfulCape4015 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797994347,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Trappeezy · Buffalo Bills",
-   "body": "Trappeezy signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797993598,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: wewefr099 · Cleveland Browns",
-   "body": "wewefr099 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1797993306,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: starboycreed123 · Atlanta Falcons",
-   "body": "starboycreed123 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T21:51:39+00:00"
+ "updated": "2026-12-23T22:01:39+00:00"
 }
