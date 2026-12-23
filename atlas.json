@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,6 +302,13 @@
      "role": "",
      "display": "toney",
      "discord": "toney"
+    },
+    {
+     "name": "Reallybra8den",
+     "user": "",
+     "role": "",
+     "display": "Reallybra8den",
+     "discord": ","
     }
    ]
   },
@@ -1624,6 +1631,11 @@
    "discord": "ᥫ᭡."
   },
   {
+   "name": "colinowl10",
+   "display": "Ian137989",
+   "discord": "Ian137989"
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -1954,11 +1966,6 @@
    "discord": "hihl"
   },
   {
-   "name": "Reallybra8den",
-   "display": "Reallybra8den",
-   "discord": ","
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -2240,6 +2247,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798004539,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den signed with the Buffalo Bills."
+  },
   {
    "ts": 1798003656,
    "date": "Dec 22",
@@ -2652,13 +2666,6 @@
    "type": "Signing",
    "title": "Signing: Zazbug59 · Los Angeles Rams",
    "body": "Zazbug59 signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797914515,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: vBestwill · Chicago Bears",
-   "body": "vBestwill signed with the Chicago Bears."
   }
  ],
  "stream": {
@@ -2667,5 +2674,5 @@
   "at": 1798003688
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T05:38:10+00:00"
+ "updated": "2026-12-23T05:44:10+00:00"
 }
