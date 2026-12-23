@@ -109,7 +109,7 @@
     {
      "name": "Diztancedd",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "NOVA",
      "discord": "ᴰᶻ"
     },
@@ -2233,6 +2233,13 @@
  ],
  "news": [
   {
+   "ts": 1798048390,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd was named General Manager of the Atlanta Falcons."
+  },
+  {
    "ts": 1798048292,
    "date": "Dec 23",
    "type": "Signing",
@@ -2644,16 +2651,9 @@
    "type": "Signing",
    "title": "Signing: Pledgia · Chicago Bears",
    "body": "Pledgia signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797978129,
-   "date": "Dec 22",
-   "type": "Gametime",
-   "title": "Gametime: Kansas City Chiefs vs Chicago Bears",
-   "body": "Week 3 kicks off Dec 22 · 7:30 PM CT."
   }
  ],
  "stream": null,
  "api": "https://tiles-joined-pixels-drove.trycloudflare.com",
- "updated": "2026-12-23T17:52:06+00:00"
+ "updated": "2026-12-23T17:54:06+00:00"
 }
