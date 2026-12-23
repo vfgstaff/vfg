@@ -954,7 +954,7 @@
     {
      "name": "BigGbossMoney543",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "toney",
      "discord": "toney"
     }
@@ -2306,6 +2306,13 @@
  ],
  "news": [
   {
+   "ts": 1798066322,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: BigGbossMoney543 · Seattle Seahawks",
+   "body": "BigGbossMoney543 was named General Manager of the Seattle Seahawks."
+  },
+  {
    "ts": 1798066208,
    "date": "Dec 23",
    "type": "Signing",
@@ -2717,16 +2724,9 @@
    "type": "Signing",
    "title": "Signing: veMir · New York Giants",
    "body": "veMir signed with the New York Giants."
-  },
-  {
-   "ts": 1797996190,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: chnuia · New York Giants",
-   "body": "chnuia was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:51:39+00:00"
+ "updated": "2026-12-23T22:53:40+00:00"
 }
