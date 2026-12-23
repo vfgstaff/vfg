@@ -398,7 +398,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -415,6 +415,13 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
+    },
+    {
+     "name": "Travishunter_15",
+     "user": "",
+     "role": "",
+     "display": "Kam_100",
+     "discord": "Kam"
     }
    ]
   },
@@ -2102,11 +2109,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Travishunter_15",
-   "display": "Kam_100",
-   "discord": "Kam"
-  },
-  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2228,6 +2230,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798043767,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Travishunter_15 · Cleveland Browns",
+   "body": "Travishunter_15 signed with the Cleveland Browns."
+  },
   {
    "ts": 1798042610,
    "date": "Dec 23",
@@ -2640,16 +2649,9 @@
    "type": "Signing",
    "title": "Signing: remindmeofthelies · Washington Commanders",
    "body": "remindmeofthelies signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797949346,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: bdot clapped · Washington Commanders",
-   "body": "bdot clapped (scarredforeverr) signed with the Washington Commanders."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-23T16:35:13+00:00"
+ "api": "https://becoming-playlist-pounds-father.trycloudflare.com",
+ "updated": "2026-12-23T16:37:12+00:00"
 }
