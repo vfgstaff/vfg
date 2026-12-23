@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
-    },
-    {
-     "name": "CryingPlxsma",
-     "user": "",
-     "role": "",
-     "display": "BimFitz",
-     "discord": "Freebim"
     }
    ]
   },
@@ -1614,6 +1607,11 @@
    "discord": "Ian137989"
   },
   {
+   "name": "CryingPlxsma",
+   "display": "BimFitz",
+   "discord": "Freebim"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -2231,6 +2229,13 @@
  ],
  "news": [
   {
+   "ts": 1798044947,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: CryingPlxsma · Buffalo Bills",
+   "body": "CryingPlxsma was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798044330,
    "date": "Dec 23",
    "type": "Promotion",
@@ -2642,16 +2647,9 @@
    "type": "Signing",
    "title": "Signing: Smarter Than Smart. · Washington Commanders",
    "body": "Smarter Than Smart. (383838383838383838) signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797955556,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: P8PSS · Washington Commanders",
-   "body": "P8PSS signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://actress-agree-necessity-lenses.trycloudflare.com",
- "updated": "2026-12-23T16:51:43+00:00"
+ "updated": "2026-12-23T16:57:43+00:00"
 }
