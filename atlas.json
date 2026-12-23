@@ -455,7 +455,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -509,20 +509,6 @@
      "discord": "truyz."
     },
     {
-     "name": "Sob_393",
-     "user": "",
-     "role": "",
-     "display": "AccusedsaV",
-     "discord": "丂ﾑ√"
-    },
-    {
-     "name": "Alise1517",
-     "user": "",
-     "role": "",
-     "display": "TAF",
-     "discord": "Josh Allen 17GSD🦬"
-    },
-    {
      "name": "Mewli777",
      "user": "",
      "role": "",
@@ -542,6 +528,13 @@
      "role": "",
      "display": "Chaze",
      "discord": "Chaz"
+    },
+    {
+     "name": "RASHEED2880",
+     "user": "",
+     "role": "",
+     "display": "FORGIVVENRAH",
+     "discord": "𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
     }
    ]
   },
@@ -1516,6 +1509,11 @@
    "discord": "☛$𝖀𝖐𝕬𝖈𝖙$ッ☚"
   },
   {
+   "name": "Alise1517",
+   "display": "TAF",
+   "discord": "Josh Allen 17GSD🦬"
+  },
+  {
    "name": "Almighty",
    "display": "Almighty",
    "discord": "maoW"
@@ -1961,11 +1959,6 @@
    "discord": "⃟"
   },
   {
-   "name": "RASHEED2880",
-   "display": "FORGIVVENRAH",
-   "discord": "𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
-  },
-  {
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
@@ -2029,6 +2022,11 @@
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
+  },
+  {
+   "name": "Sob_393",
+   "display": "AccusedsaV",
+   "discord": "丂ﾑ√"
   },
   {
    "name": "sp_loom",
@@ -2262,6 +2260,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798005719,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: RASHEED2880 · Detroit Lions",
+   "body": "RASHEED2880 signed with the Detroit Lions."
+  },
+  {
+   "ts": 1798005667,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Sob_393 · Detroit Lions",
+   "body": "Sob_393 was released by the Detroit Lions."
+  },
+  {
+   "ts": 1798005637,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Alise1517 · Detroit Lions",
+   "body": "Alise1517 was released by the Detroit Lions."
+  },
   {
    "ts": 1798004539,
    "date": "Dec 22",
@@ -2660,27 +2679,6 @@
    "type": "Signing",
    "title": "Signing: Zazbug59 · New York Giants",
    "body": "Zazbug59 signed with the New York Giants."
-  },
-  {
-   "ts": 1797924679,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: 47stars · New York Giants",
-   "body": "47stars was released by the New York Giants."
-  },
-  {
-   "ts": 1797924665,
-   "date": "Dec 22",
-   "type": "Demand",
-   "title": "Demand: Zazbug59 · Los Angeles Rams",
-   "body": "Zazbug59 demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1797923394,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Los Angeles Rams",
-   "body": "Zazbug59 signed with the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2689,5 +2687,5 @@
   "at": 1798003688
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T05:54:10+00:00"
+ "updated": "2026-12-23T06:02:10+00:00"
 }
