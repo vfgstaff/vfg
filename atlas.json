@@ -257,7 +257,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,13 +316,6 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "KXRRI"
-    },
-    {
-     "name": "Reallybra8den",
-     "user": "",
-     "role": "",
-     "display": "Reallybra8den",
-     "discord": ","
     },
     {
      "name": "yahir01289",
@@ -2055,6 +2048,11 @@
    "discord": "hihl"
   },
   {
+   "name": "Reallybra8den",
+   "display": "Reallybra8den",
+   "discord": ","
+  },
+  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -2316,6 +2314,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798068032,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den was released by the Buffalo Bills."
+  },
   {
    "ts": 1798067686,
    "date": "Dec 23",
@@ -2728,16 +2733,9 @@
    "type": "Demand",
    "title": "Demand: TheTrollageBoy · New York Giants",
    "body": "TheTrollageBoy demanded out of the New York Giants."
-  },
-  {
-   "ts": 1797996735,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: cangruadkaiTik · Buffalo Bills",
-   "body": "cangruadkaiTik signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T23:15:55+00:00"
+ "updated": "2026-12-23T23:21:41+00:00"
 }
