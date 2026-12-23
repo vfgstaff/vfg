@@ -1899,11 +1899,6 @@
    "discord": "tall special monke"
   },
   {
-   "name": "Lemoriel",
-   "display": "Lemoriel",
-   "discord": "lemoriel"
-  },
-  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "loveport"
@@ -2723,5 +2718,5 @@
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:01:39+00:00"
+ "updated": "2026-12-23T22:05:40+00:00"
 }
