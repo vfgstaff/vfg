@@ -303,7 +303,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 3,
    "players": [
@@ -341,13 +341,6 @@
      "role": "",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
     },
     {
      "name": "Dudes_DaGoat72",
@@ -1724,6 +1717,11 @@
    "discord": "eli"
   },
   {
+   "name": "FreezeMud",
+   "display": "creed",
+   "discord": "tee"
+  },
+  {
    "name": "fullyklw",
    "display": "sk fully",
    "discord": "fully"
@@ -2226,6 +2224,13 @@
  ],
  "news": [
   {
+   "ts": 1797999451,
+   "date": "Dec 22",
+   "type": "Release",
+   "title": "Release: FreezeMud · Chicago Bears",
+   "body": "FreezeMud was released by the Chicago Bears."
+  },
+  {
    "ts": 1797999369,
    "date": "Dec 22",
    "type": "Final",
@@ -2637,13 +2642,6 @@
    "type": "Signing",
    "title": "Signing: tiffanyvq · New York Giants",
    "body": "tiffanyvq signed with the New York Giants."
-  },
-  {
-   "ts": 1797911717,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: Zazbug59 · New York Giants",
-   "body": "Zazbug59 was released by the New York Giants."
   }
  ],
  "stream": {
@@ -2652,5 +2650,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T04:16:10+00:00"
+ "updated": "2026-12-23T04:18:11+00:00"
 }
