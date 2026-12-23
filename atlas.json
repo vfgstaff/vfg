@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 6,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -140,6 +140,20 @@
      "role": "",
      "display": "Noble_Mrstewey1236",
      "discord": "Mrstewey1236"
+    },
+    {
+     "name": "TrueFxct",
+     "user": "",
+     "role": "",
+     "display": "Facts",
+     "discord": "Facts"
+    },
+    {
+     "name": "swagboyatms10",
+     "user": "",
+     "role": "",
+     "display": "Swaggy",
+     "discord": "Swag"
     }
    ]
   },
@@ -2048,11 +2062,6 @@
    "discord": "KilleM"
   },
   {
-   "name": "TrueFxct",
-   "display": "Facts",
-   "discord": "Facts"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2144,6 +2153,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797991608,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: swagboyatms10 · Atlanta Falcons",
+   "body": "swagboyatms10 signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1797991587,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: TrueFxct · Atlanta Falcons",
+   "body": "TrueFxct signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797991421,
    "date": "Dec 22",
@@ -2549,20 +2572,6 @@
    "type": "Release",
    "title": "Release: Therealfattah6 · Pittsburgh Steelers",
    "body": "Therealfattah6 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Franchise",
-   "title": "Pittsburgh Steelers disbanded",
-   "body": "The Pittsburgh Steelers franchise was disbanded."
-  },
-  {
-   "ts": 1797910836,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: Idotsfrl · Pittsburgh Steelers",
-   "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2571,5 +2580,5 @@
   "at": 1797988049
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:06:10+00:00"
+ "updated": "2026-12-23T02:08:10+00:00"
 }
