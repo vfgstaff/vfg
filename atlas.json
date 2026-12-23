@@ -324,7 +324,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 3,
    "players": [
@@ -397,6 +397,13 @@
      "role": "",
      "display": "cehant",
      "discord": "lord"
+    },
+    {
+     "name": "LightworkLaxo",
+     "user": "",
+     "role": "",
+     "display": "拉克索達格雷特",
+     "discord": "laxo"
     }
    ]
   },
@@ -1870,11 +1877,6 @@
    "discord": "🦈snoopy the  kardashian🦈"
   },
   {
-   "name": "LightworkLaxo",
-   "display": "拉克索達格雷特",
-   "discord": "laxo"
-  },
-  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -2261,6 +2263,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798060397,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: LightworkLaxo · Chicago Bears",
+   "body": "LightworkLaxo signed with the Chicago Bears."
+  },
   {
    "ts": 1798058517,
    "date": "Dec 23",
@@ -2673,16 +2682,9 @@
    "type": "Signing",
    "title": "Signing: cuzofzeik · Atlanta Falcons",
    "body": "cuzofzeik signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797986748,
-   "date": "Dec 22",
-   "type": "Franchise",
-   "title": "Cleveland Browns claimed",
-   "body": "devionbolton is the new Franchise Owner of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T21:03:27+00:00"
+ "updated": "2026-12-23T21:13:27+00:00"
 }
