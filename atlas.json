@@ -26,6 +26,13 @@
      "discord": "K3nneth"
     },
     {
+     "name": "realaimbxtter",
+     "user": "",
+     "role": "HC",
+     "display": "silver",
+     "discord": "silver"
+    },
+    {
      "name": "yoboicurry1",
      "user": "",
      "role": "",
@@ -38,13 +45,6 @@
      "role": "",
      "display": "Tappz",
      "discord": "Mrcolor-3"
-    },
-    {
-     "name": "realaimbxtter",
-     "user": "",
-     "role": "",
-     "display": "silver",
-     "discord": "silver"
     },
     {
      "name": "Lolprinceandking",
@@ -831,7 +831,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -841,6 +841,13 @@
      "role": "FO",
      "display": "Plain_kree",
      "discord": "DakPrescott4"
+    },
+    {
+     "name": "skyler75864",
+     "user": "",
+     "role": "",
+     "display": "skylerzine",
+     "discord": "Skylerzine"
     }
    ]
   },
@@ -2098,11 +2105,6 @@
    "discord": "7iinful"
   },
   {
-   "name": "skyler75864",
-   "display": "skylerzine",
-   "discord": "Skylerzine"
-  },
-  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -2314,6 +2316,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798069744,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: realaimbxtter · Arizona Cardinals",
+   "body": "realaimbxtter was named Head Coach of the Arizona Cardinals."
+  },
+  {
+   "ts": 1798069708,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: skyler75864 · Minnesota Vikings",
+   "body": "skyler75864 signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798068032,
    "date": "Dec 23",
@@ -2719,23 +2735,9 @@
    "type": "Release",
    "title": "Release: Wifebxater · New Orleans Saints",
    "body": "Wifebxater was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1797997545,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: jakethesavage_agent · Buffalo Bills",
-   "body": "jakethesavage_agent signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797997403,
-   "date": "Dec 22",
-   "type": "Demand",
-   "title": "Demand: TheTrollageBoy · New York Giants",
-   "body": "TheTrollageBoy demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T23:21:41+00:00"
+ "updated": "2026-12-23T23:49:41+00:00"
 }
