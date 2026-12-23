@@ -410,18 +410,18 @@
      "discord": "tank"
     },
     {
+     "name": "Travishunter_15",
+     "user": "",
+     "role": "HC",
+     "display": "Kam_100",
+     "discord": "Kam"
+    },
+    {
      "name": "wewefr099",
      "user": "",
      "role": "",
      "display": "wewe",
      "discord": "wewe"
-    },
-    {
-     "name": "Travishunter_15",
-     "user": "",
-     "role": "",
-     "display": "Kam_100",
-     "discord": "Kam"
     }
    ]
   },
@@ -2231,6 +2231,13 @@
  ],
  "news": [
   {
+   "ts": 1798044330,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: Travishunter_15 · Cleveland Browns",
+   "body": "Travishunter_15 was named Head Coach of the Cleveland Browns."
+  },
+  {
    "ts": 1798043767,
    "date": "Dec 23",
    "type": "Signing",
@@ -2642,16 +2649,9 @@
    "type": "Signing",
    "title": "Signing: P8PSS · Washington Commanders",
    "body": "P8PSS signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797952849,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: remindmeofthelies · Washington Commanders",
-   "body": "remindmeofthelies signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://actress-agree-necessity-lenses.trycloudflare.com",
- "updated": "2026-12-23T16:43:43+00:00"
+ "updated": "2026-12-23T16:45:43+00:00"
 }
