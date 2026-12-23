@@ -518,7 +518,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -577,13 +577,6 @@
      "role": "",
      "display": "aSE Sin",
      "discord": "Sin"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Ron stoofs"
     },
     {
      "name": "XenLorex",
@@ -775,7 +768,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 1,
    "players": [
@@ -787,11 +780,11 @@
      "discord": "s"
     },
     {
-     "name": "PentUpSorrow",
+     "name": "veMir",
      "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
+     "role": "GM",
+     "display": "mirmir",
+     "discord": "vemirrrr"
     },
     {
      "name": "123Dontmindme12",
@@ -848,13 +841,6 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "",
-     "display": "mirmir",
-     "discord": "vemirrrr"
     },
     {
      "name": "hiiiii074",
@@ -1531,6 +1517,11 @@
    "discord": "aro"
   },
   {
+   "name": "Astro3goat",
+   "display": "Miles",
+   "discord": "Ron stoofs"
+  },
+  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -1936,6 +1927,11 @@
    "discord": "bobo"
   },
   {
+   "name": "PentUpSorrow",
+   "display": "pack",
+   "discord": "pack"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2232,6 +2228,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798048074,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: veMir · New York Giants",
+   "body": "veMir was named General Manager of the New York Giants."
+  },
+  {
+   "ts": 1798048052,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: PentUpSorrow · New York Giants",
+   "body": "PentUpSorrow was released by the New York Giants."
+  },
+  {
+   "ts": 1798048026,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: Astro3goat · Kansas City Chiefs",
+   "body": "Astro3goat demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1798047374,
    "date": "Dec 23",
@@ -2630,30 +2647,9 @@
    "type": "Franchise",
    "title": "Atlanta Falcons claimed",
    "body": "zupmuk is the new Franchise Owner of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797972907,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: 47stars · Atlanta Falcons",
-   "body": "47stars signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797971122,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: cheese_idk2 · Baltimore Ravens",
-   "body": "cheese_idk2 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1797968085,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: lubinski2222 · Baltimore Ravens",
-   "body": "lubinski2222 signed with the Baltimore Ravens."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-23T17:46:08+00:00"
+ "api": "https://parish-thunder-handle-blacks.trycloudflare.com",
+ "updated": "2026-12-23T17:48:06+00:00"
 }
