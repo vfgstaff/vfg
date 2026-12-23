@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "elx",
      "discord": "hp"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "",
-     "display": "mirmir",
-     "discord": "vemirrrr"
     }
    ]
   },
@@ -840,13 +833,6 @@
      "discord": "veryproandyes"
     },
     {
-     "name": "chnuia",
-     "user": "",
-     "role": "",
-     "display": "Chinchilla",
-     "discord": "ᥫ᭡."
-    },
-    {
      "name": "deadlywombat4",
      "user": "",
      "role": "",
@@ -887,6 +873,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "",
+     "display": "mirmir",
+     "discord": "vemirrrr"
     }
    ]
   }
@@ -1636,6 +1629,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "chnuia",
+   "display": "Chinchilla",
+   "discord": "ᥫ᭡."
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -2223,6 +2221,27 @@
  ],
  "news": [
   {
+   "ts": 1797996244,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: veMir · New York Giants",
+   "body": "veMir signed with the New York Giants."
+  },
+  {
+   "ts": 1797996190,
+   "date": "Dec 22",
+   "type": "Release",
+   "title": "Release: chnuia · New York Giants",
+   "body": "chnuia was released by the New York Giants."
+  },
+  {
+   "ts": 1797996187,
+   "date": "Dec 22",
+   "type": "Demand",
+   "title": "Demand: veMir · Atlanta Falcons",
+   "body": "veMir demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1797996052,
    "date": "Dec 22",
    "type": "Signing",
@@ -2620,27 +2639,6 @@
    "type": "Signing",
    "title": "Signing: rxhlurx · New York Giants",
    "body": "rxhlurx signed with the New York Giants."
-  },
-  {
-   "ts": 1797911056,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: urcasualplayer0 · Kansas City Chiefs",
-   "body": "urcasualplayer0 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797911049,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: cja_u · New York Giants",
-   "body": "cja_u was released by the New York Giants."
-  },
-  {
-   "ts": 1797911048,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · New York Giants",
-   "body": "Ahmed_Alt17 was released by the New York Giants."
   }
  ],
  "stream": {
@@ -2649,5 +2647,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:22:10+00:00"
+ "updated": "2026-12-23T03:24:10+00:00"
 }
