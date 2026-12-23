@@ -294,7 +294,7 @@
      "user": "",
      "role": "",
      "display": "ihyxyris",
-     "discord": "Xxrri"
+     "discord": "KXRRI"
     },
     {
      "name": "BigGbossMoney543",
@@ -423,7 +423,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -496,6 +496,13 @@
      "role": "",
      "display": "FORGIVVENRAH",
      "discord": "𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
+    },
+    {
+     "name": "Chaseman0426",
+     "user": "",
+     "role": "",
+     "display": "Chaze",
+     "discord": "Chaz"
     }
    ]
   },
@@ -2663,5 +2670,5 @@
   "at": 1798003688
  },
  "api": "https://incurred-position-brown-wait.trycloudflare.com",
- "updated": "2026-12-23T07:32:59+00:00"
+ "updated": "2026-12-23T07:48:59+00:00"
 }
