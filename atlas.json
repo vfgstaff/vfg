@@ -405,7 +405,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -429,6 +429,13 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
+    },
+    {
+     "name": "darksykes4738",
+     "user": "",
+     "role": "",
+     "display": "Teagan",
+     "discord": "Teagan"
     }
    ]
   },
@@ -1636,11 +1643,6 @@
    "discord": "THE FURRY KING DORYYY"
   },
   {
-   "name": "darksykes4738",
-   "display": "Teagan",
-   "discord": "Teagan"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "952 vmercy"
@@ -1946,6 +1948,11 @@
    "discord": "⃟"
   },
   {
+   "name": "R3L1VIN",
+   "display": "Xerated",
+   "discord": "Mooshie."
+  },
+  {
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
@@ -2232,6 +2239,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798048552,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: darksykes4738 · Cleveland Browns",
+   "body": "darksykes4738 signed with the Cleveland Browns."
+  },
   {
    "ts": 1798048390,
    "date": "Dec 23",
@@ -2644,16 +2658,9 @@
    "type": "Gametime",
    "title": "Gametime: Detroit Lions vs Baltimore Ravens",
    "body": "Week 3 kicks off Dec 22 · 6:00 PM CT."
-  },
-  {
-   "ts": 1797978826,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Pledgia · Chicago Bears",
-   "body": "Pledgia signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://tiles-joined-pixels-drove.trycloudflare.com",
- "updated": "2026-12-23T17:54:06+00:00"
+ "updated": "2026-12-23T17:56:06+00:00"
 }
