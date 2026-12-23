@@ -349,7 +349,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -359,6 +359,13 @@
      "role": "FO",
      "display": "tank",
      "discord": "tank"
+    },
+    {
+     "name": "wewefr099",
+     "user": "",
+     "role": "",
+     "display": "wewe",
+     "discord": "wewe"
     }
    ]
   },
@@ -2142,11 +2149,6 @@
    "discord": "lazar"
   },
   {
-   "name": "wewefr099",
-   "display": "wewe",
-   "discord": "wewe"
-  },
-  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2188,6 +2190,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797993598,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: wewefr099 · Cleveland Browns",
+   "body": "wewefr099 signed with the Cleveland Browns."
+  },
   {
    "ts": 1797993306,
    "date": "Dec 22",
@@ -2600,13 +2609,6 @@
    "type": "Release",
    "title": "Release: cheese_idk2 · Pittsburgh Steelers",
    "body": "cheese_idk2 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: cccmario · Pittsburgh Steelers",
-   "body": "cccmario was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2615,5 +2617,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:36:10+00:00"
+ "updated": "2026-12-23T02:40:10+00:00"
 }
