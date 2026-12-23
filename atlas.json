@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,6 +316,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "ritz4648",
+     "user": "",
+     "role": "",
+     "display": "OnirAhker",
+     "discord": "Ahker_iiiii"
     }
    ]
   },
@@ -1963,11 +1970,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "ritz4648",
-   "display": "OnirAhker",
-   "discord": "Ahker_iiiii"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2239,6 +2241,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798049439,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: ritz4648 · Buffalo Bills",
+   "body": "ritz4648 signed with the Buffalo Bills."
+  },
   {
    "ts": 1798048552,
    "date": "Dec 23",
@@ -2651,16 +2660,9 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · New York Giants",
    "body": "Ahmed_Alt17 signed with the New York Giants."
-  },
-  {
-   "ts": 1797979689,
-   "date": "Dec 22",
-   "type": "Gametime",
-   "title": "Gametime: Detroit Lions vs Baltimore Ravens",
-   "body": "Week 3 kicks off Dec 22 · 6:00 PM CT."
   }
  ],
  "stream": null,
  "api": "https://wto-pick-roommate-possibilities.z1.trycloudflare.com",
- "updated": "2026-12-23T18:02:06+00:00"
+ "updated": "2026-12-23T18:12:06+00:00"
 }
