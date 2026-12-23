@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 1,
    "l": 0,
    "players": [
@@ -147,13 +147,6 @@
      "role": "",
      "display": "Facts",
      "discord": "Facts"
-    },
-    {
-     "name": "swagboyatms10",
-     "user": "",
-     "role": "",
-     "display": "Swaggy",
-     "discord": "Swag"
     },
     {
      "name": "starboycreed123",
@@ -1788,6 +1781,11 @@
    "discord": "Juju"
   },
   {
+   "name": "JWiLLthegamer",
+   "display": "Gerald",
+   "discord": "Gerald"
+  },
+  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
@@ -2631,5 +2629,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:06:10+00:00"
+ "updated": "2026-12-23T03:08:10+00:00"
 }
