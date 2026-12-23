@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -281,6 +281,13 @@
      "role": "",
      "display": "Plain_kree",
      "discord": "Chicblocko_noah"
+    },
+    {
+     "name": "cangruadkaiTik",
+     "user": "",
+     "role": "",
+     "display": "ihyxyris",
+     "discord": "Xxrri"
     }
    ]
   },
@@ -1614,11 +1621,6 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
-   "name": "cangruadkaiTik",
-   "display": "ihyxyris",
-   "discord": "Xxrri"
-  },
-  {
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
@@ -2221,6 +2223,13 @@
  ],
  "news": [
   {
+   "ts": 1797996735,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: cangruadkaiTik · Buffalo Bills",
+   "body": "cangruadkaiTik signed with the Buffalo Bills."
+  },
+  {
    "ts": 1797996417,
    "date": "Dec 22",
    "type": "Promotion",
@@ -2632,13 +2641,6 @@
    "type": "Signing",
    "title": "Signing: XenLorex · Kansas City Chiefs",
    "body": "XenLorex signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797911319,
-   "date": "Dec 21",
-   "type": "Demand",
-   "title": "Demand: XenLorex · Atlanta Falcons",
-   "body": "XenLorex demanded out of the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2647,5 +2649,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:32:10+00:00"
+ "updated": "2026-12-23T03:34:10+00:00"
 }
