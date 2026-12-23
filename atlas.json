@@ -898,7 +898,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -908,6 +908,13 @@
      "role": "FO",
      "display": "Wokngjns",
      "discord": "6flagz"
+    },
+    {
+     "name": "ritz4648",
+     "user": "",
+     "role": "",
+     "display": "OnirAhker",
+     "discord": "Ahker_iiiii"
     }
    ]
   }
@@ -1987,11 +1994,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "ritz4648",
-   "display": "OnirAhker",
-   "discord": "Ahker_iiiii"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2263,6 +2265,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798060557,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: ritz4648 · Seattle Seahawks",
+   "body": "ritz4648 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798060397,
    "date": "Dec 23",
@@ -2675,16 +2684,9 @@
    "type": "Signing",
    "title": "Signing: TrueFxct · Atlanta Falcons",
    "body": "TrueFxct signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797991421,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: cuzofzeik · Atlanta Falcons",
-   "body": "cuzofzeik signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T21:13:27+00:00"
+ "updated": "2026-12-23T21:17:27+00:00"
 }
