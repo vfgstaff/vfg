@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,6 +316,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "yahir01289",
+     "user": "",
+     "role": "",
+     "display": "yammy",
+     "discord": "yammy💨"
     }
    ]
   },
@@ -2224,11 +2231,6 @@
    "discord": "PUERKER"
   },
   {
-   "name": "yahir01289",
-   "display": "yammy",
-   "discord": "yammy💨"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2265,6 +2267,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798061879,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: yahir01289 · Buffalo Bills",
+   "body": "yahir01289 signed with the Buffalo Bills."
+  },
   {
    "ts": 1798060557,
    "date": "Dec 23",
@@ -2677,16 +2686,9 @@
    "type": "Signing",
    "title": "Signing: swagboyatms10 · Atlanta Falcons",
    "body": "swagboyatms10 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797991587,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: TrueFxct · Atlanta Falcons",
-   "body": "TrueFxct signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T21:17:27+00:00"
+ "updated": "2026-12-23T21:39:27+00:00"
 }
