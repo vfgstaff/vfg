@@ -225,6 +225,24 @@
    ]
   },
   {
+   "name": "Buffalo Bills",
+   "color": "#00338D",
+   "owner": "Camward_isbunz",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Camward_isbunz",
+     "user": "",
+     "role": "FO",
+     "display": "Camward_isbunz",
+     "discord": "JoshAllen17"
+    }
+   ]
+  },
+  {
    "name": "Chicago Bears",
    "color": "#C83803",
    "owner": "MundoAlex08",
@@ -1547,11 +1565,6 @@
    "discord": "woaisland"
   },
   {
-   "name": "Camward_isbunz",
-   "display": "Camward_isbunz",
-   "discord": "JoshAllen17"
-  },
-  {
    "name": "Canadapower8",
    "display": "WX88",
    "discord": "⊰W⊱ ⊰X⊱"
@@ -2174,6 +2187,13 @@
  ],
  "news": [
   {
+   "ts": 1797993233,
+   "date": "Dec 22",
+   "type": "Franchise",
+   "title": "Buffalo Bills claimed",
+   "body": "Camward_isbunz is the new Franchise Owner of the Buffalo Bills."
+  },
+  {
    "ts": 1797991608,
    "date": "Dec 22",
    "type": "Signing",
@@ -2585,13 +2605,6 @@
    "type": "Release",
    "title": "Release: rxhlurx · Pittsburgh Steelers",
    "body": "rxhlurx was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: Therealfattah6 · Pittsburgh Steelers",
-   "body": "Therealfattah6 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2600,5 +2613,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:32:10+00:00"
+ "updated": "2026-12-23T02:34:10+00:00"
 }
