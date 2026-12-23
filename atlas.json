@@ -800,7 +800,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 0,
    "players": [
@@ -810,13 +810,6 @@
      "role": "FO",
      "display": "Ethan Wyler",
      "discord": "Ayzum"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "GM",
-     "display": "Trollage",
-     "discord": "TheTrollage"
     },
     {
      "name": "PentUpSorrow",
@@ -2223,6 +2216,13 @@
  ],
  "news": [
   {
+   "ts": 1797997403,
+   "date": "Dec 22",
+   "type": "Demand",
+   "title": "Demand: TheTrollageBoy · New York Giants",
+   "body": "TheTrollageBoy demanded out of the New York Giants."
+  },
+  {
    "ts": 1797996735,
    "date": "Dec 22",
    "type": "Signing",
@@ -2634,13 +2634,6 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · Kansas City Chiefs",
    "body": "Idotsfrl signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797911339,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Kansas City Chiefs",
-   "body": "XenLorex signed with the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2649,5 +2642,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:34:10+00:00"
+ "updated": "2026-12-23T03:44:10+00:00"
 }
