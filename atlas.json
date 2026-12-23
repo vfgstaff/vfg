@@ -451,7 +451,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -531,6 +531,13 @@
      "role": "",
      "display": "Desire",
      "discord": "Desire 🎸"
+    },
+    {
+     "name": "CryingPlxsma",
+     "user": "",
+     "role": "",
+     "display": "BimFitz",
+     "discord": "Freebim"
     }
    ]
   },
@@ -1640,11 +1647,6 @@
    "discord": "Ian137989"
   },
   {
-   "name": "CryingPlxsma",
-   "display": "BimFitz",
-   "discord": "Freebim"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -2242,6 +2244,13 @@
  ],
  "news": [
   {
+   "ts": 1798053940,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: CryingPlxsma · Detroit Lions",
+   "body": "CryingPlxsma signed with the Detroit Lions."
+  },
+  {
    "ts": 1798051576,
    "date": "Dec 23",
    "type": "Signing",
@@ -2653,16 +2662,9 @@
    "type": "Release",
    "title": "Release: Tripgeekkee · Chicago Bears",
    "body": "Tripgeekkee was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797983348,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Nomphys · Baltimore Ravens",
-   "body": "Nomphys signed with the Baltimore Ravens."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T18:59:27+00:00"
+ "updated": "2026-12-23T19:27:27+00:00"
 }
