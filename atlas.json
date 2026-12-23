@@ -241,11 +241,25 @@
      "discord": "JoshAllen17"
     },
     {
+     "name": "jakethesavage_agent",
+     "user": "",
+     "role": "GM",
+     "display": "Slimereborn",
+     "discord": "Slime"
+    },
+    {
      "name": "Trappeezy",
      "user": "",
      "role": "HC",
      "display": "calculatedshotss",
      "discord": "Butterkup"
+    },
+    {
+     "name": "JWiLLthegamer",
+     "user": "",
+     "role": "AC",
+     "display": "Gerald",
+     "discord": "Gerald"
     },
     {
      "name": "ArtfulCape4015",
@@ -260,13 +274,6 @@
      "role": "",
      "display": "F4te_jjettas",
      "discord": "Jms Drxco"
-    },
-    {
-     "name": "JWiLLthegamer",
-     "user": "",
-     "role": "",
-     "display": "Gerald",
-     "discord": "Gerald"
     },
     {
      "name": "Kingsteph97",
@@ -288,13 +295,6 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "Xxrri"
-    },
-    {
-     "name": "jakethesavage_agent",
-     "user": "",
-     "role": "",
-     "display": "Slimereborn",
-     "discord": "Slime"
     },
     {
      "name": "BigGbossMoney543",
@@ -2231,6 +2231,20 @@
  ],
  "news": [
   {
+   "ts": 1798003656,
+   "date": "Dec 22",
+   "type": "Promotion",
+   "title": "Promotion: JWiLLthegamer · Buffalo Bills",
+   "body": "JWiLLthegamer was named Assistant Coach of the Buffalo Bills."
+  },
+  {
+   "ts": 1798003634,
+   "date": "Dec 22",
+   "type": "Promotion",
+   "title": "Promotion: jakethesavage_agent · Buffalo Bills",
+   "body": "jakethesavage_agent was named General Manager of the Buffalo Bills."
+  },
+  {
    "ts": 1798002138,
    "date": "Dec 22",
    "type": "Signing",
@@ -2635,27 +2649,13 @@
    "type": "Signing",
    "title": "Signing: vBestwill · Chicago Bears",
    "body": "vBestwill signed with the Chicago Bears."
-  },
-  {
-   "ts": 1797912817,
-   "date": "Dec 21",
-   "type": "Final",
-   "title": "Final: Kansas City Chiefs 21-0 Pittsburgh Steelers",
-   "body": "Week 1. The Kansas City Chiefs win."
-  },
-  {
-   "ts": 1797911808,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: l24h",
-   "body": "l24h was suspended indefinitely."
   }
  ],
  "stream": {
-  "url": "https://www.tiktok.com/t/ZPFxdEd12/",
-  "title": "Watch the full video now! TikTok · RSPN",
-  "at": 1798001838
+  "url": "https://www.tiktok.com/t/ZP9aWeb6oUGqU-ZlJHa/",
+  "title": "Streamed by alam (back on christmas)",
+  "at": 1798003688
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T05:18:10+00:00"
+ "updated": "2026-12-23T05:28:11+00:00"
 }
