@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -309,6 +309,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "CryingPlxsma",
+     "user": "",
+     "role": "",
+     "display": "BimFitz",
+     "discord": "Freebim"
     }
    ]
   },
@@ -1600,11 +1607,6 @@
    "discord": "Ian137989"
   },
   {
-   "name": "CryingPlxsma",
-   "display": "BimFitz",
-   "discord": "Freebim"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -2237,6 +2239,13 @@
  ],
  "news": [
   {
+   "ts": 1798036486,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: CryingPlxsma · Buffalo Bills",
+   "body": "CryingPlxsma signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798011063,
    "date": "Dec 23",
    "type": "Demand",
@@ -2648,16 +2657,9 @@
    "type": "Release",
    "title": "Release: gunnedyou · Washington Commanders",
    "body": "gunnedyou was released by the Washington Commanders."
-  },
-  {
-   "ts": 1797937153,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: Smarter Than Smart. · Washington Commanders",
-   "body": "Smarter Than Smart. (383838383838383838) was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://instrumental-browsing-conf-blogs.trycloudflare.com",
- "updated": "2026-12-23T14:08:46+00:00"
+ "updated": "2026-12-23T14:36:46+00:00"
 }
