@@ -423,7 +423,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -496,6 +496,13 @@
      "role": "",
      "display": "FORGIVVENRAH",
      "discord": "𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
+    },
+    {
+     "name": "superanima2012",
+     "user": "",
+     "role": "",
+     "display": "Desire",
+     "discord": "Desire 🎸"
     }
    ]
   },
@@ -1595,11 +1602,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "chnuia",
-   "display": "Chinchilla",
-   "discord": "ᥫ᭡."
-  },
-  {
    "name": "colinowl10",
    "display": "Ian137989",
    "discord": "Ian137989"
@@ -2025,11 +2027,6 @@
    "discord": "v"
   },
   {
-   "name": "superanima2012",
-   "display": "Desire",
-   "discord": "Desire 🎸"
-  },
-  {
    "name": "Swatopenup1111",
    "display": "GGSwatopenup1111",
    "discord": "Gg me"
@@ -2236,6 +2233,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798042610,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: superanima2012 · Detroit Lions",
+   "body": "superanima2012 signed with the Detroit Lions."
+  },
   {
    "ts": 1798042057,
    "date": "Dec 23",
@@ -2648,16 +2652,9 @@
    "type": "Signing",
    "title": "Signing: bdot clapped · Washington Commanders",
    "body": "bdot clapped (scarredforeverr) signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797948678,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: gunnedyou · Washington Commanders",
-   "body": "gunnedyou signed with the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://instrumental-browsing-conf-blogs.trycloudflare.com",
- "updated": "2026-12-23T16:08:46+00:00"
+ "updated": "2026-12-23T16:18:46+00:00"
 }
