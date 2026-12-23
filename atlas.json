@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -309,13 +309,6 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
-    },
-    {
-     "name": "Jujuking2k258",
-     "user": "",
-     "role": "",
-     "display": "Juju",
-     "discord": "Juju"
     }
    ]
   },
@@ -1791,6 +1784,11 @@
    "discord": "jodie"
   },
   {
+   "name": "Jujuking2k258",
+   "display": "Juju",
+   "discord": "Juju"
+  },
+  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
@@ -2228,6 +2226,13 @@
  ],
  "news": [
   {
+   "ts": 1798047153,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Jujuking2k258 · Buffalo Bills",
+   "body": "Jujuking2k258 was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798047061,
    "date": "Dec 23",
    "type": "Signing",
@@ -2639,16 +2644,9 @@
    "type": "Signing",
    "title": "Signing: vBestwill · Kansas City Chiefs",
    "body": "vBestwill signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797966645,
-   "date": "Dec 22",
-   "type": "Demand",
-   "title": "Demand: vBestwill · Chicago Bears",
-   "body": "vBestwill demanded out of the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://outsourcing-mainly-richard-markers.trycloudflare.com",
- "updated": "2026-12-23T17:31:34+00:00"
+ "updated": "2026-12-23T17:33:34+00:00"
 }
