@@ -905,7 +905,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 2,
+   "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
@@ -915,13 +915,6 @@
      "role": "FO",
      "display": "Wokngjns",
      "discord": "6flagz"
-    },
-    {
-     "name": "ritz4648",
-     "user": "",
-     "role": "",
-     "display": "OnirAhker",
-     "discord": "Ahker_iiiii"
     }
    ]
   }
@@ -2001,6 +1994,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "ritz4648",
+   "display": "OnirAhker",
+   "discord": "Ahker_iiiii"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2267,6 +2265,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798062356,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: ritz4648 · Seattle Seahawks",
+   "body": "ritz4648 demanded out of the Seattle Seahawks."
+  },
   {
    "ts": 1798061879,
    "date": "Dec 23",
@@ -2679,16 +2684,9 @@
    "type": "Franchise",
    "title": "Buffalo Bills claimed",
    "body": "Camward_isbunz is the new Franchise Owner of the Buffalo Bills."
-  },
-  {
-   "ts": 1797991608,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: swagboyatms10 · Atlanta Falcons",
-   "body": "swagboyatms10 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-23T21:44:24+00:00"
+ "api": "https://trips-ages-assumed-offset.trycloudflare.com",
+ "updated": "2026-12-23T21:47:39+00:00"
 }
