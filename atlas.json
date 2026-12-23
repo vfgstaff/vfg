@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 1,
    "l": 0,
    "players": [
@@ -133,6 +133,13 @@
      "role": "",
      "display": "raskal",
      "discord": "suzuya"
+    },
+    {
+     "name": "cuzofzeik",
+     "user": "",
+     "role": "",
+     "display": "Noble_Mrstewey1236",
+     "discord": "Mrstewey1236"
     }
    ]
   },
@@ -1546,11 +1553,6 @@
    "discord": "Freebim"
   },
   {
-   "name": "cuzofzeik",
-   "display": "Noble_Mrstewey1236",
-   "discord": "Mrstewey1236"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1719,6 +1721,11 @@
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
+  },
+  {
+   "name": "JxrdanComp",
+   "display": "Jordy",
+   "discord": "Everyone hates jordy"
   },
   {
    "name": "kaix27xfox",
@@ -2138,6 +2145,13 @@
  ],
  "news": [
   {
+   "ts": 1797991421,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: cuzofzeik · Atlanta Falcons",
+   "body": "cuzofzeik signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1797986748,
    "date": "Dec 22",
    "type": "Franchise",
@@ -2549,13 +2563,6 @@
    "type": "Demand",
    "title": "Demand: Idotsfrl · Pittsburgh Steelers",
    "body": "Idotsfrl demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797909329,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: Travishunter_15 · Kansas City Chiefs",
-   "body": "Travishunter_15 was released by the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2564,5 +2571,5 @@
   "at": 1797988049
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T01:34:11+00:00"
+ "updated": "2026-12-23T02:06:10+00:00"
 }
