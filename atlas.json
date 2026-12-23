@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -288,6 +288,13 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "Xxrri"
+    },
+    {
+     "name": "jakethesavage_agent",
+     "user": "",
+     "role": "",
+     "display": "Slimereborn",
+     "discord": "Slime"
     }
    ]
   },
@@ -1779,11 +1786,6 @@
    "discord": "Sarurn"
   },
   {
-   "name": "jakethesavage_agent",
-   "display": "Slimereborn",
-   "discord": "Slime"
-  },
-  {
    "name": "JAMElSWINSTON",
    "display": "skyler",
    "discord": "skyler"
@@ -2216,6 +2218,13 @@
  ],
  "news": [
   {
+   "ts": 1797997545,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: jakethesavage_agent · Buffalo Bills",
+   "body": "jakethesavage_agent signed with the Buffalo Bills."
+  },
+  {
    "ts": 1797997403,
    "date": "Dec 22",
    "type": "Demand",
@@ -2627,13 +2636,6 @@
    "type": "Signing",
    "title": "Signing: 31M1RI · Los Angeles Rams",
    "body": "31M1RI signed with the Los Angeles Rams."
-  },
-  {
-   "ts": 1797911460,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Kansas City Chiefs",
-   "body": "Idotsfrl signed with the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2642,5 +2644,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:44:10+00:00"
+ "updated": "2026-12-23T03:46:11+00:00"
 }
