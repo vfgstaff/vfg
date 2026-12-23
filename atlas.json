@@ -208,7 +208,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 2,
    "players": [
@@ -288,6 +288,13 @@
      "role": "",
      "display": "Pledgia",
      "discord": "pledgia"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -1516,11 +1523,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "cja_u",
-   "display": "cehant",
-   "discord": "lord"
-  },
-  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -2113,6 +2115,13 @@
  ],
  "news": [
   {
+   "ts": 1797986052,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: cja_u · Chicago Bears",
+   "body": "cja_u signed with the Chicago Bears."
+  },
+  {
    "ts": 1797985820,
    "date": "Dec 22",
    "type": "Release",
@@ -2524,16 +2533,9 @@
    "type": "Suspension",
    "title": "Suspension: AzharJr_19",
    "body": "AzharJr_19 was suspended indefinitely."
-  },
-  {
-   "ts": 1797908638,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: l24h",
-   "body": "l24h was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T00:32:10+00:00"
+ "updated": "2026-12-23T00:36:10+00:00"
 }
