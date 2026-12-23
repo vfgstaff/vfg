@@ -96,7 +96,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 8,
-   "w": 1,
+   "w": 2,
    "l": 0,
    "players": [
     {
@@ -418,7 +418,7 @@
    "user": "",
    "roster": 2,
    "w": 0,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "tezslar",
@@ -1037,8 +1037,8 @@
    "date": "By Dec 23",
    "away": "Atlanta Falcons",
    "home": "Dallas Cowboys",
-   "as": "",
-   "hs": ""
+   "as": 21,
+   "hs": 0
   },
   {
    "id": 91,
@@ -2224,6 +2224,13 @@
  ],
  "news": [
   {
+   "ts": 1797999849,
+   "date": "Dec 22",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 21-0 Dallas Cowboys",
+   "body": "Week 2. The Atlanta Falcons win."
+  },
+  {
    "ts": 1797999451,
    "date": "Dec 22",
    "type": "Release",
@@ -2635,13 +2642,6 @@
    "type": "Release",
    "title": "Release: fwly · Kansas City Chiefs",
    "body": "fwly was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797911727,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: tiffanyvq · New York Giants",
-   "body": "tiffanyvq signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2650,5 +2650,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T04:18:11+00:00"
+ "updated": "2026-12-23T04:24:10+00:00"
 }
