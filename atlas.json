@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -246,6 +246,13 @@
      "role": "FO",
      "display": "Camward_isbunz",
      "discord": "JoshAllen17"
+    },
+    {
+     "name": "Trappeezy",
+     "user": "",
+     "role": "",
+     "display": "calculatedshotss",
+     "discord": "Butterkup"
     }
    ]
   },
@@ -2084,11 +2091,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Trappeezy",
-   "display": "calculatedshotss",
-   "discord": "ﹺ"
-  },
-  {
    "name": "Travishunter_15",
    "display": "Kam_100",
    "discord": "Kam"
@@ -2190,6 +2192,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797994347,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: Trappeezy · Buffalo Bills",
+   "body": "Trappeezy signed with the Buffalo Bills."
+  },
   {
    "ts": 1797993598,
    "date": "Dec 22",
@@ -2602,13 +2611,6 @@
    "type": "Release",
    "title": "Release: 31M1RI · Pittsburgh Steelers",
    "body": "31M1RI was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: cheese_idk2 · Pittsburgh Steelers",
-   "body": "cheese_idk2 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2617,5 +2619,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:40:10+00:00"
+ "updated": "2026-12-23T02:54:10+00:00"
 }
