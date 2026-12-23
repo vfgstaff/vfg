@@ -1772,6 +1772,11 @@
    "discord": "romani"
   },
   {
+   "name": "GwappyBoy",
+   "display": "AGB",
+   "discord": "La peace"
+  },
+  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -2661,5 +2666,5 @@
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T19:31:27+00:00"
+ "updated": "2026-12-23T19:35:28+00:00"
 }
