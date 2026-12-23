@@ -243,7 +243,7 @@
     {
      "name": "Trappeezy",
      "user": "",
-     "role": "",
+     "role": "HC",
      "display": "calculatedshotss",
      "discord": "Butterkup"
     },
@@ -2221,6 +2221,13 @@
  ],
  "news": [
   {
+   "ts": 1797996417,
+   "date": "Dec 22",
+   "type": "Promotion",
+   "title": "Promotion: Trappeezy · Buffalo Bills",
+   "body": "Trappeezy was named Head Coach of the Buffalo Bills."
+  },
+  {
    "ts": 1797996244,
    "date": "Dec 22",
    "type": "Signing",
@@ -2632,13 +2639,6 @@
    "type": "Demand",
    "title": "Demand: XenLorex · Atlanta Falcons",
    "body": "XenLorex demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797911287,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · New York Giants",
-   "body": "rxhlurx signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2647,5 +2647,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:24:10+00:00"
+ "updated": "2026-12-23T03:28:10+00:00"
 }
