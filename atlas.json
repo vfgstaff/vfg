@@ -317,7 +317,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 3,
    "players": [
@@ -362,13 +362,6 @@
      "role": "",
      "display": "Dudes_DaGoat72",
      "discord": "dudes_the_goat72"
-    },
-    {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "'_'"
     },
     {
      "name": "Binarytoucher",
@@ -1862,6 +1855,11 @@
    "discord": "kam"
   },
   {
+   "name": "Mr_noobtotw",
+   "display": "Gl0ck",
+   "discord": "'_'"
+  },
+  {
    "name": "Mravi22",
    "display": "AmirUberEats",
    "discord": "AmirUberEats"
@@ -2238,6 +2236,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798011063,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: Mr_noobtotw · Chicago Bears",
+   "body": "Mr_noobtotw demanded out of the Chicago Bears."
+  },
   {
    "ts": 1798009789,
    "date": "Dec 23",
@@ -2650,13 +2655,6 @@
    "type": "Release",
    "title": "Release: Smarter Than Smart. · Washington Commanders",
    "body": "Smarter Than Smart. (383838383838383838) was released by the Washington Commanders."
-  },
-  {
-   "ts": 1797937139,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: OfficialRTC1 · Washington Commanders",
-   "body": "OfficialRTC1 was released by the Washington Commanders."
   }
  ],
  "stream": {
@@ -2665,5 +2663,5 @@
   "at": 1798003688
  },
  "api": "https://incurred-position-brown-wait.trycloudflare.com",
- "updated": "2026-12-23T07:28:59+00:00"
+ "updated": "2026-12-23T07:32:59+00:00"
 }
