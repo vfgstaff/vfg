@@ -8,7 +8,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -1129,8 +1129,8 @@
    "date": "By Dec 25",
    "away": "Dallas Cowboys",
    "home": "Arizona Cardinals",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 97,
@@ -2239,6 +2239,13 @@
  ],
  "news": [
   {
+   "ts": 1798009789,
+   "date": "Dec 23",
+   "type": "Final",
+   "title": "Final: Dallas Cowboys 0-1 Arizona Cardinals",
+   "body": "Week 3. The Arizona Cardinals win."
+  },
+  {
    "ts": 1798009772,
    "date": "Dec 23",
    "type": "Release",
@@ -2650,13 +2657,6 @@
    "type": "Release",
    "title": "Release: OfficialRTC1 · Washington Commanders",
    "body": "OfficialRTC1 was released by the Washington Commanders."
-  },
-  {
-   "ts": 1797937113,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: P8PSS · Washington Commanders",
-   "body": "P8PSS was released by the Washington Commanders."
   }
  ],
  "stream": {
@@ -2665,5 +2665,5 @@
   "at": 1798003688
  },
  "api": "https://words-assigned-migration-implies.trycloudflare.com",
- "updated": "2026-12-23T07:09:35+00:00"
+ "updated": "2026-12-23T07:09:49+00:00"
 }
