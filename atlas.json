@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -161,6 +161,13 @@
      "role": "",
      "display": "Kai",
      "discord": "kAi"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "'_'"
     }
    ]
   },
@@ -1864,11 +1871,6 @@
    "discord": "kam"
   },
   {
-   "name": "Mr_noobtotw",
-   "display": "Gl0ck",
-   "discord": "'_'"
-  },
-  {
    "name": "Mravi22",
    "display": "AmirUberEats",
    "discord": "AmirUberEats"
@@ -2230,6 +2232,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798048292,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Atlanta Falcons",
+   "body": "Mr_noobtotw signed with the Atlanta Falcons."
+  },
   {
    "ts": 1798048087,
    "date": "Dec 23",
@@ -2642,16 +2651,9 @@
    "type": "Gametime",
    "title": "Gametime: Kansas City Chiefs vs Chicago Bears",
    "body": "Week 3 kicks off Dec 22 · 7:30 PM CT."
-  },
-  {
-   "ts": 1797977547,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Baltimore Ravens",
-   "body": "urcasualplayer0 signed with the Baltimore Ravens."
   }
  ],
  "stream": null,
- "api": "https://parish-thunder-handle-blacks.trycloudflare.com",
- "updated": "2026-12-23T17:50:06+00:00"
+ "api": "https://tiles-joined-pixels-drove.trycloudflare.com",
+ "updated": "2026-12-23T17:52:06+00:00"
 }
