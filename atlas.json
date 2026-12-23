@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 1,
    "l": 0,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "Swaggy",
      "discord": "Swag"
+    },
+    {
+     "name": "starboycreed123",
+     "user": "",
+     "role": "",
+     "display": "elx",
+     "discord": "hp"
     }
    ]
   },
@@ -1980,11 +1987,6 @@
    "discord": "vortex"
   },
   {
-   "name": "starboycreed123",
-   "display": "elx",
-   "discord": "hp"
-  },
-  {
    "name": "steakwadalt131",
    "display": "steakwadalt131",
    "discord": "Alexander5236"
@@ -2186,6 +2188,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797993306,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: starboycreed123 · Atlanta Falcons",
+   "body": "starboycreed123 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1797993233,
    "date": "Dec 22",
@@ -2598,13 +2607,6 @@
    "type": "Release",
    "title": "Release: cccmario · Pittsburgh Steelers",
    "body": "cccmario was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: rxhlurx · Pittsburgh Steelers",
-   "body": "rxhlurx was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2613,5 +2615,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:34:10+00:00"
+ "updated": "2026-12-23T02:36:10+00:00"
 }
