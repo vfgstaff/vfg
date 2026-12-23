@@ -305,7 +305,7 @@
    "user": "",
    "roster": 12,
    "w": 0,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "MundoAlex08",
@@ -720,7 +720,7 @@
    "owner": "flooduh",
    "user": "",
    "roster": 10,
-   "w": 2,
+   "w": 3,
    "l": 0,
    "players": [
     {
@@ -1260,8 +1260,8 @@
    "date": "Dec 22 · 8:30 PM CT",
    "away": "Chicago Bears",
    "home": "New Orleans Saints",
-   "as": "",
-   "hs": ""
+   "as": 62,
+   "hs": 67
   },
   {
    "id": 101,
@@ -2226,6 +2226,13 @@
  ],
  "news": [
   {
+   "ts": 1797999369,
+   "date": "Dec 22",
+   "type": "Final",
+   "title": "Final: Chicago Bears 62-67 New Orleans Saints",
+   "body": "Week 4. The New Orleans Saints win."
+  },
+  {
    "ts": 1797997651,
    "date": "Dec 22",
    "type": "Release",
@@ -2406,13 +2413,6 @@
    "type": "Signing",
    "title": "Signing: D1G4TALS · Baltimore Ravens",
    "body": "D1G4TALS signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1797982209,
-   "date": "Dec 22",
-   "type": "Gametime",
-   "title": "Gametime: Chicago Bears vs New Orleans Saints",
-   "body": "Week 4 kicks off Dec 22 · 8:30 PM CT."
   },
   {
    "ts": 1797981616,
@@ -2652,5 +2652,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T04:08:11+00:00"
+ "updated": "2026-12-23T04:16:10+00:00"
 }
