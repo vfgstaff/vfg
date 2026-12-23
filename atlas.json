@@ -834,6 +834,24 @@
    ]
   },
   {
+   "name": "Minnesota Vikings",
+   "color": "#4F2683",
+   "owner": "NKP_26",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "NKP_26",
+     "user": "",
+     "role": "FO",
+     "display": "Plain_kree",
+     "discord": "DakPrescott4"
+    }
+   ]
+  },
+  {
    "name": "New Orleans Saints",
    "color": "#D3BC8D",
    "owner": "flooduh",
@@ -1992,11 +2010,6 @@
    "discord": "Halioux"
   },
   {
-   "name": "NKP_26",
-   "display": "Plain_kree",
-   "discord": "Bills_Noah"
-  },
-  {
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
@@ -2303,6 +2316,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798067686,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Minnesota Vikings claimed",
+   "body": "NKP_26 is the new Franchise Owner of the Minnesota Vikings."
+  },
   {
    "ts": 1798066712,
    "date": "Dec 23",
@@ -2715,16 +2735,9 @@
    "type": "Signing",
    "title": "Signing: cangruadkaiTik · Buffalo Bills",
    "body": "cangruadkaiTik signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797996417,
-   "date": "Dec 22",
-   "type": "Promotion",
-   "title": "Promotion: Trappeezy · Buffalo Bills",
-   "body": "Trappeezy was named Head Coach of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:59:39+00:00"
+ "updated": "2026-12-23T23:15:40+00:00"
 }
