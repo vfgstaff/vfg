@@ -917,6 +917,24 @@
      "discord": "6flagz"
     }
    ]
+  },
+  {
+   "name": "Tennessee Titans",
+   "color": "#4B92DB",
+   "owner": "MNS_WESTERN",
+   "user": "mns_western",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "MNS_WESTERN",
+     "user": "mns_western",
+     "role": "FO",
+     "display": "",
+     "discord": "MNS_WESTERN"
+    }
+   ]
   }
  ],
  "games": [
@@ -2266,6 +2284,13 @@
  ],
  "news": [
   {
+   "ts": 1798062491,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Tennessee Titans claimed",
+   "body": "MNS_WESTERN is the new Franchise Owner of the Tennessee Titans."
+  },
+  {
    "ts": 1798062356,
    "date": "Dec 23",
    "type": "Demand",
@@ -2677,16 +2702,9 @@
    "type": "Signing",
    "title": "Signing: starboycreed123 · Atlanta Falcons",
    "body": "starboycreed123 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1797993233,
-   "date": "Dec 22",
-   "type": "Franchise",
-   "title": "Buffalo Bills claimed",
-   "body": "Camward_isbunz is the new Franchise Owner of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T21:47:39+00:00"
+ "updated": "2026-12-23T21:49:39+00:00"
 }
