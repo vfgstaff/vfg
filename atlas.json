@@ -885,6 +885,24 @@
      "discord": "Ron stoofs"
     }
    ]
+  },
+  {
+   "name": "Seattle Seahawks",
+   "color": "#69BE28",
+   "owner": "Wokngjns",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Wokngjns",
+     "user": "",
+     "role": "FO",
+     "display": "Wokngjns",
+     "discord": "6flagz"
+    }
+   ]
   }
  ],
  "games": [
@@ -2192,11 +2210,6 @@
    "discord": "zxch"
   },
   {
-   "name": "Wokngjns",
-   "display": "Wokngjns",
-   "discord": "6flagz"
-  },
-  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2248,6 +2261,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798058517,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Seattle Seahawks claimed",
+   "body": "Wokngjns is the new Franchise Owner of the Seattle Seahawks."
+  },
   {
    "ts": 1798056109,
    "date": "Dec 23",
@@ -2660,16 +2680,9 @@
    "type": "Franchise",
    "title": "Cleveland Browns claimed",
    "body": "devionbolton is the new Franchise Owner of the Cleveland Browns."
-  },
-  {
-   "ts": 1797986052,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: cja_u · Chicago Bears",
-   "body": "cja_u signed with the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://foam-feof-nirvana-decisions.trycloudflare.com",
- "updated": "2026-12-23T20:39:27+00:00"
+ "updated": "2026-12-23T20:43:27+00:00"
 }
