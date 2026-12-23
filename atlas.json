@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -260,6 +260,13 @@
      "role": "",
      "display": "F4te_jjettas",
      "discord": "Jms Drxco"
+    },
+    {
+     "name": "JWiLLthegamer",
+     "user": "",
+     "role": "",
+     "display": "Gerald",
+     "discord": "Gerald"
     }
    ]
   },
@@ -1783,11 +1790,6 @@
    "discord": "Juju"
   },
   {
-   "name": "JWiLLthegamer",
-   "display": "Gerald",
-   "discord": "Gerald"
-  },
-  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
@@ -2205,6 +2207,13 @@
  ],
  "news": [
   {
+   "ts": 1797995526,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: JWiLLthegamer · Buffalo Bills",
+   "body": "JWiLLthegamer signed with the Buffalo Bills."
+  },
+  {
    "ts": 1797995351,
    "date": "Dec 22",
    "type": "Signing",
@@ -2616,13 +2625,6 @@
    "type": "Release",
    "title": "Release: tiffanyvq · Pittsburgh Steelers",
    "body": "tiffanyvq was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: zppat_12 · Pittsburgh Steelers",
-   "body": "zppat_12 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2631,5 +2633,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:10:10+00:00"
+ "updated": "2026-12-23T03:12:10+00:00"
 }
