@@ -824,7 +824,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 0,
    "players": [
@@ -904,6 +904,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -2244,11 +2251,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2295,6 +2297,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798064738,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · New Orleans Saints",
+   "body": "Wifebxater signed with the New Orleans Saints."
+  },
   {
    "ts": 1798064425,
    "date": "Dec 23",
@@ -2707,16 +2716,9 @@
    "type": "Signing",
    "title": "Signing: JWiLLthegamer · Buffalo Bills",
    "body": "JWiLLthegamer signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797995351,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Jjettas374 · Buffalo Bills",
-   "body": "Jjettas374 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:20:26+00:00"
+ "updated": "2026-12-23T22:25:40+00:00"
 }
