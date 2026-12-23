@@ -169,7 +169,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -242,6 +242,13 @@
      "role": "",
      "display": "JUMPPOWER",
      "discord": "Tyrone💢"
+    },
+    {
+     "name": "GwappyBoy",
+     "user": "",
+     "role": "",
+     "display": "AGB",
+     "discord": "La peace"
     }
    ]
   },
@@ -1855,11 +1862,6 @@
    "discord": "romani"
   },
   {
-   "name": "GwappyBoy",
-   "display": "AGB",
-   "discord": "La peace"
-  },
-  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -2302,6 +2304,13 @@
  ],
  "news": [
   {
+   "ts": 1798065805,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: GwappyBoy · Baltimore Ravens",
+   "body": "GwappyBoy signed with the Baltimore Ravens."
+  },
+  {
    "ts": 1798065676,
    "date": "Dec 23",
    "type": "Signing",
@@ -2713,16 +2722,9 @@
    "type": "Demand",
    "title": "Demand: veMir · Atlanta Falcons",
    "body": "veMir demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1797996052,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: NKP_26 · Buffalo Bills",
-   "body": "NKP_26 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:41:39+00:00"
+ "updated": "2026-12-23T22:43:39+00:00"
 }
