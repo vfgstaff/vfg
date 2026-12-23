@@ -461,6 +461,101 @@
    ]
   },
   {
+   "name": "Denver Broncos",
+   "color": "#FB4F14",
+   "owner": "VFGSUPERBOWL",
+   "user": "",
+   "roster": 12,
+   "w": 2,
+   "l": 1,
+   "players": [
+    {
+     "name": "VFGSUPERBOWL",
+     "user": "",
+     "role": "FO",
+     "display": "Ethan Wyler",
+     "discord": "s"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "GM",
+     "display": "mirmir",
+     "discord": "j"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "El trellypoo"
+    },
+    {
+     "name": "blntnn",
+     "user": "",
+     "role": "",
+     "display": "blnt",
+     "discord": "blnt"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy (tiffany's daddy)"
+    },
+    {
+     "name": "tiffanyvq",
+     "user": "",
+     "role": "",
+     "display": "tiffany",
+     "discord": "rah’s mommy (tiffany)"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Ron stoofs"
+    }
+   ]
+  },
+  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -813,101 +908,6 @@
    ]
   },
   {
-   "name": "New York Giants",
-   "color": "#0B2265",
-   "owner": "VFGSUPERBOWL",
-   "user": "",
-   "roster": 12,
-   "w": 2,
-   "l": 1,
-   "players": [
-    {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "Ethan Wyler",
-     "discord": "s"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "GM",
-     "display": "mirmir",
-     "discord": "j"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "El trellypoo"
-    },
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "",
-     "display": "blnt",
-     "discord": "blnt"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy (tiffany's daddy)"
-    },
-    {
-     "name": "tiffanyvq",
-     "user": "",
-     "role": "",
-     "display": "tiffany",
-     "discord": "rah’s mommy (tiffany)"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Ron stoofs"
-    }
-   ]
-  },
-  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "Wokngjns",
@@ -968,7 +968,7 @@
    "week": 1,
    "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
-   "home": "Denver Broncos",
+   "home": "New York Giants",
    "as": 12,
    "hs": 52
   },
@@ -1039,7 +1039,7 @@
    "id": 88,
    "week": 1,
    "date": "Dec 18 · 9:30 PM CT",
-   "away": "New York Giants",
+   "away": "Denver Broncos",
    "home": "Los Angeles Rams",
    "as": 65,
    "hs": 54
@@ -1057,7 +1057,7 @@
    "id": 8,
    "week": 2,
    "date": "Dec 1 · 8:30 PM CT",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Jacksonville Jaguars",
    "as": 56,
    "hs": 65
@@ -1138,7 +1138,7 @@
    "id": 94,
    "week": 2,
    "date": "Dec 18 · 8:00 PM CT",
-   "away": "New York Giants",
+   "away": "Denver Broncos",
    "home": "Chicago Bears",
    "as": 55,
    "hs": 44
@@ -1157,7 +1157,7 @@
    "week": 3,
    "date": "Dec 6 · 9:30 PM CT",
    "away": "New England Patriots",
-   "home": "Denver Broncos",
+   "home": "New York Giants",
    "as": 52,
    "hs": 50
   },
@@ -1211,7 +1211,7 @@
    "week": 3,
    "date": "By Dec 25",
    "away": "Washington Commanders",
-   "home": "New York Giants",
+   "home": "Denver Broncos",
    "as": "",
    "hs": ""
   },
@@ -1245,7 +1245,7 @@
   {
    "id": 99,
    "week": 3,
-   "date": "By Dec 25",
+   "date": "Dec 23 · 8:00 PM CT",
    "away": "New Orleans Saints",
    "home": "Los Angeles Rams",
    "as": "",
@@ -1264,7 +1264,7 @@
    "id": 33,
    "week": 4,
    "date": "Dec 4 · 10:30 PM CT",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Las Vegas Raiders",
    "as": 38,
    "hs": 49
@@ -1328,7 +1328,7 @@
    "week": 4,
    "date": "Dec 22 · 9:30 PM CT",
    "away": "Arizona Cardinals",
-   "home": "New York Giants",
+   "home": "Denver Broncos",
    "as": 34,
    "hs": 24
   },
@@ -1373,7 +1373,7 @@
    "week": 5,
    "date": "Dec 8 · 7:00 PM CT",
    "away": "San Francisco 49ers",
-   "home": "Denver Broncos",
+   "home": "New York Giants",
    "as": 1,
    "hs": 0
   },
@@ -1417,7 +1417,7 @@
    "id": 55,
    "week": 6,
    "date": "Dec 9 · 8:00 PM CT",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Philadelphia Eagles",
    "as": 57,
    "hs": 60
@@ -2296,6 +2296,13 @@
  ],
  "news": [
   {
+   "ts": 1798064425,
+   "date": "Dec 23",
+   "type": "Gametime",
+   "title": "Gametime: New Orleans Saints vs Los Angeles Rams",
+   "body": "Week 3 kicks off Dec 23 · 8:00 PM CT."
+  },
+  {
    "ts": 1798063253,
    "date": "Dec 23",
    "type": "Signing",
@@ -2425,8 +2432,8 @@
    "ts": 1798048074,
    "date": "Dec 23",
    "type": "Promotion",
-   "title": "Promotion: veMir · New York Giants",
-   "body": "veMir was named General Manager of the New York Giants."
+   "title": "Promotion: veMir · Denver Broncos",
+   "body": "veMir was named General Manager of the Denver Broncos."
   },
   {
    "ts": 1798048052,
@@ -2600,7 +2607,7 @@
    "ts": 1798000209,
    "date": "Dec 22",
    "type": "Final",
-   "title": "Final: Arizona Cardinals 34-24 New York Giants",
+   "title": "Final: Arizona Cardinals 34-24 Denver Broncos",
    "body": "Week 4. The Arizona Cardinals win."
   },
   {
@@ -2707,16 +2714,9 @@
    "type": "Signing",
    "title": "Signing: Jjettas374 · Buffalo Bills",
    "body": "Jjettas374 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797994696,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: ArtfulCape4015 · Buffalo Bills",
-   "body": "ArtfulCape4015 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T22:05:40+00:00"
+ "updated": "2026-12-23T22:20:26+00:00"
 }
