@@ -299,6 +299,24 @@
    ]
   },
   {
+   "name": "Cleveland Browns",
+   "color": "#FF3C00",
+   "owner": "devionbolton",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "devionbolton",
+     "user": "",
+     "role": "FO",
+     "display": "tank",
+     "discord": "tank"
+    }
+   ]
+  },
+  {
    "name": "Dallas Cowboys",
    "color": "#003594",
    "owner": "tezslar",
@@ -1553,11 +1571,6 @@
    "discord": "doubled"
   },
   {
-   "name": "devionbolton",
-   "display": "tank",
-   "discord": "tank"
-  },
-  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -2120,6 +2133,13 @@
  ],
  "news": [
   {
+   "ts": 1797986748,
+   "date": "Dec 22",
+   "type": "Franchise",
+   "title": "Cleveland Browns claimed",
+   "body": "devionbolton is the new Franchise Owner of the Cleveland Browns."
+  },
+  {
    "ts": 1797986052,
    "date": "Dec 22",
    "type": "Signing",
@@ -2531,16 +2551,9 @@
    "type": "Release",
    "title": "Release: Travishunter_15 · Kansas City Chiefs",
    "body": "Travishunter_15 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1797909091,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: AzharJr_19",
-   "body": "AzharJr_19 was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T00:42:10+00:00"
+ "updated": "2026-12-23T00:46:10+00:00"
 }
