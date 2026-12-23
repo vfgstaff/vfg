@@ -8,7 +8,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 1,
    "l": 1,
    "players": [
     {
@@ -795,7 +795,7 @@
    "user": "",
    "roster": 11,
    "w": 2,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "VFGSUPERBOWL",
@@ -1262,8 +1262,8 @@
    "date": "Dec 22 · 9:30 PM CT",
    "away": "Arizona Cardinals",
    "home": "New York Giants",
-   "as": "",
-   "hs": ""
+   "as": 34,
+   "hs": 24
   },
   {
    "id": 102,
@@ -2224,6 +2224,13 @@
  ],
  "news": [
   {
+   "ts": 1798000209,
+   "date": "Dec 22",
+   "type": "Final",
+   "title": "Final: Arizona Cardinals 34-24 New York Giants",
+   "body": "Week 4. The Arizona Cardinals win."
+  },
+  {
    "ts": 1797999849,
    "date": "Dec 22",
    "type": "Final",
@@ -2306,13 +2313,6 @@
    "type": "Signing",
    "title": "Signing: NKP_26 · Buffalo Bills",
    "body": "NKP_26 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1797995649,
-   "date": "Dec 22",
-   "type": "Gametime",
-   "title": "Gametime: Arizona Cardinals vs New York Giants",
-   "body": "Week 4 kicks off Dec 22 · 9:30 PM CT."
   },
   {
    "ts": 1797995546,
@@ -2650,5 +2650,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T04:24:10+00:00"
+ "updated": "2026-12-23T04:30:10+00:00"
 }
