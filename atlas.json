@@ -208,7 +208,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 2,
    "players": [
@@ -267,13 +267,6 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "'_'"
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
     },
     {
      "name": "Binarytoucher",
@@ -2018,6 +2011,11 @@
    "discord": "Kam"
   },
   {
+   "name": "Tripgeekkee",
+   "display": "Trip",
+   "discord": "KilleM"
+  },
+  {
    "name": "TrueFxct",
    "display": "Facts",
    "discord": "Facts"
@@ -2114,6 +2112,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797985820,
+   "date": "Dec 22",
+   "type": "Release",
+   "title": "Release: Tripgeekkee · Chicago Bears",
+   "body": "Tripgeekkee was released by the Chicago Bears."
+  },
   {
    "ts": 1797983348,
    "date": "Dec 22",
@@ -2526,16 +2531,9 @@
    "type": "Suspension",
    "title": "Suspension: l24h",
    "body": "l24h was suspended indefinitely."
-  },
-  {
-   "ts": 1797906637,
-   "date": "Dec 21",
-   "type": "Suspension",
-   "title": "Suspension: Idotsfrl",
-   "body": "Idotsfrl was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T00:02:10+00:00"
+ "updated": "2026-12-23T00:32:10+00:00"
 }
