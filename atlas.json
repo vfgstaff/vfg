@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -295,6 +295,13 @@
      "role": "",
      "display": "Slimereborn",
      "discord": "Slime"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
     }
    ]
   },
@@ -1572,11 +1579,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BigGbossMoney543",
-   "display": "toney",
-   "discord": "toney"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2224,6 +2226,13 @@
  ],
  "news": [
   {
+   "ts": 1798002138,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: BigGbossMoney543 · Buffalo Bills",
+   "body": "BigGbossMoney543 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798000209,
    "date": "Dec 22",
    "type": "Final",
@@ -2635,13 +2644,6 @@
    "type": "Suspension",
    "title": "Suspension: l24h",
    "body": "l24h was suspended indefinitely."
-  },
-  {
-   "ts": 1797911776,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: fwly · Kansas City Chiefs",
-   "body": "fwly was released by the Kansas City Chiefs."
   }
  ],
  "stream": {
@@ -2650,5 +2652,5 @@
   "at": 1798001838
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T04:58:10+00:00"
+ "updated": "2026-12-23T05:04:10+00:00"
 }
