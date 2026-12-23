@@ -719,7 +719,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -771,13 +771,6 @@
      "role": "",
      "display": "loCK",
      "discord": "l0ck"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     },
     {
      "name": "destrxyrxd",
@@ -2176,6 +2169,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2217,6 +2215,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1797997651,
+   "date": "Dec 22",
+   "type": "Release",
+   "title": "Release: Wifebxater · New Orleans Saints",
+   "body": "Wifebxater was released by the New Orleans Saints."
+  },
   {
    "ts": 1797997545,
    "date": "Dec 22",
@@ -2629,13 +2634,6 @@
    "type": "Release",
    "title": "Release: Zazbug59 · New York Giants",
    "body": "Zazbug59 was released by the New York Giants."
-  },
-  {
-   "ts": 1797911657,
-   "date": "Dec 21",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · Los Angeles Rams",
-   "body": "31M1RI signed with the Los Angeles Rams."
   }
  ],
  "stream": {
@@ -2644,5 +2642,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T03:46:11+00:00"
+ "updated": "2026-12-23T03:48:10+00:00"
 }
