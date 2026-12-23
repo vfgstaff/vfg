@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -253,6 +253,13 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "Butterkup"
+    },
+    {
+     "name": "ArtfulCape4015",
+     "user": "",
+     "role": "",
+     "display": "ArtfulCape4015",
+     "discord": "Arthur"
     }
    ]
   },
@@ -1511,11 +1518,6 @@
    "discord": "aro"
   },
   {
-   "name": "ArtfulCape4015",
-   "display": "ArtfulCape4015",
-   "discord": "Arthur"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "exo"
@@ -2198,6 +2200,13 @@
  ],
  "news": [
   {
+   "ts": 1797994696,
+   "date": "Dec 22",
+   "type": "Signing",
+   "title": "Signing: ArtfulCape4015 · Buffalo Bills",
+   "body": "ArtfulCape4015 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1797994347,
    "date": "Dec 22",
    "type": "Signing",
@@ -2609,13 +2618,6 @@
    "type": "Release",
    "title": "Release: 06220511 · Pittsburgh Steelers",
    "body": "06220511 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1797910951,
-   "date": "Dec 21",
-   "type": "Release",
-   "title": "Release: 31M1RI · Pittsburgh Steelers",
-   "body": "31M1RI was released by the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2624,5 +2626,5 @@
   "at": 1797992410
  },
  "api": "https://sensors-transparent-likes-notified.trycloudflare.com",
- "updated": "2026-12-23T02:58:10+00:00"
+ "updated": "2026-12-23T03:00:10+00:00"
 }
