@@ -775,7 +775,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 1,
    "players": [
@@ -855,6 +855,13 @@
      "role": "",
      "display": "mirmir",
      "discord": "vemirrrr"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
     }
    ]
   }
@@ -1759,11 +1766,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hiiiii074",
-   "display": "Glo DK",
-   "discord": "DK"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2231,6 +2233,13 @@
  ],
  "news": [
   {
+   "ts": 1798047374,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: hiiiii074 · New York Giants",
+   "body": "hiiiii074 signed with the New York Giants."
+  },
+  {
    "ts": 1798047153,
    "date": "Dec 23",
    "type": "Release",
@@ -2642,16 +2651,9 @@
    "type": "Signing",
    "title": "Signing: lubinski2222 · Baltimore Ravens",
    "body": "lubinski2222 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1797966741,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: vBestwill · Kansas City Chiefs",
-   "body": "vBestwill signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://outsourcing-mainly-richard-markers.trycloudflare.com",
- "updated": "2026-12-23T17:35:35+00:00"
+ "updated": "2026-12-23T17:37:34+00:00"
 }
