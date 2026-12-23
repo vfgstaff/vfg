@@ -229,7 +229,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -295,13 +295,6 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "KXRRI"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "",
-     "display": "toney",
-     "discord": "toney"
     },
     {
      "name": "Reallybra8den",
@@ -1557,6 +1550,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "BigGbossMoney543",
+   "display": "toney",
+   "discord": "toney"
+  },
+  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2239,6 +2237,13 @@
  ],
  "news": [
   {
+   "ts": 1798040250,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: BigGbossMoney543 · Buffalo Bills",
+   "body": "BigGbossMoney543 was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798036486,
    "date": "Dec 23",
    "type": "Signing",
@@ -2650,16 +2655,9 @@
    "type": "Signing",
    "title": "Signing: OfficialRTC1 · Washington Commanders",
    "body": "OfficialRTC1 signed with the Washington Commanders."
-  },
-  {
-   "ts": 1797937178,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: gunnedyou · Washington Commanders",
-   "body": "gunnedyou was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://instrumental-browsing-conf-blogs.trycloudflare.com",
- "updated": "2026-12-23T15:24:46+00:00"
+ "updated": "2026-12-23T15:38:46+00:00"
 }
