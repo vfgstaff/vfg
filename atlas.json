@@ -921,17 +921,17 @@
   {
    "name": "Tennessee Titans",
    "color": "#4B92DB",
-   "owner": "MNS_WESTERN",
-   "user": "mns_western",
+   "owner": "KBKICK12",
+   "user": "",
    "roster": 1,
    "w": 0,
    "l": 0,
    "players": [
     {
-     "name": "MNS_WESTERN",
-     "user": "mns_western",
+     "name": "KBKICK12",
+     "user": "",
      "role": "FO",
-     "display": "",
+     "display": "West",
      "discord": "MNS_WESTERN"
     }
    ]
@@ -1517,6 +1517,11 @@
    "discord": "VYNツ"
   },
   {
+   "name": "21dollarsfornobody",
+   "display": "khan",
+   "discord": "khan"
+  },
+  {
    "name": "2222222222222222223s",
    "display": "BOXBOX",
    "discord": "BOXBOX"
@@ -1675,6 +1680,11 @@
    "name": "BXRIBE123",
    "display": "神を信じなさい",
    "discord": "woaisland"
+  },
+  {
+   "name": "camcamware14",
+   "display": "Camcam",
+   "discord": "Camcam 3.0"
   },
   {
    "name": "Canadapower8",
@@ -1885,6 +1895,11 @@
    "name": "L4anDaG0at",
    "display": "Luanisthegoat",
    "discord": "tall special monke"
+  },
+  {
+   "name": "Lemoriel",
+   "display": "Lemoriel",
+   "discord": "lemoriel"
   },
   {
    "name": "LethalHasJoined",
@@ -2288,7 +2303,7 @@
    "date": "Dec 23",
    "type": "Franchise",
    "title": "Tennessee Titans claimed",
-   "body": "MNS_WESTERN is the new Franchise Owner of the Tennessee Titans."
+   "body": "KBKICK12 is the new Franchise Owner of the Tennessee Titans."
   },
   {
    "ts": 1798062356,
@@ -2706,5 +2721,5 @@
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T21:49:39+00:00"
+ "updated": "2026-12-23T21:51:39+00:00"
 }
