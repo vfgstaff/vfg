@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -908,13 +908,6 @@
      "role": "GM",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
-    },
-    {
-     "name": "Jujuking2k258",
-     "user": "",
-     "role": "",
-     "display": "Juju",
-     "discord": "Juju"
     },
     {
      "name": "Stealabrainrot57528",
@@ -2028,6 +2021,11 @@
    "discord": "jodie"
   },
   {
+   "name": "Jujuking2k258",
+   "display": "Juju",
+   "discord": "Juju"
+  },
+  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Jordy"
@@ -2460,6 +2458,13 @@
  ],
  "news": [
   {
+   "ts": 1798140030,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Jujuking2k258 · Seattle Seahawks",
+   "body": "Jujuking2k258 was released by the Seattle Seahawks."
+  },
+  {
    "ts": 1798139556,
    "date": "Dec 24",
    "type": "Signing",
@@ -2871,16 +2876,9 @@
    "type": "Signing",
    "title": "Signing: BigGbossMoney543 · Minnesota Vikings",
    "body": "BigGbossMoney543 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798091246,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: BigGbossMoney543 · Seattle Seahawks",
-   "body": "BigGbossMoney543 demanded out of the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:13:32+00:00"
+ "updated": "2026-12-24T19:21:32+00:00"
 }
