@@ -1502,8 +1502,9 @@ const EXTRA_GAMES=[
   OLs:[["itscrallyy",1,0,64,64],["gepm",1,2,58,58]],
   DEFs:[["thugfcts",1,13,0,0,0,0],["ToxicJuice576",1,11,0,0,0,0],["Tappzzzzzzz",1,8,2,0,0,0],["BibiYahu271thousand",1,7,0,0,0,0],["ScytheReign",1,7,0,0,0,0],["TungTungFitter",1,5,1,0,0,0],["31M1RI",1,4,1,0,0,0],["cja_u",1,4,2,0,0,0],["itscrallyy",1,4,0,0,0,1],["gepm",1,3,2,0,0,0],["flooduh",1,2,1,0,0,0],["Tayyy0009",1,2,2,0,0,0],["Shinybacon07907",1,1,0,0,1,1],["Miles",1,1,0,0,0,0]],
   Kickers:[["BibiYahu271thousand",1,1,4,32],["Shinybacon07907",1,0,1,0],["thugfcts",1,0,1,0]]},
- /* Two pick-sixes reported by the league owner, game not given. GP is 0 so no extra game is counted. */
- {season:5, note:"Diztancedd pick-sixes", inSheet:(pos,find)=>((find("Diztancedd")||[])[5]||0)>=2, DEFs:[["Diztancedd",0,0,0,2,0,0]]}
+ /* Two pick-sixes reported by the league owner, game not given. VFG counts them as offensive TDs, so they sit under receiving. GP is 0 so no extra game is counted.
+    Always added: remove this entry if the 2 TDs are ever put on the stat sheet. */
+ {season:5, note:"Diztancedd pick-sixes", inSheet:()=>false, WRs:[["Diztancedd",0,0,0,2,0]]}
 ];
 const STATCOLS={QBs:["GP","COMP","ATT","YDS","TDS","INT","LONG","SACKS"],WRs:["GP","CATCHES","YDS","TDS","LONG"],TEs:["GP","CATCHES","YDS","TDS","LONG"],DEFs:["GP","TACKLES","INT","DEF TD","SAFETIES","SACKS"],OLs:["GP","SKS/ALL","Plays","Plays Blocked"],Kickers:["GP","GOOD","ATT","LONG"]};
 const loadLive=async()=>{
