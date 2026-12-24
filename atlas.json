@@ -397,7 +397,7 @@
      "user": "",
      "role": "GM",
      "display": "mirmir",
-     "discord": "j"
+     "discord": "TheStoryOfMir"
     },
     {
      "name": "123Dontmindme12",
@@ -1770,6 +1770,11 @@
    "discord": "f"
   },
   {
+   "name": "Fakrfriend",
+   "display": "Fakrfriend",
+   "discord": "harper a bitch"
+  },
+  {
    "name": "flfw",
    "display": "flfw",
    "discord": "jaydenthebest"
@@ -2748,5 +2753,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:43:39+00:00"
+ "updated": "2026-12-24T03:45:39+00:00"
 }
