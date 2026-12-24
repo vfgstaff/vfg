@@ -7,7 +7,7 @@
    "color": "#97233F",
    "owner": "xcalliussss",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 1,
    "players": [
@@ -87,6 +87,13 @@
      "role": "",
      "display": "zenko",
      "discord": "zenko"
+    },
+    {
+     "name": "31M1RI",
+     "user": "",
+     "role": "",
+     "display": "rem",
+     "discord": "rem"
     }
    ]
   },
@@ -1557,11 +1564,6 @@
    "discord": "alamsurbantrees"
   },
   {
-   "name": "31M1RI",
-   "display": "rem",
-   "discord": "rem"
-  },
-  {
    "name": "47stars",
    "display": "raskal",
    "discord": "suzuya"
@@ -2334,6 +2336,20 @@
  ],
  "news": [
   {
+   "ts": 1798086024,
+   "date": "Dec 23",
+   "type": "Suspension",
+   "title": "Suspension: Colipba_ph",
+   "body": "Colipba_ph was suspended indefinitely."
+  },
+  {
+   "ts": 1798086020,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: 31M1RI · Arizona Cardinals",
+   "body": "31M1RI signed with the Arizona Cardinals."
+  },
+  {
    "ts": 1798085988,
    "date": "Dec 23",
    "type": "Demand",
@@ -2738,20 +2754,6 @@
    "type": "Final",
    "title": "Final: Baltimore Ravens 32-72 Atlanta Falcons",
    "body": "Week 4. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1798075240,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: benmosetablet · Chicago Bears",
-   "body": "benmosetablet was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798075219,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: 850hitem · Chicago Bears",
-   "body": "850hitem was released by the Chicago Bears."
   }
  ],
  "stream": {
@@ -2760,5 +2762,5 @@
   "at": 1798072850
  },
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:20:13+00:00"
+ "updated": "2026-12-24T04:22:13+00:00"
 }
