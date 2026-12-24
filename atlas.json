@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -693,6 +693,13 @@
      "role": "",
      "display": "Wes56653",
      "discord": "westhefootballguy"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
     }
    ]
   },
@@ -1740,11 +1747,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BigGbossMoney543",
-   "display": "toney",
-   "discord": "toney"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2432,6 +2434,13 @@
  ],
  "news": [
   {
+   "ts": 1798091302,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: BigGbossMoney543 · Minnesota Vikings",
+   "body": "BigGbossMoney543 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798091246,
    "date": "Dec 23",
    "type": "Demand",
@@ -2843,16 +2852,9 @@
    "type": "Release",
    "title": "Release: Reallybra8den · Buffalo Bills",
    "body": "Reallybra8den was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798082203,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: cangruadkaiTik · Buffalo Bills",
-   "body": "cangruadkaiTik was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:47:32+00:00"
+ "updated": "2026-12-24T05:49:32+00:00"
 }
