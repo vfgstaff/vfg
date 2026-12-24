@@ -709,11 +709,11 @@
      "discord": "Bestwillwillpebblerwebblerbubuh"
     },
     {
-     "name": "evinbreak666",
+     "name": "FaKeZ",
      "user": "",
      "role": "",
-     "display": "SaidRSPN",
-     "discord": "said"
+     "display": "FaKeZ",
+     "discord": "fakez"
     }
    ]
   },
@@ -1850,6 +1850,11 @@
    "discord": "Chainlux_splashy"
   },
   {
+   "name": "evinbreak666",
+   "display": "SaidRSPN",
+   "discord": "said"
+  },
+  {
    "name": "Evolution_637",
    "display": "Evolution_637",
    "discord": "Evolution_97"
@@ -1863,11 +1868,6 @@
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
-  },
-  {
-   "name": "FaKeZ",
-   "display": "FaKeZ",
-   "discord": "fakez"
   },
   {
    "name": "fakez_2x",
@@ -2427,6 +2427,20 @@
  ],
  "news": [
   {
+   "ts": 1798089410,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: FaKeZ · Kansas City Chiefs",
+   "body": "FaKeZ signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798089368,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: evinbreak666 · Kansas City Chiefs",
+   "body": "evinbreak666 was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1798089128,
    "date": "Dec 23",
    "type": "Signing",
@@ -2831,23 +2845,9 @@
    "type": "Release",
    "title": "Release: skyler75864 · Buffalo Bills",
    "body": "skyler75864 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798080228,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: D1G4TALS · Baltimore Ravens",
-   "body": "D1G4TALS demanded out of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798078777,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: reekz · New Orleans Saints",
-   "body": "reekz (reekzlurkin) signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:15:32+00:00"
+ "updated": "2026-12-24T05:17:31+00:00"
 }
