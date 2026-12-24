@@ -1426,7 +1426,7 @@
   {
    "id": 51,
    "week": 5,
-   "date": "TBD",
+   "date": "By Dec 27",
    "away": "Jacksonville Jaguars",
    "home": "Tampa Bay Buccaneers",
    "as": 0,
@@ -1444,11 +1444,74 @@
   {
    "id": 53,
    "week": 5,
-   "date": "TBD",
+   "date": "By Dec 27",
    "away": "Philadelphia Eagles",
    "home": "Los Angeles Rams",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 105,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Arizona Cardinals",
+   "home": "Baltimore Ravens",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 106,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 107,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Atlanta Falcons",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 108,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Seattle Seahawks",
+   "home": "Buffalo Bills",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 109,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Denver Broncos",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 110,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Tennessee Titans",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 111,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "New Orleans Saints",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
   },
   {
    "id": 54,
@@ -1471,7 +1534,7 @@
   {
    "id": 56,
    "week": 6,
-   "date": "TBD",
+   "date": "By Dec 27",
    "away": "Jacksonville Jaguars",
    "home": "New England Patriots",
    "as": 0,
@@ -1489,11 +1552,74 @@
   {
    "id": 58,
    "week": 6,
-   "date": "TBD",
+   "date": "By Dec 27",
    "away": "San Francisco 49ers",
    "home": "Los Angeles Rams",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 112,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Arizona Cardinals",
+   "home": "Tennessee Titans",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 113,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Los Angeles Rams",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 114,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Kansas City Chiefs",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 115,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "New Orleans Saints",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 116,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Denver Broncos",
+   "home": "Buffalo Bills",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 117,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Baltimore Ravens",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 118,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Cleveland Browns",
+   "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
   },
   {
    "id": 67,
@@ -2769,5 +2895,5 @@
  ],
  "stream": null,
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:54:13+00:00"
+ "updated": "2026-12-24T04:58:13+00:00"
 }
