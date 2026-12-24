@@ -345,7 +345,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 3,
    "players": [
@@ -425,6 +425,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "king2exclus1ve",
+     "user": "",
+     "role": "",
+     "display": "king2exclus1ve",
+     "discord": "King2exclusive"
     }
    ]
   },
@@ -863,7 +870,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 0,
    "players": [
@@ -943,13 +950,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
     }
    ]
   },
@@ -2129,6 +2129,11 @@
    "discord": "vortex"
   },
   {
+   "name": "starr_reaI",
+   "display": "star",
+   "discord": "star"
+  },
+  {
    "name": "steakwadalt131",
    "display": "steakwadalt131",
    "discord": "Alexander5236"
@@ -2325,6 +2330,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798072242,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: king2exclus1ve · Chicago Bears",
+   "body": "king2exclus1ve signed with the Chicago Bears."
+  },
+  {
+   "ts": 1798072195,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: king2exclus1ve · New Orleans Saints",
+   "body": "king2exclus1ve demanded out of the New Orleans Saints."
+  },
   {
    "ts": 1798071645,
    "date": "Dec 23",
@@ -2730,23 +2749,9 @@
    "type": "Final",
    "title": "Final: Arizona Cardinals 34-24 Denver Broncos",
    "body": "Week 4. The Arizona Cardinals win."
-  },
-  {
-   "ts": 1797999849,
-   "date": "Dec 22",
-   "type": "Final",
-   "title": "Final: Atlanta Falcons 21-0 Dallas Cowboys",
-   "body": "Week 2. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1797999451,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: FreezeMud · Chicago Bears",
-   "body": "FreezeMud was released by the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T00:23:39+00:00"
+ "updated": "2026-12-24T00:31:39+00:00"
 }
