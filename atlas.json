@@ -2327,6 +2327,13 @@
  ],
  "news": [
   {
+   "ts": 1798084093,
+   "date": "Dec 23",
+   "type": "Suspension",
+   "title": "Suspension: Colipba_ph",
+   "body": "Colipba_ph was suspended indefinitely."
+  },
+  {
    "ts": 1798083763,
    "date": "Dec 23",
    "type": "Promotion",
@@ -2738,13 +2745,6 @@
    "type": "Demand",
    "title": "Demand: wasoofs · Atlanta Falcons",
    "body": "wasoofs demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798062491,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Tennessee Titans claimed",
-   "body": "KBKICK12 is the new Franchise Owner of the Tennessee Titans."
   }
  ],
  "stream": {
@@ -2753,5 +2753,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:45:39+00:00"
+ "updated": "2026-12-24T03:49:39+00:00"
 }
