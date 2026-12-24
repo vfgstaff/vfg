@@ -162,7 +162,7 @@
    "color": "#241773",
    "owner": "litdentherealone",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -207,13 +207,6 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "D1G4TALS",
-     "user": "",
-     "role": "",
-     "display": "digitals",
-     "discord": "digital"
     },
     {
      "name": "Nomphys",
@@ -1731,6 +1724,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "D1G4TALS",
+   "display": "digitals",
+   "discord": "digital"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -2318,6 +2316,13 @@
  ],
  "news": [
   {
+   "ts": 1798080228,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: D1G4TALS · Baltimore Ravens",
+   "body": "D1G4TALS demanded out of the Baltimore Ravens."
+  },
+  {
    "ts": 1798078777,
    "date": "Dec 23",
    "type": "Signing",
@@ -2729,13 +2734,6 @@
    "type": "Promotion",
    "title": "Promotion: Diztancedd · Atlanta Falcons",
    "body": "Diztancedd was named General Manager of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798048292,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Atlanta Falcons",
-   "body": "Mr_noobtotw signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2744,5 +2742,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:23:40+00:00"
+ "updated": "2026-12-24T02:45:40+00:00"
 }
