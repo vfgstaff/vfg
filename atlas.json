@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "star",
      "discord": "star"
-    },
-    {
-     "name": "retired_dimes",
-     "user": "",
-     "role": "",
-     "display": "Blizzxrd",
-     "discord": "Blizzxrd"
     },
     {
      "name": "MundoAlex08",
@@ -2054,6 +2047,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "retired_dimes",
+   "display": "Blizzxrd",
+   "discord": "Blizzxrd"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2325,6 +2323,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798083511,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: retired_dimes · Buffalo Bills",
+   "body": "retired_dimes demanded out of the Buffalo Bills."
+  },
   {
    "ts": 1798082630,
    "date": "Dec 23",
@@ -2737,13 +2742,6 @@
    "type": "Signing",
    "title": "Signing: yahir01289 · Buffalo Bills",
    "body": "yahir01289 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798060557,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: ritz4648 · Seattle Seahawks",
-   "body": "ritz4648 signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2752,5 +2750,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:29:39+00:00"
+ "updated": "2026-12-24T03:39:39+00:00"
 }
