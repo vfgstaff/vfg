@@ -1753,6 +1753,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "cheese_idk2",
+   "display": "cheese_idk2",
+   "discord": "ky"
+  },
+  {
    "name": "Colipba_ph",
    "display": "Colipba_ph",
    "discord": "Tappz"
@@ -2385,6 +2390,13 @@
  ],
  "news": [
   {
+   "ts": 1798135308,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: cheese_idk2 · Baltimore Ravens",
+   "body": "cheese_idk2 demanded out of the Baltimore Ravens."
+  },
+  {
    "ts": 1798135283,
    "date": "Dec 24",
    "type": "Signing",
@@ -2796,16 +2808,9 @@
    "type": "Suspension",
    "title": "Suspension: VFGSUPERBOWL",
    "body": "VFGSUPERBOWL was suspended indefinitely."
-  },
-  {
-   "ts": 1798086599,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: BepdidntTan · Jacksonville Jaguars",
-   "body": "BepdidntTan signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:01:32+00:00"
+ "updated": "2026-12-24T18:03:31+00:00"
 }
