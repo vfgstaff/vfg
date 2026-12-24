@@ -398,7 +398,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -422,13 +422,6 @@
      "role": "HC",
      "display": "cehant",
      "discord": "lord"
-    },
-    {
-     "name": "Trappeezy",
-     "user": "",
-     "role": "",
-     "display": "calculatedshotss",
-     "discord": "🎄Butterkup 🎄"
     },
     {
      "name": "BibiYahu271thousand",
@@ -2272,6 +2265,11 @@
    "discord": "Juice"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "🎄Butterkup 🎄"
+  },
+  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2378,6 +2376,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798131316,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Trappeezy · Jacksonville Jaguars",
+   "body": "Trappeezy was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1798130932,
    "date": "Dec 24",
@@ -2790,16 +2795,9 @@
    "type": "Signing",
    "title": "Signing: benmosetablet · Atlanta Falcons",
    "body": "benmosetablet signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798085730,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: PentUpSorrow · Jacksonville Jaguars",
-   "body": "PentUpSorrow signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:49:11+00:00"
+ "updated": "2026-12-24T16:55:32+00:00"
 }
