@@ -539,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -584,6 +584,13 @@
      "role": "",
      "display": "pack",
      "discord": "pack"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -680,7 +687,7 @@
    "color": "#003594",
    "owner": "Colipba_ph",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 2,
    "l": 1,
    "players": [
@@ -739,13 +746,6 @@
      "role": "",
      "display": "GTR_Hayden",
      "discord": "GTR_Hayden"
-    },
-    {
-     "name": "31M1RI",
-     "user": "",
-     "role": "",
-     "display": "rem",
-     "discord": "rem"
     }
    ]
   },
@@ -1557,6 +1557,11 @@
    "discord": "alamsurbantrees"
   },
   {
+   "name": "31M1RI",
+   "display": "rem",
+   "discord": "rem"
+  },
+  {
    "name": "47stars",
    "display": "raskal",
    "discord": "suzuya"
@@ -1570,11 +1575,6 @@
    "name": "6eekerr",
    "display": "6eekerr",
    "discord": "6eeker"
-  },
-  {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
   },
   {
    "name": "Acetocool671",
@@ -2334,6 +2334,20 @@
  ],
  "news": [
   {
+   "ts": 1798085988,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: 31M1RI · Los Angeles Rams",
+   "body": "31M1RI demanded out of the Los Angeles Rams."
+  },
+  {
+   "ts": 1798085954,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Jacksonville Jaguars",
+   "body": "850hitem signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798085883,
    "date": "Dec 23",
    "type": "Signing",
@@ -2738,20 +2752,6 @@
    "type": "Release",
    "title": "Release: 850hitem · Chicago Bears",
    "body": "850hitem was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798075194,
-   "date": "Dec 23",
-   "type": "Trade",
-   "title": "Trade: Minnesota Vikings ⇄ Buffalo Bills",
-   "body": "The Minnesota Vikings and the Buffalo Bills made a trade."
-  },
-  {
-   "ts": 1798075175,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: colinowl10 · Minnesota Vikings",
-   "body": "colinowl10 signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -2760,5 +2760,5 @@
   "at": 1798072850
  },
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:18:13+00:00"
+ "updated": "2026-12-24T04:20:13+00:00"
 }
