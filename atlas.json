@@ -417,6 +417,13 @@
      "discord": "lord"
     },
     {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "AC",
+     "display": "Epicly",
+     "discord": "90cent"
+    },
+    {
      "name": "BibiYahu271thousand",
      "user": "",
      "role": "",
@@ -457,13 +464,6 @@
      "role": "",
      "display": "Mochi",
      "discord": "Tobin"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "",
-     "display": "Epicly",
-     "discord": "90cent"
     },
     {
      "name": "evinbreak666",
@@ -2394,6 +2394,13 @@
  ],
  "news": [
   {
+   "ts": 1798138111,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: Shinybacon07907 · Jacksonville Jaguars",
+   "body": "Shinybacon07907 was named Assistant Coach of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798137956,
    "date": "Dec 24",
    "type": "Promotion",
@@ -2805,16 +2812,9 @@
    "type": "Release",
    "title": "Release: Shinybacon07907 · Los Angeles Rams",
    "body": "Shinybacon07907 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798088379,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Kingkrusher06 · Los Angeles Rams",
-   "body": "Kingkrusher06 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:47:32+00:00"
+ "updated": "2026-12-24T18:49:32+00:00"
 }
