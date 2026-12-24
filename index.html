@@ -1504,7 +1504,10 @@ const EXTRA_GAMES=[
   Kickers:[["BibiYahu271thousand",1,1,4,32],["Shinybacon07907",1,0,1,0],["thugfcts",1,0,1,0]]},
  /* Two pick-sixes reported by the league owner, game not given. VFG counts them as offensive TDs, so they sit under receiving. GP is 0 so no extra game is counted.
     Always added: remove this entry if the 2 TDs are ever put on the stat sheet. */
- {season:5, note:"Diztancedd pick-sixes", inSheet:()=>false, WRs:[["Diztancedd",0,0,0,2,0]]}
+ {season:5, note:"Diztancedd pick-sixes", inSheet:()=>false, WRs:[["Diztancedd",0,0,0,2,0]]},
+ /* rahbizzy left early, so he was missing from the screenshots. Reported by the league owner; which game and his long were not given.
+    Always added: remove this entry if the game is ever put on his stat sheet row. */
+ {season:5, note:"rahbizzy left early", inSheet:()=>false, WRs:[["rahbizzy",1,2,30,0,0]]}
 ];
 /* POSMOVE: a player whose stats sit on one tab of the sheet but count at another position that season. "from" must come before "to" in STATCOLS. */
 const POSMOVE=[{season:5,name:"Facts",from:"WRs",to:"TEs"}], POSHOLD={};
