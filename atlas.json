@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 0,
    "players": [
@@ -161,13 +161,6 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "'_'"
-    },
-    {
-     "name": "swagboyatms10",
-     "user": "",
-     "role": "",
-     "display": "Swaggy",
-     "discord": "Swag"
     }
    ]
   },
@@ -2757,5 +2750,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T00:41:39+00:00"
+ "updated": "2026-12-24T00:47:39+00:00"
 }
