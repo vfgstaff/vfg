@@ -1541,7 +1541,7 @@
   {
    "id": 127,
    "week": 6,
-   "date": "By Dec 27",
+   "date": "Dec 24 · 6:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "Buffalo Bills",
    "as": "",
@@ -1751,7 +1751,7 @@
   {
    "name": "autoheaIerzz",
    "display": "ily exo",
-   "discord": "i eat dick for money"
+   "discord": "i eat pussy for money"
   },
   {
    "name": "b_ruh15",
@@ -1782,11 +1782,6 @@
    "name": "bIassic",
    "display": "bIassic",
    "discord": "bossupppp"
-  },
-  {
-   "name": "bloodbathraekwon",
-   "display": "bloodbathraekwon",
-   "discord": "bam"
   },
   {
    "name": "blues",
@@ -2456,6 +2451,13 @@
  ],
  "news": [
   {
+   "ts": 1798142611,
+   "date": "Dec 24",
+   "type": "Gametime",
+   "title": "Gametime: Atlanta Falcons vs Buffalo Bills",
+   "body": "Week 6 kicks off Dec 24 · 6:00 PM CT."
+  },
+  {
    "ts": 1798142411,
    "date": "Dec 24",
    "type": "Signing",
@@ -2867,16 +2869,9 @@
    "type": "Signing",
    "title": "Signing: cangruadkaiTik · Buffalo Bills",
    "body": "cangruadkaiTik signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798095382,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Buffalo Bills",
-   "body": "BigGbossMoney543 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T20:01:32+00:00"
+ "updated": "2026-12-24T20:03:31+00:00"
 }
