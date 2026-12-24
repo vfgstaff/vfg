@@ -1453,6 +1453,8 @@ const objs=rows=>{const h=rows[0].map(x=>x.toLowerCase());return rows.slice(1).m
 const n0=v=>{const x=parseFloat(String(v||"").replace(/[,%]/g,""));return isFinite(x)?x:0};
 /* STATFIX: corrected Season 4 totals that win over the stat sheet. [name, ...values in STATCOLS order] */
 const STATFIX={};
+/* STATSWAP: one wrong number on the sheet. Only applies while the sheet still shows the wrong value, so fixing the sheet is safe. */
+const STATSWAP=[{season:5,pos:"DEFs",name:"tiffany",col:"SACKS",from:8,to:6}];
 /* EXTRA_GAMES: games added from screenshots before they reach the stat sheet, on top of the sheet totals.
    Rows: [name, ...values in STATCOLS order]. inSheet(pos, find) says when a tab already has the game; it is then skipped so nothing counts twice. */
 const EXTRA_GAMES=[
@@ -1507,6 +1509,7 @@ const loadLive=async()=>{
       try{const rows=await gviz(LIVE.statsSheet,pos);/* the name column may be "NAME" or "QUARTERBACK NAME", and headers any case */const isNm=x=>/(^|\s)NAME$/.test(x),h0=rows.find(r=>r.some(isNm));if(!h0) continue;const h=h0.map(x=>x.replace(/\s+/g," ").trim().toUpperCase()),ni=h0.findIndex(isNm),idx=cols.map(c=>h.indexOf(c.toUpperCase()));
         const list=[];for(const r of rows){const nm=(r[ni]||"").trim();if(!nm||isNm(nm))continue;const v=idx.map(i=>i<0?0:n0(r[i]));/* the defense tab has DEF TD per game and SFT/FMBL instead of DEF TD and SAFETIES */if(pos==="DEFs"){const dg=h.indexOf("DEF TD/GAME"),sf=h.indexOf("SFT/FMBL");if(idx[3]<0&&dg>=0)v[3]=Math.round(n0(r[dg])*v[0]);if(idx[4]<0&&sf>=0)v[4]=n0(r[sf])}if(!v[0]&&!v.slice(1).some(Boolean))continue;/* one player on two accounts (names in ALIAS): one combined line */const cn=canon(nm),ex=list.find(x=>key(x[0])===key(cn));if(ex)cols.forEach((c,j)=>{ex[j+2]=c==="LONG"?Math.max(ex[j+2],v[j]):ex[j+2]+v[j]});else list.push([cn,String(VFG.season),...v])}
         for(const f of (STATFIX[pos]||[])){const ex=list.find(x=>key(x[0])===key(canon(f[0])));if(ex)f.slice(1).forEach((v,j)=>ex[j+2]=v)}
+        for(const w of STATSWAP){if(w.season!==VFG.season||w.pos!==pos)continue;const ex=list.find(x=>key(x[0])===key(canon(w.name))),j=cols.indexOf(w.col)+2;if(ex&&j>1&&ex[j]===w.from)ex[j]=w.to}
         for(const g of EXTRA_GAMES){const find=n=>list.find(x=>key(x[0])===key(canon(n)));if(g.season!==VFG.season||!g[pos]||g.inSheet(pos,find))continue;
           for(const [n,...v] of g[pos]){const ex=find(n);if(ex)cols.forEach((c,j)=>{ex[j+2]=c==="LONG"?Math.max(ex[j+2],v[j]):ex[j+2]+v[j]});else list.push([canon(n),String(VFG.season),...v])}}
         if(!list.length) continue; changed=true;
