@@ -718,66 +718,6 @@
    ]
   },
   {
-   "name": "Los Angeles Rams",
-   "color": "#003594",
-   "owner": "Colipba_ph",
-   "user": "",
-   "roster": 7,
-   "w": 2,
-   "l": 1,
-   "players": [
-    {
-     "name": "Colipba_ph",
-     "user": "",
-     "role": "FO",
-     "display": "Colipba_ph",
-     "discord": "Tappz"
-    },
-    {
-     "name": "Shinybacon07907",
-     "user": "",
-     "role": "GM",
-     "display": "Epicly",
-     "discord": "90cent"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
-    },
-    {
-     "name": "kconight1",
-     "user": "",
-     "role": "",
-     "display": "Sin",
-     "discord": "TIMBIT"
-    },
-    {
-     "name": "shroioa",
-     "user": "",
-     "role": "",
-     "display": "shroioa",
-     "discord": "ida."
-    },
-    {
-     "name": "Kingkrusher06",
-     "user": "",
-     "role": "",
-     "display": "XO_Kingkrusher06",
-     "discord": "Kingkrusher"
-    },
-    {
-     "name": "behfsnvh",
-     "user": "",
-     "role": "",
-     "display": "GTR_Hayden",
-     "discord": "GTR_Hayden"
-    }
-   ]
-  },
-  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "NKP_26",
@@ -1811,6 +1751,11 @@
    "discord": "⃟"
   },
   {
+   "name": "behfsnvh",
+   "display": "GTR_Hayden",
+   "discord": "GTR_Hayden"
+  },
+  {
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
@@ -1864,6 +1809,11 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "Colipba_ph",
+   "display": "Colipba_ph",
+   "discord": "Tappz"
   },
   {
    "name": "D1G4TALS",
@@ -2051,9 +2001,19 @@
    "discord": "kay 🖤"
   },
   {
+   "name": "kconight1",
+   "display": "Sin",
+   "discord": "TIMBIT"
+  },
+  {
    "name": "KD12795",
    "display": "Kdiswalin",
    "discord": "🎄KD🎄"
+  },
+  {
+   "name": "Kingkrusher06",
+   "display": "XO_Kingkrusher06",
+   "discord": "Kingkrusher"
   },
   {
    "name": "Kiwi1uv",
@@ -2246,6 +2206,16 @@
    "discord": "seek"
   },
   {
+   "name": "Shinybacon07907",
+   "display": "Epicly",
+   "discord": "90cent"
+  },
+  {
+   "name": "shroioa",
+   "display": "shroioa",
+   "discord": "ida."
+  },
+  {
    "name": "silentvetements",
    "display": "072",
    "discord": "SilentVetements"
@@ -2366,6 +2336,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "ToxicJuice576",
+   "display": "Juice",
+   "discord": "Juice"
+  },
+  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2472,6 +2447,55 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: behfsnvh · Los Angeles Rams",
+   "body": "behfsnvh was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Shinybacon07907 · Los Angeles Rams",
+   "body": "Shinybacon07907 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Kingkrusher06 · Los Angeles Rams",
+   "body": "Kingkrusher06 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: shroioa · Los Angeles Rams",
+   "body": "shroioa was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: kconight1 · Los Angeles Rams",
+   "body": "kconight1 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: ToxicJuice576 · Los Angeles Rams",
+   "body": "ToxicJuice576 was released by the Los Angeles Rams."
+  },
+  {
+   "ts": 1798088379,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Los Angeles Rams disbanded",
+   "body": "The Los Angeles Rams franchise was disbanded."
+  },
   {
    "ts": 1798087977,
    "date": "Dec 23",
@@ -2842,58 +2866,9 @@
    "type": "Signing",
    "title": "Signing: cja_u · Cincinnati Bengals",
    "body": "cja_u signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798077736,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals claimed",
-   "body": "850hitem is the new Franchise Owner of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798077645,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: cja_u · Chicago Bears",
-   "body": "cja_u demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1798077637,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Pledgia · Chicago Bears",
-   "body": "Pledgia was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077621,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Wifebxater · Chicago Bears",
-   "body": "Wifebxater was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077619,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Binarytoucher · Chicago Bears",
-   "body": "Binarytoucher was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077619,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Dudes_DaGoat72 · Chicago Bears",
-   "body": "Dudes_DaGoat72 was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077617,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: king2exclus1ve · Chicago Bears",
-   "body": "king2exclus1ve was released by the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:58:13+00:00"
+ "updated": "2026-12-24T04:59:57+00:00"
 }
