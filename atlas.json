@@ -521,7 +521,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -545,13 +545,6 @@
      "role": "HC",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "AC",
-     "display": "Drd1",
-     "discord": "PEPPER CLAUSE"
     },
     {
      "name": "Deadgoofys9",
@@ -2005,6 +1998,11 @@
    "discord": "durpioo"
   },
   {
+   "name": "Idotsfrl",
+   "display": "Drd1",
+   "discord": "PEPPER CLAUSE"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2467,6 +2465,13 @@
  ],
  "news": [
   {
+   "ts": 1798154202,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Idotsfrl · Kansas City Chiefs",
+   "body": "Idotsfrl was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1798153964,
    "date": "Dec 24",
    "type": "Suspension",
@@ -2878,16 +2883,9 @@
    "type": "Release",
    "title": "Release: remindmeofthelies · Washington Commanders",
    "body": "remindmeofthelies was released by the Washington Commanders."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: bdot clapped · Washington Commanders",
-   "body": "bdot clapped (survivedworldwar1) was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:15:32+00:00"
+ "updated": "2026-12-24T23:17:32+00:00"
 }
