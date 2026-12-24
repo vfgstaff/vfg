@@ -250,7 +250,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "khan",
      "discord": "khan"
-    },
-    {
-     "name": "starr_reaI",
-     "user": "",
-     "role": "",
-     "display": "star",
-     "discord": "star"
     },
     {
      "name": "BigGbossMoney543",
@@ -2222,6 +2215,11 @@
    "discord": "vortex"
   },
   {
+   "name": "starr_reaI",
+   "display": "star",
+   "discord": "star"
+  },
+  {
    "name": "steakwadalt131",
    "display": "steakwadalt131",
    "discord": "Alexander5236"
@@ -2428,6 +2426,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798124352,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: starr_reaI · Buffalo Bills",
+   "body": "starr_reaI was released by the Buffalo Bills."
+  },
   {
    "ts": 1798122971,
    "date": "Dec 24",
@@ -2840,16 +2845,9 @@
    "type": "Suspension",
    "title": "Suspension: Colipba_ph",
    "body": "Colipba_ph was suspended indefinitely."
-  },
-  {
-   "ts": 1798083763,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: Idotsfrl · Kansas City Chiefs",
-   "body": "Idotsfrl was named Assistant Coach of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T14:49:32+00:00"
+ "updated": "2026-12-24T14:59:31+00:00"
 }
