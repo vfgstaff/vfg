@@ -667,7 +667,7 @@
    "owner": "Colipba_ph",
    "user": "",
    "roster": 10,
-   "w": 1,
+   "w": 2,
    "l": 1,
    "players": [
     {
@@ -795,7 +795,7 @@
    "user": "",
    "roster": 12,
    "w": 3,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "flooduh",
@@ -1238,8 +1238,8 @@
    "date": "Dec 23 · 8:00 PM CT",
    "away": "New Orleans Saints",
    "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
+   "as": 30,
+   "hs": 45
   },
   {
    "id": 32,
@@ -2331,6 +2331,27 @@
  ],
  "news": [
   {
+   "ts": 1798082619,
+   "date": "Dec 23",
+   "type": "Final",
+   "title": "Final: New Orleans Saints 30-45 Los Angeles Rams",
+   "body": "Week 3. The Los Angeles Rams win."
+  },
+  {
+   "ts": 1798082562,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Mochi_isback1 · Buffalo Bills",
+   "body": "Mochi_isback1 was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1798082525,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Mochi_isback1 · Buffalo Bills",
+   "body": "Mochi_isback1 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798082322,
    "date": "Dec 23",
    "type": "Signing",
@@ -2674,13 +2695,6 @@
    "body": "Wifebxater signed with the New Orleans Saints."
   },
   {
-   "ts": 1798064425,
-   "date": "Dec 23",
-   "type": "Gametime",
-   "title": "Gametime: New Orleans Saints vs Los Angeles Rams",
-   "body": "Week 3 kicks off Dec 23 · 8:00 PM CT."
-  },
-  {
    "ts": 1798063253,
    "date": "Dec 23",
    "type": "Signing",
@@ -2735,20 +2749,6 @@
    "type": "Signing",
    "title": "Signing: LightworkLaxo · Chicago Bears",
    "body": "LightworkLaxo signed with the Chicago Bears."
-  },
-  {
-   "ts": 1798058517,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Seattle Seahawks claimed",
-   "body": "Wokngjns is the new Franchise Owner of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798056109,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: AGB_tfue · Baltimore Ravens",
-   "body": "AGB_tfue was named Assistant Coach of the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -2757,5 +2757,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:19:39+00:00"
+ "updated": "2026-12-24T03:23:39+00:00"
 }
