@@ -891,7 +891,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 2,
    "players": [
@@ -901,6 +901,13 @@
      "role": "FO",
      "display": "vrsz",
      "discord": "winter"
+    },
+    {
+     "name": "theflash98726",
+     "user": "",
+     "role": "",
+     "display": "Obamasupersayin",
+     "discord": "System❤️❤️"
     }
    ]
   },
@@ -909,7 +916,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -954,13 +961,6 @@
      "role": "",
      "display": "Hcg_ilied",
      "discord": "Coach PP"
-    },
-    {
-     "name": "cheese_idk2",
-     "user": "",
-     "role": "",
-     "display": "cheese_idk2",
-     "discord": "Țöć"
     },
     {
      "name": "behfsnvh",
@@ -1859,6 +1859,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "cheese_idk2",
+   "display": "cheese_idk2",
+   "discord": "Țöć"
+  },
+  {
    "name": "Colipba_ph",
    "display": "Colipba_ph",
    "discord": "Tappz"
@@ -2324,11 +2329,6 @@
    "discord": "you jackin me rn?"
   },
   {
-   "name": "theflash98726",
-   "display": "Obamasupersayin",
-   "discord": "System❤️❤️"
-  },
-  {
    "name": "TheMeg6000",
    "display": "Goff",
    "discord": "Goff"
@@ -2465,6 +2465,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798150649,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: cheese_idk2 · Seattle Seahawks",
+   "body": "cheese_idk2 demanded out of the Seattle Seahawks."
+  },
+  {
+   "ts": 1798150544,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: theflash98726 · Pittsburgh Steelers",
+   "body": "theflash98726 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798149352,
    "date": "Dec 24",
@@ -2870,23 +2884,9 @@
    "type": "Signing",
    "title": "Signing: bloodbathraekwon · Seattle Seahawks",
    "body": "bloodbathraekwon signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798127191,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Stealabrainrot57528 · Seattle Seahawks",
-   "body": "Stealabrainrot57528 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798126947,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Kingsteph97 · Buffalo Bills",
-   "body": "Kingsteph97 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T21:57:32+00:00"
+ "updated": "2026-12-24T22:17:32+00:00"
 }
