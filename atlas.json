@@ -343,18 +343,18 @@
      "discord": "tank"
     },
     {
+     "name": "wewefr099",
+     "user": "",
+     "role": "GM",
+     "display": "wewe",
+     "discord": "wewe"
+    },
+    {
      "name": "Travishunter_15",
      "user": "",
      "role": "HC",
      "display": "Kam_100",
      "discord": "Kam"
-    },
-    {
-     "name": "wewefr099",
-     "user": "",
-     "role": "",
-     "display": "wewe",
-     "discord": "wewe"
     },
     {
      "name": "R3L1VIN",
@@ -2434,6 +2434,13 @@
  ],
  "news": [
   {
+   "ts": 1798122971,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: wewefr099 · Cleveland Browns",
+   "body": "wewefr099 was named General Manager of the Cleveland Browns."
+  },
+  {
    "ts": 1798121466,
    "date": "Dec 24",
    "type": "Signing",
@@ -2845,16 +2852,9 @@
    "type": "Promotion",
    "title": "Promotion: Idotsfrl · Kansas City Chiefs",
    "body": "Idotsfrl was named Assistant Coach of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798083665,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: MundoAlex08 · Buffalo Bills",
-   "body": "MundoAlex08 demanded out of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T14:21:32+00:00"
+ "updated": "2026-12-24T14:37:32+00:00"
 }
