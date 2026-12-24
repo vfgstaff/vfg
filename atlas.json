@@ -546,7 +546,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -556,13 +556,6 @@
      "role": "FO",
      "display": "justleavegng",
      "discord": "tape"
-    },
-    {
-     "name": "retired_dimes",
-     "user": "",
-     "role": "GM",
-     "display": "Blizzxrd",
-     "discord": "Blizzxrd"
     },
     {
      "name": "gnoobers",
@@ -2070,6 +2063,11 @@
    "discord": "buzzball"
   },
   {
+   "name": "retired_dimes",
+   "display": "Blizzxrd",
+   "discord": "Blizzxrd"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2321,6 +2319,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798077092,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: retired_dimes · Detroit Lions",
+   "body": "retired_dimes demanded out of the Detroit Lions."
+  },
   {
    "ts": 1798076899,
    "date": "Dec 23",
@@ -2733,13 +2738,6 @@
    "type": "Release",
    "title": "Release: BigGbossMoney543 · Buffalo Bills",
    "body": "BigGbossMoney543 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798036486,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: CryingPlxsma · Buffalo Bills",
-   "body": "CryingPlxsma signed with the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2748,5 +2746,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:49:39+00:00"
+ "updated": "2026-12-24T01:51:39+00:00"
 }
