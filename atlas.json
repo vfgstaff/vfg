@@ -1667,11 +1667,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "6044gzX0",
-   "display": "Kryptic",
-   "discord": "⟣"
-  },
-  {
    "name": "6eekerr",
    "display": "6eekerr",
    "discord": "6eeker"
@@ -1845,6 +1840,11 @@
    "name": "ComplicatedTana",
    "display": "zurked",
    "discord": "z"
+  },
+  {
+   "name": "CrxtedSoulz",
+   "display": "SoulzCZ",
+   "discord": "⟣"
   },
   {
    "name": "D1G4TALS",
@@ -2876,5 +2876,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T20:29:32+00:00"
+ "updated": "2026-12-24T20:31:32+00:00"
 }
