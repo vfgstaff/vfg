@@ -264,7 +264,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 4,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -281,13 +281,6 @@
      "role": "GM",
      "display": "wewe",
      "discord": "wewe"
-    },
-    {
-     "name": "Travishunter_15",
-     "user": "",
-     "role": "HC",
-     "display": "Kam_100",
-     "discord": "Kam"
     },
     {
      "name": "R3L1VIN",
@@ -588,7 +581,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 1,
    "players": [
@@ -633,6 +626,13 @@
      "role": "",
      "display": "Wes56653",
      "discord": "westhefootballguy"
+    },
+    {
+     "name": "Ttrrredfdrrrrr",
+     "user": "",
+     "role": "",
+     "display": "ilyy_hinaaa",
+     "discord": "Octanzy"
     }
    ]
   },
@@ -2290,14 +2290,14 @@
    "discord": "Juice"
   },
   {
+   "name": "Travishunter_15",
+   "display": "Kam_100",
+   "discord": "Kam"
+  },
+  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
-  },
-  {
-   "name": "Ttrrredfdrrrrr",
-   "display": "ilyy_hinaaa",
-   "discord": "Octanzy"
   },
   {
    "name": "twentyfourdreams",
@@ -2391,6 +2391,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798136970,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Ttrrredfdrrrrr · Minnesota Vikings",
+   "body": "Ttrrredfdrrrrr signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798136966,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: Travishunter_15 · Cleveland Browns",
+   "body": "Travishunter_15 demanded out of the Cleveland Browns."
+  },
   {
    "ts": 1798135455,
    "date": "Dec 24",
@@ -2796,23 +2810,9 @@
    "type": "Franchise",
    "title": "Los Angeles Rams disbanded",
    "body": "The Los Angeles Rams franchise was disbanded."
-  },
-  {
-   "ts": 1798087977,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: xXGamingwitAustinXx · Jacksonville Jaguars",
-   "body": "xXGamingwitAustinXx signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798087908,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: xXGamingwitAustinXx · Los Angeles Rams",
-   "body": "xXGamingwitAustinXx demanded out of the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:05:32+00:00"
+ "updated": "2026-12-24T18:29:31+00:00"
 }
