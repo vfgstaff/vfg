@@ -250,7 +250,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -330,6 +330,13 @@
      "role": "",
      "display": "skylerzine",
      "discord": "Skylerzine"
+    },
+    {
+     "name": "retired_dimes",
+     "user": "",
+     "role": "",
+     "display": "Blizzxrd",
+     "discord": "Blizzxrd"
     }
    ]
   },
@@ -2063,11 +2070,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "retired_dimes",
-   "display": "Blizzxrd",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2319,6 +2321,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798077253,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: retired_dimes · Buffalo Bills",
+   "body": "retired_dimes signed with the Buffalo Bills."
+  },
   {
    "ts": 1798077092,
    "date": "Dec 23",
@@ -2731,13 +2740,6 @@
    "type": "Suspension",
    "title": "Suspension: tiffanyvq",
    "body": "tiffanyvq was suspended indefinitely."
-  },
-  {
-   "ts": 1798040250,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: BigGbossMoney543 · Buffalo Bills",
-   "body": "BigGbossMoney543 was released by the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2746,5 +2748,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:51:39+00:00"
+ "updated": "2026-12-24T01:55:39+00:00"
 }
