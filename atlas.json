@@ -459,7 +459,7 @@
    "owner": "VFGSUPERBOWL",
    "user": "",
    "roster": 12,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -817,7 +817,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -841,6 +841,13 @@
      "role": "",
      "display": "Stephan",
      "discord": "Can’t m1ss3"
+    },
+    {
+     "name": "camcamware14",
+     "user": "",
+     "role": "",
+     "display": "Camcam",
+     "discord": "Camcam 3.0"
     }
    ]
   },
@@ -1251,8 +1258,8 @@
    "date": "By Dec 25",
    "away": "Washington Commanders",
    "home": "Denver Broncos",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 96,
@@ -1731,11 +1738,6 @@
    "name": "BXRIBE123",
    "display": "神を信じなさい",
    "discord": "woaisland"
-  },
-  {
-   "name": "camcamware14",
-   "display": "Camcam",
-   "discord": "Camcam 3.0"
   },
   {
    "name": "Canadapower8",
@@ -2320,6 +2322,20 @@
  ],
  "news": [
   {
+   "ts": 1798075779,
+   "date": "Dec 23",
+   "type": "Final",
+   "title": "Final: Washington Commanders 0-1 Denver Broncos",
+   "body": "Week 3. The Denver Broncos win."
+  },
+  {
+   "ts": 1798075666,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: camcamware14 · Minnesota Vikings",
+   "body": "camcamware14 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798075539,
    "date": "Dec 23",
    "type": "Final",
@@ -2724,20 +2740,6 @@
    "type": "Final",
    "title": "Final: Dallas Cowboys 0-1 Arizona Cardinals",
    "body": "Week 3. The Arizona Cardinals win."
-  },
-  {
-   "ts": 1798009772,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: 2222222222222222223s · Dallas Cowboys",
-   "body": "2222222222222222223s was released by the Dallas Cowboys."
-  },
-  {
-   "ts": 1798009772,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Dallas Cowboys disbanded",
-   "body": "The Dallas Cowboys franchise was disbanded."
   }
  ],
  "stream": {
@@ -2746,5 +2748,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:25:40+00:00"
+ "updated": "2026-12-24T01:29:39+00:00"
 }
