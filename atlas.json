@@ -532,7 +532,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 3,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -556,6 +556,20 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "Butterkup"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": "",
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -1654,11 +1668,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BibiYahu271thousand",
-   "display": "BibiYahu271thousand",
-   "discord": "Big NM"
-  },
-  {
    "name": "bloodbathraekwon",
    "display": "bloodbathraekwon",
    "discord": "bam"
@@ -1707,11 +1716,6 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
-  },
-  {
-   "name": "cja_u",
-   "display": "cehant",
-   "discord": "lord"
   },
   {
    "name": "D1G4TALS",
@@ -2326,6 +2330,20 @@
  ],
  "news": [
   {
+   "ts": 1798085319,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: cja_u · Jacksonville Jaguars",
+   "body": "cja_u signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798085288,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: BibiYahu271thousand · Jacksonville Jaguars",
+   "body": "BibiYahu271thousand signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798085257,
    "date": "Dec 23",
    "type": "Signing",
@@ -2730,20 +2748,6 @@
    "type": "Release",
    "title": "Release: LightworkLaxo · Chicago Bears",
    "body": "LightworkLaxo was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798072319,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: starr_reaI · Buffalo Bills",
-   "body": "starr_reaI signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798072242,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: king2exclus1ve · Chicago Bears",
-   "body": "king2exclus1ve signed with the Chicago Bears."
   }
  ],
  "stream": {
@@ -2752,5 +2756,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T04:07:39+00:00"
+ "updated": "2026-12-24T04:09:39+00:00"
 }
