@@ -903,24 +903,6 @@
      "discord": "Juju"
     }
    ]
-  },
-  {
-   "name": "Tennessee Titans",
-   "color": "#4B92DB",
-   "owner": "KBKICK12",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "KBKICK12",
-     "user": "",
-     "role": "FO",
-     "display": "West",
-     "discord": "MNS_WESTERN"
-    }
-   ]
   }
  ],
  "games": [
@@ -1986,6 +1968,11 @@
    "discord": "kay 🖤"
   },
   {
+   "name": "KBKICK12",
+   "display": "West",
+   "discord": "MNS_WESTERN"
+  },
+  {
    "name": "kconight1",
    "display": "Sin",
    "discord": "TIMBIT"
@@ -2433,6 +2420,13 @@
  ],
  "news": [
   {
+   "ts": 1798088880,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Tennessee Titans disbanded",
+   "body": "The Tennessee Titans franchise was disbanded."
+  },
+  {
    "ts": 1798088504,
    "date": "Dec 23",
    "type": "Demand",
@@ -2844,16 +2838,9 @@
    "type": "Promotion",
    "title": "Promotion: cja_u · Cincinnati Bengals",
    "body": "cja_u was named General Manager of the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798077852,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: king2exclus1ve · New Orleans Saints",
-   "body": "king2exclus1ve signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:07:31+00:00"
+ "updated": "2026-12-24T05:08:03+00:00"
 }
