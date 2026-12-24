@@ -708,7 +708,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 1,
    "players": [
@@ -753,13 +753,6 @@
      "role": "",
      "display": "loCK",
      "discord": "l0ck"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
     },
     {
      "name": "Tayyy0009",
@@ -883,6 +876,24 @@
      "role": "",
      "display": "wisn",
      "discord": "rahbizzy"
+    }
+   ]
+  },
+  {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "l24h",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 2,
+   "players": [
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "FO",
+     "display": "vrsz",
+     "discord": "winter"
     }
    ]
   },
@@ -1864,6 +1875,11 @@
    "discord": "doubled"
   },
   {
+   "name": "destrxyrxd",
+   "display": "Jay",
+   "discord": "desty"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -2451,6 +2467,13 @@
  ],
  "news": [
   {
+   "ts": 1798142771,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: destrxyrxd · New Orleans Saints",
+   "body": "destrxyrxd demanded out of the New Orleans Saints."
+  },
+  {
    "ts": 1798142611,
    "date": "Dec 24",
    "type": "Gametime",
@@ -2862,16 +2885,9 @@
    "type": "Signing",
    "title": "Signing: Shinybacon07907 · Jacksonville Jaguars",
    "body": "Shinybacon07907 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798097468,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: cangruadkaiTik · Buffalo Bills",
-   "body": "cangruadkaiTik signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T20:03:31+00:00"
+ "updated": "2026-12-24T20:07:32+00:00"
 }
