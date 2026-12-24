@@ -831,7 +831,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -883,6 +883,13 @@
      "role": "",
      "display": "cheese_idk2",
      "discord": "Țöć"
+    },
+    {
+     "name": "behfsnvh",
+     "user": "",
+     "role": "",
+     "display": "GTR_Hayden",
+     "discord": "GTR_Hayden"
     }
    ]
   }
@@ -1695,11 +1702,6 @@
    "discord": "⃟"
   },
   {
-   "name": "behfsnvh",
-   "display": "GTR_Hayden",
-   "discord": "GTR_Hayden"
-  },
-  {
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
@@ -2392,6 +2394,13 @@
  ],
  "news": [
   {
+   "ts": 1798137530,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: behfsnvh · Seattle Seahawks",
+   "body": "behfsnvh signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798136970,
    "date": "Dec 24",
    "type": "Signing",
@@ -2803,16 +2812,9 @@
    "type": "Release",
    "title": "Release: ToxicJuice576 · Los Angeles Rams",
    "body": "ToxicJuice576 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798088379,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Los Angeles Rams disbanded",
-   "body": "The Los Angeles Rams franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:29:31+00:00"
+ "updated": "2026-12-24T18:39:31+00:00"
 }
