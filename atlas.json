@@ -905,7 +905,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -978,6 +978,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "Travishunter_15",
+     "user": "",
+     "role": "",
+     "display": "Kam_100",
+     "discord": "Kam"
     }
    ]
   }
@@ -2370,11 +2377,6 @@
    "discord": "Juice"
   },
   {
-   "name": "Travishunter_15",
-   "display": "Kam_100",
-   "discord": "Kam"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2461,6 +2463,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798155493,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Travishunter_15 · Seattle Seahawks",
+   "body": "Travishunter_15 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798154620,
    "date": "Dec 24",
@@ -2873,16 +2882,9 @@
    "type": "Release",
    "title": "Release: Trappeezy · Jacksonville Jaguars",
    "body": "Trappeezy was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Smarter Than Smart. · Washington Commanders",
-   "body": "Smarter Than Smart. (383838383838383838) was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:33:31+00:00"
+ "updated": "2026-12-24T23:39:32+00:00"
 }
