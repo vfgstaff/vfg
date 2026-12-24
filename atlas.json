@@ -553,6 +553,24 @@
    ]
   },
   {
+   "name": "Jacksonville Jaguars",
+   "color": "#006778",
+   "owner": "Thizzboy9",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "Thizzboy9",
+     "user": "",
+     "role": "FO",
+     "display": "a_Irongod",
+     "discord": "Thizzinfu"
+    }
+   ]
+  },
+  {
    "name": "Kansas City Chiefs",
    "color": "#E31837",
    "owner": "master_workerback",
@@ -1784,11 +1802,6 @@
    "discord": "f"
   },
   {
-   "name": "Fakrfriend",
-   "display": "Fakrfriend",
-   "discord": "harper a bitch"
-  },
-  {
    "name": "flfw",
    "display": "flfw",
    "discord": "jaydenthebest"
@@ -2199,11 +2212,6 @@
    "discord": "Jjjhhjhhnnnnn"
   },
   {
-   "name": "Thizzboy9",
-   "display": "a_Irongod",
-   "discord": "Thizzinfu"
-  },
-  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
@@ -2330,6 +2338,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798084775,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Jacksonville Jaguars claimed",
+   "body": "Thizzboy9 is the new Franchise Owner of the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798084774,
+   "date": "Dec 23",
+   "type": "Suspension",
+   "title": "Suspension: Colipba_ph",
+   "body": "Colipba_ph was suspended indefinitely."
+  },
   {
    "ts": 1798084621,
    "date": "Dec 23",
@@ -2735,20 +2757,6 @@
    "type": "Signing",
    "title": "Signing: BigGbossMoney543 · Seattle Seahawks",
    "body": "BigGbossMoney543 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798065805,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: GwappyBoy · Baltimore Ravens",
-   "body": "GwappyBoy signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1798065676,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: V1vuk · Baltimore Ravens",
-   "body": "V1vuk signed with the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -2757,5 +2765,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:57:39+00:00"
+ "updated": "2026-12-24T03:59:39+00:00"
 }
