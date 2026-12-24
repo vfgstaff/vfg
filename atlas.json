@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -255,11 +255,11 @@
      "discord": "Slime"
     },
     {
-     "name": "Trappeezy",
+     "name": "Jjettas374",
      "user": "",
      "role": "HC",
-     "display": "calculatedshotss",
-     "discord": "Butterkup"
+     "display": "F4te_jjettas",
+     "discord": "Jms Drxco"
     },
     {
      "name": "JWiLLthegamer",
@@ -274,13 +274,6 @@
      "role": "",
      "display": "ArtfulCape4015",
      "discord": "Arthur"
-    },
-    {
-     "name": "Jjettas374",
-     "user": "",
-     "role": "",
-     "display": "F4te_jjettas",
-     "discord": "Jms Drxco"
     },
     {
      "name": "yahir01289",
@@ -2226,6 +2219,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "Butterkup"
+  },
+  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2332,6 +2330,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798084621,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: Jjettas374 · Buffalo Bills",
+   "body": "Jjettas374 was named Head Coach of the Buffalo Bills."
+  },
+  {
+   "ts": 1798084544,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Trappeezy · Buffalo Bills",
+   "body": "Trappeezy was released by the Buffalo Bills."
+  },
   {
    "ts": 1798084269,
    "date": "Dec 23",
@@ -2737,20 +2749,6 @@
    "type": "Signing",
    "title": "Signing: V1vuk · Baltimore Ravens",
    "body": "V1vuk signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1798064982,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: ritz4648 · Baltimore Ravens",
-   "body": "ritz4648 signed with the Baltimore Ravens."
-  },
-  {
-   "ts": 1798064738,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · New Orleans Saints",
-   "body": "Wifebxater signed with the New Orleans Saints."
   }
  ],
  "stream": {
@@ -2759,5 +2757,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:51:39+00:00"
+ "updated": "2026-12-24T03:57:39+00:00"
 }
