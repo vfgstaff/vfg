@@ -641,7 +641,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -714,13 +714,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
     },
     {
      "name": "reekz",
@@ -1982,6 +1975,11 @@
    "discord": "! Tec"
   },
   {
+   "name": "king2exclus1ve",
+   "display": "king2exclus1ve",
+   "discord": "King2exclusive"
+  },
+  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -2394,6 +2392,13 @@
  ],
  "news": [
   {
+   "ts": 1798137807,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: king2exclus1ve · New Orleans Saints",
+   "body": "king2exclus1ve demanded out of the New Orleans Saints."
+  },
+  {
    "ts": 1798137530,
    "date": "Dec 24",
    "type": "Signing",
@@ -2805,16 +2810,9 @@
    "type": "Release",
    "title": "Release: kconight1 · Los Angeles Rams",
    "body": "kconight1 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798088379,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: ToxicJuice576 · Los Angeles Rams",
-   "body": "ToxicJuice576 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:39:31+00:00"
+ "updated": "2026-12-24T18:43:31+00:00"
 }
