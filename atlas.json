@@ -96,7 +96,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 8,
-   "w": 2,
+   "w": 3,
    "l": 0,
    "players": [
     {
@@ -164,7 +164,7 @@
    "user": "",
    "roster": 11,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "litdentherealone",
@@ -1377,8 +1377,8 @@
    "date": "By Dec 25",
    "away": "Baltimore Ravens",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 32,
+   "hs": 72
   },
   {
    "id": 103,
@@ -2320,6 +2320,13 @@
  ],
  "news": [
   {
+   "ts": 1798075539,
+   "date": "Dec 23",
+   "type": "Final",
+   "title": "Final: Baltimore Ravens 32-72 Atlanta Falcons",
+   "body": "Week 4. The Atlanta Falcons win."
+  },
+  {
    "ts": 1798075240,
    "date": "Dec 23",
    "type": "Release",
@@ -2731,13 +2738,6 @@
    "type": "Franchise",
    "title": "Dallas Cowboys disbanded",
    "body": "The Dallas Cowboys franchise was disbanded."
-  },
-  {
-   "ts": 1798005719,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: RASHEED2880 · Detroit Lions",
-   "body": "RASHEED2880 signed with the Detroit Lions."
   }
  ],
  "stream": {
@@ -2746,5 +2746,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:21:40+00:00"
+ "updated": "2026-12-24T01:25:40+00:00"
 }
