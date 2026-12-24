@@ -2751,7 +2751,11 @@
    "body": "jakethesavage_agent was named General Manager of the Buffalo Bills."
   }
  ],
- "stream": null,
+ "stream": {
+  "url": "https://www.twitch.tv/vfgstaff",
+  "title": "vfgstaff - Live on Twitch",
+  "at": 1798072850
+ },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T00:33:39+00:00"
+ "updated": "2026-12-24T00:41:39+00:00"
 }
