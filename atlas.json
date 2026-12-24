@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 0,
    "players": [
@@ -119,13 +119,6 @@
      "role": "GM",
      "display": "NOVA",
      "discord": "ᴰᶻ"
-    },
-    {
-     "name": "FaKeZ",
-     "user": "",
-     "role": "",
-     "display": "FaKeZ",
-     "discord": "fakez"
     },
     {
      "name": "cuzofzeik",
@@ -546,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -598,6 +591,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "",
+     "display": "FaKeZ",
+     "discord": "fakez"
     }
    ]
   },
@@ -2336,6 +2336,20 @@
  ],
  "news": [
   {
+   "ts": 1798086233,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: FaKeZ · Jacksonville Jaguars",
+   "body": "FaKeZ signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798086201,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: FaKeZ · Atlanta Falcons",
+   "body": "FaKeZ demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1798086024,
    "date": "Dec 23",
    "type": "Suspension",
@@ -2740,20 +2754,6 @@
    "type": "Final",
    "title": "Final: Washington Commanders 0-1 Denver Broncos",
    "body": "Week 3. The Denver Broncos win."
-  },
-  {
-   "ts": 1798075666,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: camcamware14 · Minnesota Vikings",
-   "body": "camcamware14 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798075539,
-   "date": "Dec 23",
-   "type": "Final",
-   "title": "Final: Baltimore Ravens 32-72 Atlanta Falcons",
-   "body": "Week 4. The Atlanta Falcons win."
   }
  ],
  "stream": {
@@ -2762,5 +2762,5 @@
   "at": 1798072850
  },
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:22:13+00:00"
+ "updated": "2026-12-24T04:24:13+00:00"
 }
