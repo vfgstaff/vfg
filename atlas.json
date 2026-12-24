@@ -1351,7 +1351,7 @@
   {
    "id": 123,
    "week": 5,
-   "date": "By Dec 27",
+   "date": "Dec 26 · 6:00 PM CT",
    "away": "Minnesota Vikings",
    "home": "Detroit Lions",
    "as": "",
@@ -2377,6 +2377,13 @@
  ],
  "news": [
   {
+   "ts": 1798131811,
+   "date": "Dec 24",
+   "type": "Gametime",
+   "title": "Gametime: Minnesota Vikings vs Detroit Lions",
+   "body": "Week 5 kicks off Dec 26 · 6:00 PM CT."
+  },
+  {
    "ts": 1798131316,
    "date": "Dec 24",
    "type": "Release",
@@ -2788,16 +2795,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Jacksonville Jaguars",
    "body": "850hitem signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798085883,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Atlanta Falcons",
-   "body": "benmosetablet signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:55:32+00:00"
+ "updated": "2026-12-24T17:03:32+00:00"
 }
