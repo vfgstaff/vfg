@@ -512,13 +512,6 @@
      "discord": "Darnell"
     },
     {
-     "name": "BepdidntTan",
-     "user": "",
-     "role": "",
-     "display": "crud",
-     "discord": "^"
-    },
-    {
      "name": "xXGamingwitAustinXx",
      "user": "",
      "role": "",
@@ -545,6 +538,13 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "🎄Butterkup 🎄"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -1694,11 +1694,6 @@
    "discord": "adyy"
   },
   {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
-  },
-  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -1772,6 +1767,11 @@
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
+  },
+  {
+   "name": "BepdidntTan",
+   "display": "crud",
+   "discord": "^"
   },
   {
    "name": "Bfowhatbru",
@@ -2446,6 +2446,20 @@
  ],
  "news": [
   {
+   "ts": 1798146511,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · Jacksonville Jaguars",
+   "body": "Ahmed_Alt17 signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798146494,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: BepdidntTan · Jacksonville Jaguars",
+   "body": "BepdidntTan was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798144331,
    "date": "Dec 24",
    "type": "Promotion",
@@ -2850,23 +2864,9 @@
    "type": "Demand",
    "title": "Demand: Kingsteph97 · Minnesota Vikings",
    "body": "Kingsteph97 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798126095,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: bloodbathraekwon · Jacksonville Jaguars",
-   "body": "bloodbathraekwon was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798125147,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · Buffalo Bills",
-   "body": "joeycolkid27 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T20:37:32+00:00"
+ "updated": "2026-12-24T21:09:32+00:00"
 }
