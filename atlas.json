@@ -458,7 +458,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -538,6 +538,13 @@
      "role": "",
      "display": "Mochi",
      "discord": "Tobin"
+    },
+    {
+     "name": "Shinybacon07907",
+     "user": "",
+     "role": "",
+     "display": "Epicly",
+     "discord": "90cent"
     }
    ]
   },
@@ -2178,11 +2185,6 @@
    "discord": "seek"
   },
   {
-   "name": "Shinybacon07907",
-   "display": "Epicly",
-   "discord": "90cent"
-  },
-  {
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
@@ -2419,6 +2421,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798110961,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Shinybacon07907 · Jacksonville Jaguars",
+   "body": "Shinybacon07907 signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798097468,
    "date": "Dec 24",
@@ -2831,16 +2840,9 @@
    "type": "Demand",
    "title": "Demand: retired_dimes · Buffalo Bills",
    "body": "retired_dimes demanded out of the Buffalo Bills."
-  },
-  {
-   "ts": 1798082630,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: MundoAlex08 · Buffalo Bills",
-   "body": "MundoAlex08 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T10:59:31+00:00"
+ "updated": "2026-12-24T11:17:32+00:00"
 }
