@@ -334,24 +334,6 @@
    ]
   },
   {
-   "name": "Chicago Bears",
-   "color": "#C83803",
-   "owner": "MundoAlex08",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 3,
-   "players": [
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "FO",
-     "display": "Breezy",
-     "discord": "DeezyBreezyStillBrazy"
-    }
-   ]
-  },
-  {
    "name": "Cincinnati Bengals",
    "color": "#FB4F14",
    "owner": "850hitem",
@@ -1989,6 +1971,11 @@
    "discord": "younghoekoolover"
   },
   {
+   "name": "MundoAlex08",
+   "display": "Breezy",
+   "discord": "DeezyBreezyStillBrazy"
+  },
+  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -2330,6 +2317,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798081768,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Chicago Bears disbanded",
+   "body": "The Chicago Bears franchise was disbanded."
+  },
   {
    "ts": 1798081146,
    "date": "Dec 23",
@@ -2742,13 +2736,6 @@
    "type": "Release",
    "title": "Release: ritz4648 · Buffalo Bills",
    "body": "ritz4648 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798049439,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: ritz4648 · Buffalo Bills",
-   "body": "ritz4648 signed with the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2757,5 +2744,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:03:39+00:00"
+ "updated": "2026-12-24T03:09:31+00:00"
 }
