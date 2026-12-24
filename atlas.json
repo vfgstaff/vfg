@@ -451,7 +451,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -461,6 +461,13 @@
      "role": "FO",
      "display": "justleavegng",
      "discord": "tape"
+    },
+    {
+     "name": "retired_dimes",
+     "user": "",
+     "role": "GM",
+     "display": "Blizzxrd",
+     "discord": "Blizzxrd"
     },
     {
      "name": "gnoobers",
@@ -2150,11 +2157,6 @@
    "discord": "buzzball"
   },
   {
-   "name": "retired_dimes",
-   "display": "Blizzxrd",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2426,6 +2428,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798089503,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: retired_dimes · Detroit Lions",
+   "body": "retired_dimes was named General Manager of the Detroit Lions."
+  },
+  {
+   "ts": 1798089481,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: retired_dimes · Detroit Lions",
+   "body": "retired_dimes signed with the Detroit Lions."
+  },
   {
    "ts": 1798089410,
    "date": "Dec 23",
@@ -2831,23 +2847,9 @@
    "type": "Franchise",
    "title": "Chicago Bears disbanded",
    "body": "The Chicago Bears franchise was disbanded."
-  },
-  {
-   "ts": 1798081146,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Reallybra8den · Buffalo Bills",
-   "body": "Reallybra8den signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798081042,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: skyler75864 · Buffalo Bills",
-   "body": "skyler75864 was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:17:31+00:00"
+ "updated": "2026-12-24T05:19:31+00:00"
 }
