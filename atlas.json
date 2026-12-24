@@ -884,7 +884,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -901,6 +901,13 @@
      "role": "GM",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
+    },
+    {
+     "name": "CrxtedSoulz",
+     "user": "",
+     "role": "HC",
+     "display": "SoulzCZ",
+     "discord": "⟣"
     },
     {
      "name": "Stealabrainrot57528",
@@ -1842,11 +1849,6 @@
    "discord": "z"
   },
   {
-   "name": "CrxtedSoulz",
-   "display": "SoulzCZ",
-   "discord": "⟣"
-  },
-  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2454,6 +2456,20 @@
  ],
  "news": [
   {
+   "ts": 1798144331,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: CrxtedSoulz · Seattle Seahawks",
+   "body": "CrxtedSoulz was named Head Coach of the Seattle Seahawks."
+  },
+  {
+   "ts": 1798144293,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: CrxtedSoulz · Seattle Seahawks",
+   "body": "CrxtedSoulz signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798143019,
    "date": "Dec 24",
    "type": "Release",
@@ -2858,23 +2874,9 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · Buffalo Bills",
    "body": "joeycolkid27 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798124352,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: starr_reaI · Buffalo Bills",
-   "body": "starr_reaI was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798122971,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: wewefr099 · Cleveland Browns",
-   "body": "wewefr099 was named General Manager of the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T20:31:32+00:00"
+ "updated": "2026-12-24T20:33:31+00:00"
 }
