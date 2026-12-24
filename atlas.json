@@ -683,7 +683,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 3,
    "l": 1,
    "players": [
@@ -693,13 +693,6 @@
      "role": "FO",
      "display": "will",
      "discord": "flood"
-    },
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "GM",
-     "display": "thugfcts",
-     "discord": "Nicky"
     },
     {
      "name": "Txulps",
@@ -2455,6 +2448,13 @@
  ],
  "news": [
   {
+   "ts": 1798156770,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: thugfcts · New Orleans Saints",
+   "body": "thugfcts demanded out of the New Orleans Saints."
+  },
+  {
    "ts": 1798155493,
    "date": "Dec 24",
    "type": "Signing",
@@ -2866,16 +2866,9 @@
    "type": "Gametime",
    "title": "Gametime: Minnesota Vikings vs Detroit Lions",
    "body": "Week 5 kicks off Dec 26 · 6:00 PM CT."
-  },
-  {
-   "ts": 1798131316,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Trappeezy · Jacksonville Jaguars",
-   "body": "Trappeezy was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:43:32+00:00"
+ "updated": "2026-12-24T23:59:32+00:00"
 }
