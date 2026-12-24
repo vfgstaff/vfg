@@ -539,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -612,6 +612,13 @@
      "role": "",
      "display": "crud",
      "discord": "^"
+    },
+    {
+     "name": "xXGamingwitAustinXx",
+     "user": "",
+     "role": "",
+     "display": "crallyyislive",
+     "discord": "twitch crallyy"
     }
    ]
   },
@@ -2303,11 +2310,6 @@
    "discord": "PUERKER"
   },
   {
-   "name": "xXGamingwitAustinXx",
-   "display": "crallyyislive",
-   "discord": "twitch crallyy"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2344,6 +2346,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798087977,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: xXGamingwitAustinXx · Jacksonville Jaguars",
+   "body": "xXGamingwitAustinXx signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798087908,
    "date": "Dec 23",
@@ -2756,16 +2765,9 @@
    "type": "Release",
    "title": "Release: king2exclus1ve · Chicago Bears",
    "body": "king2exclus1ve was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077615,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: reekz · Chicago Bears",
-   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
   }
  ],
  "stream": null,
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:52:15+00:00"
+ "updated": "2026-12-24T04:54:13+00:00"
 }
