@@ -789,7 +789,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -869,13 +869,6 @@
      "role": "",
      "display": "Void",
      "discord": "Val"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   },
@@ -2238,6 +2231,11 @@
    "discord": "Ruthless"
   },
   {
+   "name": "rxhlurx",
+   "display": "wisn",
+   "discord": "rahbizzy"
+  },
+  {
    "name": "rxsend",
    "display": "tay balla",
    "discord": "po up"
@@ -2479,6 +2477,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798151970,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: rxhlurx · New York Giants",
+   "body": "rxhlurx demanded out of the New York Giants."
+  },
   {
    "ts": 1798151829,
    "date": "Dec 24",
@@ -2891,16 +2896,9 @@
    "type": "Signing",
    "title": "Signing: Reallybra8den · Buffalo Bills",
    "body": "Reallybra8den signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798130145,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: evinbreak666 · Jacksonville Jaguars",
-   "body": "evinbreak666 signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:37:31+00:00"
+ "updated": "2026-12-24T22:39:32+00:00"
 }
