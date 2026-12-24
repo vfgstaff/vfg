@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "star",
      "discord": "star"
-    },
-    {
-     "name": "MundoAlex08",
-     "user": "",
-     "role": "",
-     "display": "Breezy",
-     "discord": "DeezyBreezyStillBrazy"
     }
    ]
   },
@@ -1962,6 +1955,11 @@
    "discord": "younghoekoolover"
   },
   {
+   "name": "MundoAlex08",
+   "display": "Breezy",
+   "discord": "DeezyBreezyStillBrazy"
+  },
+  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -2323,6 +2321,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798083665,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: MundoAlex08 · Buffalo Bills",
+   "body": "MundoAlex08 demanded out of the Buffalo Bills."
+  },
   {
    "ts": 1798083511,
    "date": "Dec 23",
@@ -2735,13 +2740,6 @@
    "type": "Demand",
    "title": "Demand: ritz4648 · Seattle Seahawks",
    "body": "ritz4648 demanded out of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798061879,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: yahir01289 · Buffalo Bills",
-   "body": "yahir01289 signed with the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2750,5 +2748,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:39:39+00:00"
+ "updated": "2026-12-24T03:41:39+00:00"
 }
