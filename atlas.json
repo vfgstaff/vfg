@@ -310,7 +310,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -334,13 +334,6 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
-    },
-    {
-     "name": "darksykes4738",
-     "user": "",
-     "role": "",
-     "display": "Teagan",
-     "discord": "Teagan"
     },
     {
      "name": "R3L1VIN",
@@ -2845,5 +2838,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T06:49:32+00:00"
+ "updated": "2026-12-24T06:51:31+00:00"
 }
