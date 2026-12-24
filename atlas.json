@@ -803,7 +803,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -841,13 +841,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "S"
-    },
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "",
-     "display": "blnt",
-     "discord": "blnt"
     },
     {
      "name": "rxhlurx",
@@ -1747,6 +1740,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "blntnn",
+   "display": "blnt",
+   "discord": "blnt"
+  },
+  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2434,6 +2432,13 @@
  ],
  "news": [
   {
+   "ts": 1798091681,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: blntnn · New York Giants",
+   "body": "blntnn was released by the New York Giants."
+  },
+  {
    "ts": 1798091302,
    "date": "Dec 23",
    "type": "Signing",
@@ -2845,16 +2850,9 @@
    "type": "Signing",
    "title": "Signing: Binarytoucher · Denver Broncos",
    "body": "Binarytoucher signed with the Denver Broncos."
-  },
-  {
-   "ts": 1798082317,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Reallybra8den · Buffalo Bills",
-   "body": "Reallybra8den was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:49:32+00:00"
+ "updated": "2026-12-24T05:55:32+00:00"
 }
