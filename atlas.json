@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -908,6 +908,13 @@
      "role": "",
      "display": "Juju",
      "discord": "Juju"
+    },
+    {
+     "name": "Stealabrainrot57528",
+     "user": "",
+     "role": "",
+     "display": "CANTCATCHM3",
+     "discord": "jay2savage99"
     }
    ]
   }
@@ -2225,11 +2232,6 @@
    "discord": "Alexander5236"
   },
   {
-   "name": "Stealabrainrot57528",
-   "display": "CANTCATCHM3",
-   "discord": "jay2savage99"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -2426,6 +2428,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798127191,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Stealabrainrot57528 · Seattle Seahawks",
+   "body": "Stealabrainrot57528 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798126947,
    "date": "Dec 24",
@@ -2838,16 +2847,9 @@
    "type": "Promotion",
    "title": "Promotion: Jjettas374 · Buffalo Bills",
    "body": "Jjettas374 was named Head Coach of the Buffalo Bills."
-  },
-  {
-   "ts": 1798084544,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Trappeezy · Buffalo Bills",
-   "body": "Trappeezy was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T15:43:32+00:00"
+ "updated": "2026-12-24T15:47:32+00:00"
 }
