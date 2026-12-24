@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,13 +316,6 @@
      "role": "",
      "display": "star",
      "discord": "star"
-    },
-    {
-     "name": "skyler75864",
-     "user": "",
-     "role": "",
-     "display": "skylerzine",
-     "discord": "Skylerzine"
     },
     {
      "name": "retired_dimes",
@@ -1939,6 +1932,11 @@
    "discord": "laxo"
   },
   {
+   "name": "lucastutu0524",
+   "display": "UnkN0wnFOOD",
+   "discord": "Lucas"
+  },
+  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -2102,6 +2100,11 @@
    "name": "sinful",
    "display": "sinful",
    "discord": "7iinful"
+  },
+  {
+   "name": "skyler75864",
+   "display": "skylerzine",
+   "discord": "Skylerzine"
   },
   {
    "name": "snowcutiee0",
@@ -2320,6 +2323,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798081042,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: skyler75864 · Buffalo Bills",
+   "body": "skyler75864 was released by the Buffalo Bills."
+  },
   {
    "ts": 1798080228,
    "date": "Dec 23",
@@ -2732,13 +2742,6 @@
    "type": "Signing",
    "title": "Signing: darksykes4738 · Cleveland Browns",
    "body": "darksykes4738 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1798048390,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd was named General Manager of the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2747,5 +2750,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:55:39+00:00"
+ "updated": "2026-12-24T02:57:39+00:00"
 }
