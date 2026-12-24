@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -288,13 +288,6 @@
      "role": "",
      "display": "F4te_jjettas",
      "discord": "Jms Drxco"
-    },
-    {
-     "name": "cangruadkaiTik",
-     "user": "",
-     "role": "",
-     "display": "ihyxyris",
-     "discord": "KXRRI"
     },
     {
      "name": "yahir01289",
@@ -1696,6 +1689,11 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
+   "name": "cangruadkaiTik",
+   "display": "ihyxyris",
+   "discord": "KXRRI"
+  },
+  {
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
@@ -2323,6 +2321,13 @@
  ],
  "news": [
   {
+   "ts": 1798082203,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: cangruadkaiTik · Buffalo Bills",
+   "body": "cangruadkaiTik was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798081768,
    "date": "Dec 23",
    "type": "Franchise",
@@ -2734,13 +2739,6 @@
    "type": "Signing",
    "title": "Signing: R3L1VIN · Cleveland Browns",
    "body": "R3L1VIN signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1798049575,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: ritz4648 · Buffalo Bills",
-   "body": "ritz4648 was released by the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2749,5 +2747,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:13:39+00:00"
+ "updated": "2026-12-24T03:17:39+00:00"
 }
