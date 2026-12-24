@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 0,
    "players": [
@@ -133,13 +133,6 @@
      "role": "",
      "display": "Facts",
      "discord": "Facts"
-    },
-    {
-     "name": "starboycreed123",
-     "user": "",
-     "role": "",
-     "display": "elx",
-     "discord": "hp"
     },
     {
      "name": "kaix27xfox",
@@ -243,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,6 +309,13 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
+    },
+    {
+     "name": "MundoAlex08",
+     "user": "",
+     "role": "",
+     "display": "Breezy",
+     "discord": "DeezyBreezyStillBrazy"
     }
    ]
   },
@@ -1974,11 +1974,6 @@
    "discord": "younghoekoolover"
   },
   {
-   "name": "MundoAlex08",
-   "display": "Breezy",
-   "discord": "DeezyBreezyStillBrazy"
-  },
-  {
    "name": "My53giy2",
    "display": "VLT NOT_ANG3LICAJ",
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
@@ -2330,6 +2325,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798082630,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: MundoAlex08 · Buffalo Bills",
+   "body": "MundoAlex08 signed with the Buffalo Bills."
+  },
   {
    "ts": 1798082619,
    "date": "Dec 23",
@@ -2742,13 +2744,6 @@
    "type": "Signing",
    "title": "Signing: ritz4648 · Seattle Seahawks",
    "body": "ritz4648 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798060397,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: LightworkLaxo · Chicago Bears",
-   "body": "LightworkLaxo signed with the Chicago Bears."
   }
  ],
  "stream": {
@@ -2757,5 +2752,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:23:39+00:00"
+ "updated": "2026-12-24T03:25:40+00:00"
 }
