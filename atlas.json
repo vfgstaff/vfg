@@ -641,7 +641,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 1,
    "players": [
@@ -700,6 +700,13 @@
      "role": "",
      "display": "Barrie_Boi",
      "discord": "Barrie"
+    },
+    {
+     "name": "ExaltedExalo",
+     "user": "",
+     "role": "",
+     "display": "exalo",
+     "discord": "Exalo"
     }
    ]
   },
@@ -1927,11 +1934,6 @@
    "discord": "Evolution_97"
   },
   {
-   "name": "ExaltedExalo",
-   "display": "exalo",
-   "discord": "Exalo"
-  },
-  {
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
@@ -2464,6 +2466,13 @@
  ],
  "news": [
   {
+   "ts": 1798149352,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: ExaltedExalo · Minnesota Vikings",
+   "body": "ExaltedExalo signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798146511,
    "date": "Dec 24",
    "type": "Signing",
@@ -2875,16 +2884,9 @@
    "type": "Signing",
    "title": "Signing: Kingsteph97 · Buffalo Bills",
    "body": "Kingsteph97 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798126885,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: Kingsteph97 · Minnesota Vikings",
-   "body": "Kingsteph97 demanded out of the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T21:55:32+00:00"
+ "updated": "2026-12-24T21:57:32+00:00"
 }
