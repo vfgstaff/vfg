@@ -836,6 +836,13 @@
      "discord": "6flagz"
     },
     {
+     "name": "king2exclus1ve",
+     "user": "",
+     "role": "GM",
+     "display": "king2exclus1ve",
+     "discord": "King2exclusive"
+    },
+    {
      "name": "Jujuking2k258",
      "user": "",
      "role": "",
@@ -883,13 +890,6 @@
      "role": "",
      "display": "GTR_Hayden",
      "discord": "GTR_Hayden"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
     }
    ]
   }
@@ -2394,6 +2394,13 @@
  ],
  "news": [
   {
+   "ts": 1798137956,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: king2exclus1ve · Seattle Seahawks",
+   "body": "king2exclus1ve was named General Manager of the Seattle Seahawks."
+  },
+  {
    "ts": 1798137912,
    "date": "Dec 24",
    "type": "Signing",
@@ -2805,16 +2812,9 @@
    "type": "Release",
    "title": "Release: Kingkrusher06 · Los Angeles Rams",
    "body": "Kingkrusher06 was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798088379,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: shroioa · Los Angeles Rams",
-   "body": "shroioa was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:45:32+00:00"
+ "updated": "2026-12-24T18:47:32+00:00"
 }
