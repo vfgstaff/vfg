@@ -557,7 +557,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -567,6 +567,13 @@
      "role": "FO",
      "display": "a_Irongod",
      "discord": "Thizzinfu"
+    },
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "",
+     "display": "warstar",
+     "discord": "warstar"
     }
    ]
   },
@@ -2042,11 +2049,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "prevested",
-   "display": "warstar",
-   "discord": "warstar"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2338,6 +2340,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798084841,
+   "date": "Dec 23",
+   "type": "Suspension",
+   "title": "Suspension: MundoAlex08",
+   "body": "MundoAlex08 was suspended indefinitely."
+  },
+  {
+   "ts": 1798084834,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: prevested · Jacksonville Jaguars",
+   "body": "prevested signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798084775,
    "date": "Dec 23",
@@ -2743,20 +2759,6 @@
    "type": "Release",
    "title": "Release: NKP_26 · Buffalo Bills",
    "body": "NKP_26 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798066322,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: BigGbossMoney543 · Seattle Seahawks",
-   "body": "BigGbossMoney543 was named General Manager of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798066208,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Seattle Seahawks",
-   "body": "BigGbossMoney543 signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2765,5 +2767,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:59:39+00:00"
+ "updated": "2026-12-24T04:01:40+00:00"
 }
