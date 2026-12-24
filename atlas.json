@@ -359,6 +359,31 @@
    ]
   },
   {
+   "name": "Cincinnati Bengals",
+   "color": "#FB4F14",
+   "owner": "850hitem",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "FO",
+     "display": "850",
+     "discord": "Darnell"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
+    }
+   ]
+  },
+  {
    "name": "Cleveland Browns",
    "color": "#FF3C00",
    "owner": "devionbolton",
@@ -1551,11 +1576,6 @@
    "discord": "6eeker"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1709,11 +1729,6 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
-  },
-  {
-   "name": "cja_u",
-   "display": "cehant",
-   "discord": "lord"
   },
   {
    "name": "Dafishydory",
@@ -2303,6 +2318,20 @@
  ],
  "news": [
   {
+   "ts": 1798077767,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: cja_u · Cincinnati Bengals",
+   "body": "cja_u signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798077736,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals claimed",
+   "body": "850hitem is the new Franchise Owner of the Cincinnati Bengals."
+  },
+  {
    "ts": 1798077645,
    "date": "Dec 23",
    "type": "Demand",
@@ -2707,20 +2736,6 @@
    "type": "Demand",
    "title": "Demand: Astro3goat · Kansas City Chiefs",
    "body": "Astro3goat demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798047374,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: hiiiii074 · New York Giants",
-   "body": "hiiiii074 signed with the New York Giants."
-  },
-  {
-   "ts": 1798047153,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Jujuking2k258 · Buffalo Bills",
-   "body": "Jujuking2k258 was released by the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2729,5 +2744,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:01:39+00:00"
+ "updated": "2026-12-24T02:03:39+00:00"
 }
