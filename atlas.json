@@ -872,13 +872,6 @@
      "discord": "vajy"
     },
     {
-     "name": "Jlixkz",
-     "user": "",
-     "role": "",
-     "display": "Yama",
-     "discord": "koda"
-    },
-    {
      "name": "loc_kk",
      "user": "",
      "role": "",
@@ -919,6 +912,13 @@
      "role": "",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
+    },
+    {
+     "name": "reekz",
+     "user": "reekzlurkin",
+     "role": "",
+     "display": "",
+     "discord": "reekz"
     }
    ]
   },
@@ -1893,6 +1893,11 @@
    "discord": "LuhTayISO"
   },
   {
+   "name": "Jlixkz",
+   "display": "Yama",
+   "discord": "koda"
+  },
+  {
    "name": "jodee",
    "display": "jodee",
    "discord": "jodie"
@@ -2320,6 +2325,20 @@
  ],
  "news": [
   {
+   "ts": 1798078777,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: reekz · New Orleans Saints",
+   "body": "reekz (reekzlurkin) signed with the New Orleans Saints."
+  },
+  {
+   "ts": 1798078753,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Jlixkz · New Orleans Saints",
+   "body": "Jlixkz was released by the New Orleans Saints."
+  },
+  {
    "ts": 1798077910,
    "date": "Dec 23",
    "type": "Promotion",
@@ -2724,20 +2743,6 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Atlanta Falcons",
    "body": "Mr_noobtotw signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798048087,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · New York Giants",
-   "body": "Astro3goat signed with the New York Giants."
-  },
-  {
-   "ts": 1798048074,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: veMir · Denver Broncos",
-   "body": "veMir was named General Manager of the Denver Broncos."
   }
  ],
  "stream": {
@@ -2746,5 +2751,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:05:39+00:00"
+ "updated": "2026-12-24T02:19:39+00:00"
 }
