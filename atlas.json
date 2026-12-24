@@ -465,7 +465,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -517,13 +517,6 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
-    },
-    {
-     "name": "bloodbathraekwon",
-     "user": "",
-     "role": "",
-     "display": "bloodbathraekwon",
-     "discord": "bam"
     },
     {
      "name": "BepdidntTan",
@@ -1752,6 +1745,11 @@
    "discord": "blnt"
   },
   {
+   "name": "bloodbathraekwon",
+   "display": "bloodbathraekwon",
+   "discord": "bam"
+  },
+  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2429,6 +2427,13 @@
  ],
  "news": [
   {
+   "ts": 1798126095,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: bloodbathraekwon · Jacksonville Jaguars",
+   "body": "bloodbathraekwon was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798125147,
    "date": "Dec 24",
    "type": "Signing",
@@ -2840,16 +2845,9 @@
    "type": "Signing",
    "title": "Signing: XxKexnBmx · Minnesota Vikings",
    "body": "XxKexnBmx signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798084198,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Jck603 · Minnesota Vikings",
-   "body": "Jck603 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T15:13:32+00:00"
+ "updated": "2026-12-24T15:29:32+00:00"
 }
