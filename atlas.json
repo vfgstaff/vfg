@@ -299,31 +299,6 @@
    ]
   },
   {
-   "name": "Cincinnati Bengals",
-   "color": "#FB4F14",
-   "owner": "850hitem",
-   "user": "",
-   "roster": 2,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "FO",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "GM",
-     "display": "cehant",
-     "discord": "lord"
-    }
-   ]
-  },
-  {
    "name": "Cleveland Browns",
    "color": "#FF3C00",
    "owner": "devionbolton",
@@ -1569,6 +1544,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1722,6 +1702,11 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "cja_u",
+   "display": "cehant",
+   "discord": "lord"
   },
   {
    "name": "D1G4TALS",
@@ -2341,6 +2326,34 @@
  ],
  "news": [
   {
+   "ts": 1798085213,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: benmosetablet · Cincinnati Bengals",
+   "body": "benmosetablet was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798085213,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: cja_u · Cincinnati Bengals",
+   "body": "cja_u was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798085213,
+   "date": "Dec 23",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals disbanded",
+   "body": "The Cincinnati Bengals franchise was disbanded."
+  },
+  {
+   "ts": 1798085209,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Cincinnati Bengals",
+   "body": "benmosetablet signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1798085001,
    "date": "Dec 23",
    "type": "Promotion",
@@ -2731,34 +2744,6 @@
    "type": "Trade",
    "title": "Trade: Chicago Bears ⇄ New Orleans Saints",
    "body": "The Chicago Bears and the New Orleans Saints made a trade."
-  },
-  {
-   "ts": 1798071301,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Jujuking2k258 · Seattle Seahawks",
-   "body": "Jujuking2k258 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798069744,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: realaimbxtter · Arizona Cardinals",
-   "body": "realaimbxtter was named Head Coach of the Arizona Cardinals."
-  },
-  {
-   "ts": 1798069708,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: skyler75864 · Minnesota Vikings",
-   "body": "skyler75864 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798068032,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Reallybra8den · Buffalo Bills",
-   "body": "Reallybra8den was released by the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2767,5 +2752,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T04:03:40+00:00"
+ "updated": "2026-12-24T04:07:02+00:00"
 }
