@@ -796,7 +796,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -862,13 +862,6 @@
      "role": "",
      "display": "blnt",
      "discord": "blnt"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     },
     {
      "name": "plujjnnz",
@@ -2411,6 +2404,11 @@
    "discord": "p"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2457,6 +2455,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798140835,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Wifebxater · New York Giants",
+   "body": "Wifebxater was released by the New York Giants."
+  },
   {
    "ts": 1798140030,
    "date": "Dec 24",
@@ -2869,16 +2874,9 @@
    "type": "Release",
    "title": "Release: blntnn · New York Giants",
    "body": "blntnn was released by the New York Giants."
-  },
-  {
-   "ts": 1798091302,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Minnesota Vikings",
-   "body": "BigGbossMoney543 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:25:32+00:00"
+ "updated": "2026-12-24T19:35:33+00:00"
 }
