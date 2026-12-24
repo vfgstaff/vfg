@@ -107,6 +107,13 @@ const want = decodeURIComponent((location.search.match(/[?&]t=([^&]*)/)||[])[1]|
 (async () => {
   let A = {}, AV = {};
   try { const r = await fetch("atlas.json?t=" + Date.now(), {cache:"no-store"}); if (r.ok) A = await r.json(); } catch (e) {}
+  /* results: finals entered by hand. Keep in step with VFG.results in index.html */
+  [{season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34}].forEach(f => {
+    if (!A || !Array.isArray(A.games) || f.season !== A.season) return; const sc = x => x.hs!=="" && x.hs!=null && x.as!=="" && x.as!=null;
+    if (A.games.some(x => sc(x) && ((x.away===f.away&&x.home===f.home&&+x.as===f.as&&+x.hs===f.hs) || (x.away===f.home&&x.home===f.away&&+x.as===f.hs&&+x.hs===f.as)))) return;
+    const old = A.games.find(x => +x.id===f.id), was = old&&sc(old) ? (+old.as>+old.hs ? old.away : old.home) : null, win = f.as>f.hs ? f.away : f.home, lose = win===f.away ? f.home : f.away;
+    const {season, ...row} = f; if (old) Object.assign(old, row); else A.games.push(row);
+    const W = (A.teams||[]).find(x => x.name===win), L = (A.teams||[]).find(x => x.name===lose); if (W && was!==win) W.w = (+W.w||0)+1; if (L) L.l = (+L.l||0)+1; });
   try { const r = await fetch("avatars.json?h=" + Math.floor(Date.now()/36e5), {cache:"no-store"}); if (r.ok) AV = (await r.json()).users || {}; } catch (e) {}
   const teams = (A.teams || []).slice().sort((a,b) => a.name.localeCompare(b.name));
   const t = teams.find(x => x.name.toLowerCase() === want.toLowerCase()) || teams[0];
