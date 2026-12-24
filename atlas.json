@@ -169,7 +169,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -249,6 +249,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "we_lovebaconzz",
+     "user": "",
+     "role": "",
+     "display": "lazar",
+     "discord": "lazar"
     }
    ]
   },
@@ -391,7 +398,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -471,6 +478,13 @@
      "role": "",
      "display": "SaidRSPN",
      "discord": "said"
+    },
+    {
+     "name": "Trappeezy",
+     "user": "",
+     "role": "",
+     "display": "calculatedshotss",
+     "discord": "🎄Butterkup 🎄"
     }
    ]
   },
@@ -722,7 +736,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -802,6 +816,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "plujjnnz",
+     "user": "",
+     "role": "",
+     "display": "Jmerle",
+     "discord": "Jmerle"
     }
    ]
   },
@@ -2082,11 +2103,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "plujjnnz",
-   "display": "Jmerle",
-   "discord": "Jmerle"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2267,11 +2283,6 @@
    "discord": "Juice"
   },
   {
-   "name": "Trappeezy",
-   "display": "calculatedshotss",
-   "discord": "🎄Butterkup 🎄"
-  },
-  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2320,11 +2331,6 @@
    "name": "vTether",
    "display": "drk",
    "discord": "Sorryforyourloss"
-  },
-  {
-   "name": "we_lovebaconzz",
-   "display": "lazar",
-   "discord": "lazar"
   },
   {
    "name": "wyatt128122",
@@ -2378,6 +2384,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798135283,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Trappeezy · Jacksonville Jaguars",
+   "body": "Trappeezy signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798135260,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: plujjnnz · New York Giants",
+   "body": "plujjnnz signed with the New York Giants."
+  },
+  {
+   "ts": 1798135172,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: we_lovebaconzz · Buffalo Bills",
+   "body": "we_lovebaconzz signed with the Buffalo Bills."
+  },
   {
    "ts": 1798135000,
    "date": "Dec 24",
@@ -2776,30 +2803,9 @@
    "type": "Signing",
    "title": "Signing: BepdidntTan · Jacksonville Jaguars",
    "body": "BepdidntTan signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798086538,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: bloodbathraekwon · Jacksonville Jaguars",
-   "body": "bloodbathraekwon signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798086410,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: evinbreak666 · Kansas City Chiefs",
-   "body": "evinbreak666 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798086233,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: FaKeZ · Jacksonville Jaguars",
-   "body": "FaKeZ signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T17:57:32+00:00"
+ "updated": "2026-12-24T18:01:32+00:00"
 }
