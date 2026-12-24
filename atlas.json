@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -964,6 +964,13 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
+    },
+    {
+     "name": "vTether",
+     "user": "",
+     "role": "",
+     "display": "drk",
+     "discord": "Sorryforyourloss"
     }
    ]
   }
@@ -2401,11 +2408,6 @@
    "discord": "p"
   },
   {
-   "name": "vTether",
-   "display": "drk",
-   "discord": "Sorryforyourloss"
-  },
-  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2457,6 +2459,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798139448,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: vTether · Seattle Seahawks",
+   "body": "vTether signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798139153,
    "date": "Dec 24",
@@ -2869,16 +2878,9 @@
    "type": "Release",
    "title": "Release: evinbreak666 · Kansas City Chiefs",
    "body": "evinbreak666 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798089128,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Mochi_isback1 · Jacksonville Jaguars",
-   "body": "Mochi_isback1 signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:07:31+00:00"
+ "updated": "2026-12-24T19:11:32+00:00"
 }
