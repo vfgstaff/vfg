@@ -386,7 +386,7 @@
      "user": "",
      "role": "",
      "display": "Trellypoo",
-     "discord": "El trellypoo"
+     "discord": "S"
     },
     {
      "name": "blntnn",
@@ -2757,6 +2757,6 @@
   "title": "vfgstaff - Live on Twitch",
   "at": 1798072850
  },
- "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T04:15:39+00:00"
+ "api": "",
+ "updated": "2026-12-24T04:16:14+00:00"
 }
