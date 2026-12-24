@@ -352,101 +352,6 @@
    ]
   },
   {
-   "name": "Denver Broncos",
-   "color": "#FB4F14",
-   "owner": "VFGSUPERBOWL",
-   "user": "",
-   "roster": 12,
-   "w": 3,
-   "l": 1,
-   "players": [
-    {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "Ethan Wyler",
-     "discord": "s"
-    },
-    {
-     "name": "veMir",
-     "user": "",
-     "role": "GM",
-     "display": "mirmir",
-     "discord": "TheStoryOfMir"
-    },
-    {
-     "name": "123Dontmindme12",
-     "user": "",
-     "role": "",
-     "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
-     "discord": "S"
-    },
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "",
-     "display": "blnt",
-     "discord": "blnt"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "hiiiii074",
-     "user": "",
-     "role": "",
-     "display": "Glo DK",
-     "discord": "DK"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Ron stoofs"
-    },
-    {
-     "name": "Binarytoucher",
-     "user": "",
-     "role": "",
-     "display": "Binarytoucher",
-     "discord": "Butters cotch"
-    }
-   ]
-  },
-  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -887,6 +792,101 @@
    ]
   },
   {
+   "name": "New York Giants",
+   "color": "#0B2265",
+   "owner": "VFGSUPERBOWL",
+   "user": "",
+   "roster": 12,
+   "w": 3,
+   "l": 1,
+   "players": [
+    {
+     "name": "VFGSUPERBOWL",
+     "user": "",
+     "role": "FO",
+     "display": "Ethan Wyler",
+     "discord": "s"
+    },
+    {
+     "name": "veMir",
+     "user": "",
+     "role": "GM",
+     "display": "mirmir",
+     "discord": "TheStoryOfMir"
+    },
+    {
+     "name": "123Dontmindme12",
+     "user": "",
+     "role": "",
+     "display": "Looping",
+     "discord": "Looping"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "S"
+    },
+    {
+     "name": "blntnn",
+     "user": "",
+     "role": "",
+     "display": "blnt",
+     "discord": "blnt"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
+    },
+    {
+     "name": "hiiiii074",
+     "user": "",
+     "role": "",
+     "display": "Glo DK",
+     "discord": "DK"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Ron stoofs"
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": "",
+     "display": "Binarytoucher",
+     "discord": "Butters cotch"
+    }
+   ]
+  },
+  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "Wokngjns",
@@ -943,7 +943,7 @@
    "week": 1,
    "date": "Nov 30 · 8:30 PM CT",
    "away": "Washington Commanders",
-   "home": "New York Giants",
+   "home": "Denver Broncos",
    "as": 12,
    "hs": 52
   },
@@ -1014,7 +1014,7 @@
    "id": 88,
    "week": 1,
    "date": "Dec 18 · 9:30 PM CT",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Los Angeles Rams",
    "as": 65,
    "hs": 54
@@ -1032,7 +1032,7 @@
    "id": 8,
    "week": 2,
    "date": "Dec 1 · 8:30 PM CT",
-   "away": "New York Giants",
+   "away": "Denver Broncos",
    "home": "Jacksonville Jaguars",
    "as": 56,
    "hs": 65
@@ -1113,7 +1113,7 @@
    "id": 94,
    "week": 2,
    "date": "Dec 18 · 8:00 PM CT",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Chicago Bears",
    "as": 55,
    "hs": 44
@@ -1132,7 +1132,7 @@
    "week": 3,
    "date": "Dec 6 · 9:30 PM CT",
    "away": "New England Patriots",
-   "home": "New York Giants",
+   "home": "Denver Broncos",
    "as": 52,
    "hs": 50
   },
@@ -1186,7 +1186,7 @@
    "week": 3,
    "date": "By Dec 25",
    "away": "Washington Commanders",
-   "home": "Denver Broncos",
+   "home": "New York Giants",
    "as": 0,
    "hs": 1
   },
@@ -1239,7 +1239,7 @@
    "id": 33,
    "week": 4,
    "date": "Dec 4 · 10:30 PM CT",
-   "away": "New York Giants",
+   "away": "Denver Broncos",
    "home": "Las Vegas Raiders",
    "as": 38,
    "hs": 49
@@ -1303,7 +1303,7 @@
    "week": 4,
    "date": "Dec 22 · 9:30 PM CT",
    "away": "Arizona Cardinals",
-   "home": "Denver Broncos",
+   "home": "New York Giants",
    "as": 34,
    "hs": 24
   },
@@ -1348,7 +1348,7 @@
    "week": 5,
    "date": "Dec 8 · 7:00 PM CT",
    "away": "San Francisco 49ers",
-   "home": "New York Giants",
+   "home": "Denver Broncos",
    "as": 1,
    "hs": 0
   },
@@ -1401,7 +1401,7 @@
    "id": 121,
    "week": 5,
    "date": "By Dec 27",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Buffalo Bills",
    "as": "",
    "hs": ""
@@ -1446,7 +1446,7 @@
    "id": 55,
    "week": 6,
    "date": "Dec 9 · 8:00 PM CT",
-   "away": "New York Giants",
+   "away": "Denver Broncos",
    "home": "Philadelphia Eagles",
    "as": 57,
    "hs": 60
@@ -1509,7 +1509,7 @@
    "id": 128,
    "week": 6,
    "date": "By Dec 27",
-   "away": "Denver Broncos",
+   "away": "New York Giants",
    "home": "Detroit Lions",
    "as": "",
    "hs": ""
@@ -2856,5 +2856,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:33:32+00:00"
+ "updated": "2026-12-24T05:44:36+00:00"
 }
