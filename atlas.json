@@ -733,7 +733,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 5,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -771,6 +771,27 @@
      "role": "",
      "display": "Luanisthegoat",
      "discord": "tall special monke"
+    },
+    {
+     "name": "Jck603",
+     "user": "",
+     "role": "",
+     "display": "q_pYTBJCK603",
+     "discord": "Jck603"
+    },
+    {
+     "name": "XxKexnBmx",
+     "user": "",
+     "role": "",
+     "display": "kjx",
+     "discord": "yuji itadori"
+    },
+    {
+     "name": "Wes56653",
+     "user": "",
+     "role": "",
+     "display": "Wes56653",
+     "discord": "westhefootballguy"
     }
    ]
   },
@@ -1850,11 +1871,6 @@
    "discord": "LuhTayISO"
   },
   {
-   "name": "Jck603",
-   "display": "q_pYTBJCK603",
-   "discord": "Jck603"
-  },
-  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2265,11 +2281,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wes56653",
-   "display": "Wes56653",
-   "discord": "westhefootballguy"
-  },
-  {
    "name": "Wifebxater",
    "display": "heavenly",
    "discord": "zxch"
@@ -2283,11 +2294,6 @@
    "name": "XDSpaPark",
    "display": "puerker",
    "discord": "PUERKER"
-  },
-  {
-   "name": "XxKexnBmx",
-   "display": "kjx",
-   "discord": "yuji itadori"
   },
   {
    "name": "yearnmiah",
@@ -2326,6 +2332,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798084269,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Wes56653 · Minnesota Vikings",
+   "body": "Wes56653 signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798084260,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: XxKexnBmx · Minnesota Vikings",
+   "body": "XxKexnBmx signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798084198,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Jck603 · Minnesota Vikings",
+   "body": "Jck603 signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798084093,
    "date": "Dec 23",
@@ -2724,27 +2751,6 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · New Orleans Saints",
    "body": "Wifebxater signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798063253,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: wasoofs · New Orleans Saints",
-   "body": "wasoofs signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798063192,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: 21dollarsfornobody · Buffalo Bills",
-   "body": "21dollarsfornobody signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798063183,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: wasoofs · Atlanta Falcons",
-   "body": "wasoofs demanded out of the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2753,5 +2759,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:49:39+00:00"
+ "updated": "2026-12-24T03:51:39+00:00"
 }
