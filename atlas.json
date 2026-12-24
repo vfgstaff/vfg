@@ -891,7 +891,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 2,
    "players": [
@@ -915,6 +915,13 @@
      "role": "",
      "display": "cheese_idk2",
      "discord": "Țöć"
+    },
+    {
+     "name": "3chargez",
+     "user": "",
+     "role": "",
+     "display": "greif",
+     "discord": "762"
     }
    ]
   },
@@ -2473,6 +2480,13 @@
  ],
  "news": [
   {
+   "ts": 1798151525,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: 3chargez · Pittsburgh Steelers",
+   "body": "3chargez signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798150710,
    "date": "Dec 24",
    "type": "Signing",
@@ -2884,16 +2898,9 @@
    "type": "Signing",
    "title": "Signing: camcamware14 · Seattle Seahawks",
    "body": "camcamware14 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798128191,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: camcamware14 · Minnesota Vikings",
-   "body": "camcamware14 demanded out of the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:25:32+00:00"
+ "updated": "2026-12-24T22:33:32+00:00"
 }
