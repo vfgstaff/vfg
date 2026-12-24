@@ -574,7 +574,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 1,
    "players": [
@@ -591,13 +591,6 @@
      "role": "",
      "display": "Ian137989",
      "discord": "Ian137989"
-    },
-    {
-     "name": "camcamware14",
-     "user": "",
-     "role": "",
-     "display": "Camcam",
-     "discord": "Camcam 3.0"
     },
     {
      "name": "L4anDaG0at",
@@ -1708,6 +1701,11 @@
    "discord": "woaisland"
   },
   {
+   "name": "camcamware14",
+   "display": "Camcam",
+   "discord": "Camcam 3.0"
+  },
+  {
    "name": "Canadapower8",
    "display": "WX88",
    "discord": "⊰W⊱ ⊰X⊱"
@@ -2350,6 +2348,13 @@
  ],
  "news": [
   {
+   "ts": 1798128191,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: camcamware14 · Minnesota Vikings",
+   "body": "camcamware14 demanded out of the Minnesota Vikings."
+  },
+  {
    "ts": 1798128070,
    "date": "Dec 24",
    "type": "Signing",
@@ -2761,16 +2766,9 @@
    "type": "Franchise",
    "title": "Jacksonville Jaguars claimed",
    "body": "Thizzboy9 is the new Franchise Owner of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798084774,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: Colipba_ph",
-   "body": "Colipba_ph was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:01:32+00:00"
+ "updated": "2026-12-24T16:03:32+00:00"
 }
