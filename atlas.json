@@ -169,7 +169,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -235,13 +235,6 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "KXRRI"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
     },
     {
      "name": "Kingsteph97",
@@ -1910,6 +1903,11 @@
    "discord": "jodie"
   },
   {
+   "name": "joeycolkid27",
+   "display": "Itzjay",
+   "discord": "Ryan   Coleman - Williams"
+  },
+  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Jordy"
@@ -2372,6 +2370,13 @@
  ],
  "news": [
   {
+   "ts": 1798132118,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: joeycolkid27 · Buffalo Bills",
+   "body": "joeycolkid27 was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798131811,
    "date": "Dec 24",
    "type": "Gametime",
@@ -2783,16 +2788,9 @@
    "type": "Demand",
    "title": "Demand: 31M1RI · Los Angeles Rams",
    "body": "31M1RI demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1798085954,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Jacksonville Jaguars",
-   "body": "850hitem signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T17:07:32+00:00"
+ "updated": "2026-12-24T17:09:31+00:00"
 }
