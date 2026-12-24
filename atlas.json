@@ -250,7 +250,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,6 +316,13 @@
      "role": "",
      "display": "ihyxyris",
      "discord": "KXRRI"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -1965,11 +1972,6 @@
    "discord": "jodie"
   },
   {
-   "name": "joeycolkid27",
-   "display": "Itzjay",
-   "discord": "Ryan   Coleman - Williams"
-  },
-  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Jordynn"
@@ -2427,6 +2429,13 @@
  ],
  "news": [
   {
+   "ts": 1798125147,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · Buffalo Bills",
+   "body": "joeycolkid27 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798124352,
    "date": "Dec 24",
    "type": "Release",
@@ -2838,16 +2847,9 @@
    "type": "Signing",
    "title": "Signing: Jck603 · Minnesota Vikings",
    "body": "Jck603 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798084093,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: Colipba_ph",
-   "body": "Colipba_ph was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T14:59:31+00:00"
+ "updated": "2026-12-24T15:13:32+00:00"
 }
