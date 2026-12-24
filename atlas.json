@@ -1481,7 +1481,7 @@
    "week": 5,
    "date": "By Dec 27",
    "away": "Kansas City Chiefs",
-   "home": "Cleveland Browns",
+   "home": "Seattle Seahawks",
    "as": "",
    "hs": ""
   },
@@ -1491,15 +1491,6 @@
    "date": "Dec 26 · 6:00 PM CT",
    "away": "Minnesota Vikings",
    "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 124,
-   "week": 5,
-   "date": "By Dec 27",
-   "away": "Washington Commanders",
-   "home": "Seattle Seahawks",
    "as": "",
    "hs": ""
   },
@@ -2886,5 +2877,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:40:18+00:00"
+ "updated": "2026-12-24T23:40:29+00:00"
 }
