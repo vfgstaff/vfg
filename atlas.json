@@ -562,7 +562,7 @@
      "user": "",
      "role": "",
      "display": "calculatedshotss",
-     "discord": "Butterkup"
+     "discord": "🎄Butterkup 🎄"
     },
     {
      "name": "BibiYahu271thousand",
@@ -2342,6 +2342,13 @@
  ],
  "news": [
   {
+   "ts": 1798087570,
+   "date": "Dec 23",
+   "type": "Suspension",
+   "title": "Suspension: VFGSUPERBOWL",
+   "body": "VFGSUPERBOWL was suspended indefinitely."
+  },
+  {
    "ts": 1798086599,
    "date": "Dec 23",
    "type": "Signing",
@@ -2753,16 +2760,9 @@
    "type": "Signing",
    "title": "Signing: retired_dimes · Buffalo Bills",
    "body": "retired_dimes signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798077092,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: retired_dimes · Detroit Lions",
-   "body": "retired_dimes demanded out of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:44:13+00:00"
+ "updated": "2026-12-24T04:46:13+00:00"
 }
