@@ -715,7 +715,7 @@
    "color": "#003594",
    "owner": "Colipba_ph",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 1,
    "players": [
@@ -760,13 +760,6 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
-    },
-    {
-     "name": "xXGamingwitAustinXx",
-     "user": "",
-     "role": "",
-     "display": "crallyyislive",
-     "discord": "twitch crallyy"
     },
     {
      "name": "behfsnvh",
@@ -2055,6 +2048,11 @@
    "discord": "pledgia"
   },
   {
+   "name": "plujjnnz",
+   "display": "Jmerle",
+   "discord": "Jmerle"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2305,6 +2303,11 @@
    "discord": "PUERKER"
   },
   {
+   "name": "xXGamingwitAustinXx",
+   "display": "crallyyislive",
+   "discord": "twitch crallyy"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2341,6 +2344,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798087908,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: xXGamingwitAustinXx · Los Angeles Rams",
+   "body": "xXGamingwitAustinXx demanded out of the Los Angeles Rams."
+  },
   {
    "ts": 1798087570,
    "date": "Dec 23",
@@ -2753,16 +2763,9 @@
    "type": "Release",
    "title": "Release: reekz · Chicago Bears",
    "body": "reekz (reekzlurkin) was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798077253,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: retired_dimes · Buffalo Bills",
-   "body": "retired_dimes signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:46:13+00:00"
+ "updated": "2026-12-24T04:52:15+00:00"
 }
