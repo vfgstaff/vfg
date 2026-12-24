@@ -391,7 +391,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -471,6 +471,13 @@
      "role": "",
      "display": "Epicly",
      "discord": "90cent"
+    },
+    {
+     "name": "evinbreak666",
+     "user": "",
+     "role": "",
+     "display": "SaidRSPN",
+     "discord": "said"
     }
    ]
   },
@@ -1788,11 +1795,6 @@
    "discord": "Chainlux_splashy"
   },
   {
-   "name": "evinbreak666",
-   "display": "SaidRSPN",
-   "discord": "said"
-  },
-  {
    "name": "Evolution_637",
    "display": "Evolution_637",
    "discord": "Evolution_97"
@@ -2345,6 +2347,13 @@
  ],
  "news": [
   {
+   "ts": 1798130145,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: evinbreak666 · Jacksonville Jaguars",
+   "body": "evinbreak666 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798128805,
    "date": "Dec 24",
    "type": "Promotion",
@@ -2756,16 +2765,9 @@
    "type": "Suspension",
    "title": "Suspension: Colipba_ph",
    "body": "Colipba_ph was suspended indefinitely."
-  },
-  {
-   "ts": 1798084841,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: MundoAlex08",
-   "body": "MundoAlex08 was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:31:32+00:00"
+ "updated": "2026-12-24T16:37:31+00:00"
 }
