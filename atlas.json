@@ -1,6 +1,6 @@
 {
  "season": 5,
- "series_note": "Series 1 (Weeks 1 and 2) must be played by December 23, 11:59 PM CT.",
+ "series_note": "Series 2 (Weeks 3 and 4) must be played by December 25, 11:59 PM CT.",
  "teams": [
   {
    "name": "Arizona Cardinals",
@@ -8,7 +8,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 12,
-   "w": 2,
+   "w": 3,
    "l": 1,
    "players": [
     {
@@ -636,7 +636,7 @@
    "user": "",
    "roster": 9,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "NKP_26",
@@ -982,8 +982,8 @@
    "date": "By Dec 23",
    "away": "Minnesota Vikings",
    "home": "Arizona Cardinals",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 85,
@@ -2432,6 +2432,13 @@
  ],
  "news": [
   {
+   "ts": 1798092363,
+   "date": "Dec 24",
+   "type": "Final",
+   "title": "Final: Minnesota Vikings 0-1 Arizona Cardinals",
+   "body": "Week 1. The Arizona Cardinals win."
+  },
+  {
    "ts": 1798091681,
    "date": "Dec 23",
    "type": "Release",
@@ -2843,16 +2850,9 @@
    "type": "Signing",
    "title": "Signing: Mochi_isback1 · Buffalo Bills",
    "body": "Mochi_isback1 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798082322,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Binarytoucher · Denver Broncos",
-   "body": "Binarytoucher signed with the Denver Broncos."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:55:32+00:00"
+ "updated": "2026-12-24T06:06:03+00:00"
 }
