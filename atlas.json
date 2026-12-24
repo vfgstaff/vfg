@@ -264,7 +264,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -337,6 +337,13 @@
      "role": "",
      "display": "khan",
      "discord": "khan"
+    },
+    {
+     "name": "starr_reaI",
+     "user": "",
+     "role": "",
+     "display": "star",
+     "discord": "star"
     }
    ]
   },
@@ -345,7 +352,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 3,
    "players": [
@@ -411,13 +418,6 @@
      "role": "",
      "display": "cehant",
      "discord": "lord"
-    },
-    {
-     "name": "LightworkLaxo",
-     "user": "",
-     "role": "",
-     "display": "拉克索達格雷特",
-     "discord": "laxo"
     },
     {
      "name": "Wifebxater",
@@ -1959,6 +1959,11 @@
    "discord": "🦈snoopy the  kardashian🦈"
   },
   {
+   "name": "LightworkLaxo",
+   "display": "拉克索達格雷特",
+   "discord": "laxo"
+  },
+  {
    "name": "lukas1209765",
    "display": "LukasTheOneAndONLY",
    "discord": "LukasDaPukas"
@@ -2127,11 +2132,6 @@
    "name": "sp_loom",
    "display": "sploom",
    "discord": "vortex"
-  },
-  {
-   "name": "starr_reaI",
-   "display": "star",
-   "discord": "star"
   },
   {
    "name": "steakwadalt131",
@@ -2330,6 +2330,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798072340,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: LightworkLaxo · Chicago Bears",
+   "body": "LightworkLaxo was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798072319,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: starr_reaI · Buffalo Bills",
+   "body": "starr_reaI signed with the Buffalo Bills."
+  },
   {
    "ts": 1798072242,
    "date": "Dec 23",
@@ -2735,23 +2749,9 @@
    "type": "Promotion",
    "title": "Promotion: jakethesavage_agent · Buffalo Bills",
    "body": "jakethesavage_agent was named General Manager of the Buffalo Bills."
-  },
-  {
-   "ts": 1798002138,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Buffalo Bills",
-   "body": "BigGbossMoney543 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798000209,
-   "date": "Dec 22",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 34-24 Denver Broncos",
-   "body": "Week 4. The Arizona Cardinals win."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T00:31:39+00:00"
+ "updated": "2026-12-24T00:33:39+00:00"
 }
