@@ -338,7 +338,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 3,
    "players": [
@@ -348,13 +348,6 @@
      "role": "FO",
      "display": "Breezy",
      "discord": "DeezyBreezyStillBrazy"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "GM",
-     "display": "warstar",
-     "discord": "warstar"
     },
     {
      "name": "reekz",
@@ -2047,6 +2040,11 @@
    "discord": "pack"
   },
   {
+   "name": "prevested",
+   "display": "warstar",
+   "discord": "warstar"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2323,6 +2321,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798076899,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: prevested · Chicago Bears",
+   "body": "prevested was released by the Chicago Bears."
+  },
   {
    "ts": 1798076038,
    "date": "Dec 23",
@@ -2735,13 +2740,6 @@
    "type": "Signing",
    "title": "Signing: CryingPlxsma · Buffalo Bills",
    "body": "CryingPlxsma signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798011063,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: Mr_noobtotw · Chicago Bears",
-   "body": "Mr_noobtotw demanded out of the Chicago Bears."
   }
  ],
  "stream": {
@@ -2750,5 +2748,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:35:40+00:00"
+ "updated": "2026-12-24T01:49:39+00:00"
 }
