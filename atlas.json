@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 1,
    "players": [
@@ -693,13 +693,6 @@
      "role": "",
      "display": "Wes56653",
      "discord": "westhefootballguy"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "",
-     "display": "toney",
-     "discord": "toney"
     }
    ]
   },
@@ -1733,6 +1726,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "BigGbossMoney543",
+   "display": "toney",
+   "discord": "toney"
+  },
+  {
    "name": "blntnn",
    "display": "blnt",
    "discord": "blnt"
@@ -2425,6 +2423,13 @@
  ],
  "news": [
   {
+   "ts": 1798094899,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: BigGbossMoney543 · Minnesota Vikings",
+   "body": "BigGbossMoney543 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798092363,
    "date": "Dec 24",
    "type": "Final",
@@ -2836,16 +2841,9 @@
    "type": "Release",
    "title": "Release: Mochi_isback1 · Buffalo Bills",
    "body": "Mochi_isback1 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798082525,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Mochi_isback1 · Buffalo Bills",
-   "body": "Mochi_isback1 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T06:27:31+00:00"
+ "updated": "2026-12-24T06:49:32+00:00"
 }
