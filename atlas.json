@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -309,6 +309,13 @@
      "role": "",
      "display": "toney",
      "discord": "toney"
+    },
+    {
+     "name": "cangruadkaiTik",
+     "user": "",
+     "role": "",
+     "display": "ihyxyris",
+     "discord": "KXRRI"
     }
    ]
   },
@@ -1766,11 +1773,6 @@
    "discord": "⊰W⊱ ⊰X⊱"
   },
   {
-   "name": "cangruadkaiTik",
-   "display": "ihyxyris",
-   "discord": "KXRRI"
-  },
-  {
    "name": "cartiergrief",
    "display": "zay balla",
    "discord": "C A R T I E R"
@@ -2418,6 +2420,13 @@
  ],
  "news": [
   {
+   "ts": 1798097468,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: cangruadkaiTik · Buffalo Bills",
+   "body": "cangruadkaiTik signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798095382,
    "date": "Dec 24",
    "type": "Signing",
@@ -2829,16 +2838,9 @@
    "type": "Signing",
    "title": "Signing: MundoAlex08 · Buffalo Bills",
    "body": "MundoAlex08 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798082619,
-   "date": "Dec 23",
-   "type": "Final",
-   "title": "Final: New Orleans Saints 30-45 Los Angeles Rams",
-   "body": "Week 3. The Los Angeles Rams win."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T07:29:32+00:00"
+ "updated": "2026-12-24T07:31:32+00:00"
 }
