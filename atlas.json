@@ -722,7 +722,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -802,6 +802,13 @@
      "role": "",
      "display": "blnt",
      "discord": "blnt"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -2320,11 +2327,6 @@
    "discord": "lazar"
   },
   {
-   "name": "Wifebxater",
-   "display": "heavenly",
-   "discord": "zxch"
-  },
-  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2371,6 +2373,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798132933,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Wifebxater · New York Giants",
+   "body": "Wifebxater signed with the New York Giants."
+  },
   {
    "ts": 1798132418,
    "date": "Dec 24",
@@ -2783,16 +2792,9 @@
    "type": "Suspension",
    "title": "Suspension: Colipba_ph",
    "body": "Colipba_ph was suspended indefinitely."
-  },
-  {
-   "ts": 1798086020,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: 31M1RI · Arizona Cardinals",
-   "body": "31M1RI signed with the Arizona Cardinals."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T17:15:32+00:00"
+ "updated": "2026-12-24T17:23:32+00:00"
 }
