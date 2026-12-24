@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -302,6 +302,13 @@
      "role": "",
      "display": "star",
      "discord": "star"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
     }
    ]
   },
@@ -1719,11 +1726,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BigGbossMoney543",
-   "display": "toney",
-   "discord": "toney"
-  },
-  {
    "name": "blntnn",
    "display": "blnt",
    "discord": "blnt"
@@ -2416,6 +2418,13 @@
  ],
  "news": [
   {
+   "ts": 1798095382,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: BigGbossMoney543 · Buffalo Bills",
+   "body": "BigGbossMoney543 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798094899,
    "date": "Dec 24",
    "type": "Release",
@@ -2827,16 +2836,9 @@
    "type": "Final",
    "title": "Final: New Orleans Saints 30-45 Los Angeles Rams",
    "body": "Week 3. The Los Angeles Rams win."
-  },
-  {
-   "ts": 1798082562,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Mochi_isback1 · Buffalo Bills",
-   "body": "Mochi_isback1 was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T06:55:32+00:00"
+ "updated": "2026-12-24T06:57:32+00:00"
 }
