@@ -951,7 +951,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -968,6 +968,13 @@
      "role": "GM",
      "display": "toney",
      "discord": "toney"
+    },
+    {
+     "name": "Jujuking2k258",
+     "user": "",
+     "role": "",
+     "display": "Juju",
+     "discord": "Juju"
     }
    ]
   },
@@ -1905,11 +1912,6 @@
    "discord": "jodie"
   },
   {
-   "name": "Jujuking2k258",
-   "display": "Juju",
-   "discord": "Juju"
-  },
-  {
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
@@ -2316,6 +2318,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798071301,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Jujuking2k258 · Seattle Seahawks",
+   "body": "Jujuking2k258 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798069744,
    "date": "Dec 23",
@@ -2728,16 +2737,9 @@
    "type": "Final",
    "title": "Final: Chicago Bears 62-67 New Orleans Saints",
    "body": "Week 4. The New Orleans Saints win."
-  },
-  {
-   "ts": 1797997651,
-   "date": "Dec 22",
-   "type": "Release",
-   "title": "Release: Wifebxater · New Orleans Saints",
-   "body": "Wifebxater was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-23T23:49:41+00:00"
+ "updated": "2026-12-24T00:15:40+00:00"
 }
