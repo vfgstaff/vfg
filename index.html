@@ -658,6 +658,10 @@ header{background:color-mix(in oklab,var(--card) 88%,transparent);-webkit-backdr
  .ddp a{padding:8px 10px}
  .brand span{display:block}
 }
+/* avatars never squash; long names cut off with ... instead; leader cards fill the row */
+.pfp{flex:none}
+.lead li .pn,.arow .pn,.rl .pn,.allpro .award li .pn{display:block;line-height:32px}
+.leads{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
 .ddb svg{margin-left:2px;opacity:.7}
 header .btn.red{box-shadow:0 6px 16px -8px #0009}
 @media(max-width:640px){
@@ -1574,7 +1578,7 @@ function awardRace(keys,n,L){
     if (!e.best || v > e.best.v) e.best = {k,r,v}; } }
   return [...m.values()].filter(e=>e.pts>0).sort((a,b)=>b.pts-a.pts||a.n.localeCompare(b.n)).slice(0,n);
 }
-function coachOf(t){ const p=(t.players||[]).find(x=>/^(hc|head coach)$/i.test(x.role||"")); return p ? p.name : (t.owner||t.name); }
+function coachOf(t){ const p=(t.players||[]).find(x=>/^(hc|head coach)$/i.test(x.role||"")); const n = p ? p.name : (t.owner||t.name); return key(canon(n))==="twentyfournights" ? "twentyfournights" : n; }
 function coachRace(n){ return [...VFG.teams].filter(t=>(+t.w||0)+(+t.l||0)>0).sort((a,b)=>(b.w-a.w)||(a.l-b.l)||a.name.localeCompare(b.name)).slice(0,n).map(t=>({n:coachOf(t),t})); }
 function hasS4(){ return Object.values(VFG.leaders||{}).some(l=>l&&l.length); }
 function teamOf(n){ const k=key(n), ck=key(canon(n)), ok=ovrKey(n); return VFG.teams.find(t=>(t.players||[]).some(p=>key(p.name)===k||(p.user&&key(p.user)===k)||key(canon(p.name))===ck||(ok&&ovrKey(p.name)===ok)||key(knownName(p.name,p.display,p.discord))===k)||key(t.user||"")===k||key(t.owner||"")===k); }
