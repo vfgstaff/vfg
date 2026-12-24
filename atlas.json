@@ -165,6 +165,66 @@
    ]
   },
   {
+   "name": "Baltimore Ravens",
+   "color": "#241773",
+   "owner": "AGB_tfue",
+   "user": "",
+   "roster": 7,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "AGB_tfue",
+     "user": "",
+     "role": "FO",
+     "display": "AGB_tfue",
+     "discord": "🇨🇱ャ"
+    },
+    {
+     "name": "Leeland112233",
+     "user": "",
+     "role": "",
+     "display": "2xrichboyjay",
+     "discord": "2x5star"
+    },
+    {
+     "name": "lubinski2222",
+     "user": "",
+     "role": "",
+     "display": "ToasterN00B2",
+     "discord": "Masonisaneaglesfan🦅"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
+    },
+    {
+     "name": "ritz4648",
+     "user": "",
+     "role": "",
+     "display": "OnirAhker",
+     "discord": "Ahker_iiiii"
+    },
+    {
+     "name": "V1vuk",
+     "user": "",
+     "role": "",
+     "display": "JUMPPOWER",
+     "discord": "Tyrone💢"
+    },
+    {
+     "name": "GwappyBoy",
+     "user": "",
+     "role": "",
+     "display": "AGB",
+     "discord": "La peace"
+    }
+   ]
+  },
+  {
    "name": "Buffalo Bills",
    "color": "#00338D",
    "owner": "Camward_isbunz",
@@ -2398,6 +2458,13 @@
  ],
  "news": [
   {
+   "ts": 1798139153,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Baltimore Ravens claimed",
+   "body": "AGB_tfue is the new Franchise Owner of the Baltimore Ravens."
+  },
+  {
    "ts": 1798138997,
    "date": "Dec 24",
    "type": "Signing",
@@ -2809,16 +2876,9 @@
    "type": "Signing",
    "title": "Signing: Mochi_isback1 · Jacksonville Jaguars",
    "body": "Mochi_isback1 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798089013,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: cja_u · Jacksonville Jaguars",
-   "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:03:31+00:00"
+ "updated": "2026-12-24T19:07:31+00:00"
 }
