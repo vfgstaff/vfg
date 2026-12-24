@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -316,13 +316,6 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
-    },
-    {
-     "name": "Reallybra8den",
-     "user": "",
-     "role": "",
-     "display": "Reallybra8den",
-     "discord": ","
     }
    ]
   },
@@ -402,7 +395,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -482,6 +475,13 @@
      "role": "",
      "display": "Miles",
      "discord": "Ron stoofs"
+    },
+    {
+     "name": "Binarytoucher",
+     "user": "",
+     "role": "",
+     "display": "Binarytoucher",
+     "discord": "Butters cotch"
     }
    ]
   },
@@ -1649,11 +1649,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "Binarytoucher",
-   "display": "Binarytoucher",
-   "discord": "Robert Dicka"
-  },
-  {
    "name": "bloodbathraekwon",
    "display": "bloodbathraekwon",
    "discord": "bam"
@@ -1869,6 +1864,11 @@
    "discord": "LuhTayISO"
   },
   {
+   "name": "Jck603",
+   "display": "q_pYTBJCK603",
+   "discord": "Jck603"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -1882,6 +1882,11 @@
    "name": "JxrdanComp",
    "display": "Jordy",
    "discord": "Everyone hates jordy"
+  },
+  {
+   "name": "kaycenvicck",
+   "display": "maskscat",
+   "discord": "lulkaycenop99"
   },
   {
    "name": "kayd0h",
@@ -2047,6 +2052,11 @@
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
+  },
+  {
+   "name": "Reallybra8den",
+   "display": "Reallybra8den",
+   "discord": ","
   },
   {
    "name": "Red123true",
@@ -2320,6 +2330,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798082322,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Binarytoucher · Denver Broncos",
+   "body": "Binarytoucher signed with the Denver Broncos."
+  },
+  {
+   "ts": 1798082317,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den was released by the Buffalo Bills."
+  },
   {
    "ts": 1798082203,
    "date": "Dec 23",
@@ -2725,20 +2749,6 @@
    "type": "Promotion",
    "title": "Promotion: AGB_tfue · Baltimore Ravens",
    "body": "AGB_tfue was named Assistant Coach of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798053940,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: CryingPlxsma · Detroit Lions",
-   "body": "CryingPlxsma signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798051576,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: R3L1VIN · Cleveland Browns",
-   "body": "R3L1VIN signed with the Cleveland Browns."
   }
  ],
  "stream": {
@@ -2747,5 +2757,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:17:39+00:00"
+ "updated": "2026-12-24T03:19:39+00:00"
 }
