@@ -1384,65 +1384,56 @@
    "hs": 0
   },
   {
-   "id": 105,
+   "id": 119,
    "week": 5,
    "date": "By Dec 27",
-   "away": "Arizona Cardinals",
+   "away": "Atlanta Falcons",
+   "home": "Arizona Cardinals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 120,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "New Orleans Saints",
    "home": "Baltimore Ravens",
    "as": "",
    "hs": ""
   },
   {
-   "id": 106,
+   "id": 121,
    "week": 5,
    "date": "By Dec 27",
-   "away": "Kansas City Chiefs",
-   "home": "Los Angeles Rams",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 107,
-   "week": 5,
-   "date": "By Dec 27",
-   "away": "Atlanta Falcons",
-   "home": "Cleveland Browns",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 108,
-   "week": 5,
-   "date": "By Dec 27",
-   "away": "Seattle Seahawks",
+   "away": "Denver Broncos",
    "home": "Buffalo Bills",
    "as": "",
    "hs": ""
   },
   {
-   "id": 109,
+   "id": 122,
    "week": 5,
    "date": "By Dec 27",
-   "away": "Denver Broncos",
+   "away": "Kansas City Chiefs",
+   "home": "Cleveland Browns",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 123,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Minnesota Vikings",
    "home": "Detroit Lions",
    "as": "",
    "hs": ""
   },
   {
-   "id": 110,
+   "id": 124,
    "week": 5,
    "date": "By Dec 27",
    "away": "Tennessee Titans",
-   "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 111,
-   "week": 5,
-   "date": "By Dec 27",
-   "away": "New Orleans Saints",
-   "home": "Minnesota Vikings",
+   "home": "Seattle Seahawks",
    "as": "",
    "hs": ""
   },
@@ -1492,65 +1483,56 @@
    "hs": 0
   },
   {
-   "id": 112,
+   "id": 125,
    "week": 6,
    "date": "By Dec 27",
    "away": "Arizona Cardinals",
-   "home": "Tennessee Titans",
+   "home": "Cleveland Browns",
    "as": "",
    "hs": ""
   },
   {
-   "id": 113,
-   "week": 6,
-   "date": "By Dec 27",
-   "away": "Los Angeles Rams",
-   "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 114,
+   "id": 126,
    "week": 6,
    "date": "By Dec 27",
    "away": "Kansas City Chiefs",
-   "home": "Atlanta Falcons",
+   "home": "Baltimore Ravens",
    "as": "",
    "hs": ""
   },
   {
-   "id": 115,
+   "id": 127,
    "week": 6,
    "date": "By Dec 27",
-   "away": "New Orleans Saints",
-   "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
-  },
-  {
-   "id": 116,
-   "week": 6,
-   "date": "By Dec 27",
-   "away": "Denver Broncos",
+   "away": "Atlanta Falcons",
    "home": "Buffalo Bills",
    "as": "",
    "hs": ""
   },
   {
-   "id": 117,
+   "id": 128,
    "week": 6,
    "date": "By Dec 27",
-   "away": "Baltimore Ravens",
-   "home": "Minnesota Vikings",
+   "away": "Denver Broncos",
+   "home": "Detroit Lions",
    "as": "",
    "hs": ""
   },
   {
-   "id": 118,
+   "id": 129,
    "week": 6,
    "date": "By Dec 27",
-   "away": "Cleveland Browns",
-   "home": "Seattle Seahawks",
+   "away": "New Orleans Saints",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 130,
+   "week": 6,
+   "date": "By Dec 27",
+   "away": "Seattle Seahawks",
+   "home": "Minnesota Vikings",
    "as": "",
    "hs": ""
   },
@@ -2872,6 +2854,6 @@
   }
  ],
  "stream": null,
- "api": "https://submissions-seeds-brands-outsourcing.trycloudflare.com",
- "updated": "2026-12-24T05:03:12+00:00"
+ "api": "",
+ "updated": "2026-12-24T05:05:32+00:00"
 }
