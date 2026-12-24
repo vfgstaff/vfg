@@ -817,7 +817,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -848,6 +848,13 @@
      "role": "",
      "display": "Camcam",
      "discord": "Camcam 3.0"
+    },
+    {
+     "name": "L4anDaG0at",
+     "user": "",
+     "role": "",
+     "display": "Luanisthegoat",
+     "discord": "tall special monke"
     }
    ]
   },
@@ -1930,11 +1937,6 @@
    "discord": "Kj"
   },
   {
-   "name": "L4anDaG0at",
-   "display": "Luanisthegoat",
-   "discord": "tall special monke"
-  },
-  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "amr"
@@ -2321,6 +2323,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798076038,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: L4anDaG0at · Minnesota Vikings",
+   "body": "L4anDaG0at signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798075779,
    "date": "Dec 23",
@@ -2733,13 +2742,6 @@
    "type": "Demand",
    "title": "Demand: Mr_noobtotw · Chicago Bears",
    "body": "Mr_noobtotw demanded out of the Chicago Bears."
-  },
-  {
-   "ts": 1798009789,
-   "date": "Dec 23",
-   "type": "Final",
-   "title": "Final: Dallas Cowboys 0-1 Arizona Cardinals",
-   "body": "Week 3. The Arizona Cardinals win."
   }
  ],
  "stream": {
@@ -2748,5 +2750,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:29:39+00:00"
+ "updated": "2026-12-24T01:35:40+00:00"
 }
