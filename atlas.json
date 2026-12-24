@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -323,6 +323,13 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
+    },
+    {
+     "name": "Reallybra8den",
+     "user": "",
+     "role": "",
+     "display": "Reallybra8den",
+     "discord": ","
     }
    ]
   },
@@ -2052,11 +2059,6 @@
    "discord": "hihl"
   },
   {
-   "name": "Reallybra8den",
-   "display": "Reallybra8den",
-   "discord": ","
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -2323,6 +2325,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798081146,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den signed with the Buffalo Bills."
+  },
   {
    "ts": 1798081042,
    "date": "Dec 23",
@@ -2735,13 +2744,6 @@
    "type": "Signing",
    "title": "Signing: ritz4648 · Buffalo Bills",
    "body": "ritz4648 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798048552,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: darksykes4738 · Cleveland Browns",
-   "body": "darksykes4738 signed with the Cleveland Browns."
   }
  ],
  "stream": {
@@ -2750,5 +2752,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:57:39+00:00"
+ "updated": "2026-12-24T02:59:39+00:00"
 }
