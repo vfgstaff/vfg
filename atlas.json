@@ -930,7 +930,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -996,6 +996,13 @@
      "role": "",
      "display": "drk",
      "discord": "Sorryforyourloss"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   }
@@ -2388,11 +2395,6 @@
    "discord": "Kam"
   },
   {
-   "name": "Tripgeekkee",
-   "display": "Trip",
-   "discord": "KilleM"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2479,6 +2481,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798152389,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Seattle Seahawks",
+   "body": "Tripgeekkee signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798152000,
    "date": "Dec 24",
@@ -2891,16 +2900,9 @@
    "type": "Release",
    "title": "Release: kenami · Washington Commanders",
    "body": "kenami was released by the Washington Commanders."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Franchise",
-   "title": "Washington Commanders disbanded",
-   "body": "The Washington Commanders franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:41:32+00:00"
+ "updated": "2026-12-24T22:47:31+00:00"
 }
