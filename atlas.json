@@ -880,6 +880,24 @@
    ]
   },
   {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "l24h",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 2,
+   "players": [
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "FO",
+     "display": "vrsz",
+     "discord": "winter"
+    }
+   ]
+  },
+  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "Wokngjns",
@@ -2868,5 +2886,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T21:41:32+00:00"
+ "updated": "2026-12-24T21:55:32+00:00"
 }
