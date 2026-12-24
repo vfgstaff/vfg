@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -901,13 +901,6 @@
      "role": "FO",
      "display": "Wokngjns",
      "discord": "6flagz"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "GM",
-     "display": "toney",
-     "discord": "toney"
     },
     {
      "name": "Jujuking2k258",
@@ -1747,6 +1740,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "BigGbossMoney543",
+   "display": "toney",
+   "discord": "toney"
+  },
+  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2434,6 +2432,13 @@
  ],
  "news": [
   {
+   "ts": 1798091246,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: BigGbossMoney543 · Seattle Seahawks",
+   "body": "BigGbossMoney543 demanded out of the Seattle Seahawks."
+  },
+  {
    "ts": 1798089503,
    "date": "Dec 23",
    "type": "Promotion",
@@ -2845,16 +2850,9 @@
    "type": "Release",
    "title": "Release: cangruadkaiTik · Buffalo Bills",
    "body": "cangruadkaiTik was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798081768,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Chicago Bears disbanded",
-   "body": "The Chicago Bears franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:44:36+00:00"
+ "updated": "2026-12-24T05:47:32+00:00"
 }
