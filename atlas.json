@@ -297,13 +297,6 @@
      "discord": "Jms Drxco"
     },
     {
-     "name": "Kingsteph97",
-     "user": "",
-     "role": "",
-     "display": "Stephan",
-     "discord": "Can’t m1ss3"
-    },
-    {
      "name": "cangruadkaiTik",
      "user": "",
      "role": "",
@@ -330,6 +323,13 @@
      "role": "",
      "display": "star",
      "discord": "star"
+    },
+    {
+     "name": "skyler75864",
+     "user": "",
+     "role": "",
+     "display": "skylerzine",
+     "discord": "Skylerzine"
     }
    ]
   },
@@ -338,7 +338,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 11,
+   "roster": 9,
    "w": 0,
    "l": 3,
    "players": [
@@ -355,13 +355,6 @@
      "role": "GM",
      "display": "warstar",
      "discord": "warstar"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "HC",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "reekz",
@@ -383,13 +376,6 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Robert Dicka"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
     },
     {
      "name": "Pledgia",
@@ -843,18 +829,18 @@
      "discord": "DakPrescott4"
     },
     {
-     "name": "skyler75864",
-     "user": "",
-     "role": "",
-     "display": "skylerzine",
-     "discord": "Skylerzine"
-    },
-    {
      "name": "colinowl10",
      "user": "",
      "role": "",
      "display": "Ian137989",
      "discord": "Ian137989"
+    },
+    {
+     "name": "Kingsteph97",
+     "user": "",
+     "role": "",
+     "display": "Stephan",
+     "discord": "Can’t m1ss3"
     }
    ]
   },
@@ -1607,6 +1593,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1695,6 +1686,11 @@
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
+  },
+  {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
   },
   {
    "name": "BepdidntTan",
@@ -2324,6 +2320,27 @@
  ],
  "news": [
   {
+   "ts": 1798075240,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: benmosetablet · Chicago Bears",
+   "body": "benmosetablet was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798075219,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: 850hitem · Chicago Bears",
+   "body": "850hitem was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798075194,
+   "date": "Dec 23",
+   "type": "Trade",
+   "title": "Trade: Minnesota Vikings ⇄ Buffalo Bills",
+   "body": "The Minnesota Vikings and the Buffalo Bills made a trade."
+  },
+  {
    "ts": 1798075175,
    "date": "Dec 23",
    "type": "Signing",
@@ -2721,27 +2738,6 @@
    "type": "Signing",
    "title": "Signing: RASHEED2880 · Detroit Lions",
    "body": "RASHEED2880 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798005667,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Sob_393 · Detroit Lions",
-   "body": "Sob_393 was released by the Detroit Lions."
-  },
-  {
-   "ts": 1798005637,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Alise1517 · Detroit Lions",
-   "body": "Alise1517 was released by the Detroit Lions."
-  },
-  {
-   "ts": 1798004539,
-   "date": "Dec 22",
-   "type": "Signing",
-   "title": "Signing: Reallybra8den · Buffalo Bills",
-   "body": "Reallybra8den signed with the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2750,5 +2746,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:19:40+00:00"
+ "updated": "2026-12-24T01:21:40+00:00"
 }
