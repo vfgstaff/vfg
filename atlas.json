@@ -165,87 +165,6 @@
    ]
   },
   {
-   "name": "Baltimore Ravens",
-   "color": "#241773",
-   "owner": "litdentherealone",
-   "user": "",
-   "roster": 10,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "litdentherealone",
-     "user": "",
-     "role": "FO",
-     "display": "Overly_goateddd",
-     "discord": "𝓛𝓲𝓽𝓭𝓮𝓷⁵⁵⁶"
-    },
-    {
-     "name": "AGB_tfue",
-     "user": "",
-     "role": "AC",
-     "display": "AGB_tfue",
-     "discord": "🇨🇱ャ"
-    },
-    {
-     "name": "Leeland112233",
-     "user": "",
-     "role": "",
-     "display": "2xrichboyjay",
-     "discord": "2x5star"
-    },
-    {
-     "name": "lubinski2222",
-     "user": "",
-     "role": "",
-     "display": "ToasterN00B2",
-     "discord": "Masonisaneaglesfan🦅"
-    },
-    {
-     "name": "cheese_idk2",
-     "user": "",
-     "role": "",
-     "display": "cheese_idk2",
-     "discord": "ky"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
-    },
-    {
-     "name": "Nomphys",
-     "user": "",
-     "role": "",
-     "display": "Nomphys",
-     "discord": "phys"
-    },
-    {
-     "name": "ritz4648",
-     "user": "",
-     "role": "",
-     "display": "OnirAhker",
-     "discord": "Ahker_iiiii"
-    },
-    {
-     "name": "V1vuk",
-     "user": "",
-     "role": "",
-     "display": "JUMPPOWER",
-     "discord": "Tyrone💢"
-    },
-    {
-     "name": "GwappyBoy",
-     "user": "",
-     "role": "",
-     "display": "AGB",
-     "discord": "La peace"
-    }
-   ]
-  },
-  {
    "name": "Buffalo Bills",
    "color": "#00338D",
    "owner": "Camward_isbunz",
@@ -891,7 +810,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -915,6 +834,13 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
+    },
+    {
+     "name": "bloodbathraekwon",
+     "user": "",
+     "role": "",
+     "display": "bloodbathraekwon",
+     "discord": "bam"
     }
    ]
   }
@@ -1752,11 +1678,6 @@
    "discord": "blnt"
   },
   {
-   "name": "bloodbathraekwon",
-   "display": "bloodbathraekwon",
-   "discord": "bam"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2429,6 +2350,13 @@
  ],
  "news": [
   {
+   "ts": 1798128070,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: bloodbathraekwon · Seattle Seahawks",
+   "body": "bloodbathraekwon signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798127191,
    "date": "Dec 24",
    "type": "Signing",
@@ -2840,16 +2768,9 @@
    "type": "Suspension",
    "title": "Suspension: Colipba_ph",
    "body": "Colipba_ph was suspended indefinitely."
-  },
-  {
-   "ts": 1798084621,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: Jjettas374 · Buffalo Bills",
-   "body": "Jjettas374 was named Head Coach of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T15:59:32+00:00"
+ "updated": "2026-12-24T16:01:32+00:00"
 }
