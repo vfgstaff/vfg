@@ -181,6 +181,20 @@
      "discord": "🇨🇱ャ"
     },
     {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "GM",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
+    },
+    {
+     "name": "GwappyBoy",
+     "user": "",
+     "role": "HC",
+     "display": "AGB",
+     "discord": "La peace"
+    },
+    {
      "name": "Leeland112233",
      "user": "",
      "role": "",
@@ -195,13 +209,6 @@
      "discord": "Masonisaneaglesfan🦅"
     },
     {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
-    },
-    {
      "name": "ritz4648",
      "user": "",
      "role": "",
@@ -214,13 +221,6 @@
      "role": "",
      "display": "JUMPPOWER",
      "discord": "Tyrone💢"
-    },
-    {
-     "name": "GwappyBoy",
-     "user": "",
-     "role": "",
-     "display": "AGB",
-     "discord": "La peace"
     }
    ]
   },
@@ -836,13 +836,6 @@
      "discord": "S"
     },
     {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
      "name": "hiiiii074",
      "user": "",
      "role": "",
@@ -883,6 +876,13 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
     }
    ]
   },
@@ -1708,6 +1708,11 @@
    "discord": "adyy"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -2438,11 +2443,6 @@
    "discord": "Blacktrunks"
   },
   {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Val"
-  },
-  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2459,6 +2459,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798139556,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · New York Giants",
+   "body": "Zazbug59 signed with the New York Giants."
+  },
+  {
+   "ts": 1798139540,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: GwappyBoy · Baltimore Ravens",
+   "body": "GwappyBoy was named Head Coach of the Baltimore Ravens."
+  },
+  {
+   "ts": 1798139514,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: urcasualplayer0 · Baltimore Ravens",
+   "body": "urcasualplayer0 was named General Manager of the Baltimore Ravens."
+  },
+  {
+   "ts": 1798139500,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 was released by the New York Giants."
+  },
   {
    "ts": 1798139448,
    "date": "Dec 24",
@@ -2850,37 +2878,9 @@
    "type": "Demand",
    "title": "Demand: BigGbossMoney543 · Seattle Seahawks",
    "body": "BigGbossMoney543 demanded out of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798089503,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: retired_dimes · Detroit Lions",
-   "body": "retired_dimes was named General Manager of the Detroit Lions."
-  },
-  {
-   "ts": 1798089481,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: retired_dimes · Detroit Lions",
-   "body": "retired_dimes signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798089410,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: FaKeZ · Kansas City Chiefs",
-   "body": "FaKeZ signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798089368,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: evinbreak666 · Kansas City Chiefs",
-   "body": "evinbreak666 was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:11:32+00:00"
+ "updated": "2026-12-24T19:13:32+00:00"
 }
