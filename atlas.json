@@ -532,7 +532,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -570,6 +570,13 @@
      "role": "",
      "display": "cehant",
      "discord": "lord"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
     }
    ]
   },
@@ -2033,11 +2040,6 @@
    "discord": "bobo"
   },
   {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "pack"
-  },
-  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -2329,6 +2331,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798085730,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: PentUpSorrow · Jacksonville Jaguars",
+   "body": "PentUpSorrow signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798085319,
    "date": "Dec 23",
@@ -2741,13 +2750,6 @@
    "type": "Demand",
    "title": "Demand: 47stars · Atlanta Falcons",
    "body": "47stars demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798072340,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: LightworkLaxo · Chicago Bears",
-   "body": "LightworkLaxo was released by the Chicago Bears."
   }
  ],
  "stream": {
@@ -2756,5 +2758,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T04:09:39+00:00"
+ "updated": "2026-12-24T04:15:39+00:00"
 }
