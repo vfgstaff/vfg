@@ -95,7 +95,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 3,
    "l": 0,
    "players": [
@@ -147,6 +147,13 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "'_'"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -1660,11 +1667,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "BepdidntTan",
    "display": "crud",
    "discord": "^"
@@ -2332,6 +2334,13 @@
  ],
  "news": [
   {
+   "ts": 1798085883,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Atlanta Falcons",
+   "body": "benmosetablet signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798085730,
    "date": "Dec 23",
    "type": "Signing",
@@ -2743,13 +2752,6 @@
    "type": "Signing",
    "title": "Signing: colinowl10 · Minnesota Vikings",
    "body": "colinowl10 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798075104,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: 47stars · Atlanta Falcons",
-   "body": "47stars demanded out of the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2757,6 +2759,6 @@
   "title": "vfgstaff - Live on Twitch",
   "at": 1798072850
  },
- "api": "",
- "updated": "2026-12-24T04:16:14+00:00"
+ "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
+ "updated": "2026-12-24T04:18:13+00:00"
 }
