@@ -331,7 +331,7 @@
    "color": "#FF3C00",
    "owner": "devionbolton",
    "user": "",
-   "roster": 3,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -341,13 +341,6 @@
      "role": "FO",
      "display": "tank",
      "discord": "tank"
-    },
-    {
-     "name": "wewefr099",
-     "user": "",
-     "role": "GM",
-     "display": "wewe",
-     "discord": "wewe"
     },
     {
      "name": "R3L1VIN",
@@ -891,7 +884,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 2,
    "players": [
@@ -921,7 +914,14 @@
      "user": "",
      "role": "",
      "display": "greif",
-     "discord": "762"
+     "discord": "grief"
+    },
+    {
+     "name": "wewefr099",
+     "user": "",
+     "role": "",
+     "display": "wewe",
+     "discord": "wewe"
     }
    ]
   },
@@ -2480,6 +2480,20 @@
  ],
  "news": [
   {
+   "ts": 1798151829,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: wewefr099 · Pittsburgh Steelers",
+   "body": "wewefr099 signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798151746,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: wewefr099 · Cleveland Browns",
+   "body": "wewefr099 demanded out of the Cleveland Browns."
+  },
+  {
    "ts": 1798151525,
    "date": "Dec 24",
    "type": "Signing",
@@ -2884,23 +2898,9 @@
    "type": "Signing",
    "title": "Signing: evinbreak666 · Jacksonville Jaguars",
    "body": "evinbreak666 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798128805,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: colinowl10 · Minnesota Vikings",
-   "body": "colinowl10 was named General Manager of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798128260,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: camcamware14 · Seattle Seahawks",
-   "body": "camcamware14 signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:33:32+00:00"
+ "updated": "2026-12-24T22:37:31+00:00"
 }
