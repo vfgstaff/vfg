@@ -546,7 +546,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -570,13 +570,6 @@
      "role": "HC",
      "display": "the booler",
      "discord": "barney"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "AC",
-     "display": "Drd1",
-     "discord": "PEPPER CLAUSE"
     },
     {
      "name": "Deadgoofys9",
@@ -2904,5 +2897,5 @@
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:07:31+00:00"
+ "updated": "2026-12-24T23:09:32+00:00"
 }
