@@ -1742,6 +1742,11 @@
    "discord": "Tappz"
   },
   {
+   "name": "ComplicatedTana",
+   "display": "zurked",
+   "discord": "z"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -1862,6 +1867,11 @@
    "discord": "Taji"
   },
   {
+   "name": "gunnedyou",
+   "display": "zach balla",
+   "discord": "zb"
+  },
+  {
    "name": "GURAS",
    "display": "KeyjourPruitt Daddy",
    "discord": "?????"
@@ -1937,6 +1947,11 @@
    "discord": "🎄KD🎄"
   },
   {
+   "name": "kenami",
+   "display": "kenami",
+   "discord": "! Tec"
+  },
+  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -1970,6 +1985,11 @@
    "name": "LightworkLaxo",
    "display": "拉克索達格雷特",
    "discord": "laxo"
+  },
+  {
+   "name": "Lonley_xy",
+   "display": "pjzporter",
+   "discord": "pj"
   },
   {
    "name": "lucastutu0524",
@@ -2052,6 +2072,11 @@
    "discord": "koalaism"
   },
   {
+   "name": "P8PSS",
+   "display": "pops",
+   "discord": "pops"
+  },
+  {
    "name": "Pacablly",
    "display": "bobo",
    "discord": "bobo"
@@ -2085,6 +2110,11 @@
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
+  },
+  {
+   "name": "remindmeofthelies",
+   "display": "jace balla",
+   "discord": "x_x"
   },
   {
    "name": "RuthlessHub",
@@ -2348,6 +2378,69 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Smarter Than Smart. · Washington Commanders",
+   "body": "Smarter Than Smart. (383838383838383838) was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: P8PSS · Washington Commanders",
+   "body": "P8PSS was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: remindmeofthelies · Washington Commanders",
+   "body": "remindmeofthelies was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: bdot clapped · Washington Commanders",
+   "body": "bdot clapped (survivedworldwar1) was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: gunnedyou · Washington Commanders",
+   "body": "gunnedyou was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Lonley_xy · Washington Commanders",
+   "body": "Lonley_xy was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: ComplicatedTana · Washington Commanders",
+   "body": "ComplicatedTana was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: kenami · Washington Commanders",
+   "body": "kenami was released by the Washington Commanders."
+  },
+  {
+   "ts": 1798130932,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Washington Commanders disbanded",
+   "body": "The Washington Commanders franchise was disbanded."
+  },
   {
    "ts": 1798130329,
    "date": "Dec 24",
@@ -2704,72 +2797,9 @@
    "type": "Signing",
    "title": "Signing: PentUpSorrow · Jacksonville Jaguars",
    "body": "PentUpSorrow signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798085319,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: cja_u · Jacksonville Jaguars",
-   "body": "cja_u signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798085288,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: BibiYahu271thousand · Jacksonville Jaguars",
-   "body": "BibiYahu271thousand signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798085257,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Trappeezy · Jacksonville Jaguars",
-   "body": "Trappeezy signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798085252,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: BibiYahu271thousand · Los Angeles Rams",
-   "body": "BibiYahu271thousand was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798085213,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: benmosetablet · Cincinnati Bengals",
-   "body": "benmosetablet was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798085213,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: cja_u · Cincinnati Bengals",
-   "body": "cja_u was released by the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798085213,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals disbanded",
-   "body": "The Cincinnati Bengals franchise was disbanded."
-  },
-  {
-   "ts": 1798085209,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Cincinnati Bengals",
-   "body": "benmosetablet signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798085001,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: prevested · Jacksonville Jaguars",
-   "body": "prevested was named General Manager of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:39:31+00:00"
+ "updated": "2026-12-24T16:49:11+00:00"
 }
