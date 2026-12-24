@@ -1484,20 +1484,23 @@ const EXTRA_GAMES=[
   TEs:[["Mr_noobtotw",1,3,45,1,30]],
   DEFs:[["ritz4648",1,5,0,0,0,0],["fakez_2x",1,4,1,0,0,0],["Nomphys",1,3,0,0,0,0],["Diztancedd",1,3,1,0,0,0],["AGB_tfue",1,3,0,0,0,0],["NickTaleAlt",1,2,3,0,0,0],["kaix27xfox",1,2,0,0,0,0],["gepm",1,1,0,0,0,0],["twentyfournights",1,1,1,0,0,0],["Mr_noobtotw",1,1,1,0,0,0]]},
  /* master_workerback (Sealio) threw 2 INT in game; 1 is removed because Creed's stats are voided pending a PC check.
-    twentyfournights is self-reported: completions, attempts, long and tackles still needed (0 for now). No OL numbers yet.
+    twentyfournights is self-reported: completions, attempts, long and tackles still needed (0 for now). OL plays = the team's throws. Falcons OL (wasef) waits on the Falcons' attempts.
     Diztancedd's TD was a 1-yard rushing TD; the site has no rushing tab, so the league counts it under receiving. */
  {season:5, game:98, note:"Chiefs 55-34 Falcons",
-  inSheet:(pos,find)=>{const gp=n=>(find(n)||[])[2]||0;return pos==="QBs"?gp("master_workerback")>=4&&gp("twentyfournights")>=4:pos==="TEs"?!!find("Ybxkame"):(pos==="WRs"?gp("Diztancedd")>=4:gp("master_workerback")>=4)&&!!find("vBestwill")&&!!find("retired_dimes")},
+  inSheet:(pos,find)=>{const gp=n=>(find(n)||[])[2]||0;return pos==="QBs"?gp("master_workerback")>=4&&gp("twentyfournights")>=4:pos==="TEs"?!!find("Ybxkame"):pos==="OLs"?gp("armaanini")>=4:(pos==="WRs"?gp("Diztancedd")>=4:gp("master_workerback")>=4)&&!!find("vBestwill")&&!!find("retired_dimes")},
   QBs:[["master_workerback",1,49,73,758,7,1,50,1],["twentyfournights",1,0,0,568,5,4,0,0]],
   WRs:[["Idotsfrl",1,14,213,1,50],["Diztancedd",1,12,237,1,34],["darigwishin",1,9,190,3,40],["vBestwill",1,8,134,3,39],["retired_dimes",1,5,118,0,30],["Zazbug59",1,4,25,0,13],["Mr_noobtotw",1,2,57,0,53]],
   TEs:[["Ybxkame",1,9,78,0,17]],
+  OLs:[["armaanini",1,1,73,73]],
   DEFs:[["Diztancedd",1,15,1,0,0,0],["vBestwill",1,11,3,0,0,0],["Zazbug59",1,10,1,0,0,0],["123Dontmindme12",1,9,0,0,0,0],["master_workerback",1,5,3,0,0,0],["retired_dimes",1,5,0,0,0,0],["Mr_noobtotw",1,5,0,0,0,0],["Idotsfrl",1,4,1,0,0,0],["darigwishin",1,2,0,0,0,0],["Ybxkame",1,1,0,0,0,0],["armaanini",1,0,0,0,1,1],["twentyfournights",1,0,1,0,0,0]]},
- /* OL numbers still needed. Explusaa's position is not confirmed (WR or TE). */
+ /* OL plays = the team's throws. Miles was the Saints TE, on the account Explusaa in game. */
  {season:5, game:99, note:"Saints 30-45 Rams",
-  inSheet:(pos,find)=>{const long=(n,i)=>(find(n)||[])[i]||0;return pos==="QBs"?long("Tappzzzzzzz",8)>=78&&long("flooduh",8)>=76:pos==="WRs"?long("cja_u",6)>=78&&!!find("TungTungFitter"):pos==="DEFs"?long("cja_u",2)>=3&&!!find("TungTungFitter")&&!!find("Explusaa"):!!find("BibiYahu271thousand")&&!!find("Shinybacon07907")},
+  inSheet:(pos,find)=>{const long=(n,i)=>(find(n)||[])[i]||0;return pos==="QBs"?long("Tappzzzzzzz",8)>=78&&long("flooduh",8)>=76:pos==="WRs"?long("cja_u",6)>=78&&!!find("TungTungFitter"):pos==="DEFs"?long("cja_u",2)>=3&&!!find("TungTungFitter"):pos==="TEs"?long("Miles",2)>=2||!!find("Explusaa"):pos==="OLs"?long("gepm",2)>=3&&long("itscrallyy",2)>=2:!!find("BibiYahu271thousand")&&!!find("Shinybacon07907")},
   QBs:[["Tappzzzzzzz",1,38,63,793,7,6,78,0],["flooduh",1,36,58,623,5,5,76,2],["ToxicJuice576",1,0,1,0,0,0,0,0]],
-  WRs:[["cja_u",1,16,429,5,78],["BibiYahu271thousand",1,11,187,2,40],["Explusaa",1,8,68,0,11],["thugfcts",1,7,163,3,60],["ScytheReign",1,6,85,1,19],["TungTungFitter",1,5,201,1,76],["ToxicJuice576",1,5,104,0,29],["31M1RI",1,3,51,0,46],["Tayyy0009",1,2,32,0,29],["Shinybacon07907",1,2,21,0,14]],
-  DEFs:[["thugfcts",1,13,0,0,0,0],["ToxicJuice576",1,11,0,0,0,0],["Tappzzzzzzz",1,8,2,0,0,0],["BibiYahu271thousand",1,7,0,0,0,0],["ScytheReign",1,7,0,0,0,0],["TungTungFitter",1,5,1,0,0,0],["31M1RI",1,4,1,0,0,0],["cja_u",1,4,2,0,0,0],["itscrallyy",1,4,0,0,0,1],["gepm",1,3,2,0,0,0],["flooduh",1,2,1,0,0,0],["Tayyy0009",1,2,2,0,0,0],["Shinybacon07907",1,1,0,0,1,1],["Explusaa",1,1,0,0,0,0]],
+  WRs:[["cja_u",1,16,429,5,78],["BibiYahu271thousand",1,11,187,2,40],["thugfcts",1,7,163,3,60],["ScytheReign",1,6,85,1,19],["TungTungFitter",1,5,201,1,76],["ToxicJuice576",1,5,104,0,29],["31M1RI",1,3,51,0,46],["Tayyy0009",1,2,32,0,29],["Shinybacon07907",1,2,21,0,14]],
+  TEs:[["Miles",1,8,68,0,11]],
+  OLs:[["itscrallyy",1,0,64,64],["gepm",1,2,58,58]],
+  DEFs:[["thugfcts",1,13,0,0,0,0],["ToxicJuice576",1,11,0,0,0,0],["Tappzzzzzzz",1,8,2,0,0,0],["BibiYahu271thousand",1,7,0,0,0,0],["ScytheReign",1,7,0,0,0,0],["TungTungFitter",1,5,1,0,0,0],["31M1RI",1,4,1,0,0,0],["cja_u",1,4,2,0,0,0],["itscrallyy",1,4,0,0,0,1],["gepm",1,3,2,0,0,0],["flooduh",1,2,1,0,0,0],["Tayyy0009",1,2,2,0,0,0],["Shinybacon07907",1,1,0,0,1,1],["Miles",1,1,0,0,0,0]],
   Kickers:[["BibiYahu271thousand",1,1,4,32],["Shinybacon07907",1,0,1,0],["thugfcts",1,0,1,0]]}
 ];
 const STATCOLS={QBs:["GP","COMP","ATT","YDS","TDS","INT","LONG","SACKS"],WRs:["GP","CATCHES","YDS","TDS","LONG"],TEs:["GP","CATCHES","YDS","TDS","LONG"],DEFs:["GP","TACKLES","INT","DEF TD","SAFETIES","SACKS"],OLs:["GP","SKS/ALL","Plays","Plays Blocked"],Kickers:["GP","GOOD","ATT","LONG"]};
