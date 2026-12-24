@@ -831,7 +831,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -876,6 +876,13 @@
      "role": "",
      "display": "Hcg_ilied",
      "discord": "Coach PP"
+    },
+    {
+     "name": "cheese_idk2",
+     "user": "",
+     "role": "",
+     "display": "cheese_idk2",
+     "discord": "Țöć"
     }
    ]
   }
@@ -1753,11 +1760,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "cheese_idk2",
-   "display": "cheese_idk2",
-   "discord": "ky"
-  },
-  {
    "name": "Colipba_ph",
    "display": "Colipba_ph",
    "discord": "Tappz"
@@ -2390,6 +2392,13 @@
  ],
  "news": [
   {
+   "ts": 1798135455,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: cheese_idk2 · Seattle Seahawks",
+   "body": "cheese_idk2 signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798135308,
    "date": "Dec 24",
    "type": "Demand",
@@ -2801,16 +2810,9 @@
    "type": "Demand",
    "title": "Demand: xXGamingwitAustinXx · Los Angeles Rams",
    "body": "xXGamingwitAustinXx demanded out of the Los Angeles Rams."
-  },
-  {
-   "ts": 1798087570,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: VFGSUPERBOWL",
-   "body": "VFGSUPERBOWL was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:03:31+00:00"
+ "updated": "2026-12-24T18:05:32+00:00"
 }
