@@ -539,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -591,13 +591,6 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
-    },
-    {
-     "name": "FaKeZ",
-     "user": "",
-     "role": "",
-     "display": "FaKeZ",
-     "discord": "fakez"
     },
     {
      "name": "bloodbathraekwon",
@@ -1761,6 +1754,11 @@
    "discord": "notbrayden"
   },
   {
+   "name": "Bfowhatbru",
+   "display": "Bfowhatbru RSPN",
+   "discord": ","
+  },
+  {
    "name": "bIassic",
    "display": "bIassic",
    "discord": "bossupppp"
@@ -1889,6 +1887,11 @@
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
+  },
+  {
+   "name": "FaKeZ",
+   "display": "FaKeZ",
+   "discord": "fakez"
   },
   {
    "name": "fakez_2x",
@@ -2448,6 +2451,13 @@
  ],
  "news": [
   {
+   "ts": 1798088504,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: FaKeZ · Jacksonville Jaguars",
+   "body": "FaKeZ demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798088379,
    "date": "Dec 23",
    "type": "Release",
@@ -2859,16 +2869,9 @@
    "type": "Signing",
    "title": "Signing: king2exclus1ve · New Orleans Saints",
    "body": "king2exclus1ve signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798077767,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: cja_u · Cincinnati Bengals",
-   "body": "cja_u signed with the Cincinnati Bengals."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-24T05:01:13+00:00"
+ "api": "https://submissions-seeds-brands-outsourcing.trycloudflare.com",
+ "updated": "2026-12-24T05:03:12+00:00"
 }
