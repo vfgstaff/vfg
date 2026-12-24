@@ -327,31 +327,6 @@
    ]
   },
   {
-   "name": "Cleveland Browns",
-   "color": "#FF3C00",
-   "owner": "devionbolton",
-   "user": "",
-   "roster": 2,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "devionbolton",
-     "user": "",
-     "role": "FO",
-     "display": "tank",
-     "discord": "tank"
-    },
-    {
-     "name": "R3L1VIN",
-     "user": "",
-     "role": "",
-     "display": "Xerated",
-     "discord": "mcbatman"
-    }
-   ]
-  },
-  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -1903,6 +1878,11 @@
    "discord": "doubled"
   },
   {
+   "name": "devionbolton",
+   "display": "tank",
+   "discord": "tank"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -2218,6 +2198,11 @@
    "discord": "⃟"
   },
   {
+   "name": "R3L1VIN",
+   "display": "Xerated",
+   "discord": "mcbatman"
+  },
+  {
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
@@ -2474,6 +2459,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798153922,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: R3L1VIN · Cleveland Browns",
+   "body": "R3L1VIN was released by the Cleveland Browns."
+  },
+  {
+   "ts": 1798153922,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Cleveland Browns disbanded",
+   "body": "The Cleveland Browns franchise was disbanded."
+  },
   {
    "ts": 1798152715,
    "date": "Dec 24",
@@ -2879,23 +2878,9 @@
    "type": "Release",
    "title": "Release: gunnedyou · Washington Commanders",
    "body": "gunnedyou was released by the Washington Commanders."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Lonley_xy · Washington Commanders",
-   "body": "Lonley_xy was released by the Washington Commanders."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: ComplicatedTana · Washington Commanders",
-   "body": "ComplicatedTana was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T23:09:32+00:00"
+ "updated": "2026-12-24T23:12:06+00:00"
 }
