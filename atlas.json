@@ -611,7 +611,7 @@
      "user": "",
      "role": "",
      "display": "Bestwill",
-     "discord": "Bestwillwillpebblerwebblerbubuh"
+     "discord": "VBestwill"
     },
     {
      "name": "FaKeZ",
@@ -789,7 +789,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -869,6 +869,13 @@
      "role": "",
      "display": "Void",
      "discord": "Val"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -2231,11 +2238,6 @@
    "discord": "Ruthless"
   },
   {
-   "name": "rxhlurx",
-   "display": "wisn",
-   "discord": "rahbizzy"
-  },
-  {
    "name": "rxsend",
    "display": "tay balla",
    "discord": "po up"
@@ -2477,6 +2479,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798152000,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: rxhlurx · New York Giants",
+   "body": "rxhlurx signed with the New York Giants."
+  },
   {
    "ts": 1798151970,
    "date": "Dec 24",
@@ -2889,16 +2898,9 @@
    "type": "Franchise",
    "title": "Washington Commanders disbanded",
    "body": "The Washington Commanders franchise was disbanded."
-  },
-  {
-   "ts": 1798130329,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Reallybra8den · Buffalo Bills",
-   "body": "Reallybra8den signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:39:32+00:00"
+ "updated": "2026-12-24T22:41:32+00:00"
 }
