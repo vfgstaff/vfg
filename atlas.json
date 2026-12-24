@@ -581,7 +581,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 1,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "ilyy_hinaaa",
      "discord": "Octanzy"
+    },
+    {
+     "name": "Barrieboy5678",
+     "user": "",
+     "role": "",
+     "display": "Barrie_Boi",
+     "discord": "Barrie"
     }
    ]
   },
@@ -1699,11 +1706,6 @@
    "discord": "Sho_system"
   },
   {
-   "name": "Barrieboy5678",
-   "display": "Barrie_Boi",
-   "discord": "Barrie"
-  },
-  {
    "name": "Bdawg4lifee10",
    "display": "draco",
    "discord": "⃟"
@@ -2396,6 +2398,13 @@
  ],
  "news": [
   {
+   "ts": 1798138997,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Barrieboy5678 · Minnesota Vikings",
+   "body": "Barrieboy5678 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798138756,
    "date": "Dec 24",
    "type": "Signing",
@@ -2807,16 +2816,9 @@
    "type": "Promotion",
    "title": "Promotion: cja_u · Jacksonville Jaguars",
    "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798088880,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Tennessee Titans disbanded",
-   "body": "The Tennessee Titans franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:59:31+00:00"
+ "updated": "2026-12-24T19:03:31+00:00"
 }
