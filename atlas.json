@@ -558,6 +558,13 @@
      "discord": "warstar"
     },
     {
+     "name": "cja_u",
+     "user": "",
+     "role": "HC",
+     "display": "cehant",
+     "discord": "lord"
+    },
+    {
      "name": "Trappeezy",
      "user": "",
      "role": "",
@@ -570,13 +577,6 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
     },
     {
      "name": "PentUpSorrow",
@@ -2420,6 +2420,13 @@
  ],
  "news": [
   {
+   "ts": 1798089013,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: cja_u · Jacksonville Jaguars",
+   "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798088880,
    "date": "Dec 23",
    "type": "Franchise",
@@ -2831,16 +2838,9 @@
    "type": "Release",
    "title": "Release: Jlixkz · New Orleans Saints",
    "body": "Jlixkz was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798077910,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: cja_u · Cincinnati Bengals",
-   "body": "cja_u was named General Manager of the Cincinnati Bengals."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:08:57+00:00"
+ "updated": "2026-12-24T05:11:32+00:00"
 }
