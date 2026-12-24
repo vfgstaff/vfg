@@ -169,7 +169,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 0,
    "l": 0,
    "players": [
@@ -249,6 +249,13 @@
      "role": "",
      "display": "Stephan",
      "discord": "Can’t m1ss3"
+    },
+    {
+     "name": "Reallybra8den",
+     "user": "",
+     "role": "",
+     "display": "Reallybra8den",
+     "discord": ","
     }
    ]
   },
@@ -2075,11 +2082,6 @@
    "discord": "hihl"
   },
   {
-   "name": "Reallybra8den",
-   "display": "Reallybra8den",
-   "discord": ","
-  },
-  {
    "name": "Red123true",
    "display": "RED",
    "discord": "buzzball"
@@ -2346,6 +2348,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798130329,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den signed with the Buffalo Bills."
+  },
   {
    "ts": 1798130145,
    "date": "Dec 24",
@@ -2758,16 +2767,9 @@
    "type": "Promotion",
    "title": "Promotion: prevested · Jacksonville Jaguars",
    "body": "prevested was named General Manager of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798084961,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: Colipba_ph",
-   "body": "Colipba_ph was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:37:31+00:00"
+ "updated": "2026-12-24T16:39:31+00:00"
 }
