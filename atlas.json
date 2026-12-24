@@ -539,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 8,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -598,6 +598,20 @@
      "role": "",
      "display": "FaKeZ",
      "discord": "fakez"
+    },
+    {
+     "name": "bloodbathraekwon",
+     "user": "",
+     "role": "",
+     "display": "bloodbathraekwon",
+     "discord": "bam"
+    },
+    {
+     "name": "BepdidntTan",
+     "user": "",
+     "role": "",
+     "display": "crud",
+     "discord": "^"
     }
    ]
   },
@@ -1676,19 +1690,9 @@
    "discord": "notbrayden"
   },
   {
-   "name": "BepdidntTan",
-   "display": "crud",
-   "discord": "^"
-  },
-  {
    "name": "bIassic",
    "display": "bIassic",
    "discord": "bossupppp"
-  },
-  {
-   "name": "bloodbathraekwon",
-   "display": "bloodbathraekwon",
-   "discord": "bam"
   },
   {
    "name": "blues",
@@ -1999,11 +2003,6 @@
    "name": "MrBeastBoy58383",
    "display": "MrBeastBoy58383",
    "discord": "younghoekoolover"
-  },
-  {
-   "name": "MundoAlex08",
-   "display": "Breezy",
-   "discord": "DeezyBreezyStillBrazy"
   },
   {
    "name": "My53giy2",
@@ -2342,6 +2341,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798086599,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: BepdidntTan · Jacksonville Jaguars",
+   "body": "BepdidntTan signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798086538,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: bloodbathraekwon · Jacksonville Jaguars",
+   "body": "bloodbathraekwon signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798086410,
    "date": "Dec 23",
@@ -2747,20 +2760,6 @@
    "type": "Demand",
    "title": "Demand: retired_dimes · Detroit Lions",
    "body": "retired_dimes demanded out of the Detroit Lions."
-  },
-  {
-   "ts": 1798076899,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: prevested · Chicago Bears",
-   "body": "prevested was released by the Chicago Bears."
-  },
-  {
-   "ts": 1798076038,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: L4anDaG0at · Minnesota Vikings",
-   "body": "L4anDaG0at signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -2769,5 +2768,5 @@
   "at": 1798072850
  },
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:28:13+00:00"
+ "updated": "2026-12-24T04:30:13+00:00"
 }
