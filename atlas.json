@@ -532,7 +532,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -549,6 +549,13 @@
      "role": "GM",
      "display": "warstar",
      "discord": "warstar"
+    },
+    {
+     "name": "Trappeezy",
+     "user": "",
+     "role": "",
+     "display": "calculatedshotss",
+     "discord": "Butterkup"
     }
    ]
   },
@@ -645,7 +652,7 @@
    "color": "#003594",
    "owner": "Colipba_ph",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 1,
    "players": [
@@ -662,13 +669,6 @@
      "role": "GM",
      "display": "Epicly",
      "discord": "90cent"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": "",
-     "display": "BibiYahu271thousand",
-     "discord": "Big NM"
     },
     {
      "name": "ToxicJuice576",
@@ -1654,6 +1654,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "BibiYahu271thousand",
+   "display": "BibiYahu271thousand",
+   "discord": "Big NM"
+  },
+  {
    "name": "bloodbathraekwon",
    "display": "bloodbathraekwon",
    "discord": "bam"
@@ -2214,11 +2219,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Trappeezy",
-   "display": "calculatedshotss",
-   "discord": "Butterkup"
-  },
-  {
    "name": "Tripgeekkee",
    "display": "Trip",
    "discord": "KilleM"
@@ -2325,6 +2325,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798085257,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Trappeezy · Jacksonville Jaguars",
+   "body": "Trappeezy signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798085252,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: BibiYahu271thousand · Los Angeles Rams",
+   "body": "BibiYahu271thousand was released by the Los Angeles Rams."
+  },
   {
    "ts": 1798085213,
    "date": "Dec 23",
@@ -2730,20 +2744,6 @@
    "type": "Signing",
    "title": "Signing: king2exclus1ve · Chicago Bears",
    "body": "king2exclus1ve signed with the Chicago Bears."
-  },
-  {
-   "ts": 1798072195,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: king2exclus1ve · New Orleans Saints",
-   "body": "king2exclus1ve demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798071645,
-   "date": "Dec 23",
-   "type": "Trade",
-   "title": "Trade: Chicago Bears ⇄ New Orleans Saints",
-   "body": "The Chicago Bears and the New Orleans Saints made a trade."
   }
  ],
  "stream": {
@@ -2752,5 +2752,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T04:07:02+00:00"
+ "updated": "2026-12-24T04:07:39+00:00"
 }
