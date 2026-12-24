@@ -539,7 +539,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -612,6 +612,13 @@
      "role": "",
      "display": "crallyyislive",
      "discord": "twitch crallyy"
+    },
+    {
+     "name": "Mochi_isback1",
+     "user": "",
+     "role": "",
+     "display": "Mochi",
+     "discord": "Tobin"
     }
    ]
   },
@@ -2043,11 +2050,6 @@
    "discord": "PRoxY"
   },
   {
-   "name": "Mochi_isback1",
-   "display": "Mochi",
-   "discord": "Tobin"
-  },
-  {
    "name": "motty",
    "display": "motty",
    "discord": "kam"
@@ -2419,6 +2421,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798089128,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: Mochi_isback1 · Jacksonville Jaguars",
+   "body": "Mochi_isback1 signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798089013,
    "date": "Dec 23",
@@ -2831,16 +2840,9 @@
    "type": "Signing",
    "title": "Signing: reekz · New Orleans Saints",
    "body": "reekz (reekzlurkin) signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798078753,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: Jlixkz · New Orleans Saints",
-   "body": "Jlixkz was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T05:11:32+00:00"
+ "updated": "2026-12-24T05:13:32+00:00"
 }
