@@ -588,7 +588,7 @@
     {
      "name": "colinowl10",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "Ian137989",
      "discord": "Ian137989"
     },
@@ -2350,6 +2350,13 @@
  ],
  "news": [
   {
+   "ts": 1798128805,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: colinowl10 · Minnesota Vikings",
+   "body": "colinowl10 was named General Manager of the Minnesota Vikings."
+  },
+  {
    "ts": 1798128260,
    "date": "Dec 24",
    "type": "Signing",
@@ -2761,16 +2768,9 @@
    "type": "Suspension",
    "title": "Suspension: MundoAlex08",
    "body": "MundoAlex08 was suspended indefinitely."
-  },
-  {
-   "ts": 1798084834,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: prevested · Jacksonville Jaguars",
-   "body": "prevested signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:05:32+00:00"
+ "updated": "2026-12-24T16:13:31+00:00"
 }
