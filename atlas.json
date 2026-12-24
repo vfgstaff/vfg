@@ -722,7 +722,7 @@
    "color": "#0B2265",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -760,13 +760,6 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "S"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
     },
     {
      "name": "Ahmed_Alt17",
@@ -2364,6 +2357,11 @@
    "discord": "Blacktrunks"
   },
   {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Val"
+  },
+  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2380,6 +2378,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798135000,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Zazbug59 · New York Giants",
+   "body": "Zazbug59 was released by the New York Giants."
+  },
   {
    "ts": 1798134792,
    "date": "Dec 24",
@@ -2792,16 +2797,9 @@
    "type": "Signing",
    "title": "Signing: FaKeZ · Jacksonville Jaguars",
    "body": "FaKeZ signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798086201,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: FaKeZ · Atlanta Falcons",
-   "body": "FaKeZ demanded out of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T17:53:32+00:00"
+ "updated": "2026-12-24T17:57:32+00:00"
 }
