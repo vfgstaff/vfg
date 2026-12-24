@@ -590,6 +590,13 @@
      "discord": "barney"
     },
     {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "AC",
+     "display": "Drd1",
+     "discord": "PEPPER PRIME"
+    },
+    {
      "name": "Deadgoofys9",
      "user": "",
      "role": "",
@@ -630,13 +637,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "PEPPER PRIME"
     },
     {
      "name": "vBestwill",
@@ -2322,6 +2322,13 @@
  ],
  "news": [
   {
+   "ts": 1798083763,
+   "date": "Dec 23",
+   "type": "Promotion",
+   "title": "Promotion: Idotsfrl · Kansas City Chiefs",
+   "body": "Idotsfrl was named Assistant Coach of the Kansas City Chiefs."
+  },
+  {
    "ts": 1798083665,
    "date": "Dec 23",
    "type": "Demand",
@@ -2733,13 +2740,6 @@
    "type": "Franchise",
    "title": "Tennessee Titans claimed",
    "body": "KBKICK12 is the new Franchise Owner of the Tennessee Titans."
-  },
-  {
-   "ts": 1798062356,
-   "date": "Dec 23",
-   "type": "Demand",
-   "title": "Demand: ritz4648 · Seattle Seahawks",
-   "body": "ritz4648 demanded out of the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2748,5 +2748,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T03:41:39+00:00"
+ "updated": "2026-12-24T03:43:39+00:00"
 }
