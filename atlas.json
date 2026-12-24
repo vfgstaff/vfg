@@ -345,7 +345,7 @@
    "color": "#C83803",
    "owner": "MundoAlex08",
    "user": "",
-   "roster": 8,
+   "roster": 1,
    "w": 0,
    "l": 3,
    "players": [
@@ -355,55 +355,6 @@
      "role": "FO",
      "display": "Breezy",
      "discord": "DeezyBreezyStillBrazy"
-    },
-    {
-     "name": "reekz",
-     "user": "reekzlurkin",
-     "role": "AC",
-     "display": "",
-     "discord": "reekz"
-    },
-    {
-     "name": "Dudes_DaGoat72",
-     "user": "",
-     "role": "",
-     "display": "Dudes_DaGoat72",
-     "discord": "dudes_the_goat72"
-    },
-    {
-     "name": "Binarytoucher",
-     "user": "",
-     "role": "",
-     "display": "Binarytoucher",
-     "discord": "Robert Dicka"
-    },
-    {
-     "name": "Pledgia",
-     "user": "",
-     "role": "",
-     "display": "Pledgia",
-     "discord": "pledgia"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
-    },
-    {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
     }
    ]
   },
@@ -1710,6 +1661,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "Binarytoucher",
+   "display": "Binarytoucher",
+   "discord": "Robert Dicka"
+  },
+  {
    "name": "bloodbathraekwon",
    "display": "bloodbathraekwon",
    "discord": "bam"
@@ -1755,6 +1711,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "cja_u",
+   "display": "cehant",
+   "discord": "lord"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "THE FURRY KING DORYYY"
@@ -1783,6 +1744,11 @@
    "name": "DPT_Z34",
    "display": "DPT_Z34",
    "discord": "jayMzee"
+  },
+  {
+   "name": "Dudes_DaGoat72",
+   "display": "Dudes_DaGoat72",
+   "discord": "dudes_the_goat72"
   },
   {
    "name": "Egophonsee",
@@ -1920,6 +1886,11 @@
    "discord": "kay 🖤"
   },
   {
+   "name": "king2exclus1ve",
+   "display": "king2exclus1ve",
+   "discord": "King2exclusive"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2038,6 +2009,11 @@
    "name": "PentUpSorrow",
    "display": "pack",
    "discord": "pack"
+  },
+  {
+   "name": "Pledgia",
+   "display": "Pledgia",
+   "discord": "pledgia"
   },
   {
    "name": "prevested",
@@ -2275,6 +2251,11 @@
    "discord": "lazar"
   },
   {
+   "name": "Wifebxater",
+   "display": "heavenly",
+   "discord": "zxch"
+  },
+  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2321,6 +2302,55 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798077645,
+   "date": "Dec 23",
+   "type": "Demand",
+   "title": "Demand: cja_u · Chicago Bears",
+   "body": "cja_u demanded out of the Chicago Bears."
+  },
+  {
+   "ts": 1798077637,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Pledgia · Chicago Bears",
+   "body": "Pledgia was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798077621,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Wifebxater · Chicago Bears",
+   "body": "Wifebxater was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798077619,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Binarytoucher · Chicago Bears",
+   "body": "Binarytoucher was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798077619,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: Dudes_DaGoat72 · Chicago Bears",
+   "body": "Dudes_DaGoat72 was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798077617,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: king2exclus1ve · Chicago Bears",
+   "body": "king2exclus1ve was released by the Chicago Bears."
+  },
+  {
+   "ts": 1798077615,
+   "date": "Dec 23",
+   "type": "Release",
+   "title": "Release: reekz · Chicago Bears",
+   "body": "reekz (reekzlurkin) was released by the Chicago Bears."
+  },
   {
    "ts": 1798077253,
    "date": "Dec 23",
@@ -2691,55 +2721,6 @@
    "type": "Release",
    "title": "Release: Jujuking2k258 · Buffalo Bills",
    "body": "Jujuking2k258 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798047061,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Jujuking2k258 · Buffalo Bills",
-   "body": "Jujuking2k258 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798045605,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: kaix27xfox · Atlanta Falcons",
-   "body": "kaix27xfox signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798044947,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: CryingPlxsma · Buffalo Bills",
-   "body": "CryingPlxsma was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798044330,
-   "date": "Dec 23",
-   "type": "Promotion",
-   "title": "Promotion: Travishunter_15 · Cleveland Browns",
-   "body": "Travishunter_15 was named Head Coach of the Cleveland Browns."
-  },
-  {
-   "ts": 1798043767,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: Travishunter_15 · Cleveland Browns",
-   "body": "Travishunter_15 signed with the Cleveland Browns."
-  },
-  {
-   "ts": 1798042610,
-   "date": "Dec 23",
-   "type": "Signing",
-   "title": "Signing: superanima2012 · Detroit Lions",
-   "body": "superanima2012 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798042057,
-   "date": "Dec 23",
-   "type": "Suspension",
-   "title": "Suspension: tiffanyvq",
-   "body": "tiffanyvq was suspended indefinitely."
   }
  ],
  "stream": {
@@ -2748,5 +2729,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T01:55:39+00:00"
+ "updated": "2026-12-24T02:01:39+00:00"
 }
