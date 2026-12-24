@@ -803,7 +803,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -834,6 +834,13 @@
      "role": "",
      "display": "bloodbathraekwon",
      "discord": "bam"
+    },
+    {
+     "name": "camcamware14",
+     "user": "",
+     "role": "",
+     "display": "Camcam",
+     "discord": "Camcam 3.0"
     }
    ]
   }
@@ -1701,11 +1708,6 @@
    "discord": "woaisland"
   },
   {
-   "name": "camcamware14",
-   "display": "Camcam",
-   "discord": "Camcam 3.0"
-  },
-  {
    "name": "Canadapower8",
    "display": "WX88",
    "discord": "⊰W⊱ ⊰X⊱"
@@ -2348,6 +2350,13 @@
  ],
  "news": [
   {
+   "ts": 1798128260,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: camcamware14 · Seattle Seahawks",
+   "body": "camcamware14 signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798128191,
    "date": "Dec 24",
    "type": "Demand",
@@ -2759,16 +2768,9 @@
    "type": "Signing",
    "title": "Signing: prevested · Jacksonville Jaguars",
    "body": "prevested signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798084775,
-   "date": "Dec 23",
-   "type": "Franchise",
-   "title": "Jacksonville Jaguars claimed",
-   "body": "Thizzboy9 is the new Franchise Owner of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T16:03:32+00:00"
+ "updated": "2026-12-24T16:05:32+00:00"
 }
