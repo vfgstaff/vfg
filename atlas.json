@@ -434,7 +434,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -486,13 +486,6 @@
      "role": "",
      "display": "wisn",
      "discord": "rahbizzy (tiffany's daddy)"
-    },
-    {
-     "name": "tiffanyvq",
-     "user": "",
-     "role": "",
-     "display": "tiffany",
-     "discord": "rah’s mommy (tiffany)"
     },
     {
      "name": "Zazbug59",
@@ -2751,5 +2744,5 @@
   "at": 1798072850
  },
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T02:19:39+00:00"
+ "updated": "2026-12-24T02:23:40+00:00"
 }
