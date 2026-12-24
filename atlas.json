@@ -2482,6 +2482,13 @@
  ],
  "news": [
   {
+   "ts": 1798152715,
+   "date": "Dec 24",
+   "type": "Suspension",
+   "title": "Suspension: Idotsfrl",
+   "body": "Idotsfrl was suspended indefinitely."
+  },
+  {
    "ts": 1798152389,
    "date": "Dec 24",
    "type": "Signing",
@@ -2893,16 +2900,9 @@
    "type": "Release",
    "title": "Release: ComplicatedTana · Washington Commanders",
    "body": "ComplicatedTana was released by the Washington Commanders."
-  },
-  {
-   "ts": 1798130932,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: kenami · Washington Commanders",
-   "body": "kenami was released by the Washington Commanders."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T22:47:31+00:00"
+ "updated": "2026-12-24T22:53:32+00:00"
 }
