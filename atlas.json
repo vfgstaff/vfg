@@ -824,7 +824,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -883,6 +883,13 @@
      "role": "",
      "display": "GTR_Hayden",
      "discord": "GTR_Hayden"
+    },
+    {
+     "name": "king2exclus1ve",
+     "user": "",
+     "role": "",
+     "display": "king2exclus1ve",
+     "discord": "King2exclusive"
     }
    ]
   }
@@ -1975,11 +1982,6 @@
    "discord": "! Tec"
   },
   {
-   "name": "king2exclus1ve",
-   "display": "king2exclus1ve",
-   "discord": "King2exclusive"
-  },
-  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -2392,6 +2394,13 @@
  ],
  "news": [
   {
+   "ts": 1798137912,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: king2exclus1ve · Seattle Seahawks",
+   "body": "king2exclus1ve signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798137807,
    "date": "Dec 24",
    "type": "Demand",
@@ -2803,16 +2812,9 @@
    "type": "Release",
    "title": "Release: shroioa · Los Angeles Rams",
    "body": "shroioa was released by the Los Angeles Rams."
-  },
-  {
-   "ts": 1798088379,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: kconight1 · Los Angeles Rams",
-   "body": "kconight1 was released by the Los Angeles Rams."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T18:43:31+00:00"
+ "updated": "2026-12-24T18:45:32+00:00"
 }
