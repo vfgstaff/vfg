@@ -884,7 +884,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -908,13 +908,6 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
-    },
-    {
-     "name": "bloodbathraekwon",
-     "user": "",
-     "role": "",
-     "display": "bloodbathraekwon",
-     "discord": "bam"
     },
     {
      "name": "camcamware14",
@@ -1784,6 +1777,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "bloodbathraekwon",
+   "display": "bloodbathraekwon",
+   "discord": "bam"
+  },
+  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2461,6 +2459,20 @@
  ],
  "news": [
   {
+   "ts": 1798142046,
+   "date": "Dec 24",
+   "type": "Suspension",
+   "title": "Suspension: bloodbathraekwon",
+   "body": "bloodbathraekwon was suspended indefinitely."
+  },
+  {
+   "ts": 1798142020,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: bloodbathraekwon · Seattle Seahawks",
+   "body": "bloodbathraekwon demanded out of the Seattle Seahawks."
+  },
+  {
    "ts": 1798140835,
    "date": "Dec 24",
    "type": "Release",
@@ -2865,23 +2877,9 @@
    "type": "Release",
    "title": "Release: BigGbossMoney543 · Minnesota Vikings",
    "body": "BigGbossMoney543 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798092363,
-   "date": "Dec 24",
-   "type": "Final",
-   "title": "Final: Minnesota Vikings 0-1 Arizona Cardinals",
-   "body": "Week 1. The Arizona Cardinals win."
-  },
-  {
-   "ts": 1798091681,
-   "date": "Dec 23",
-   "type": "Release",
-   "title": "Release: blntnn · New York Giants",
-   "body": "blntnn was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-24T19:51:32+00:00"
+ "updated": "2026-12-24T19:55:32+00:00"
 }
