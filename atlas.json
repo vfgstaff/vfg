@@ -606,7 +606,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 0,
    "players": [
@@ -686,6 +686,13 @@
      "role": "",
      "display": "Bestwill",
      "discord": "Bestwillwillpebblerwebblerbubuh"
+    },
+    {
+     "name": "evinbreak666",
+     "user": "",
+     "role": "",
+     "display": "SaidRSPN",
+     "discord": "said"
     }
    ]
   },
@@ -1789,11 +1796,6 @@
    "discord": "Chainlux_splashy"
   },
   {
-   "name": "evinbreak666",
-   "display": "SaidRSPN",
-   "discord": "said"
-  },
-  {
    "name": "Evolution_637",
    "display": "Evolution_637",
    "discord": "Evolution_97"
@@ -2341,6 +2343,13 @@
  ],
  "news": [
   {
+   "ts": 1798086410,
+   "date": "Dec 23",
+   "type": "Signing",
+   "title": "Signing: evinbreak666 · Kansas City Chiefs",
+   "body": "evinbreak666 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1798086233,
    "date": "Dec 23",
    "type": "Signing",
@@ -2752,13 +2761,6 @@
    "type": "Signing",
    "title": "Signing: L4anDaG0at · Minnesota Vikings",
    "body": "L4anDaG0at signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798075779,
-   "date": "Dec 23",
-   "type": "Final",
-   "title": "Final: Washington Commanders 0-1 Denver Broncos",
-   "body": "Week 3. The Denver Broncos win."
   }
  ],
  "stream": {
@@ -2767,5 +2769,5 @@
   "at": 1798072850
  },
  "api": "https://brought-opens-mysimon-tribute.trycloudflare.com",
- "updated": "2026-12-24T04:26:14+00:00"
+ "updated": "2026-12-24T04:28:13+00:00"
 }
