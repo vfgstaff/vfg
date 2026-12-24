@@ -378,13 +378,6 @@
      "discord": "reekz"
     },
     {
-     "name": "king2exclus1ve",
-     "user": "",
-     "role": "",
-     "display": "king2exclus1ve",
-     "discord": "King2exclusive"
-    },
-    {
      "name": "Dudes_DaGoat72",
      "user": "",
      "role": "",
@@ -425,6 +418,13 @@
      "role": "",
      "display": "拉克索達格雷特",
      "discord": "laxo"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -945,11 +945,11 @@
      "discord": "wasef"
     },
     {
-     "name": "Wifebxater",
+     "name": "king2exclus1ve",
      "user": "",
      "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
+     "display": "king2exclus1ve",
+     "discord": "King2exclusive"
     }
    ]
   },
@@ -2326,6 +2326,13 @@
  ],
  "news": [
   {
+   "ts": 1798071645,
+   "date": "Dec 23",
+   "type": "Trade",
+   "title": "Trade: Chicago Bears ⇄ New Orleans Saints",
+   "body": "The Chicago Bears and the New Orleans Saints made a trade."
+  },
+  {
    "ts": 1798071301,
    "date": "Dec 23",
    "type": "Signing",
@@ -2737,16 +2744,9 @@
    "type": "Release",
    "title": "Release: FreezeMud · Chicago Bears",
    "body": "FreezeMud was released by the Chicago Bears."
-  },
-  {
-   "ts": 1797999369,
-   "date": "Dec 22",
-   "type": "Final",
-   "title": "Final: Chicago Bears 62-67 New Orleans Saints",
-   "body": "Week 4. The New Orleans Saints win."
   }
  ],
  "stream": null,
  "api": "https://trips-ages-assumed-offset.trycloudflare.com",
- "updated": "2026-12-24T00:17:39+00:00"
+ "updated": "2026-12-24T00:21:39+00:00"
 }
