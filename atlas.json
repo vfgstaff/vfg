@@ -599,7 +599,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 1,
    "players": [
@@ -623,13 +623,6 @@
      "role": "",
      "display": "Luanisthegoat",
      "discord": "tall special monke"
-    },
-    {
-     "name": "Jck603",
-     "user": "",
-     "role": "",
-     "display": "q_pYTBJCK603",
-     "discord": "Jck603"
     },
     {
      "name": "XxKexnBmx",
@@ -2040,6 +2033,11 @@
    "discord": "Kyr5"
   },
   {
+   "name": "Jck603",
+   "display": "q_pYTBJCK603",
+   "discord": "Jck603"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2487,6 +2485,13 @@
  ],
  "news": [
   {
+   "ts": 1798163370,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Jck603 · Minnesota Vikings",
+   "body": "Jck603 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798162998,
    "date": "Dec 24",
    "type": "Demand",
@@ -2898,13 +2903,6 @@
    "type": "Signing",
    "title": "Signing: king2exclus1ve · Seattle Seahawks",
    "body": "king2exclus1ve signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798137807,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: king2exclus1ve · New Orleans Saints",
-   "body": "king2exclus1ve demanded out of the New Orleans Saints."
   }
  ],
  "stream": {
@@ -2913,5 +2911,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:43:32+00:00"
+ "updated": "2026-12-25T01:49:32+00:00"
 }
