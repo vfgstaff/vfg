@@ -364,7 +364,7 @@
    "owner": "RiftMaxPanda2009",
    "user": "",
    "roster": 12,
-   "w": 1,
+   "w": 2,
    "l": 3,
    "players": [
     {
@@ -1428,8 +1428,8 @@
    "date": "Dec 26 · 6:00 PM CT",
    "away": "Minnesota Vikings",
    "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 54,
@@ -2464,6 +2464,13 @@
  ],
  "news": [
   {
+   "ts": 1798169029,
+   "date": "Dec 24",
+   "type": "Final",
+   "title": "Final: Minnesota Vikings 0-1 Detroit Lions",
+   "body": "Week 5. The Detroit Lions win."
+  },
+  {
    "ts": 1798168171,
    "date": "Dec 24",
    "type": "Final",
@@ -2875,13 +2882,6 @@
    "type": "Demand",
    "title": "Demand: destrxyrxd · New Orleans Saints",
    "body": "destrxyrxd demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798142411,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · New York Giants",
-   "body": "rxhlurx signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2890,5 +2890,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T03:23:32+00:00"
+ "updated": "2026-12-25T03:23:49+00:00"
 }
