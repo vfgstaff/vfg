@@ -1432,6 +1432,15 @@
    "hs": 1
   },
   {
+   "id": 131,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Dallas Cowboys",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
    "id": 54,
    "week": 6,
    "date": "Dec 10 · 9:00 PM CT",
@@ -2890,5 +2899,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T03:23:49+00:00"
+ "updated": "2026-12-25T03:25:32+00:00"
 }
