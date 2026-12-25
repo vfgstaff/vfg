@@ -595,66 +595,6 @@
    ]
   },
   {
-   "name": "Minnesota Vikings",
-   "color": "#4F2683",
-   "owner": "NKP_26",
-   "user": "",
-   "roster": 7,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "NKP_26",
-     "user": "",
-     "role": "FO",
-     "display": "Plain_kree",
-     "discord": "DakPrescott4"
-    },
-    {
-     "name": "colinowl10",
-     "user": "",
-     "role": "GM",
-     "display": "Ian137989",
-     "discord": "Ian137989"
-    },
-    {
-     "name": "L4anDaG0at",
-     "user": "",
-     "role": "",
-     "display": "Luanisthegoat",
-     "discord": "tall special monke"
-    },
-    {
-     "name": "XxKexnBmx",
-     "user": "",
-     "role": "",
-     "display": "kjx",
-     "discord": "yuji itadori"
-    },
-    {
-     "name": "Ttrrredfdrrrrr",
-     "user": "",
-     "role": "",
-     "display": "ilyy_hinaaa",
-     "discord": "Octanzy"
-    },
-    {
-     "name": "Barrieboy5678",
-     "user": "",
-     "role": "",
-     "display": "Barrie_Boi",
-     "discord": "Barrie"
-    },
-    {
-     "name": "ExaltedExalo",
-     "user": "",
-     "role": "",
-     "display": "exalo",
-     "discord": "Exalo"
-    }
-   ]
-  },
-  {
    "name": "New Orleans Saints",
    "color": "#D3BC8D",
    "owner": "flooduh",
@@ -1768,6 +1708,11 @@
    "discord": "Sho_system"
   },
   {
+   "name": "Barrieboy5678",
+   "display": "Barrie_Boi",
+   "discord": "Barrie"
+  },
+  {
    "name": "Bdawg4lifee10",
    "display": "draco",
    "discord": "⃟"
@@ -1846,6 +1791,11 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "colinowl10",
+   "display": "Ian137989",
+   "discord": "Ian137989"
   },
   {
    "name": "Colipba_ph",
@@ -1931,6 +1881,11 @@
    "name": "Evolution_637",
    "display": "Evolution_637",
    "discord": "Evolution_97"
+  },
+  {
+   "name": "ExaltedExalo",
+   "display": "exalo",
+   "discord": "Exalo"
   },
   {
    "name": "Explusaa",
@@ -2098,6 +2053,11 @@
    "discord": "Kj"
   },
   {
+   "name": "L4anDaG0at",
+   "display": "Luanisthegoat",
+   "discord": "tall special monke"
+  },
+  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "amr"
@@ -2176,6 +2136,11 @@
    "name": "nerfkurothree3",
    "display": "nerfkurothree3",
    "discord": "Halioux"
+  },
+  {
+   "name": "NKP_26",
+   "display": "Plain_kree",
+   "discord": "DakPrescott4"
   },
   {
    "name": "noka",
@@ -2388,6 +2353,11 @@
    "discord": "Juice"
   },
   {
+   "name": "Ttrrredfdrrrrr",
+   "display": "ilyy_hinaaa",
+   "discord": "Octanzy"
+  },
+  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2443,6 +2413,11 @@
    "discord": "PUERKER"
   },
   {
+   "name": "XxKexnBmx",
+   "display": "kjx",
+   "discord": "yuji itadori"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2484,6 +2459,55 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: ExaltedExalo · Minnesota Vikings",
+   "body": "ExaltedExalo was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Barrieboy5678 · Minnesota Vikings",
+   "body": "Barrieboy5678 was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Ttrrredfdrrrrr · Minnesota Vikings",
+   "body": "Ttrrredfdrrrrr was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: XxKexnBmx · Minnesota Vikings",
+   "body": "XxKexnBmx was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: L4anDaG0at · Minnesota Vikings",
+   "body": "L4anDaG0at was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: colinowl10 · Minnesota Vikings",
+   "body": "colinowl10 was released by the Minnesota Vikings."
+  },
+  {
+   "ts": 1798163387,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Minnesota Vikings disbanded",
+   "body": "The Minnesota Vikings franchise was disbanded."
+  },
   {
    "ts": 1798163370,
    "date": "Dec 24",
@@ -2854,55 +2878,6 @@
    "type": "Franchise",
    "title": "Baltimore Ravens claimed",
    "body": "AGB_tfue is the new Franchise Owner of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798138997,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Barrieboy5678 · Minnesota Vikings",
-   "body": "Barrieboy5678 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798138756,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Kingkrusher06 · Seattle Seahawks",
-   "body": "Kingkrusher06 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798138750,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · Buffalo Bills",
-   "body": "joeycolkid27 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798138693,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: cangruadkaiTik · Buffalo Bills",
-   "body": "cangruadkaiTik was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798138111,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: Shinybacon07907 · Jacksonville Jaguars",
-   "body": "Shinybacon07907 was named Assistant Coach of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798137956,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: king2exclus1ve · Seattle Seahawks",
-   "body": "king2exclus1ve was named General Manager of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798137912,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: king2exclus1ve · Seattle Seahawks",
-   "body": "king2exclus1ve signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2911,5 +2886,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:49:32+00:00"
+ "updated": "2026-12-25T01:50:05+00:00"
 }
