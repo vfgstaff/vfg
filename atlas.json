@@ -757,7 +757,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 1,
    "players": [
@@ -823,13 +823,6 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
     },
     {
      "name": "rahbizzyvq",
@@ -2480,6 +2473,11 @@
    "discord": "Blacktrunks"
   },
   {
+   "name": "Zazbug59",
+   "display": "Void",
+   "discord": "Val"
+  },
+  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2496,6 +2494,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798237784,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: Zazbug59 · New York Giants",
+   "body": "Zazbug59 demanded out of the New York Giants."
+  },
   {
    "ts": 1798235920,
    "date": "Dec 25",
@@ -2908,16 +2913,9 @@
    "type": "Release",
    "title": "Release: Jjettas374 · Minnesota Vikings",
    "body": "Jjettas374 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798221990,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: NKP_26 · Minnesota Vikings",
-   "body": "NKP_26 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T22:20:41+00:00"
+ "updated": "2026-12-25T22:30:41+00:00"
 }
