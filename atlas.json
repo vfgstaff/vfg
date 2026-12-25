@@ -1458,6 +1458,15 @@
    "hs": ""
   },
   {
+   "id": 134,
+   "week": 5,
+   "date": "By Dec 27",
+   "away": "Minnesota Vikings",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
    "id": 54,
    "week": 6,
    "date": "Dec 10 · 9:00 PM CT",
@@ -2927,5 +2936,5 @@
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T17:28:40+00:00"
+ "updated": "2026-12-25T17:30:41+00:00"
 }
