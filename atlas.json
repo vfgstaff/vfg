@@ -412,7 +412,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -436,13 +436,6 @@
      "role": "AC",
      "display": "Epicly",
      "discord": "90cent"
-    },
-    {
-     "name": "prevested",
-     "user": "",
-     "role": "",
-     "display": "warstar",
-     "discord": "warstar"
     },
     {
      "name": "PentUpSorrow",
@@ -824,7 +817,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 5,
+   "roster": 4,
    "w": 0,
    "l": 5,
    "players": [
@@ -834,13 +827,6 @@
      "role": "FO",
      "display": "vrsz",
      "discord": "winter"
-    },
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "GM",
-     "display": "thugfcts",
-     "discord": "Nicky"
     },
     {
      "name": "theflash98726",
@@ -2226,6 +2212,11 @@
    "discord": "pledgia"
   },
   {
+   "name": "prevested",
+   "display": "warstar",
+   "discord": "warstar"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2406,6 +2397,11 @@
    "discord": "Jjjhhjhhnnnnn"
   },
   {
+   "name": "thugfcts",
+   "display": "thugfcts",
+   "discord": "Nicky"
+  },
+  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
@@ -2522,6 +2518,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798225701,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: thugfcts · Pittsburgh Steelers",
+   "body": "thugfcts demanded out of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798225621,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: prevested · Jacksonville Jaguars",
+   "body": "prevested demanded out of the Jacksonville Jaguars."
+  },
   {
    "ts": 1798225415,
    "date": "Dec 25",
@@ -2927,23 +2937,9 @@
    "type": "Release",
    "title": "Release: colinowl10 · Minnesota Vikings",
    "body": "colinowl10 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Franchise",
-   "title": "Minnesota Vikings disbanded",
-   "body": "The Minnesota Vikings franchise was disbanded."
-  },
-  {
-   "ts": 1798163370,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Jck603 · Minnesota Vikings",
-   "body": "Jck603 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:04:40+00:00"
+ "updated": "2026-12-25T19:08:41+00:00"
 }
