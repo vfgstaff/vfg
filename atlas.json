@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 1,
    "players": [
@@ -672,6 +672,13 @@
      "role": "",
      "display": "Kanye_jr",
      "discord": "Youngkanyebalright"
+    },
+    {
+     "name": "ilovegoys674",
+     "user": "",
+     "role": "",
+     "display": "donk666",
+     "discord": "🔪"
     }
    ]
   },
@@ -2018,11 +2025,6 @@
    "discord": "PEPPER CLAUSE"
   },
   {
-   "name": "ilovegoys674",
-   "display": "donk666",
-   "discord": "🔪"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2515,6 +2517,13 @@
  ],
  "news": [
   {
+   "ts": 1798178523,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: ilovegoys674 · Minnesota Vikings",
+   "body": "ilovegoys674 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798177953,
    "date": "Dec 24",
    "type": "Signing",
@@ -2926,13 +2935,6 @@
    "type": "Signing",
    "title": "Signing: 3chargez · Pittsburgh Steelers",
    "body": "3chargez signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798150710,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: cheese_idk2 · Pittsburgh Steelers",
-   "body": "cheese_idk2 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2941,5 +2943,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T05:58:14+00:00"
+ "updated": "2026-12-25T06:02:13+00:00"
 }
