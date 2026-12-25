@@ -320,6 +320,24 @@
    ]
   },
   {
+   "name": "Dallas Cowboys",
+   "color": "#003594",
+   "owner": "Jjettas374",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 3,
+   "players": [
+    {
+     "name": "Jjettas374",
+     "user": "",
+     "role": "FO",
+     "display": "F4te_jjettas",
+     "discord": "Jms Drxco"
+    }
+   ]
+  },
+  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -2029,11 +2047,6 @@
    "discord": "Kyr5"
   },
   {
-   "name": "Jjettas374",
-   "display": "F4te_jjettas",
-   "discord": "Jms Drxco"
-  },
-  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2476,6 +2489,13 @@
  ],
  "news": [
   {
+   "ts": 1798161330,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Dallas Cowboys claimed",
+   "body": "Jjettas374 is the new Franchise Owner of the Dallas Cowboys."
+  },
+  {
    "ts": 1798160639,
    "date": "Dec 24",
    "type": "Release",
@@ -2887,13 +2907,6 @@
    "type": "Demand",
    "title": "Demand: Travishunter_15 · Cleveland Browns",
    "body": "Travishunter_15 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1798135455,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: cheese_idk2 · Seattle Seahawks",
-   "body": "cheese_idk2 signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2902,5 +2915,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:13:31+00:00"
+ "updated": "2026-12-25T01:15:32+00:00"
 }
