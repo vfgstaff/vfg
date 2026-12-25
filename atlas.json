@@ -1516,19 +1516,19 @@
    "hs": ""
   },
   {
-   "id": 129,
+   "id": 132,
    "week": 6,
    "date": "By Dec 27",
-   "away": "New Orleans Saints",
+   "away": "Seattle Seahawks",
    "home": "Jacksonville Jaguars",
    "as": "",
    "hs": ""
   },
   {
-   "id": 132,
+   "id": 135,
    "week": 6,
-   "date": "By Dec 27",
-   "away": "Seattle Seahawks",
+   "date": "Dec 25 · 9:00 PM CT",
+   "away": "New England Patriots",
    "home": "Jacksonville Jaguars",
    "as": "",
    "hs": ""
@@ -2497,6 +2497,13 @@
  ],
  "news": [
   {
+   "ts": 1798235920,
+   "date": "Dec 25",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Jacksonville Jaguars",
+   "body": "Week 6 kicks off Dec 25 · 9:00 PM CT."
+  },
+  {
    "ts": 1798235553,
    "date": "Dec 25",
    "type": "Signing",
@@ -2908,16 +2915,9 @@
    "type": "Signing",
    "title": "Signing: NKP_26 · Minnesota Vikings",
    "body": "NKP_26 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798220566,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Colipba_ph · Atlanta Falcons",
-   "body": "Colipba_ph signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T21:52:41+00:00"
+ "updated": "2026-12-25T21:58:41+00:00"
 }
