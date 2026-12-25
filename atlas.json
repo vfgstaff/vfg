@@ -856,7 +856,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -936,6 +936,13 @@
      "role": "",
      "display": "",
      "discord": "HxavenlyAce"
+    },
+    {
+     "name": "FreezeMud",
+     "user": "",
+     "role": "",
+     "display": "creed",
+     "discord": "tee"
     }
    ]
   }
@@ -1931,11 +1938,6 @@
    "discord": "eli 🎅"
   },
   {
-   "name": "FreezeMud",
-   "display": "creed",
-   "discord": "tee"
-  },
-  {
    "name": "fullyklw",
    "display": "sk fully",
    "discord": "fully"
@@ -2508,6 +2510,13 @@
  ],
  "news": [
   {
+   "ts": 1798225918,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: FreezeMud · Seattle Seahawks",
+   "body": "FreezeMud signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798225701,
    "date": "Dec 25",
    "type": "Demand",
@@ -2919,16 +2928,9 @@
    "type": "Release",
    "title": "Release: L4anDaG0at · Minnesota Vikings",
    "body": "L4anDaG0at was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: colinowl10 · Minnesota Vikings",
-   "body": "colinowl10 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:10:41+00:00"
+ "updated": "2026-12-25T19:12:40+00:00"
 }
