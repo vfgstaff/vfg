@@ -648,7 +648,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -700,6 +700,13 @@
      "role": "",
      "display": "Juice",
      "discord": "Juice"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB💔"
     }
    ]
   },
@@ -2382,11 +2389,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Txulps",
-   "display": "Zonexrevamp",
-   "discord": "zonexGB💔"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2498,6 +2500,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798227848,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Txulps · New England Patriots",
+   "body": "Txulps signed with the New England Patriots."
+  },
   {
    "ts": 1798227713,
    "date": "Dec 25",
@@ -2910,16 +2919,9 @@
    "type": "Signing",
    "title": "Signing: Kanyeishimm6 · Minnesota Vikings",
    "body": "Kanyeishimm6 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798172954,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: bryson65016 · Minnesota Vikings",
-   "body": "bryson65016 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:42:41+00:00"
+ "updated": "2026-12-25T19:44:41+00:00"
 }
