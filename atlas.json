@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 3,
    "players": [
@@ -302,13 +302,6 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
-    },
-    {
-     "name": "we_lovebaconzz",
-     "user": "",
-     "role": "",
-     "display": "lazar",
-     "discord": "lazar"
     }
    ]
   },
@@ -2436,6 +2429,11 @@
    "discord": "p"
   },
   {
+   "name": "we_lovebaconzz",
+   "display": "lazar",
+   "discord": "lazar"
+  },
+  {
    "name": "Wes56653",
    "display": "Wes56653",
    "discord": "wesdreadsbiggestfan"
@@ -2502,6 +2500,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798183823,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: we_lovebaconzz · Buffalo Bills",
+   "body": "we_lovebaconzz demanded out of the Buffalo Bills."
+  },
   {
    "ts": 1798179763,
    "date": "Dec 25",
@@ -2914,13 +2919,6 @@
    "type": "Signing",
    "title": "Signing: wewefr099 · Pittsburgh Steelers",
    "body": "wewefr099 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798151746,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: wewefr099 · Cleveland Browns",
-   "body": "wewefr099 demanded out of the Cleveland Browns."
   }
  ],
  "stream": {
@@ -2929,5 +2927,5 @@
   "at": 1798171862
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T07:28:46+00:00"
+ "updated": "2026-12-25T07:30:41+00:00"
 }
