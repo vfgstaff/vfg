@@ -317,7 +317,7 @@
    "color": "#003594",
    "owner": "Jjettas374",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 4,
    "players": [
@@ -348,6 +348,13 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
+    },
+    {
+     "name": "Ttrrredfdrrrrr",
+     "user": "",
+     "role": "",
+     "display": "ilyy_hinaaa",
+     "discord": "Octanzy"
     }
    ]
   },
@@ -2359,11 +2366,6 @@
    "discord": "Juice"
   },
   {
-   "name": "Ttrrredfdrrrrr",
-   "display": "ilyy_hinaaa",
-   "discord": "Octanzy"
-  },
-  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2465,6 +2467,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798167801,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Ttrrredfdrrrrr · Dallas Cowboys",
+   "body": "Ttrrredfdrrrrr signed with the Dallas Cowboys."
+  },
   {
    "ts": 1798167400,
    "date": "Dec 24",
@@ -2877,13 +2886,6 @@
    "type": "Suspension",
    "title": "Suspension: bloodbathraekwon",
    "body": "bloodbathraekwon was suspended indefinitely."
-  },
-  {
-   "ts": 1798142020,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: bloodbathraekwon · Seattle Seahawks",
-   "body": "bloodbathraekwon demanded out of the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2892,5 +2894,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T02:59:32+00:00"
+ "updated": "2026-12-25T03:03:32+00:00"
 }
