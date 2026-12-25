@@ -667,6 +667,13 @@
      "discord": "Nicky"
     },
     {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "HC",
+     "display": "Ryy",
+     "discord": "Ryy"
+    },
+    {
      "name": "prevested",
      "user": "",
      "role": "",
@@ -679,13 +686,6 @@
      "role": "",
      "display": "DrD5p000",
      "discord": "DrD5p000"
-    },
-    {
-     "name": "Ryryon98fps",
-     "user": "",
-     "role": "",
-     "display": "Ryy",
-     "discord": "Ryy"
     },
     {
      "name": "loc_kk",
@@ -2503,6 +2503,13 @@
  ],
  "news": [
   {
+   "ts": 1798228778,
+   "date": "Dec 25",
+   "type": "Promotion",
+   "title": "Promotion: Ryryon98fps · New England Patriots",
+   "body": "Ryryon98fps was named Head Coach of the New England Patriots."
+  },
+  {
    "ts": 1798228091,
    "date": "Dec 25",
    "type": "Signing",
@@ -2914,16 +2921,9 @@
    "type": "Release",
    "title": "Release: Trappeezy · Jacksonville Jaguars",
    "body": "Trappeezy was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798177716,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: reekz® · New Orleans Saints",
-   "body": "reekz® (reekzlurkin) demanded out of the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:48:40+00:00"
+ "updated": "2026-12-25T20:00:41+00:00"
 }
