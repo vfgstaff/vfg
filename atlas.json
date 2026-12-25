@@ -852,7 +852,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 2,
    "players": [
@@ -890,6 +890,13 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
+    },
+    {
+     "name": "thugfcts",
+     "user": "",
+     "role": "",
+     "display": "thugfcts",
+     "discord": "Nicky"
     }
    ]
   },
@@ -1643,7 +1650,19 @@
  ],
  "playoffs": null,
  "hall_of_fame": [],
- "contracts": [],
+ "contracts": [
+  {
+   "player": "thugfcts",
+   "team": "Pittsburgh Steelers",
+   "by": "l24h",
+   "pay": 5000,
+   "weeks": 12,
+   "role": "streak",
+   "terms": "1 seqson",
+   "started": "Dec 24",
+   "ends": "Mar 18"
+  }
+ ],
  "free_agents": [
   {
    "name": "06220511",
@@ -2341,11 +2360,6 @@
    "discord": "Jjjhhjhhnnnnn"
   },
   {
-   "name": "thugfcts",
-   "display": "thugfcts",
-   "discord": "Nicky"
-  },
-  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
@@ -2452,6 +2466,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798157156,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: thugfcts · Pittsburgh Steelers",
+   "body": "thugfcts signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798156770,
    "date": "Dec 24",
@@ -2864,16 +2885,9 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · Buffalo Bills",
    "body": "joeycolkid27 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798131811,
-   "date": "Dec 24",
-   "type": "Gametime",
-   "title": "Gametime: Minnesota Vikings vs Detroit Lions",
-   "body": "Week 5 kicks off Dec 26 · 6:00 PM CT."
   }
  ],
  "stream": null,
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:01:32+00:00"
+ "updated": "2026-12-25T00:07:32+00:00"
 }
