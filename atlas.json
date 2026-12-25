@@ -2495,6 +2495,13 @@
  ],
  "news": [
   {
+   "ts": 1798227146,
+   "date": "Dec 25",
+   "type": "Suspension",
+   "title": "Suspension: flooduh",
+   "body": "flooduh was suspended indefinitely."
+  },
+  {
    "ts": 1798227131,
    "date": "Dec 25",
    "type": "Release",
@@ -2906,16 +2913,9 @@
    "type": "Release",
    "title": "Release: Stealabrainrot57528 · Seattle Seahawks",
    "body": "Stealabrainrot57528 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798172196,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
-   "body": "Jahstaywithit2 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:32:24+00:00"
+ "updated": "2026-12-25T19:32:40+00:00"
 }
