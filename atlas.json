@@ -236,7 +236,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -309,13 +309,6 @@
      "role": "",
      "display": "lazar",
      "discord": "lazar"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -2057,6 +2050,11 @@
    "discord": "jodie"
   },
   {
+   "name": "joeycolkid27",
+   "display": "Itzjay",
+   "discord": "Ryan   Coleman - Williams"
+  },
+  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2489,6 +2487,13 @@
  ],
  "news": [
   {
+   "ts": 1798162998,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: joeycolkid27 · Buffalo Bills",
+   "body": "joeycolkid27 demanded out of the Buffalo Bills."
+  },
+  {
    "ts": 1798162886,
    "date": "Dec 24",
    "type": "Release",
@@ -2900,13 +2905,6 @@
    "type": "Demand",
    "title": "Demand: king2exclus1ve · New Orleans Saints",
    "body": "king2exclus1ve demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798137530,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: behfsnvh · Seattle Seahawks",
-   "body": "behfsnvh signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2915,5 +2913,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:41:34+00:00"
+ "updated": "2026-12-25T01:43:32+00:00"
 }
