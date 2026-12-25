@@ -885,13 +885,6 @@
      "discord": "Badintention"
     },
     {
-     "name": "Trappeezy",
-     "user": "",
-     "role": "",
-     "display": "calculatedshotss",
-     "discord": "b"
-    },
-    {
      "name": "HxavenlyAce",
      "user": "heavenlystar_.",
      "role": "",
@@ -904,6 +897,13 @@
      "role": "",
      "display": "creed",
      "discord": "tee"
+    },
+    {
+     "name": "cheese_idk2",
+     "user": "",
+     "role": "",
+     "display": "cheese_idk2",
+     "discord": "Țöć"
     }
    ]
   }
@@ -1794,11 +1794,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "cheese_idk2",
-   "display": "cheese_idk2",
-   "discord": "Țöć"
-  },
-  {
    "name": "colinowl10",
    "display": "Ian137989",
    "discord": "Ian137989"
@@ -2379,6 +2374,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "b"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2485,6 +2485,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798229258,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: cheese_idk2 · Seattle Seahawks",
+   "body": "cheese_idk2 signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798229243,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Trappeezy · Seattle Seahawks",
+   "body": "Trappeezy was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798229165,
    "date": "Dec 25",
@@ -2890,23 +2904,9 @@
    "type": "Signing",
    "title": "Signing: Trappeezy · Seattle Seahawks",
    "body": "Trappeezy signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798187902,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: d3mialt13 · Minnesota Vikings",
-   "body": "d3mialt13 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798183823,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: we_lovebaconzz · Buffalo Bills",
-   "body": "we_lovebaconzz demanded out of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T20:06:41+00:00"
+ "updated": "2026-12-25T20:08:41+00:00"
 }
