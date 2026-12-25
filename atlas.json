@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 1,
    "players": [
@@ -658,6 +658,13 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
+    },
+    {
+     "name": "bryson65016",
+     "user": "",
+     "role": "",
+     "display": "Jackson",
+     "discord": "Randymos"
     }
    ]
   },
@@ -1814,11 +1821,6 @@
    "discord": "RED"
   },
   {
-   "name": "bryson65016",
-   "display": "Jackson",
-   "discord": "Randymos"
-  },
-  {
    "name": "Butteryalt5",
    "display": "Freddley",
    "discord": "Eaglesontop22"
@@ -2491,6 +2493,13 @@
  ],
  "news": [
   {
+   "ts": 1798172954,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: bryson65016 · Minnesota Vikings",
+   "body": "bryson65016 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798172708,
    "date": "Dec 24",
    "type": "Signing",
@@ -2902,13 +2911,6 @@
    "type": "Release",
    "title": "Release: BepdidntTan · Jacksonville Jaguars",
    "body": "BepdidntTan was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798144331,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: CrxtedSoulz · Seattle Seahawks",
-   "body": "CrxtedSoulz was named Head Coach of the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2917,5 +2919,5 @@
   "at": 1798171862
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T04:27:31+00:00"
+ "updated": "2026-12-25T04:29:31+00:00"
 }
