@@ -606,7 +606,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 0,
    "l": 1,
    "players": [
@@ -644,13 +644,6 @@
      "role": "",
      "display": "kjx",
      "discord": "yuji itadori"
-    },
-    {
-     "name": "Wes56653",
-     "user": "",
-     "role": "",
-     "display": "Wes56653",
-     "discord": "westhefootballguy"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -1891,7 +1884,7 @@
   {
    "name": "Dafishydory",
    "display": "Milkcookies",
-   "discord": "dpt_dory_92754"
+   "discord": "0hsamaa"
   },
   {
    "name": "Desiredbottega",
@@ -2434,6 +2427,11 @@
    "discord": "p"
   },
   {
+   "name": "Wes56653",
+   "display": "Wes56653",
+   "discord": "westhefootballguy"
+  },
+  {
    "name": "Wifebxater",
    "display": "heavenly",
    "discord": "zxch"
@@ -2490,6 +2488,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798162886,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Wes56653 · Minnesota Vikings",
+   "body": "Wes56653 was released by the Minnesota Vikings."
+  },
   {
    "ts": 1798161350,
    "date": "Dec 24",
@@ -2902,13 +2907,6 @@
    "type": "Signing",
    "title": "Signing: behfsnvh · Seattle Seahawks",
    "body": "behfsnvh signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798136970,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Ttrrredfdrrrrr · Minnesota Vikings",
-   "body": "Ttrrredfdrrrrr signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -2917,5 +2915,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:39:31+00:00"
+ "updated": "2026-12-25T01:41:34+00:00"
 }
