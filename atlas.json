@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "Colipba_ph",
+     "user": "",
+     "role": "",
+     "display": "Colipba_ph",
+     "discord": "Tappz"
     }
    ]
   },
@@ -1847,11 +1854,6 @@
    "discord": "Ian137989"
   },
   {
-   "name": "Colipba_ph",
-   "display": "Colipba_ph",
-   "discord": "Tappz"
-  },
-  {
    "name": "ComplicatedTana",
    "display": "zurked",
    "discord": "z"
@@ -2514,6 +2516,13 @@
  ],
  "news": [
   {
+   "ts": 1798220566,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Colipba_ph · Atlanta Falcons",
+   "body": "Colipba_ph signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798217324,
    "date": "Dec 25",
    "type": "Promotion",
@@ -2925,16 +2934,9 @@
    "type": "Suspension",
    "title": "Suspension: devionbolton",
    "body": "devionbolton was suspended indefinitely."
-  },
-  {
-   "ts": 1798153922,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: R3L1VIN · Cleveland Browns",
-   "body": "R3L1VIN was released by the Cleveland Browns."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T17:30:41+00:00"
+ "updated": "2026-12-25T17:44:40+00:00"
 }
