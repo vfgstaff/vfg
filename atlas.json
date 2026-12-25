@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 1,
    "players": [
@@ -665,6 +665,13 @@
      "role": "",
      "display": "Jackson",
      "discord": "Randymos"
+    },
+    {
+     "name": "Kanyeishimm6",
+     "user": "",
+     "role": "",
+     "display": "Kanye_jr",
+     "discord": "Youngkanyebalright"
     }
    ]
   },
@@ -2056,11 +2063,6 @@
    "discord": "Juju"
   },
   {
-   "name": "Kanyeishimm6",
-   "display": "Kanye_jr",
-   "discord": "Youngkanyebalright"
-  },
-  {
    "name": "kaycenvicck",
    "display": "maskscat",
    "discord": "lulkaycenop99"
@@ -2503,6 +2505,13 @@
  ],
  "news": [
   {
+   "ts": 1798174816,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Kanyeishimm6 · Minnesota Vikings",
+   "body": "Kanyeishimm6 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798172954,
    "date": "Dec 24",
    "type": "Signing",
@@ -2914,13 +2923,6 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · Jacksonville Jaguars",
    "body": "Ahmed_Alt17 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798146494,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: BepdidntTan · Jacksonville Jaguars",
-   "body": "BepdidntTan was released by the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2929,5 +2931,5 @@
   "at": 1798171862
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T04:49:31+00:00"
+ "updated": "2026-12-25T05:01:31+00:00"
 }
