@@ -630,6 +630,24 @@
    ]
   },
   {
+   "name": "Minnesota Vikings",
+   "color": "#4F2683",
+   "owner": "Cipiful",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "Cipiful",
+     "user": "",
+     "role": "FO",
+     "display": "ygz_acorn",
+     "discord": "ihatethis_14"
+    }
+   ]
+  },
+  {
    "name": "New Orleans Saints",
    "color": "#D3BC8D",
    "owner": "flooduh",
@@ -1814,11 +1832,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "Cipiful",
-   "display": "ygz_acorn",
-   "discord": "ihatethis_14"
-  },
-  {
    "name": "colinowl10",
    "display": "Ian137989",
    "discord": "Ian137989"
@@ -2466,6 +2479,13 @@
  ],
  "news": [
   {
+   "ts": 1798171424,
+   "date": "Dec 24",
+   "type": "Franchise",
+   "title": "Minnesota Vikings claimed",
+   "body": "Cipiful is the new Franchise Owner of the Minnesota Vikings."
+  },
+  {
    "ts": 1798169751,
    "date": "Dec 24",
    "type": "Signing",
@@ -2877,13 +2897,6 @@
    "type": "Signing",
    "title": "Signing: destrxyrxd · Atlanta Falcons",
    "body": "destrxyrxd signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798142771,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: destrxyrxd · New Orleans Saints",
-   "body": "destrxyrxd demanded out of the New Orleans Saints."
   }
  ],
  "stream": {
@@ -2892,5 +2905,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T03:49:32+00:00"
+ "updated": "2026-12-25T04:05:32+00:00"
 }
