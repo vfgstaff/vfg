@@ -870,7 +870,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -915,13 +915,6 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
-    },
-    {
-     "name": "vTether",
-     "user": "",
-     "role": "",
-     "display": "drk",
-     "discord": "Sorryforyourloss"
     },
     {
      "name": "Tripgeekkee",
@@ -2453,6 +2446,11 @@
    "discord": "p"
   },
   {
+   "name": "vTether",
+   "display": "drk",
+   "discord": "Sorryforyourloss"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2524,6 +2522,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798225415,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: vTether · Seattle Seahawks",
+   "body": "vTether was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798225233,
    "date": "Dec 25",
@@ -2936,16 +2941,9 @@
    "type": "Release",
    "title": "Release: Jck603 · Minnesota Vikings",
    "body": "Jck603 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798162998,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: joeycolkid27 · Buffalo Bills",
-   "body": "joeycolkid27 demanded out of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:00:40+00:00"
+ "updated": "2026-12-25T19:04:40+00:00"
 }
