@@ -648,7 +648,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -693,6 +693,13 @@
      "role": "",
      "display": "raskal",
      "discord": "valentine"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
     }
    ]
   },
@@ -2375,11 +2382,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "ToxicJuice576",
-   "display": "Juice",
-   "discord": "Juice"
-  },
-  {
    "name": "Txulps",
    "display": "Zonexrevamp",
    "discord": "zonexGB💔"
@@ -2496,6 +2498,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798227713,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: ToxicJuice576 · New England Patriots",
+   "body": "ToxicJuice576 signed with the New England Patriots."
+  },
   {
    "ts": 1798227361,
    "date": "Dec 25",
@@ -2908,16 +2917,9 @@
    "type": "Signing",
    "title": "Signing: bryson65016 · Minnesota Vikings",
    "body": "bryson65016 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798172708,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Stealabrainrot57528 · Minnesota Vikings",
-   "body": "Stealabrainrot57528 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:36:41+00:00"
+ "updated": "2026-12-25T19:42:41+00:00"
 }
