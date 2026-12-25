@@ -1533,15 +1533,15 @@ const EXTRA_GAMES=[
   OLs:[["Mrcolor33",1,0,54,54]],
   DEFs:[["thugfcts",1,9,0,0,0,0],["BibiYahu271thousand",1,8,0,0,0,0],["prevested",1,8,1,0,0,0],["kennethyodiel",1,7,2,0,0,0],["fwly",1,6,2,0,0,0],["xcaliusss",1,5,0,0,0,0],["realaimbxtter",1,4,0,0,0,0],["EnvyLuxxx",1,4,0,0,0,0],["cyberlazi",1,4,0,0,0,0],["6eekerr",1,2,0,0,0,0],["Lolprinceandking",1,1,0,0,0,3],["Mrcolor33",1,1,0,0,0,0],["3chargez",1,1,0,0,0,0]]},
  /* TE: KodaDerp21 (ATL). OL: gepm (ATL), Mrcolor33 (ARI), plays = the team's throws. xcalliussss is xcaliusss on the stat sheet.
-    NOT ADDED YET: twentyfournights' passing line. Reported as 33/47, 702 yds, 7 TD, 0 sacks, INT first 3 then 4, but Cardinals defenders are credited with 6 INT.
-    Waiting on who threw the others, or a screenshot.
+    twentyfournights left before the screenshots; his line is his own report (long not given). Cardinals defenders have 6 INT: 4 his, 2 thrown by benmosetablet per the league owner.
+    benmosetablet's only known numbers are the 2 INT, so he has the minimum 2 attempts.
     A Cardinals player who left is missing 2 catches, 57 yds. */
  {season:5, game:119, note:"Falcons 45-41 Cardinals",
   inSheet:(pos,find)=>{const gp=n=>(find(n)||[])[2]||0;return pos==="QBs"?gp("xcaliusss")>=6&&!!find("KodaDerp21"):pos==="TEs"?gp("KodaDerp21")>=4:pos==="OLs"?gp("Mrcolor33")>=7:pos==="Kickers"?gp("xcaliusss")>=4:gp("Diztancedd")>=6&&gp("fwly")>=6},
-  QBs:[["xcaliusss",1,25,44,576,5,7,57,2],["KodaDerp21",1,1,1,39,0,0,39,0],["fwly",1,0,1,0,0,0,0,0]],
+  QBs:[["twentyfournights",1,33,47,702,7,4,0,0],["benmosetablet",1,0,2,0,0,2,0,0],["xcaliusss",1,25,44,576,5,7,57,2],["KodaDerp21",1,1,1,39,0,0,39,0],["fwly",1,0,1,0,0,0,0,0]],
   WRs:[["Diztancedd",1,13,313,3,61],["Lolprinceandking",1,8,102,0,23],["850hitem",1,7,169,1,49],["fwly",1,7,192,3,57],["benmose7",1,5,49,0,15],["31M1RI",1,3,87,1,54],["kennethyodiel",1,3,109,1,45],["EnvyLuxxx",1,2,29,0,21]],
   TEs:[["KodaDerp21",1,4,45,1,17]],
-  OLs:[["gepm",1,0,48,48],["Mrcolor33",1,2,45,45]],
+  OLs:[["gepm",1,0,50,50],["Mrcolor33",1,2,45,45]],
   DEFs:[["kennethyodiel",1,11,0,0,0,0],["Mrcolor33",1,11,2,0,0,0],["31M1RI",1,6,1,0,0,0],["benmose7",1,5,0,0,0,0],["Diztancedd",1,5,4,0,0,0],["fwly",1,5,2,0,0,0],["gepm",1,4,1,0,0,0],["EnvyLuxxx",1,3,0,0,0,0],["850hitem",1,3,1,0,0,0],["Lolprinceandking",1,1,0,0,0,0],["KodaDerp21",1,0,0,0,0,2],["xcaliusss",1,0,1,0,0,0]],
   Kickers:[["xcaliusss",1,5,5,32]]},
  /* League owner set twentyfournights to 31 TD, 14 INT on Dec 24 (site had 31-12). Adds the 2 missing INT, GP 0 so no extra game is counted.
