@@ -438,25 +438,11 @@
      "discord": "warstar"
     },
     {
-     "name": "cja_u",
-     "user": "",
-     "role": "HC",
-     "display": "cehant",
-     "discord": "lord"
-    },
-    {
      "name": "Shinybacon07907",
      "user": "",
      "role": "AC",
      "display": "Epicly",
      "discord": "90cent"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": "",
-     "display": "BibiYahu271thousand",
-     "discord": "Big NM"
     },
     {
      "name": "PentUpSorrow",
@@ -506,6 +492,20 @@
      "role": "",
      "display": "",
      "discord": "reekz"
+    },
+    {
+     "name": "3chargez",
+     "user": "",
+     "role": "",
+     "display": "greif",
+     "discord": "grief"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -871,18 +871,18 @@
      "discord": "Țöć"
     },
     {
-     "name": "3chargez",
-     "user": "",
-     "role": "",
-     "display": "greif",
-     "discord": "grief"
-    },
-    {
      "name": "6eekerr",
      "user": "",
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
+    },
+    {
+     "name": "BibiYahu271thousand",
+     "user": "",
+     "role": "",
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
     }
    ]
   },
@@ -1654,6 +1654,17 @@
    "terms": "1 seqson",
    "started": "Dec 24",
    "ends": "Mar 18"
+  },
+  {
+   "player": "cja_u",
+   "team": "Jacksonville Jaguars",
+   "by": "Thizzboy9",
+   "pay": 3000,
+   "weeks": 13,
+   "role": "streak/fold",
+   "terms": "will be active for games and not do nothing.",
+   "started": "Dec 25",
+   "ends": "Mar 26"
   }
  ],
  "free_agents": [
@@ -2520,6 +2531,27 @@
  ],
  "news": [
   {
+   "ts": 1798224492,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: cja_u · Jacksonville Jaguars",
+   "body": "cja_u signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798224485,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: cja_u · Jacksonville Jaguars",
+   "body": "cja_u was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798224466,
+   "date": "Dec 25",
+   "type": "Trade",
+   "title": "Trade: Jacksonville Jaguars ⇄ Pittsburgh Steelers",
+   "body": "The Jacksonville Jaguars and the Pittsburgh Steelers made a trade."
+  },
+  {
    "ts": 1798224262,
    "date": "Dec 25",
    "type": "Signing",
@@ -2917,30 +2949,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Atlanta Falcons",
    "body": "850hitem signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798159930,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: 850hitem · Jacksonville Jaguars",
-   "body": "850hitem was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798159891,
-   "date": "Dec 24",
-   "type": "Final",
-   "title": "Final: Atlanta Falcons 59-19 Buffalo Bills",
-   "body": "Week 6. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1798159389,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: thugfcts · Pittsburgh Steelers",
-   "body": "thugfcts was named General Manager of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:44:40+00:00"
+ "updated": "2026-12-25T18:48:41+00:00"
 }
