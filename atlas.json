@@ -2279,6 +2279,11 @@
    "discord": "person"
   },
   {
+   "name": "Ryryon98fps",
+   "display": "Ryy",
+   "discord": "Ryy"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -2510,6 +2515,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798223014,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Ryryon98fps · New York Giants",
+   "body": "Ryryon98fps was released by the New York Giants."
+  },
+  {
+   "ts": 1798222997,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · New York Giants",
+   "body": "Ryryon98fps signed with the New York Giants."
+  },
   {
    "ts": 1798222060,
    "date": "Dec 25",
@@ -2915,23 +2934,9 @@
    "type": "Demand",
    "title": "Demand: thugfcts · New Orleans Saints",
    "body": "thugfcts demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798155493,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Travishunter_15 · Seattle Seahawks",
-   "body": "Travishunter_15 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798154620,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Therealfattah6 · Kansas City Chiefs",
-   "body": "Therealfattah6 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:14:40+00:00"
+ "updated": "2026-12-25T18:24:41+00:00"
 }
