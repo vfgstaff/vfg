@@ -412,7 +412,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -485,6 +485,13 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "PEEZY"
     }
    ]
   },
@@ -1958,11 +1965,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "Idotsfrl",
-   "display": "Drd1",
-   "discord": "PEEZY"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2490,6 +2492,13 @@
  ],
  "news": [
   {
+   "ts": 1798235155,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · Jacksonville Jaguars",
+   "body": "Idotsfrl signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798232954,
    "date": "Dec 25",
    "type": "Signing",
@@ -2901,16 +2910,9 @@
    "type": "Franchise",
    "title": "New York Giants claimed",
    "body": "veMir is the new Franchise Owner of the New York Giants."
-  },
-  {
-   "ts": 1798215295,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: HxavenlyAce · Seattle Seahawks",
-   "body": "HxavenlyAce (heavenlystar_.) signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T21:40:17+00:00"
+ "updated": "2026-12-25T21:46:40+00:00"
 }
