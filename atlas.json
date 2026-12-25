@@ -9,7 +9,7 @@
    "user": "",
    "roster": 12,
    "w": 4,
-   "l": 1,
+   "l": 2,
    "players": [
     {
      "name": "xcalliussss",
@@ -103,7 +103,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 10,
-   "w": 4,
+   "w": 5,
    "l": 0,
    "players": [
     {
@@ -1445,8 +1445,8 @@
    "date": "Dec 24 · 10:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "Arizona Cardinals",
-   "as": "",
-   "hs": ""
+   "as": 45,
+   "hs": 41
   },
   {
    "id": 120,
@@ -2517,6 +2517,13 @@
  ],
  "news": [
   {
+   "ts": 1798178773,
+   "date": "Dec 25",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 45-41 Arizona Cardinals",
+   "body": "Week 5. The Atlanta Falcons win."
+  },
+  {
    "ts": 1798178523,
    "date": "Dec 25",
    "type": "Signing",
@@ -2662,13 +2669,6 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · Dallas Cowboys",
    "body": "joeycolkid27 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1798163491,
-   "date": "Dec 24",
-   "type": "Gametime",
-   "title": "Gametime: Atlanta Falcons vs Arizona Cardinals",
-   "body": "Week 5 kicks off Dec 24 · 10:00 PM CT."
   },
   {
    "ts": 1798163411,
@@ -2943,5 +2943,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T06:04:14+00:00"
+ "updated": "2026-12-25T06:06:14+00:00"
 }
