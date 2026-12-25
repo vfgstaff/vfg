@@ -507,7 +507,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 1,
    "players": [
@@ -580,13 +580,6 @@
      "role": "",
      "display": "Barrie_Boi",
      "discord": "Barrie"
-    },
-    {
-     "name": "cja_u",
-     "user": "",
-     "role": "",
-     "display": "cehant",
-     "discord": "lord"
     }
    ]
   },
@@ -2527,6 +2520,13 @@
  ],
  "news": [
   {
+   "ts": 1798225075,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: cja_u · Kansas City Chiefs",
+   "body": "cja_u was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1798224882,
    "date": "Dec 25",
    "type": "Release",
@@ -2938,16 +2938,9 @@
    "type": "Signing",
    "title": "Signing: rahbizzyvq · New York Giants",
    "body": "rahbizzyvq signed with the New York Giants."
-  },
-  {
-   "ts": 1798161330,
-   "date": "Dec 24",
-   "type": "Franchise",
-   "title": "Dallas Cowboys claimed",
-   "body": "Jjettas374 is the new Franchise Owner of the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:56:41+00:00"
+ "updated": "2026-12-25T18:58:40+00:00"
 }
