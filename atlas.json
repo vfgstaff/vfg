@@ -777,7 +777,7 @@
    "user": "",
    "roster": 7,
    "w": 0,
-   "l": 2,
+   "l": 4,
    "players": [
     {
      "name": "l24h",
@@ -2888,5 +2888,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T02:01:27+00:00"
+ "updated": "2026-12-25T02:01:59+00:00"
 }
