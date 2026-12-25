@@ -1512,6 +1512,14 @@ const EXTRA_GAMES=[
   TEs:[["realaimbxtter",1,11,97,2,17]],
   OLs:[["Mrcolor33",1,0,34,34]],
   DEFs:[["ritz4648",1,5,0,0,0,0],["kennethyodiel",1,5,3,0,0,0],["fwly",1,4,1,0,0,0],["Lolprinceandking",1,3,0,0,0,0],["Mrcolor33",1,3,0,0,0,0],["xcaliusss",1,2,2,0,0,0],["67kingofdoom6",1,2,0,0,0,1],["realaimbxtter",1,2,0,0,0,1],["yoboicurry1",1,1,1,0,0,0],["D1G4TALS",1,0,1,0,0,0]]},
+ /* OL plays = the team's throws. Still needed: the Bills' OL and TE. Two players left before the receiving screenshot (Falcons 3 catches 58 yds, Bills 1 catch 15 yds). */
+ {season:5, game:127, note:"Falcons 59-19 Bills",
+  inSheet:(pos,find)=>{const gp=n=>(find(n)||[])[2]||0;return pos==="QBs"?!!find("jakethesavage_agent")&&gp("twentyfournights")>=5:pos==="TEs"?gp("KodaDerp21")>=3:pos==="OLs"?gp("gepm")>=4:!!find("21dollarsfornobody")&&gp("Diztancedd")>=5},
+  QBs:[["twentyfournights",1,28,41,723,8,2,61,0],["jakethesavage_agent",1,24,35,456,3,2,75,4],["BigGbossMoney543",1,0,1,0,0,0,0,0]],
+  WRs:[["21dollarsfornobody",1,10,85,1,31],["Diztancedd",1,10,286,2,44],["JWiLLthegamer",1,8,197,0,71],["850hitem",1,6,200,3,61],["ArtfulCape4015",1,3,98,1,75],["Shinybacon07907",1,3,35,0,17],["benmose7",1,2,78,1,51],["fakez_2x",1,2,45,2,32],["Reallybra8den",1,1,9,0,9],["Kingsteph97",1,1,52,1,52]],
+  TEs:[["KodaDerp21",1,2,21,0,14]],
+  OLs:[["gepm",1,0,41,41]],
+  DEFs:[["Reallybra8den",1,7,0,0,0,0],["jakethesavage_agent",1,7,1,0,0,0],["JWiLLthegamer",1,5,1,0,0,0],["850hitem",1,5,2,0,0,0],["gepm",1,5,0,0,0,0],["21dollarsfornobody",1,3,0,0,0,0],["Diztancedd",1,2,0,0,0,0],["ArtfulCape4015",1,1,0,0,0,0],["KodaDerp21",1,1,0,0,2,3],["Kingsteph97",1,1,0,0,0,0],["Shinybacon07907",1,0,0,0,1,1]]},
  /* League owner set twentyfournights to 31 TD, 14 INT on Dec 24 (site had 31-12). Adds the 2 missing INT, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 INT are ever put on the stat sheet or into a game above. */
  {season:5, note:"twentyfournights INT correction", inSheet:()=>false, QBs:[["twentyfournights",0,0,0,0,0,2,0,0]]},
