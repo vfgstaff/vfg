@@ -655,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -679,6 +679,13 @@
      "role": "",
      "display": "DrD5p000",
      "discord": "DrD5p000"
+    },
+    {
+     "name": "Ryryon98fps",
+     "user": "",
+     "role": "",
+     "display": "Ryy",
+     "discord": "Ryy"
     }
    ]
   },
@@ -2286,11 +2293,6 @@
    "discord": "person"
   },
   {
-   "name": "Ryryon98fps",
-   "display": "Ryy",
-   "discord": "Ryy"
-  },
-  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -2522,6 +2524,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798226789,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Ryryon98fps · New England Patriots",
+   "body": "Ryryon98fps signed with the New England Patriots."
+  },
   {
    "ts": 1798226600,
    "date": "Dec 25",
@@ -2934,16 +2943,9 @@
    "type": "Signing",
    "title": "Signing: d3mialt13 · Dallas Cowboys",
    "body": "d3mialt13 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1798164139,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: ExaltedExalo · Dallas Cowboys",
-   "body": "ExaltedExalo signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:24:41+00:00"
+ "updated": "2026-12-25T19:26:40+00:00"
 }
