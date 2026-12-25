@@ -1702,11 +1702,6 @@
    "discord": "valentine"
   },
   {
-   "name": "5A1vS",
-   "display": "Fylnnlee",
-   "discord": "Flynn"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2285,6 +2280,11 @@
    "name": "rykur0",
    "display": "ライカー",
    "discord": "ライカー"
+  },
+  {
+   "name": "Ryry87450",
+   "display": "o0o",
+   "discord": "person"
   },
   {
    "name": "s0whatiffffwe_died",
@@ -2945,5 +2945,5 @@
   "at": 1798171862
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T06:24:40+00:00"
+ "updated": "2026-12-25T06:38:41+00:00"
 }
