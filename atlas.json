@@ -877,7 +877,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -957,6 +957,13 @@
      "role": "",
      "display": "coldhxrted",
      "discord": "Badintention"
+    },
+    {
+     "name": "Trappeezy",
+     "user": "",
+     "role": "",
+     "display": "calculatedshotss",
+     "discord": "b"
     }
    ]
   }
@@ -2397,11 +2404,6 @@
    "discord": "Juice"
   },
   {
-   "name": "Trappeezy",
-   "display": "calculatedshotss",
-   "discord": "b"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2503,6 +2505,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798211585,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Trappeezy · Seattle Seahawks",
+   "body": "Trappeezy signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798187902,
    "date": "Dec 25",
@@ -2915,16 +2924,9 @@
    "type": "Signing",
    "title": "Signing: rxhlurx · New York Giants",
    "body": "rxhlurx signed with the New York Giants."
-  },
-  {
-   "ts": 1798151970,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: rxhlurx · New York Giants",
-   "body": "rxhlurx demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T14:58:41+00:00"
+ "updated": "2026-12-25T15:14:40+00:00"
 }
