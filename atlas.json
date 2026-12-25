@@ -806,45 +806,6 @@
    ]
   },
   {
-   "name": "Pittsburgh Steelers",
-   "color": "#FFB612",
-   "owner": "l24h",
-   "user": "",
-   "roster": 4,
-   "w": 0,
-   "l": 5,
-   "players": [
-    {
-     "name": "l24h",
-     "user": "",
-     "role": "FO",
-     "display": "vrsz",
-     "discord": "winter"
-    },
-    {
-     "name": "theflash98726",
-     "user": "",
-     "role": "",
-     "display": "Obamasupersayin",
-     "discord": "System❤️❤️"
-    },
-    {
-     "name": "cheese_idk2",
-     "user": "",
-     "role": "",
-     "display": "cheese_idk2",
-     "discord": "Țöć"
-    },
-    {
-     "name": "6eekerr",
-     "user": "",
-     "role": "",
-     "display": "6eekerr",
-     "discord": "6eeker"
-    }
-   ]
-  },
-  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "Wokngjns",
@@ -1656,6 +1617,11 @@
    "discord": "grief"
   },
   {
+   "name": "6eekerr",
+   "display": "6eekerr",
+   "discord": "6eeker"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -1819,6 +1785,11 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "cheese_idk2",
+   "display": "cheese_idk2",
+   "discord": "Țöć"
   },
   {
    "name": "colinowl10",
@@ -2079,6 +2050,11 @@
    "name": "Kj8273917",
    "display": "Kj8273917",
    "discord": "Kj"
+  },
+  {
+   "name": "l24h",
+   "display": "vrsz",
+   "discord": "winter"
   },
   {
    "name": "L4anDaG0at",
@@ -2361,6 +2337,11 @@
    "discord": "you jackin me rn?"
   },
   {
+   "name": "theflash98726",
+   "display": "Obamasupersayin",
+   "discord": "System❤️❤️"
+  },
+  {
    "name": "TheMeg6000",
    "display": "Goff",
    "discord": "Goff"
@@ -2502,6 +2483,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798229143,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: 6eekerr · Pittsburgh Steelers",
+   "body": "6eekerr was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798229143,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: cheese_idk2 · Pittsburgh Steelers",
+   "body": "cheese_idk2 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798229143,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: theflash98726 · Pittsburgh Steelers",
+   "body": "theflash98726 was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798229143,
+   "date": "Dec 25",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers disbanded",
+   "body": "The Pittsburgh Steelers franchise was disbanded."
+  },
+  {
+   "ts": 1798229125,
+   "date": "Dec 25",
+   "type": "Suspension",
+   "title": "Suspension: l24h",
+   "body": "l24h was suspended indefinitely."
+  },
   {
    "ts": 1798228778,
    "date": "Dec 25",
@@ -2886,44 +2902,9 @@
    "type": "Signing",
    "title": "Signing: TOGOODLB · Seattle Seahawks",
    "body": "TOGOODLB signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798178773,
-   "date": "Dec 25",
-   "type": "Final",
-   "title": "Final: Atlanta Falcons 45-41 Arizona Cardinals",
-   "body": "Week 5. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1798178523,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: ilovegoys674 · Minnesota Vikings",
-   "body": "ilovegoys674 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798177953,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: y_ulc · New Orleans Saints",
-   "body": "y_ulc signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798177830,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: reekz® · Jacksonville Jaguars",
-   "body": "reekz® (reekzlurkin) signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798177815,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Trappeezy · Jacksonville Jaguars",
-   "body": "Trappeezy was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T20:00:41+00:00"
+ "updated": "2026-12-25T20:05:49+00:00"
 }
