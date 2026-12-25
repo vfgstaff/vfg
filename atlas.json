@@ -655,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 0,
    "players": [
@@ -721,6 +721,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "",
+     "display": "vrsz",
+     "discord": "winter"
     }
    ]
   },
@@ -2054,11 +2061,6 @@
    "discord": "Kj"
   },
   {
-   "name": "l24h",
-   "display": "vrsz",
-   "discord": "winter"
-  },
-  {
    "name": "L4anDaG0at",
    "display": "Luanisthegoat",
    "discord": "tall special monke"
@@ -2486,6 +2488,13 @@
  ],
  "news": [
   {
+   "ts": 1798229648,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: l24h · New England Patriots",
+   "body": "l24h signed with the New England Patriots."
+  },
+  {
    "ts": 1798229258,
    "date": "Dec 25",
    "type": "Signing",
@@ -2897,16 +2906,9 @@
    "type": "Release",
    "title": "Release: TaevonShort · Seattle Seahawks",
    "body": "TaevonShort was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798211585,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Trappeezy · Seattle Seahawks",
-   "body": "Trappeezy signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T20:08:41+00:00"
+ "updated": "2026-12-25T20:14:41+00:00"
 }
