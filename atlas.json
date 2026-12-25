@@ -658,6 +658,31 @@
    ]
   },
   {
+   "name": "New England Patriots",
+   "color": "#002244",
+   "owner": "thugfcts",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "thugfcts",
+     "user": "",
+     "role": "FO",
+     "display": "thugfcts",
+     "discord": "Nicky"
+    },
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "",
+     "display": "warstar",
+     "discord": "warstar"
+    }
+   ]
+  },
+  {
    "name": "New Orleans Saints",
    "color": "#D3BC8D",
    "owner": "flooduh",
@@ -2203,11 +2228,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "prevested",
-   "display": "warstar",
-   "discord": "warstar"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2388,11 +2408,6 @@
    "discord": "Jjjhhjhhnnnnn"
   },
   {
-   "name": "thugfcts",
-   "display": "thugfcts",
-   "discord": "Nicky"
-  },
-  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
@@ -2509,6 +2524,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798226023,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: prevested · New England Patriots",
+   "body": "prevested signed with the New England Patriots."
+  },
+  {
+   "ts": 1798226002,
+   "date": "Dec 25",
+   "type": "Franchise",
+   "title": "New England Patriots claimed",
+   "body": "thugfcts is the new Franchise Owner of the New England Patriots."
+  },
   {
    "ts": 1798225918,
    "date": "Dec 25",
@@ -2914,23 +2943,9 @@
    "type": "Release",
    "title": "Release: Ttrrredfdrrrrr · Minnesota Vikings",
    "body": "Ttrrredfdrrrrr was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: XxKexnBmx · Minnesota Vikings",
-   "body": "XxKexnBmx was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: L4anDaG0at · Minnesota Vikings",
-   "body": "L4anDaG0at was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:12:40+00:00"
+ "updated": "2026-12-25T19:14:41+00:00"
 }
