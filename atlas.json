@@ -343,8 +343,8 @@
    "owner": "RiftMaxPanda2009",
    "user": "",
    "roster": 12,
-   "w": 0,
-   "l": 0,
+   "w": 1,
+   "l": 3,
    "players": [
     {
      "name": "RiftMaxPanda2009",
@@ -2888,5 +2888,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:59:10+00:00"
+ "updated": "2026-12-25T01:59:56+00:00"
 }
