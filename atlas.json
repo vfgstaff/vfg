@@ -680,7 +680,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 3,
    "l": 1,
    "players": [
@@ -732,6 +732,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "y_ulc",
+     "user": "",
+     "role": "",
+     "display": "Dpt_yulc",
+     "discord": "yulc"
     }
    ]
   },
@@ -2466,11 +2473,6 @@
    "discord": "yuji itadori"
   },
   {
-   "name": "y_ulc",
-   "display": "Dpt_yulc",
-   "discord": "yulc"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2512,6 +2514,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798177953,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: y_ulc · New Orleans Saints",
+   "body": "y_ulc signed with the New Orleans Saints."
+  },
   {
    "ts": 1798177830,
    "date": "Dec 24",
@@ -2924,13 +2933,6 @@
    "type": "Signing",
    "title": "Signing: cheese_idk2 · Pittsburgh Steelers",
    "body": "cheese_idk2 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798150649,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: cheese_idk2 · Seattle Seahawks",
-   "body": "cheese_idk2 demanded out of the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2939,5 +2941,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T05:52:14+00:00"
+ "updated": "2026-12-25T05:54:14+00:00"
 }
