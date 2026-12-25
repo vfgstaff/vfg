@@ -329,6 +329,13 @@
      "discord": "Cowboys jj"
     },
     {
+     "name": "d3mialt13",
+     "user": "",
+     "role": "GM",
+     "display": "solzz",
+     "discord": "ykKJ"
+    },
+    {
      "name": "joeycolkid27",
      "user": "",
      "role": "",
@@ -341,13 +348,6 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
-    },
-    {
-     "name": "d3mialt13",
-     "user": "",
-     "role": "",
-     "display": "solzz",
-     "discord": "ykKJ"
     }
    ]
   },
@@ -849,7 +849,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 2,
    "players": [
@@ -873,13 +873,6 @@
      "role": "HC",
      "display": "SoulzCZ",
      "discord": "⟣"
-    },
-    {
-     "name": "Stealabrainrot57528",
-     "user": "",
-     "role": "",
-     "display": "CANTCATCHM3",
-     "discord": "jay2savage99"
     },
     {
      "name": "camcamware14",
@@ -2274,6 +2267,11 @@
    "discord": "Alexander5236"
   },
   {
+   "name": "Stealabrainrot57528",
+   "display": "CANTCATCHM3",
+   "discord": "jay2savage99"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -2460,6 +2458,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798167195,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Stealabrainrot57528 · Seattle Seahawks",
+   "body": "Stealabrainrot57528 was released by the Seattle Seahawks."
+  },
+  {
+   "ts": 1798167102,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: d3mialt13 · Dallas Cowboys",
+   "body": "d3mialt13 was named General Manager of the Dallas Cowboys."
+  },
   {
    "ts": 1798166947,
    "date": "Dec 24",
@@ -2865,20 +2877,6 @@
    "type": "Release",
    "title": "Release: Wifebxater · New York Giants",
    "body": "Wifebxater was released by the New York Giants."
-  },
-  {
-   "ts": 1798140030,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Jujuking2k258 · Seattle Seahawks",
-   "body": "Jujuking2k258 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798139556,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · New York Giants",
-   "body": "Zazbug59 signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2887,5 +2885,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T02:49:32+00:00"
+ "updated": "2026-12-25T02:53:32+00:00"
 }
