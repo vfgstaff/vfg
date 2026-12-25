@@ -2468,6 +2468,11 @@
    "discord": "yuji itadori"
   },
   {
+   "name": "y_ulc",
+   "display": "Dpt_yulc",
+   "discord": "yulc"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2936,5 +2941,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T05:32:13+00:00"
+ "updated": "2026-12-25T05:36:14+00:00"
 }
