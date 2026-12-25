@@ -500,7 +500,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -573,6 +573,13 @@
      "role": "",
      "display": "Barrie_Boi",
      "discord": "Barrie"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
     }
    ]
   },
@@ -2473,11 +2480,6 @@
    "discord": "Blacktrunks"
   },
   {
-   "name": "Zazbug59",
-   "display": "Void",
-   "discord": "Val"
-  },
-  {
    "name": "zerofearzzz7",
    "display": "jgkdfapwpqzz",
    "discord": "apolo"
@@ -2494,6 +2496,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798237857,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Kansas City Chiefs",
+   "body": "Zazbug59 signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1798237784,
    "date": "Dec 25",
@@ -2906,16 +2915,9 @@
    "type": "Promotion",
    "title": "Promotion: NKP_26 · Minnesota Vikings",
    "body": "NKP_26 was named General Manager of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798222044,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Jjettas374 · Minnesota Vikings",
-   "body": "Jjettas374 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T22:30:41+00:00"
+ "updated": "2026-12-25T22:32:41+00:00"
 }
