@@ -655,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -686,6 +686,13 @@
      "role": "",
      "display": "Ryy",
      "discord": "Ryy"
+    },
+    {
+     "name": "loc_kk",
+     "user": "",
+     "role": "",
+     "display": "loCK",
+     "discord": "l0ck"
     }
    ]
   },
@@ -2143,11 +2150,6 @@
    "discord": "laxo"
   },
   {
-   "name": "loc_kk",
-   "display": "loCK",
-   "discord": "l0ck"
-  },
-  {
    "name": "lucastutu0524",
    "display": "UnkN0wnFOOD",
    "discord": "Lucas"
@@ -2524,6 +2526,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798226928,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: loc_kk · New England Patriots",
+   "body": "loc_kk signed with the New England Patriots."
+  },
   {
    "ts": 1798226789,
    "date": "Dec 25",
@@ -2936,16 +2945,9 @@
    "type": "Promotion",
    "title": "Promotion: d3mialt13 · Dallas Cowboys",
    "body": "d3mialt13 was named General Manager of the Dallas Cowboys."
-  },
-  {
-   "ts": 1798166947,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: d3mialt13 · Dallas Cowboys",
-   "body": "d3mialt13 signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:26:40+00:00"
+ "updated": "2026-12-25T19:30:41+00:00"
 }
