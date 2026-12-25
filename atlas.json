@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 0,
    "players": [
@@ -175,13 +175,6 @@
      "role": "",
      "display": "Colipba_ph",
      "discord": "Tappz"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
     }
    ]
   },
@@ -693,66 +686,6 @@
      "role": "",
      "display": "loCK",
      "discord": "l0ck"
-    }
-   ]
-  },
-  {
-   "name": "New Orleans Saints",
-   "color": "#D3BC8D",
-   "owner": "flooduh",
-   "user": "",
-   "roster": 7,
-   "w": 3,
-   "l": 1,
-   "players": [
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": "FO",
-     "display": "will",
-     "discord": "flood"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "HC",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB💔"
-    },
-    {
-     "name": "💰",
-     "user": "rookvq",
-     "role": "",
-     "display": "",
-     "discord": "⃟"
-    },
-    {
-     "name": "snaples",
-     "user": "",
-     "role": "",
-     "display": "snaples",
-     "discord": "vajy"
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": "",
-     "display": "Tay",
-     "discord": "Tay"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
-    },
-    {
-     "name": "y_ulc",
-     "user": "",
-     "role": "",
-     "display": "Dpt_yulc",
-     "discord": "yulc"
     }
    ]
   },
@@ -1970,6 +1903,11 @@
    "discord": "jaydenthebest"
   },
   {
+   "name": "flooduh",
+   "display": "will",
+   "discord": "flood"
+  },
+  {
    "name": "fornitebacon09",
    "display": "eli",
    "discord": "eli 🎅"
@@ -2325,6 +2263,11 @@
    "discord": "7iinful"
   },
   {
+   "name": "snaples",
+   "display": "snaples",
+   "discord": "vajy"
+  },
+  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -2368,6 +2311,11 @@
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
+  },
+  {
+   "name": "Tayyy0009",
+   "display": "Tay",
+   "discord": "Tay"
   },
   {
    "name": "thanosbiggistfan",
@@ -2425,6 +2373,16 @@
    "discord": "Sensi core"
   },
   {
+   "name": "ToxicJuice576",
+   "display": "Juice",
+   "discord": "Juice"
+  },
+  {
+   "name": "Txulps",
+   "display": "Zonexrevamp",
+   "discord": "zonexGB💔"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2460,6 +2418,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2483,6 +2446,11 @@
    "name": "XxKexnBmx",
    "display": "kjx",
    "discord": "yuji itadori"
+  },
+  {
+   "name": "y_ulc",
+   "display": "Dpt_yulc",
+   "discord": "yulc"
   },
   {
    "name": "yearnmiah",
@@ -2526,6 +2494,62 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: y_ulc · New Orleans Saints",
+   "body": "y_ulc was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: wasoofs · New Orleans Saints",
+   "body": "wasoofs was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Tayyy0009 · New Orleans Saints",
+   "body": "Tayyy0009 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Txulps · New Orleans Saints",
+   "body": "Txulps was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: snaples · New Orleans Saints",
+   "body": "snaples was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: 💰 · New Orleans Saints",
+   "body": "💰 (rookvq) was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798227131,
+   "date": "Dec 25",
+   "type": "Franchise",
+   "title": "New Orleans Saints disbanded",
+   "body": "The New Orleans Saints franchise was disbanded."
+  },
+  {
+   "ts": 1798227125,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: ToxicJuice576 · Atlanta Falcons",
+   "body": "ToxicJuice576 demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1798226928,
    "date": "Dec 25",
@@ -2889,65 +2913,9 @@
    "type": "Signing",
    "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
    "body": "Jahstaywithit2 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798171424,
-   "date": "Dec 24",
-   "type": "Franchise",
-   "title": "Minnesota Vikings claimed",
-   "body": "Cipiful is the new Franchise Owner of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798169751,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · Jacksonville Jaguars",
-   "body": "DrD5p000 signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798168171,
-   "date": "Dec 24",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 62-43 Pittsburgh Steelers",
-   "body": "Week 6. The Arizona Cardinals win."
-  },
-  {
-   "ts": 1798168042,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: DrD5p000 · New Orleans Saints",
-   "body": "DrD5p000 demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798167801,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Ttrrredfdrrrrr · Dallas Cowboys",
-   "body": "Ttrrredfdrrrrr signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1798167400,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Stealabrainrot57528 · Seattle Seahawks",
-   "body": "Stealabrainrot57528 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798167195,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Stealabrainrot57528 · Seattle Seahawks",
-   "body": "Stealabrainrot57528 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798167102,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: d3mialt13 · Dallas Cowboys",
-   "body": "d3mialt13 was named General Manager of the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:30:41+00:00"
+ "updated": "2026-12-25T19:32:24+00:00"
 }
