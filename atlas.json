@@ -634,7 +634,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 1,
    "players": [
@@ -644,6 +644,13 @@
      "role": "FO",
      "display": "ygz_acorn",
      "discord": "ihatethis_14"
+    },
+    {
+     "name": "Jahstaywithit2",
+     "user": "",
+     "role": "",
+     "display": "LILTIMMYTHE4th",
+     "discord": "Jah💯❌🩸💯⭐"
     }
    ]
   },
@@ -1992,11 +1999,6 @@
    "discord": "r"
   },
   {
-   "name": "Jahstaywithit2",
-   "display": "LILTIMMYTHE4th",
-   "discord": "Jah💯❌🩸💯⭐"
-  },
-  {
    "name": "Jakejaleme",
    "display": "ily saturn",
    "discord": "Sarurn"
@@ -2479,6 +2481,13 @@
  ],
  "news": [
   {
+   "ts": 1798172196,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
+   "body": "Jahstaywithit2 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798171424,
    "date": "Dec 24",
    "type": "Franchise",
@@ -2890,13 +2899,6 @@
    "type": "Release",
    "title": "Release: ashblonyfr1 · Kansas City Chiefs",
    "body": "ashblonyfr1 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798142890,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: destrxyrxd · Atlanta Falcons",
-   "body": "destrxyrxd signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2905,5 +2907,5 @@
   "at": 1798171862
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T04:11:32+00:00"
+ "updated": "2026-12-25T04:17:32+00:00"
 }
