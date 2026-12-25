@@ -680,7 +680,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 1,
    "players": [
@@ -732,13 +732,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "reekz®",
-     "user": "reekzlurkin",
-     "role": "",
-     "display": "",
-     "discord": "reekz"
     }
    ]
   },
@@ -2515,6 +2508,13 @@
  ],
  "news": [
   {
+   "ts": 1798177716,
+   "date": "Dec 24",
+   "type": "Demand",
+   "title": "Demand: reekz® · New Orleans Saints",
+   "body": "reekz® (reekzlurkin) demanded out of the New Orleans Saints."
+  },
+  {
    "ts": 1798174816,
    "date": "Dec 24",
    "type": "Signing",
@@ -2926,13 +2926,6 @@
    "type": "Signing",
    "title": "Signing: ExaltedExalo · Minnesota Vikings",
    "body": "ExaltedExalo signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798146511,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Ahmed_Alt17 · Jacksonville Jaguars",
-   "body": "Ahmed_Alt17 signed with the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2941,5 +2934,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T05:36:14+00:00"
+ "updated": "2026-12-25T05:50:13+00:00"
 }
