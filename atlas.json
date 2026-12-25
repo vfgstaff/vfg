@@ -458,7 +458,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -538,6 +538,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     }
    ]
   },
@@ -1862,11 +1869,6 @@
    "discord": "Jay"
   },
   {
-   "name": "DrD5p000",
-   "display": "DrD5p000",
-   "discord": "DrD5p000"
-  },
-  {
    "name": "Dudes_DaGoat72",
    "display": "Dudes_DaGoat72",
    "discord": "dudes_the_goat72"
@@ -2464,6 +2466,13 @@
  ],
  "news": [
   {
+   "ts": 1798169751,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · Jacksonville Jaguars",
+   "body": "DrD5p000 signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798168171,
    "date": "Dec 24",
    "type": "Final",
@@ -2875,13 +2884,6 @@
    "type": "Demand",
    "title": "Demand: destrxyrxd · New Orleans Saints",
    "body": "destrxyrxd demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798142411,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · New York Giants",
-   "body": "rxhlurx signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2890,5 +2892,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T03:33:32+00:00"
+ "updated": "2026-12-25T03:37:32+00:00"
 }
