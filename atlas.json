@@ -313,52 +313,6 @@
    ]
   },
   {
-   "name": "Dallas Cowboys",
-   "color": "#003594",
-   "owner": "Jjettas374",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 4,
-   "players": [
-    {
-     "name": "Jjettas374",
-     "user": "",
-     "role": "FO",
-     "display": "F4te_jjettas",
-     "discord": "Cowboys jj"
-    },
-    {
-     "name": "d3mialt13",
-     "user": "",
-     "role": "GM",
-     "display": "solzz",
-     "discord": "ykKJ"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
-    },
-    {
-     "name": "ExaltedExalo",
-     "user": "",
-     "role": "",
-     "display": "exalo",
-     "discord": "Exalo"
-    },
-    {
-     "name": "Ttrrredfdrrrrr",
-     "user": "",
-     "role": "",
-     "display": "ilyy_hinaaa",
-     "discord": "Octanzy"
-    }
-   ]
-  },
-  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -634,7 +588,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 6,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -644,6 +598,34 @@
      "role": "FO",
      "display": "ygz_acorn",
      "discord": "ihatethis_14"
+    },
+    {
+     "name": "d3mialt13",
+     "user": "",
+     "role": "GM",
+     "display": "solzz",
+     "discord": "ykKJ"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
+    },
+    {
+     "name": "ExaltedExalo",
+     "user": "",
+     "role": "",
+     "display": "exalo",
+     "discord": "Exalo"
+    },
+    {
+     "name": "Ttrrredfdrrrrr",
+     "user": "",
+     "role": "",
+     "display": "ilyy_hinaaa",
+     "discord": "Octanzy"
     },
     {
      "name": "Jahstaywithit2",
@@ -679,6 +661,13 @@
      "role": "",
      "display": "donk666",
      "discord": "🔪"
+    },
+    {
+     "name": "Jjettas374",
+     "user": "",
+     "role": "",
+     "display": "F4te_jjettas",
+     "discord": "Cowboys jj"
     }
    ]
   },
@@ -2940,5 +2929,5 @@
   "at": 1798171862
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T06:40:41+00:00"
+ "updated": "2026-12-25T07:04:40+00:00"
 }
