@@ -1979,6 +1979,11 @@
    "discord": "Taji"
   },
   {
+   "name": "guestpotatofri",
+   "display": "Potato",
+   "discord": "Potato"
+  },
+  {
    "name": "gunnedyou",
    "display": "zach balla",
    "discord": "zb"
@@ -2207,6 +2212,11 @@
    "name": "R3L1VIN",
    "display": "Xerated",
    "discord": "mcbatman"
+  },
+  {
+   "name": "rahbizzyvq",
+   "display": "rahbizzy",
+   "discord": "Bizzy"
   },
   {
    "name": "Rea1M4drid",
@@ -2892,5 +2902,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:05:32+00:00"
+ "updated": "2026-12-25T01:07:32+00:00"
 }
