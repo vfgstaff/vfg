@@ -669,7 +669,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -749,6 +749,13 @@
      "role": "",
      "display": "",
      "discord": "⃟"
+    },
+    {
+     "name": "l24h",
+     "user": "",
+     "role": "",
+     "display": "vrsz",
+     "discord": "commanding"
     }
    ]
   },
@@ -2063,11 +2070,6 @@
    "discord": "Kj"
   },
   {
-   "name": "l24h",
-   "display": "vrsz",
-   "discord": "commanding"
-  },
-  {
    "name": "L4anDaG0at",
    "display": "Luanisthegoat",
    "discord": "tall special monke"
@@ -2500,6 +2502,13 @@
  ],
  "news": [
   {
+   "ts": 1798240626,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: l24h · New England Patriots",
+   "body": "l24h signed with the New England Patriots."
+  },
+  {
    "ts": 1798240381,
    "date": "Dec 25",
    "type": "Demand",
@@ -2911,16 +2920,9 @@
    "type": "Release",
    "title": "Release: Ryryon98fps · New York Giants",
    "body": "Ryryon98fps was released by the New York Giants."
-  },
-  {
-   "ts": 1798222997,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · New York Giants",
-   "body": "Ryryon98fps signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T23:14:41+00:00"
+ "updated": "2026-12-25T23:18:40+00:00"
 }
