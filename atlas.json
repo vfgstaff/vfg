@@ -727,23 +727,16 @@
   {
    "name": "New York Giants",
    "color": "#0B2265",
-   "owner": "VFGSUPERBOWL",
+   "owner": "veMir",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
     {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "Ethan Wyler",
-     "discord": "s"
-    },
-    {
      "name": "veMir",
      "user": "",
-     "role": "GM",
+     "role": "FO",
      "display": "mirmir",
      "discord": "TheStoryOfMir"
     },
@@ -2434,6 +2427,11 @@
    "discord": "Yama"
   },
   {
+   "name": "VFGSUPERBOWL",
+   "display": "Ethan Wyler",
+   "discord": "s"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2515,6 +2513,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798217288,
+   "date": "Dec 25",
+   "type": "Franchise",
+   "title": "New York Giants claimed",
+   "body": "veMir is the new Franchise Owner of the New York Giants."
+  },
   {
    "ts": 1798215295,
    "date": "Dec 25",
@@ -2927,16 +2932,9 @@
    "type": "Franchise",
    "title": "Cleveland Browns disbanded",
    "body": "The Cleveland Browns franchise was disbanded."
-  },
-  {
-   "ts": 1798152715,
-   "date": "Dec 24",
-   "type": "Suspension",
-   "title": "Suspension: Idotsfrl",
-   "body": "Idotsfrl was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T16:16:40+00:00"
+ "updated": "2026-12-25T16:48:40+00:00"
 }
