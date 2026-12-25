@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "Colipba_ph",
      "discord": "Tappz"
+    },
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "",
+     "display": "will",
+     "discord": "flood"
     }
    ]
   },
@@ -1919,11 +1926,6 @@
    "discord": "jaydenthebest"
   },
   {
-   "name": "flooduh",
-   "display": "will",
-   "discord": "flood"
-  },
-  {
    "name": "fornitebacon09",
    "display": "eli",
    "discord": "eli 🎅"
@@ -2501,6 +2503,13 @@
  ],
  "news": [
   {
+   "ts": 1798228091,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: flooduh · Atlanta Falcons",
+   "body": "flooduh signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798227848,
    "date": "Dec 25",
    "type": "Signing",
@@ -2912,16 +2921,9 @@
    "type": "Demand",
    "title": "Demand: reekz® · New Orleans Saints",
    "body": "reekz® (reekzlurkin) demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798174816,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Kanyeishimm6 · Minnesota Vikings",
-   "body": "Kanyeishimm6 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:44:41+00:00"
+ "updated": "2026-12-25T19:48:40+00:00"
 }
