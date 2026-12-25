@@ -656,7 +656,7 @@
    "owner": "thugfcts",
    "user": "",
    "roster": 11,
-   "w": 0,
+   "w": 5,
    "l": 0,
    "players": [
     {
@@ -2912,5 +2912,5 @@
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T21:14:40+00:00"
+ "updated": "2026-12-25T21:40:17+00:00"
 }
