@@ -687,7 +687,7 @@
    "color": "#D3BC8D",
    "owner": "flooduh",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 1,
    "players": [
@@ -718,13 +718,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "loc_kk",
-     "user": "",
-     "role": "",
-     "display": "loCK",
-     "discord": "l0ck"
     },
     {
      "name": "Tayyy0009",
@@ -2143,6 +2136,11 @@
    "discord": "laxo"
   },
   {
+   "name": "loc_kk",
+   "display": "loCK",
+   "discord": "l0ck"
+  },
+  {
    "name": "lucastutu0524",
    "display": "UnkN0wnFOOD",
    "discord": "Lucas"
@@ -2524,6 +2522,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798226600,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: loc_kk · New Orleans Saints",
+   "body": "loc_kk was released by the New Orleans Saints."
+  },
   {
    "ts": 1798226482,
    "date": "Dec 25",
@@ -2936,16 +2941,9 @@
    "type": "Signing",
    "title": "Signing: ExaltedExalo · Dallas Cowboys",
    "body": "ExaltedExalo signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1798163586,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · Dallas Cowboys",
-   "body": "joeycolkid27 signed with the Dallas Cowboys."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:22:41+00:00"
+ "updated": "2026-12-25T19:24:41+00:00"
 }
