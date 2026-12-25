@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "Colipba_ph",
      "discord": "Tappz"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
     }
    ]
   },
@@ -507,7 +514,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -580,6 +587,13 @@
      "role": "",
      "display": "Greatpower",
      "discord": "greatpower"
+    },
+    {
+     "name": "Barrieboy5678",
+     "user": "",
+     "role": "",
+     "display": "Barrie_Boi",
+     "discord": "Barrie"
     }
    ]
   },
@@ -1764,11 +1778,6 @@
    "discord": "Sho_system"
   },
   {
-   "name": "Barrieboy5678",
-   "display": "Barrie_Boi",
-   "discord": "Barrie"
-  },
-  {
    "name": "Bdawg4lifee10",
    "display": "draco",
    "discord": "⃟"
@@ -2409,11 +2418,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "ToxicJuice576",
-   "display": "Juice",
-   "discord": "Juice"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2515,6 +2519,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798224262,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Barrieboy5678 · Kansas City Chiefs",
+   "body": "Barrieboy5678 signed with the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798224261,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: ToxicJuice576 · Atlanta Falcons",
+   "body": "ToxicJuice576 signed with the Atlanta Falcons."
+  },
   {
    "ts": 1798223014,
    "date": "Dec 25",
@@ -2920,23 +2938,9 @@
    "type": "Promotion",
    "title": "Promotion: thugfcts · Pittsburgh Steelers",
    "body": "thugfcts was named General Manager of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798157156,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: thugfcts · Pittsburgh Steelers",
-   "body": "thugfcts signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798156770,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: thugfcts · New Orleans Saints",
-   "body": "thugfcts demanded out of the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:24:41+00:00"
+ "updated": "2026-12-25T18:44:40+00:00"
 }
