@@ -588,7 +588,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 1,
    "players": [
@@ -654,13 +654,6 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
-    },
-    {
-     "name": "Jjettas374",
-     "user": "",
-     "role": "",
-     "display": "F4te_jjettas",
-     "discord": "Jms Drxco"
     }
    ]
   },
@@ -2031,6 +2024,11 @@
    "discord": "Kyr5"
   },
   {
+   "name": "Jjettas374",
+   "display": "F4te_jjettas",
+   "discord": "Jms Drxco"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2468,6 +2466,13 @@
  ],
  "news": [
   {
+   "ts": 1798160639,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Jjettas374 · Minnesota Vikings",
+   "body": "Jjettas374 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798160439,
    "date": "Dec 24",
    "type": "Release",
@@ -2879,13 +2884,6 @@
    "type": "Signing",
    "title": "Signing: cheese_idk2 · Seattle Seahawks",
    "body": "cheese_idk2 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798135308,
-   "date": "Dec 24",
-   "type": "Demand",
-   "title": "Demand: cheese_idk2 · Baltimore Ravens",
-   "body": "cheese_idk2 demanded out of the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -2894,5 +2892,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:03:32+00:00"
+ "updated": "2026-12-25T01:05:32+00:00"
 }
