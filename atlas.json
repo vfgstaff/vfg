@@ -424,6 +424,13 @@
      "discord": "Thizzinfu"
     },
     {
+     "name": "cja_u",
+     "user": "",
+     "role": "HC",
+     "display": "cehant",
+     "discord": "lord"
+    },
+    {
      "name": "Shinybacon07907",
      "user": "",
      "role": "AC",
@@ -485,13 +492,6 @@
      "role": "",
      "display": "",
      "discord": "reekz"
-    },
-    {
-     "name": "3chargez",
-     "user": "",
-     "role": "",
-     "display": "greif",
-     "discord": "grief"
     },
     {
      "name": "BibiYahu271thousand",
@@ -1683,6 +1683,11 @@
    "discord": "alamsurbantrees"
   },
   {
+   "name": "3chargez",
+   "display": "greif",
+   "discord": "grief"
+  },
+  {
    "name": "47stars",
    "display": "raskal",
    "discord": "valentine"
@@ -2520,6 +2525,20 @@
  ],
  "news": [
   {
+   "ts": 1798225233,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: cja_u · Jacksonville Jaguars",
+   "body": "cja_u signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798225202,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: 3chargez · Jacksonville Jaguars",
+   "body": "3chargez was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798225075,
    "date": "Dec 25",
    "type": "Release",
@@ -2924,23 +2943,9 @@
    "type": "Demand",
    "title": "Demand: joeycolkid27 · Buffalo Bills",
    "body": "joeycolkid27 demanded out of the Buffalo Bills."
-  },
-  {
-   "ts": 1798162886,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Wes56653 · Minnesota Vikings",
-   "body": "Wes56653 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798161350,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: rahbizzyvq · New York Giants",
-   "body": "rahbizzyvq signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:58:40+00:00"
+ "updated": "2026-12-25T19:00:40+00:00"
 }
