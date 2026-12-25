@@ -243,7 +243,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -260,13 +260,6 @@
      "role": "GM",
      "display": "Slimereborn",
      "discord": "Slime"
-    },
-    {
-     "name": "Jjettas374",
-     "user": "",
-     "role": "HC",
-     "display": "F4te_jjettas",
-     "discord": "Jms Drxco"
     },
     {
      "name": "JWiLLthegamer",
@@ -602,7 +595,7 @@
    "color": "#4F2683",
    "owner": "NKP_26",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -668,6 +661,13 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
+    },
+    {
+     "name": "Jjettas374",
+     "user": "",
+     "role": "",
+     "display": "F4te_jjettas",
+     "discord": "Jms Drxco"
     }
    ]
   },
@@ -845,7 +845,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 2,
    "players": [
@@ -890,6 +890,13 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
+    },
+    {
+     "name": "6eekerr",
+     "user": "",
+     "role": "",
+     "display": "6eekerr",
+     "discord": "6eeker"
     }
    ]
   },
@@ -1698,11 +1705,6 @@
    "discord": "Flynn"
   },
   {
-   "name": "6eekerr",
-   "display": "6eekerr",
-   "discord": "6eeker"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2475,6 +2477,27 @@
  ],
  "news": [
   {
+   "ts": 1798160271,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: Jjettas374 · Minnesota Vikings",
+   "body": "Jjettas374 signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798160254,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Jjettas374 · Buffalo Bills",
+   "body": "Jjettas374 was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1798160254,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: 6eekerr · Pittsburgh Steelers",
+   "body": "6eekerr signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798160054,
    "date": "Dec 24",
    "type": "Signing",
@@ -2872,27 +2895,6 @@
    "type": "Signing",
    "title": "Signing: Trappeezy · Jacksonville Jaguars",
    "body": "Trappeezy signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798135260,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: plujjnnz · New York Giants",
-   "body": "plujjnnz signed with the New York Giants."
-  },
-  {
-   "ts": 1798135172,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: we_lovebaconzz · Buffalo Bills",
-   "body": "we_lovebaconzz signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798135000,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Zazbug59 · New York Giants",
-   "body": "Zazbug59 was released by the New York Giants."
   }
  ],
  "stream": {
@@ -2901,5 +2903,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:57:31+00:00"
+ "updated": "2026-12-25T00:59:32+00:00"
 }
