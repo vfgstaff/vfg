@@ -317,7 +317,7 @@
    "color": "#003594",
    "owner": "Jjettas374",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 3,
    "players": [
@@ -327,6 +327,13 @@
      "role": "FO",
      "display": "F4te_jjettas",
      "discord": "Cowboys jj"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -2003,11 +2010,6 @@
    "discord": "jodie"
   },
   {
-   "name": "joeycolkid27",
-   "display": "Itzjay",
-   "discord": "Ryan   Coleman - Williams"
-  },
-  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2460,6 +2462,13 @@
  ],
  "news": [
   {
+   "ts": 1798163586,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · Dallas Cowboys",
+   "body": "joeycolkid27 signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1798163491,
    "date": "Dec 24",
    "type": "Gametime",
@@ -2871,13 +2880,6 @@
    "type": "Promotion",
    "title": "Promotion: urcasualplayer0 · Baltimore Ravens",
    "body": "urcasualplayer0 was named General Manager of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798139500,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Ahmed_Alt17 · New York Giants",
-   "body": "Ahmed_Alt17 was released by the New York Giants."
   }
  ],
  "stream": {
@@ -2886,5 +2888,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:51:31+00:00"
+ "updated": "2026-12-25T01:53:32+00:00"
 }
