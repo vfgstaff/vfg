@@ -864,6 +864,13 @@
      "discord": "winter"
     },
     {
+     "name": "thugfcts",
+     "user": "",
+     "role": "GM",
+     "display": "thugfcts",
+     "discord": "Nicky"
+    },
+    {
      "name": "theflash98726",
      "user": "",
      "role": "",
@@ -890,13 +897,6 @@
      "role": "",
      "display": "wewe",
      "discord": "wewe"
-    },
-    {
-     "name": "thugfcts",
-     "user": "",
-     "role": "",
-     "display": "thugfcts",
-     "discord": "Nicky"
     }
    ]
   },
@@ -2472,6 +2472,13 @@
  ],
  "news": [
   {
+   "ts": 1798159389,
+   "date": "Dec 24",
+   "type": "Promotion",
+   "title": "Promotion: thugfcts · Pittsburgh Steelers",
+   "body": "thugfcts was named General Manager of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798157156,
    "date": "Dec 24",
    "type": "Signing",
@@ -2883,13 +2890,6 @@
    "type": "Signing",
    "title": "Signing: blntnn · New York Giants",
    "body": "blntnn signed with the New York Giants."
-  },
-  {
-   "ts": 1798132118,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: joeycolkid27 · Buffalo Bills",
-   "body": "joeycolkid27 was released by the Buffalo Bills."
   }
  ],
  "stream": {
@@ -2898,5 +2898,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:33:32+00:00"
+ "updated": "2026-12-25T00:43:31+00:00"
 }
