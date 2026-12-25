@@ -426,7 +426,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -471,13 +471,6 @@
      "role": "",
      "display": "pack",
      "discord": "pack"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "xXGamingwitAustinXx",
@@ -1710,6 +1703,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2482,6 +2480,13 @@
  ],
  "news": [
   {
+   "ts": 1798159930,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: 850hitem · Jacksonville Jaguars",
+   "body": "850hitem was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798159891,
    "date": "Dec 24",
    "type": "Final",
@@ -2893,13 +2898,6 @@
    "type": "Signing",
    "title": "Signing: TaevonShort · Seattle Seahawks",
    "body": "TaevonShort signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798132933,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · New York Giants",
-   "body": "Wifebxater signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2908,5 +2906,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:51:32+00:00"
+ "updated": "2026-12-25T00:53:32+00:00"
 }
