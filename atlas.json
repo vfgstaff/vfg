@@ -581,7 +581,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -605,13 +605,6 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
-    },
-    {
-     "name": "d3mialt13",
-     "user": "",
-     "role": "",
-     "display": "solzz",
-     "discord": "ykKJ"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -1874,6 +1867,11 @@
    "discord": "digital"
   },
   {
+   "name": "d3mialt13",
+   "display": "solzz",
+   "discord": "ykKJ"
+  },
+  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "0hsamaa"
@@ -2501,6 +2499,13 @@
  ],
  "news": [
   {
+   "ts": 1798187902,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: d3mialt13 · Minnesota Vikings",
+   "body": "d3mialt13 demanded out of the Minnesota Vikings."
+  },
+  {
    "ts": 1798183823,
    "date": "Dec 25",
    "type": "Demand",
@@ -2912,16 +2917,9 @@
    "type": "Demand",
    "title": "Demand: rxhlurx · New York Giants",
    "body": "rxhlurx demanded out of the New York Giants."
-  },
-  {
-   "ts": 1798151829,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: wewefr099 · Pittsburgh Steelers",
-   "body": "wewefr099 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T08:12:40+00:00"
+ "updated": "2026-12-25T08:38:40+00:00"
 }
