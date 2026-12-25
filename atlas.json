@@ -836,8 +836,8 @@
    "owner": "Wokngjns",
    "user": "",
    "roster": 11,
-   "w": 0,
-   "l": 0,
+   "w": 2,
+   "l": 2,
    "players": [
     {
      "name": "Wokngjns",
@@ -2888,5 +2888,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:53:32+00:00"
+ "updated": "2026-12-25T01:58:05+00:00"
 }
