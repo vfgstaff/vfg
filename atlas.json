@@ -183,7 +183,7 @@
    "color": "#241773",
    "owner": "AGB_tfue",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 0,
    "l": 1,
    "players": [
@@ -221,13 +221,6 @@
      "role": "",
      "display": "ToasterN00B2",
      "discord": "Masonisaneaglesfan🦅"
-    },
-    {
-     "name": "ritz4648",
-     "user": "",
-     "role": "",
-     "display": "OnirAhker",
-     "discord": "Ahker_iiiii"
     },
     {
      "name": "V1vuk",
@@ -2240,6 +2233,11 @@
    "discord": "x_x"
   },
   {
+   "name": "ritz4648",
+   "display": "OnirAhker",
+   "discord": "Ahker_iiiii"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2476,6 +2474,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798160439,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: ritz4648 · Baltimore Ravens",
+   "body": "ritz4648 was released by the Baltimore Ravens."
+  },
   {
    "ts": 1798160271,
    "date": "Dec 24",
@@ -2888,13 +2893,6 @@
    "type": "Demand",
    "title": "Demand: cheese_idk2 · Baltimore Ravens",
    "body": "cheese_idk2 demanded out of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798135283,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Trappeezy · Jacksonville Jaguars",
-   "body": "Trappeezy signed with the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2903,5 +2901,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:59:32+00:00"
+ "updated": "2026-12-25T01:01:32+00:00"
 }
