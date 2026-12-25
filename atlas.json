@@ -431,18 +431,18 @@
      "discord": "Thizzinfu"
     },
     {
-     "name": "prevested",
-     "user": "",
-     "role": "GM",
-     "display": "warstar",
-     "discord": "warstar"
-    },
-    {
      "name": "Shinybacon07907",
      "user": "",
      "role": "AC",
      "display": "Epicly",
      "discord": "90cent"
+    },
+    {
+     "name": "prevested",
+     "user": "",
+     "role": "",
+     "display": "warstar",
+     "discord": "warstar"
     },
     {
      "name": "PentUpSorrow",
@@ -501,11 +501,11 @@
      "discord": "grief"
     },
     {
-     "name": "cja_u",
+     "name": "Therealfattah6",
      "user": "",
      "role": "",
-     "display": "cehant",
-     "discord": "lord"
+     "display": "Greatpower",
+     "discord": "greatpower"
     }
    ]
   },
@@ -582,18 +582,18 @@
      "discord": "armaanini"
     },
     {
-     "name": "Therealfattah6",
-     "user": "",
-     "role": "",
-     "display": "Greatpower",
-     "discord": "greatpower"
-    },
-    {
      "name": "Barrieboy5678",
      "user": "",
      "role": "",
      "display": "Barrie_Boi",
      "discord": "Barrie"
+    },
+    {
+     "name": "cja_u",
+     "user": "",
+     "role": "",
+     "display": "cehant",
+     "discord": "lord"
     }
    ]
   },
@@ -2531,6 +2531,20 @@
  ],
  "news": [
   {
+   "ts": 1798224615,
+   "date": "Dec 25",
+   "type": "Trade",
+   "title": "Trade: Jacksonville Jaguars ⇄ Kansas City Chiefs",
+   "body": "The Jacksonville Jaguars and the Kansas City Chiefs made a trade."
+  },
+  {
+   "ts": 1798224573,
+   "date": "Dec 25",
+   "type": "Promotion",
+   "title": "Promotion: cja_u · Jacksonville Jaguars",
+   "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798224492,
    "date": "Dec 25",
    "type": "Signing",
@@ -2935,23 +2949,9 @@
    "type": "Release",
    "title": "Release: Jjettas374 · Buffalo Bills",
    "body": "Jjettas374 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798160254,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: 6eekerr · Pittsburgh Steelers",
-   "body": "6eekerr signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798160054,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Atlanta Falcons",
-   "body": "850hitem signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:48:41+00:00"
+ "updated": "2026-12-25T18:50:41+00:00"
 }
