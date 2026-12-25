@@ -501,11 +501,11 @@
      "discord": "grief"
     },
     {
-     "name": "Therealfattah6",
+     "name": "BibiYahu271thousand",
      "user": "",
      "role": "",
-     "display": "Greatpower",
-     "discord": "greatpower"
+     "display": "BibiYahu271thousand",
+     "discord": "Big NM"
     }
    ]
   },
@@ -838,7 +838,7 @@
    "color": "#FFB612",
    "owner": "l24h",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 0,
    "l": 5,
    "players": [
@@ -876,13 +876,6 @@
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
-    },
-    {
-     "name": "BibiYahu271thousand",
-     "user": "",
-     "role": "",
-     "display": "BibiYahu271thousand",
-     "discord": "Big NM"
     }
    ]
   },
@@ -2409,6 +2402,11 @@
    "discord": "Goff"
   },
   {
+   "name": "Therealfattah6",
+   "display": "Greatpower",
+   "discord": "greatpower"
+  },
+  {
    "name": "Therealfoltynfan1432",
    "display": "UK haunted",
    "discord": "Chris✌️"
@@ -2530,6 +2528,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798224852,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: BibiYahu271thousand · Jacksonville Jaguars",
+   "body": "BibiYahu271thousand signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798224843,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Therealfattah6 · Jacksonville Jaguars",
+   "body": "Therealfattah6 was released by the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798224777,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: BibiYahu271thousand · Pittsburgh Steelers",
+   "body": "BibiYahu271thousand demanded out of the Pittsburgh Steelers."
+  },
   {
    "ts": 1798224615,
    "date": "Dec 25",
@@ -2928,30 +2947,9 @@
    "type": "Release",
    "title": "Release: Jjettas374 · Minnesota Vikings",
    "body": "Jjettas374 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798160439,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: ritz4648 · Baltimore Ravens",
-   "body": "ritz4648 was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1798160271,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Jjettas374 · Minnesota Vikings",
-   "body": "Jjettas374 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798160254,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Jjettas374 · Buffalo Bills",
-   "body": "Jjettas374 was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:50:41+00:00"
+ "updated": "2026-12-25T18:54:41+00:00"
 }
