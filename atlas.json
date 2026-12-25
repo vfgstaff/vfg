@@ -1542,7 +1542,7 @@
   {
    "id": 125,
    "week": 6,
-   "date": "By Dec 27",
+   "date": "Dec 24 · 8:00 PM CT",
    "away": "Arizona Cardinals",
    "home": "Pittsburgh Steelers",
    "as": "",
@@ -1878,6 +1878,11 @@
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
+  },
+  {
+   "name": "d3mialt13",
+   "display": "solzz",
+   "discord": "ykKJ"
   },
   {
    "name": "Dafishydory",
@@ -2445,6 +2450,11 @@
    "discord": "rhory dingleberry"
   },
   {
+   "name": "Zamion45",
+   "display": "Savy",
+   "discord": "Savy"
+  },
+  {
    "name": "Zarion2018_2024",
    "display": "Babycrow zarion",
    "discord": "Bloodhound lil Jeff"
@@ -2471,6 +2481,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798159651,
+   "date": "Dec 24",
+   "type": "Gametime",
+   "title": "Gametime: Arizona Cardinals vs Pittsburgh Steelers",
+   "body": "Week 6 kicks off Dec 24 · 8:00 PM CT."
+  },
   {
    "ts": 1798159389,
    "date": "Dec 24",
@@ -2883,13 +2900,6 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · New York Giants",
    "body": "Wifebxater signed with the New York Giants."
-  },
-  {
-   "ts": 1798132418,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: blntnn · New York Giants",
-   "body": "blntnn signed with the New York Giants."
   }
  ],
  "stream": {
@@ -2898,5 +2908,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:43:31+00:00"
+ "updated": "2026-12-25T00:47:32+00:00"
 }
