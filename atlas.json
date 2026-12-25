@@ -317,9 +317,9 @@
    "color": "#003594",
    "owner": "Jjettas374",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
-   "l": 3,
+   "l": 4,
    "players": [
     {
      "name": "Jjettas374",
@@ -334,6 +334,13 @@
      "role": "",
      "display": "Itzjay",
      "discord": "Ryan   Coleman - Williams"
+    },
+    {
+     "name": "ExaltedExalo",
+     "user": "",
+     "role": "",
+     "display": "exalo",
+     "discord": "Exalo"
     }
    ]
   },
@@ -1890,11 +1897,6 @@
    "discord": "Evolution_97"
   },
   {
-   "name": "ExaltedExalo",
-   "display": "exalo",
-   "discord": "Exalo"
-  },
-  {
    "name": "Explusaa",
    "display": "007",
    "discord": "⃟"
@@ -2462,6 +2464,13 @@
  ],
  "news": [
   {
+   "ts": 1798164139,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: ExaltedExalo · Dallas Cowboys",
+   "body": "ExaltedExalo signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1798163586,
    "date": "Dec 24",
    "type": "Signing",
@@ -2873,13 +2882,6 @@
    "type": "Promotion",
    "title": "Promotion: GwappyBoy · Baltimore Ravens",
    "body": "GwappyBoy was named Head Coach of the Baltimore Ravens."
-  },
-  {
-   "ts": 1798139514,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: urcasualplayer0 · Baltimore Ravens",
-   "body": "urcasualplayer0 was named General Manager of the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -2888,5 +2890,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T02:01:59+00:00"
+ "updated": "2026-12-25T02:02:30+00:00"
 }
