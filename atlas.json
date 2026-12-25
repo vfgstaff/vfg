@@ -648,7 +648,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -686,6 +686,13 @@
      "role": "",
      "display": "loCK",
      "discord": "l0ck"
+    },
+    {
+     "name": "47stars",
+     "user": "",
+     "role": "",
+     "display": "raskal",
+     "discord": "valentine"
     }
    ]
   },
@@ -1628,11 +1635,6 @@
    "discord": "grief"
   },
   {
-   "name": "47stars",
-   "display": "raskal",
-   "discord": "valentine"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2495,6 +2497,13 @@
  ],
  "news": [
   {
+   "ts": 1798227361,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: 47stars · New England Patriots",
+   "body": "47stars signed with the New England Patriots."
+  },
+  {
    "ts": 1798227146,
    "date": "Dec 25",
    "type": "Suspension",
@@ -2906,16 +2915,9 @@
    "type": "Signing",
    "title": "Signing: Stealabrainrot57528 · Minnesota Vikings",
    "body": "Stealabrainrot57528 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798172551,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Stealabrainrot57528 · Seattle Seahawks",
-   "body": "Stealabrainrot57528 was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:32:40+00:00"
+ "updated": "2026-12-25T19:36:41+00:00"
 }
