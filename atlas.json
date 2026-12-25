@@ -1866,6 +1866,11 @@
    "discord": "z"
   },
   {
+   "name": "coolcarterbald",
+   "display": "Neon",
+   "discord": "monkeydudeduke_82903"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2919,5 +2924,5 @@
   "at": 1798171862
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T04:29:31+00:00"
+ "updated": "2026-12-25T04:37:32+00:00"
 }
