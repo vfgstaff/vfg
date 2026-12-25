@@ -662,7 +662,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -742,6 +742,13 @@
      "role": "",
      "display": "kennaaa",
      "discord": "kennaaa"
+    },
+    {
+     "name": "💰",
+     "user": "rookvq",
+     "role": "",
+     "display": "",
+     "discord": "⃟"
     }
    ]
   },
@@ -2490,6 +2497,13 @@
  ],
  "news": [
   {
+   "ts": 1798235553,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: 💰 · New England Patriots",
+   "body": "💰 (rookvq) signed with the New England Patriots."
+  },
+  {
    "ts": 1798235300,
    "date": "Dec 25",
    "type": "Release",
@@ -2901,16 +2915,9 @@
    "type": "Signing",
    "title": "Signing: Colipba_ph · Atlanta Falcons",
    "body": "Colipba_ph signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798217324,
-   "date": "Dec 25",
-   "type": "Promotion",
-   "title": "Promotion: VFGSUPERBOWL · New York Giants",
-   "body": "VFGSUPERBOWL was named General Manager of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T21:48:40+00:00"
+ "updated": "2026-12-25T21:52:41+00:00"
 }
