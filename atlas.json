@@ -8,7 +8,7 @@
    "owner": "xcalliussss",
    "user": "",
    "roster": 12,
-   "w": 3,
+   "w": 4,
    "l": 1,
    "players": [
     {
@@ -791,7 +791,7 @@
    "user": "",
    "roster": 6,
    "w": 0,
-   "l": 4,
+   "l": 5,
    "players": [
     {
      "name": "l24h",
@@ -1482,8 +1482,8 @@
    "date": "Dec 24 · 8:00 PM CT",
    "away": "Arizona Cardinals",
    "home": "Pittsburgh Steelers",
-   "as": "",
-   "hs": ""
+   "as": 62,
+   "hs": 43
   },
   {
    "id": 126,
@@ -2459,6 +2459,13 @@
  ],
  "news": [
   {
+   "ts": 1798168171,
+   "date": "Dec 24",
+   "type": "Final",
+   "title": "Final: Arizona Cardinals 62-43 Pittsburgh Steelers",
+   "body": "Week 6. The Arizona Cardinals win."
+  },
+  {
    "ts": 1798168042,
    "date": "Dec 24",
    "type": "Demand",
@@ -2667,13 +2674,6 @@
    "type": "Final",
    "title": "Final: Atlanta Falcons 59-19 Buffalo Bills",
    "body": "Week 6. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1798159651,
-   "date": "Dec 24",
-   "type": "Gametime",
-   "title": "Gametime: Arizona Cardinals vs Pittsburgh Steelers",
-   "body": "Week 6 kicks off Dec 24 · 8:00 PM CT."
   },
   {
    "ts": 1798159389,
@@ -2885,5 +2885,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T03:07:32+00:00"
+ "updated": "2026-12-25T03:09:32+00:00"
 }
