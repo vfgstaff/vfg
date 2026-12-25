@@ -412,7 +412,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 2,
    "l": 2,
    "players": [
@@ -464,20 +464,6 @@
      "role": "",
      "display": "SaidRSPN",
      "discord": "said"
-    },
-    {
-     "name": "Ahmed_Alt17",
-     "user": "",
-     "role": "",
-     "display": "Retired",
-     "discord": "Ahmed"
-    },
-    {
-     "name": "DrD5p000",
-     "user": "",
-     "role": "",
-     "display": "DrD5p000",
-     "discord": "DrD5p000"
     },
     {
      "name": "reekz®",
@@ -669,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -686,6 +672,13 @@
      "role": "",
      "display": "warstar",
      "discord": "warstar"
+    },
+    {
+     "name": "DrD5p000",
+     "user": "",
+     "role": "",
+     "display": "DrD5p000",
+     "discord": "DrD5p000"
     }
    ]
   },
@@ -1715,6 +1708,11 @@
    "discord": "adyy"
   },
   {
+   "name": "Ahmed_Alt17",
+   "display": "Retired",
+   "discord": "Ahmed"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -2527,6 +2525,27 @@
  ],
  "news": [
   {
+   "ts": 1798226482,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: DrD5p000 · New England Patriots",
+   "body": "DrD5p000 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798226473,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: Ahmed_Alt17 · Jacksonville Jaguars",
+   "body": "Ahmed_Alt17 demanded out of the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798226466,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: DrD5p000 · Jacksonville Jaguars",
+   "body": "DrD5p000 demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798226245,
    "date": "Dec 25",
    "type": "Signing",
@@ -2924,30 +2943,9 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · Dallas Cowboys",
    "body": "joeycolkid27 signed with the Dallas Cowboys."
-  },
-  {
-   "ts": 1798163411,
-   "date": "Dec 24",
-   "type": "Suspension",
-   "title": "Suspension: NKP_26",
-   "body": "NKP_26 was suspended indefinitely."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: ExaltedExalo · Minnesota Vikings",
-   "body": "ExaltedExalo was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798163387,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Barrieboy5678 · Minnesota Vikings",
-   "body": "Barrieboy5678 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:18:41+00:00"
+ "updated": "2026-12-25T19:22:41+00:00"
 }
