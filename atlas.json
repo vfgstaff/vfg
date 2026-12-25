@@ -526,13 +526,6 @@
      "discord": "said"
     },
     {
-     "name": "Trappeezy",
-     "user": "",
-     "role": "",
-     "display": "calculatedshotss",
-     "discord": "b"
-    },
-    {
      "name": "Ahmed_Alt17",
      "user": "",
      "role": "",
@@ -545,6 +538,13 @@
      "role": "",
      "display": "DrD5p000",
      "discord": "DrD5p000"
+    },
+    {
+     "name": "reekz®",
+     "user": "reekzlurkin",
+     "role": "",
+     "display": "",
+     "discord": "reekz"
     }
    ]
   },
@@ -2401,6 +2401,11 @@
    "discord": "Juice"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "b"
+  },
+  {
    "name": "twentyfourdreams",
    "display": "twentyfourdreams",
    "discord": "twenty"
@@ -2507,6 +2512,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798177830,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: reekz® · Jacksonville Jaguars",
+   "body": "reekz® (reekzlurkin) signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798177815,
+   "date": "Dec 24",
+   "type": "Release",
+   "title": "Release: Trappeezy · Jacksonville Jaguars",
+   "body": "Trappeezy was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1798177716,
    "date": "Dec 24",
@@ -2912,20 +2931,6 @@
    "type": "Demand",
    "title": "Demand: cheese_idk2 · Seattle Seahawks",
    "body": "cheese_idk2 demanded out of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798150544,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: theflash98726 · Pittsburgh Steelers",
-   "body": "theflash98726 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798149352,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: ExaltedExalo · Minnesota Vikings",
-   "body": "ExaltedExalo signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -2934,5 +2939,5 @@
   "at": 1798171862
  },
  "api": "https://puerto-ser-essence-william.trycloudflare.com",
- "updated": "2026-12-25T05:50:13+00:00"
+ "updated": "2026-12-25T05:52:14+00:00"
 }
