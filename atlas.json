@@ -1603,17 +1603,6 @@
  "hall_of_fame": [],
  "contracts": [
   {
-   "player": "thugfcts",
-   "team": "Pittsburgh Steelers",
-   "by": "l24h",
-   "pay": 5000,
-   "weeks": 12,
-   "role": "streak",
-   "terms": "1 seqson",
-   "started": "Dec 24",
-   "ends": "Mar 18"
-  },
-  {
    "player": "cja_u",
    "team": "Jacksonville Jaguars",
    "by": "Thizzboy9",
@@ -2941,5 +2930,5 @@
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T19:08:41+00:00"
+ "updated": "2026-12-25T19:10:41+00:00"
 }
