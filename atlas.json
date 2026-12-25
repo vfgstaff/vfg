@@ -655,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 0,
    "players": [
@@ -728,6 +728,13 @@
      "role": "",
      "display": "vrsz",
      "discord": "dork"
+    },
+    {
+     "name": "kennasalt26",
+     "user": "",
+     "role": "",
+     "display": "kennaaa",
+     "discord": "kennaaa"
     }
    ]
   },
@@ -2041,11 +2048,6 @@
    "discord": "! Tec"
   },
   {
-   "name": "kennasalt26",
-   "display": "kennaaa",
-   "discord": "kennaaa"
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2483,6 +2485,13 @@
  ],
  "news": [
   {
+   "ts": 1798232954,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
    "ts": 1798229648,
    "date": "Dec 25",
    "type": "Signing",
@@ -2894,16 +2903,9 @@
    "type": "Signing",
    "title": "Signing: HxavenlyAce · Seattle Seahawks",
    "body": "HxavenlyAce (heavenlystar_.) signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798213335,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: TaevonShort · Seattle Seahawks",
-   "body": "TaevonShort was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T20:40:41+00:00"
+ "updated": "2026-12-25T21:10:41+00:00"
 }
