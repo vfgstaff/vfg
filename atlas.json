@@ -877,7 +877,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -957,6 +957,13 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "b"
+    },
+    {
+     "name": "HxavenlyAce",
+     "user": "heavenlystar_.",
+     "role": "",
+     "display": "",
+     "discord": "HxavenlyAce"
     }
    ]
   }
@@ -2509,6 +2516,13 @@
  ],
  "news": [
   {
+   "ts": 1798215295,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: HxavenlyAce · Seattle Seahawks",
+   "body": "HxavenlyAce (heavenlystar_.) signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798213335,
    "date": "Dec 25",
    "type": "Release",
@@ -2920,16 +2934,9 @@
    "type": "Suspension",
    "title": "Suspension: Idotsfrl",
    "body": "Idotsfrl was suspended indefinitely."
-  },
-  {
-   "ts": 1798152389,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: Tripgeekkee · Seattle Seahawks",
-   "body": "Tripgeekkee signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T16:12:41+00:00"
+ "updated": "2026-12-25T16:16:40+00:00"
 }
