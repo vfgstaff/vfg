@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 4,
    "l": 0,
    "players": [
@@ -168,6 +168,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1703,11 +1710,6 @@
    "discord": "6eeker"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2480,6 +2482,13 @@
  ],
  "news": [
   {
+   "ts": 1798160054,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Atlanta Falcons",
+   "body": "850hitem signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798159930,
    "date": "Dec 24",
    "type": "Release",
@@ -2891,13 +2900,6 @@
    "type": "Release",
    "title": "Release: Zazbug59 · New York Giants",
    "body": "Zazbug59 was released by the New York Giants."
-  },
-  {
-   "ts": 1798134792,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: TaevonShort · Seattle Seahawks",
-   "body": "TaevonShort signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -2906,5 +2908,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:53:32+00:00"
+ "updated": "2026-12-25T00:55:32+00:00"
 }
