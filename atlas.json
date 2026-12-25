@@ -600,13 +600,6 @@
      "discord": "ihatethis_14"
     },
     {
-     "name": "d3mialt13",
-     "user": "",
-     "role": "GM",
-     "display": "solzz",
-     "discord": "ykKJ"
-    },
-    {
      "name": "joeycolkid27",
      "user": "",
      "role": "",
@@ -619,6 +612,13 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
+    },
+    {
+     "name": "d3mialt13",
+     "user": "",
+     "role": "",
+     "display": "solzz",
+     "discord": "ykKJ"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -2929,5 +2929,5 @@
   "at": 1798171862
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T07:04:40+00:00"
+ "updated": "2026-12-25T07:22:41+00:00"
 }
