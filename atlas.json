@@ -2427,11 +2427,6 @@
    "discord": "Yama"
   },
   {
-   "name": "VFGSUPERBOWL",
-   "display": "Ethan Wyler",
-   "discord": "s"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2513,6 +2508,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798217324,
+   "date": "Dec 25",
+   "type": "Promotion",
+   "title": "Promotion: VFGSUPERBOWL · New York Giants",
+   "body": "VFGSUPERBOWL was named General Manager of the New York Giants."
+  },
   {
    "ts": 1798217288,
    "date": "Dec 25",
@@ -2925,16 +2927,9 @@
    "type": "Release",
    "title": "Release: R3L1VIN · Cleveland Browns",
    "body": "R3L1VIN was released by the Cleveland Browns."
-  },
-  {
-   "ts": 1798153922,
-   "date": "Dec 24",
-   "type": "Franchise",
-   "title": "Cleveland Browns disbanded",
-   "body": "The Cleveland Browns franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T16:48:40+00:00"
+ "updated": "2026-12-25T16:50:41+00:00"
 }
