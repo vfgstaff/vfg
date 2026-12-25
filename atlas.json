@@ -521,7 +521,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 0,
    "players": [
@@ -538,13 +538,6 @@
      "role": "GM",
      "display": "Che",
      "discord": "݁ᛪ༙"
-    },
-    {
-     "name": "Eli6is",
-     "user": "",
-     "role": "HC",
-     "display": "the booler",
-     "discord": "barney"
     },
     {
      "name": "Deadgoofys9",
@@ -2908,5 +2901,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:55:32+00:00"
+ "updated": "2026-12-25T00:57:31+00:00"
 }
