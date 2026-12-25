@@ -902,7 +902,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -975,6 +975,13 @@
      "role": "",
      "display": "Kam_100",
      "discord": "Kam"
+    },
+    {
+     "name": "TOGOODLB",
+     "user": "",
+     "role": "",
+     "display": "coldhxrted",
+     "discord": "Badintention"
     }
    ]
   }
@@ -2395,11 +2402,6 @@
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
   },
   {
-   "name": "TOGOODLB",
-   "display": "coldhxrted",
-   "discord": "Badintention"
-  },
-  {
    "name": "TOKYO19776",
    "display": "Heir core",
    "discord": "Sensi core"
@@ -2516,6 +2518,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798179763,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: TOGOODLB · Seattle Seahawks",
+   "body": "TOGOODLB signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798178773,
    "date": "Dec 25",
@@ -2928,13 +2937,6 @@
    "type": "Demand",
    "title": "Demand: wewefr099 · Cleveland Browns",
    "body": "wewefr099 demanded out of the Cleveland Browns."
-  },
-  {
-   "ts": 1798151525,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: 3chargez · Pittsburgh Steelers",
-   "body": "3chargez signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2943,5 +2945,5 @@
   "at": 1798171862
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T06:20:41+00:00"
+ "updated": "2026-12-25T06:24:40+00:00"
 }
