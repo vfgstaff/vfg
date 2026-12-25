@@ -103,7 +103,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 9,
-   "w": 3,
+   "w": 4,
    "l": 0,
    "players": [
     {
@@ -238,7 +238,7 @@
    "user": "",
    "roster": 12,
    "w": 0,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -1563,8 +1563,8 @@
    "date": "Dec 24 · 6:00 PM CT",
    "away": "Atlanta Falcons",
    "home": "Buffalo Bills",
-   "as": "",
-   "hs": ""
+   "as": 59,
+   "hs": 19
   },
   {
    "id": 128,
@@ -2482,6 +2482,13 @@
  ],
  "news": [
   {
+   "ts": 1798159891,
+   "date": "Dec 24",
+   "type": "Final",
+   "title": "Final: Atlanta Falcons 59-19 Buffalo Bills",
+   "body": "Week 6. The Atlanta Falcons win."
+  },
+  {
    "ts": 1798159651,
    "date": "Dec 24",
    "type": "Gametime",
@@ -2683,13 +2690,6 @@
    "type": "Demand",
    "title": "Demand: destrxyrxd · New Orleans Saints",
    "body": "destrxyrxd demanded out of the New Orleans Saints."
-  },
-  {
-   "ts": 1798142611,
-   "date": "Dec 24",
-   "type": "Gametime",
-   "title": "Gametime: Atlanta Falcons vs Buffalo Bills",
-   "body": "Week 6 kicks off Dec 24 · 6:00 PM CT."
   },
   {
    "ts": 1798142411,
@@ -2908,5 +2908,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T00:47:32+00:00"
+ "updated": "2026-12-25T00:51:32+00:00"
 }
