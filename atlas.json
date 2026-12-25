@@ -588,7 +588,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -661,6 +661,13 @@
      "role": "",
      "display": "F4te_jjettas",
      "discord": "Cowboys jj"
+    },
+    {
+     "name": "NKP_26",
+     "user": "",
+     "role": "",
+     "display": "Plain_kree",
+     "discord": "Woahisthatamonkey??"
     }
    ]
   },
@@ -2189,11 +2196,6 @@
    "discord": "Halioux"
   },
   {
-   "name": "NKP_26",
-   "display": "Plain_kree",
-   "discord": "Woahisthatamonkey??"
-  },
-  {
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
@@ -2515,6 +2517,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798221990,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: NKP_26 · Minnesota Vikings",
+   "body": "NKP_26 signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798220566,
    "date": "Dec 25",
@@ -2927,16 +2936,9 @@
    "type": "Release",
    "title": "Release: Idotsfrl · Kansas City Chiefs",
    "body": "Idotsfrl was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798153964,
-   "date": "Dec 24",
-   "type": "Suspension",
-   "title": "Suspension: devionbolton",
-   "body": "devionbolton was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T17:56:41+00:00"
+ "updated": "2026-12-25T18:06:41+00:00"
 }
