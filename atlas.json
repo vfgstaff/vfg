@@ -655,7 +655,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 0,
    "l": 0,
    "players": [
@@ -714,6 +714,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2407,11 +2414,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2483,6 +2485,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798229165,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: wasoofs · New England Patriots",
+   "body": "wasoofs signed with the New England Patriots."
+  },
   {
    "ts": 1798229143,
    "date": "Dec 25",
@@ -2895,16 +2904,9 @@
    "type": "Demand",
    "title": "Demand: we_lovebaconzz · Buffalo Bills",
    "body": "we_lovebaconzz demanded out of the Buffalo Bills."
-  },
-  {
-   "ts": 1798179763,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: TOGOODLB · Seattle Seahawks",
-   "body": "TOGOODLB signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T20:05:49+00:00"
+ "updated": "2026-12-25T20:06:41+00:00"
 }
