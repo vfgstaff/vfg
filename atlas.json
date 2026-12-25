@@ -317,7 +317,7 @@
    "color": "#003594",
    "owner": "Jjettas374",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 4,
    "players": [
@@ -341,6 +341,13 @@
      "role": "",
      "display": "exalo",
      "discord": "Exalo"
+    },
+    {
+     "name": "d3mialt13",
+     "user": "",
+     "role": "",
+     "display": "solzz",
+     "discord": "ykKJ"
     }
    ]
   },
@@ -1827,11 +1834,6 @@
    "discord": "digital"
   },
   {
-   "name": "d3mialt13",
-   "display": "solzz",
-   "discord": "ykKJ"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "0hsamaa"
@@ -2459,6 +2461,13 @@
  ],
  "news": [
   {
+   "ts": 1798166947,
+   "date": "Dec 24",
+   "type": "Signing",
+   "title": "Signing: d3mialt13 · Dallas Cowboys",
+   "body": "d3mialt13 signed with the Dallas Cowboys."
+  },
+  {
    "ts": 1798164139,
    "date": "Dec 24",
    "type": "Signing",
@@ -2870,13 +2879,6 @@
    "type": "Signing",
    "title": "Signing: Zazbug59 · New York Giants",
    "body": "Zazbug59 signed with the New York Giants."
-  },
-  {
-   "ts": 1798139540,
-   "date": "Dec 24",
-   "type": "Promotion",
-   "title": "Promotion: GwappyBoy · Baltimore Ravens",
-   "body": "GwappyBoy was named Head Coach of the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -2885,5 +2887,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T02:33:32+00:00"
+ "updated": "2026-12-25T02:49:32+00:00"
 }
