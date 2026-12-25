@@ -669,7 +669,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -735,13 +735,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "l24h",
-     "user": "",
-     "role": "",
-     "display": "vrsz",
-     "discord": "commanding"
     },
     {
      "name": "kennasalt26",
@@ -2070,6 +2063,11 @@
    "discord": "Kj"
   },
   {
+   "name": "l24h",
+   "display": "vrsz",
+   "discord": "commanding"
+  },
+  {
    "name": "L4anDaG0at",
    "display": "Luanisthegoat",
    "discord": "tall special monke"
@@ -2300,6 +2298,11 @@
    "discord": "coitus"
   },
   {
+   "name": "stuckinbluelock",
+   "display": "uzi",
+   "discord": "odeearc"
+  },
+  {
    "name": "sup27237",
    "display": "V2k",
    "discord": "v"
@@ -2496,6 +2499,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798240381,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: l24h · New England Patriots",
+   "body": "l24h demanded out of the New England Patriots."
+  },
   {
    "ts": 1798237857,
    "date": "Dec 25",
@@ -2908,16 +2918,9 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · New York Giants",
    "body": "Ryryon98fps signed with the New York Giants."
-  },
-  {
-   "ts": 1798222060,
-   "date": "Dec 25",
-   "type": "Promotion",
-   "title": "Promotion: NKP_26 · Minnesota Vikings",
-   "body": "NKP_26 was named General Manager of the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T22:44:40+00:00"
+ "updated": "2026-12-25T23:14:41+00:00"
 }
