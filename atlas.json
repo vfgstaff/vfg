@@ -526,8 +526,8 @@
    "owner": "master_workerback",
    "user": "",
    "roster": 10,
-   "w": 2,
-   "l": 0,
+   "w": 3,
+   "l": 1,
    "players": [
     {
      "name": "master_workerback",
@@ -2888,5 +2888,5 @@
   "at": 1798157281
  },
  "api": "https://manor-involve-moscow-helped.trycloudflare.com",
- "updated": "2026-12-25T01:58:05+00:00"
+ "updated": "2026-12-25T01:59:10+00:00"
 }
