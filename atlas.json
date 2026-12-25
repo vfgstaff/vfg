@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
-    },
-    {
-     "name": "FreezeMud",
-     "user": "",
-     "role": "",
-     "display": "creed",
-     "discord": "tee"
     },
     {
      "name": "destrxyrxd",
@@ -1972,6 +1965,11 @@
    "discord": "eli 🎅"
   },
   {
+   "name": "FreezeMud",
+   "display": "creed",
+   "discord": "tee"
+  },
+  {
    "name": "fullyklw",
    "display": "sk fully",
    "discord": "fully"
@@ -2529,6 +2527,13 @@
  ],
  "news": [
   {
+   "ts": 1798224882,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: FreezeMud · Atlanta Falcons",
+   "body": "FreezeMud was released by the Atlanta Falcons."
+  },
+  {
    "ts": 1798224852,
    "date": "Dec 25",
    "type": "Signing",
@@ -2940,16 +2945,9 @@
    "type": "Franchise",
    "title": "Dallas Cowboys claimed",
    "body": "Jjettas374 is the new Franchise Owner of the Dallas Cowboys."
-  },
-  {
-   "ts": 1798160639,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Jjettas374 · Minnesota Vikings",
-   "body": "Jjettas374 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:54:41+00:00"
+ "updated": "2026-12-25T18:56:41+00:00"
 }
