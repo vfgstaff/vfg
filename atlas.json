@@ -588,7 +588,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -598,6 +598,13 @@
      "role": "FO",
      "display": "ygz_acorn",
      "discord": "ihatethis_14"
+    },
+    {
+     "name": "NKP_26",
+     "user": "",
+     "role": "GM",
+     "display": "Plain_kree",
+     "discord": "Woahisthatamonkey??"
     },
     {
      "name": "joeycolkid27",
@@ -654,20 +661,6 @@
      "role": "",
      "display": "donk666",
      "discord": "🔪"
-    },
-    {
-     "name": "Jjettas374",
-     "user": "",
-     "role": "",
-     "display": "F4te_jjettas",
-     "discord": "Cowboys jj"
-    },
-    {
-     "name": "NKP_26",
-     "user": "",
-     "role": "",
-     "display": "Plain_kree",
-     "discord": "Woahisthatamonkey??"
     }
    ]
   },
@@ -2046,6 +2039,11 @@
    "discord": "Jck603"
   },
   {
+   "name": "Jjettas374",
+   "display": "F4te_jjettas",
+   "discord": "Cowboys jj"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2518,6 +2516,20 @@
  ],
  "news": [
   {
+   "ts": 1798222060,
+   "date": "Dec 25",
+   "type": "Promotion",
+   "title": "Promotion: NKP_26 · Minnesota Vikings",
+   "body": "NKP_26 was named General Manager of the Minnesota Vikings."
+  },
+  {
+   "ts": 1798222044,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Jjettas374 · Minnesota Vikings",
+   "body": "Jjettas374 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798221990,
    "date": "Dec 25",
    "type": "Signing",
@@ -2922,23 +2934,9 @@
    "type": "Signing",
    "title": "Signing: Therealfattah6 · Kansas City Chiefs",
    "body": "Therealfattah6 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798154459,
-   "date": "Dec 24",
-   "type": "Suspension",
-   "title": "Suspension: devionbolton",
-   "body": "devionbolton was suspended indefinitely."
-  },
-  {
-   "ts": 1798154202,
-   "date": "Dec 24",
-   "type": "Release",
-   "title": "Release: Idotsfrl · Kansas City Chiefs",
-   "body": "Idotsfrl was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T18:06:41+00:00"
+ "updated": "2026-12-25T18:08:40+00:00"
 }
