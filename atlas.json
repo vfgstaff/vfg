@@ -877,7 +877,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -908,13 +908,6 @@
      "role": "",
      "display": "Camcam",
      "discord": "Camcam 3.0"
-    },
-    {
-     "name": "TaevonShort",
-     "user": "",
-     "role": "",
-     "display": "Hcg_ilied",
-     "discord": "Coach PP"
     },
     {
      "name": "behfsnvh",
@@ -2344,6 +2337,11 @@
    "discord": "Gg me"
   },
   {
+   "name": "TaevonShort",
+   "display": "Hcg_ilied",
+   "discord": "Coach PP"
+  },
+  {
    "name": "Tandon02",
    "display": "Tandon",
    "discord": "Rxgret0"
@@ -2505,6 +2503,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798213335,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: TaevonShort · Seattle Seahawks",
+   "body": "TaevonShort was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798211585,
    "date": "Dec 25",
@@ -2917,16 +2922,9 @@
    "type": "Signing",
    "title": "Signing: Tripgeekkee · Seattle Seahawks",
    "body": "Tripgeekkee signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798152000,
-   "date": "Dec 24",
-   "type": "Signing",
-   "title": "Signing: rxhlurx · New York Giants",
-   "body": "rxhlurx signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-25T15:14:40+00:00"
+ "updated": "2026-12-25T15:42:41+00:00"
 }
