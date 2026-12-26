@@ -764,7 +764,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 1,
    "players": [
@@ -837,6 +837,13 @@
      "role": "",
      "display": "Retired",
      "discord": "Ahmed"
+    },
+    {
+     "name": "zerofearzzz7",
+     "user": "",
+     "role": "",
+     "display": "jgkdfapwpqzz",
+     "discord": "apolo"
     }
    ]
   },
@@ -2557,11 +2564,6 @@
    "discord": "Blacktrunks"
   },
   {
-   "name": "zerofearzzz7",
-   "display": "jgkdfapwpqzz",
-   "discord": "apolo"
-  },
-  {
    "name": "ZoroTheGreen",
    "display": "keephauntinggalice",
    "discord": "(¬_¬)"
@@ -2573,6 +2575,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798312650,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: zerofearzzz7 · New York Giants",
+   "body": "zerofearzzz7 signed with the New York Giants."
+  },
   {
    "ts": 1798311623,
    "date": "Dec 26",
@@ -2985,16 +2994,9 @@
    "type": "Release",
    "title": "Release: theflash98726 · Pittsburgh Steelers",
    "body": "theflash98726 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798229143,
-   "date": "Dec 25",
-   "type": "Franchise",
-   "title": "Pittsburgh Steelers disbanded",
-   "body": "The Pittsburgh Steelers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T19:14:44+00:00"
+ "updated": "2026-12-26T19:18:45+00:00"
 }
