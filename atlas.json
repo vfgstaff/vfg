@@ -550,8 +550,8 @@
    "owner": "Cipiful",
    "user": "",
    "roster": 11,
-   "w": 0,
-   "l": 1,
+   "w": 3,
+   "l": 3,
    "players": [
     {
      "name": "Cipiful",
@@ -3074,5 +3074,5 @@
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T22:17:17+00:00"
+ "updated": "2026-12-26T22:18:22+00:00"
 }
