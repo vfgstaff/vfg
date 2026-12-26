@@ -385,6 +385,13 @@
      "discord": "Thizzinfu"
     },
     {
+     "name": "wasoofs",
+     "user": "",
+     "role": "GM",
+     "display": "wasef",
+     "discord": "wasef"
+    },
+    {
      "name": "cja_u",
      "user": "",
      "role": "HC",
@@ -439,13 +446,6 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     }
    ]
   },
@@ -1785,7 +1785,7 @@
   {
    "name": "autoheaIerzz",
    "display": "ily exo",
-   "discord": "i eat pussy for money"
+   "discord": "pretty hoes smd"
   },
   {
    "name": "b_ruh15",
@@ -2645,6 +2645,13 @@
  ],
  "news": [
   {
+   "ts": 1798320188,
+   "date": "Dec 26",
+   "type": "Promotion",
+   "title": "Promotion: wasoofs · Jacksonville Jaguars",
+   "body": "wasoofs was named General Manager of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798317699,
    "date": "Dec 26",
    "type": "Signing",
@@ -3056,16 +3063,9 @@
    "type": "Signing",
    "title": "Signing: commandurrr · New England Patriots",
    "body": "commandurrr signed with the New England Patriots."
-  },
-  {
-   "ts": 1798245818,
-   "date": "Dec 25",
-   "type": "Promotion",
-   "title": "Promotion: L4anDaG0at · Carolina Panthers",
-   "body": "L4anDaG0at was named Head Coach of the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T21:19:17+00:00"
+ "updated": "2026-12-26T21:23:16+00:00"
 }
