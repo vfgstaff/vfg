@@ -952,13 +952,6 @@
      "discord": "Kam"
     },
     {
-     "name": "TOGOODLB",
-     "user": "",
-     "role": "",
-     "display": "coldhxrted",
-     "discord": "Badintention"
-    },
-    {
      "name": "HxavenlyAce",
      "user": "heavenlystar_.",
      "role": "",
@@ -978,6 +971,13 @@
      "role": "",
      "display": "Yonko",
      "discord": "Yonko"
+    },
+    {
+     "name": "vTether",
+     "user": "",
+     "role": "",
+     "display": "drk",
+     "discord": "Sorryforyourloss"
     }
    ]
   }
@@ -2468,6 +2468,11 @@
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
   },
   {
+   "name": "TOGOODLB",
+   "display": "coldhxrted",
+   "discord": "Badintention"
+  },
+  {
    "name": "TOKYO19776",
    "display": "Heir core",
    "discord": "Sensi core"
@@ -2501,11 +2506,6 @@
    "name": "vkagun",
    "display": "kagu",
    "discord": "p"
-  },
-  {
-   "name": "vTether",
-   "display": "drk",
-   "discord": "Sorryforyourloss"
   },
   {
    "name": "we_lovebaconzz",
@@ -2579,6 +2579,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798297301,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: vTether · Seattle Seahawks",
+   "body": "vTether signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798297283,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: TOGOODLB · Seattle Seahawks",
+   "body": "TOGOODLB was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798267528,
    "date": "Dec 26",
@@ -2984,23 +2998,9 @@
    "type": "Franchise",
    "title": "New Orleans Saints disbanded",
    "body": "The New Orleans Saints franchise was disbanded."
-  },
-  {
-   "ts": 1798227125,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: ToxicJuice576 · Atlanta Falcons",
-   "body": "ToxicJuice576 demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798226928,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: loc_kk · New England Patriots",
-   "body": "loc_kk signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T14:44:44+00:00"
+ "updated": "2026-12-26T15:02:45+00:00"
 }
