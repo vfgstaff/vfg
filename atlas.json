@@ -715,7 +715,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -760,13 +760,6 @@
      "role": "",
      "display": "raskal",
      "discord": "valentine"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
     },
     {
      "name": "Txulps",
@@ -2468,6 +2461,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "ToxicJuice576",
+   "display": "Juice",
+   "discord": "Juice"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2574,6 +2572,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798257784,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: ToxicJuice576 · New England Patriots",
+   "body": "ToxicJuice576 was released by the New England Patriots."
+  },
   {
    "ts": 1798257414,
    "date": "Dec 25",
@@ -2986,13 +2991,6 @@
    "type": "Release",
    "title": "Release: FreezeMud · Atlanta Falcons",
    "body": "FreezeMud was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798224852,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: BibiYahu271thousand · Jacksonville Jaguars",
-   "body": "BibiYahu271thousand signed with the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3001,5 +2999,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T04:02:41+00:00"
+ "updated": "2026-12-26T04:04:41+00:00"
 }
