@@ -804,17 +804,17 @@
   {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
-   "owner": "Wokngjns",
+   "owner": "D4_D4NNY",
    "user": "",
    "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
     {
-     "name": "Wokngjns",
+     "name": "D4_D4NNY",
      "user": "",
      "role": "FO",
-     "display": "Wokngjns",
+     "display": "Johnson",
      "discord": "6flagz"
     },
     {
@@ -3067,5 +3067,5 @@
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T21:17:17+00:00"
+ "updated": "2026-12-26T21:19:17+00:00"
 }
