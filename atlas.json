@@ -839,13 +839,6 @@
      "discord": "GTR_Hayden"
     },
     {
-     "name": "Kingkrusher06",
-     "user": "",
-     "role": "",
-     "display": "XO_Kingkrusher06",
-     "discord": "Kingkrusher"
-    },
-    {
      "name": "Travishunter_15",
      "user": "",
      "role": "",
@@ -900,6 +893,13 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   }
@@ -2210,6 +2210,11 @@
    "discord": "kennaaa"
   },
   {
+   "name": "Kingkrusher06",
+   "display": "XO_Kingkrusher06",
+   "discord": "Kingkrusher"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2550,11 +2555,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Tripgeekkee",
-   "display": "Trip",
-   "discord": "KilleM"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2656,6 +2656,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798324961,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Seattle Seahawks",
+   "body": "Tripgeekkee signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798324952,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Kingkrusher06 · Seattle Seahawks",
+   "body": "Kingkrusher06 was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798324910,
    "date": "Dec 26",
@@ -3061,23 +3075,9 @@
    "type": "Release",
    "title": "Release: ToxicJuice576 · New England Patriots",
    "body": "ToxicJuice576 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798257414,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: 08pnx · Carolina Panthers",
-   "body": "08pnx signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1798254956,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Butteryalt5 · Minnesota Vikings",
-   "body": "Butteryalt5 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T22:41:50+00:00"
+ "updated": "2026-12-26T22:43:50+00:00"
 }
