@@ -500,7 +500,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 1,
    "players": [
@@ -580,6 +580,13 @@
      "role": "",
      "display": "eastonbrewer21",
      "discord": "Easton brewer"
+    },
+    {
+     "name": "Noluckorwomen",
+     "user": "",
+     "role": "",
+     "display": "peroxen",
+     "discord": "peroxen"
     }
    ]
   },
@@ -2230,11 +2237,6 @@
    "discord": "youwhatbro3"
   },
   {
-   "name": "Noluckorwomen",
-   "display": "peroxen",
-   "discord": "peroxen"
-  },
-  {
    "name": "Normal_Player3476",
    "display": "Gussens",
    "discord": "Flop Dawg"
@@ -2571,6 +2573,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798314314,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Noluckorwomen · Kansas City Chiefs",
+   "body": "Noluckorwomen signed with the Kansas City Chiefs."
+  },
   {
    "ts": 1798314172,
    "date": "Dec 26",
@@ -2983,16 +2992,9 @@
    "type": "Signing",
    "title": "Signing: cheese_idk2 · Seattle Seahawks",
    "body": "cheese_idk2 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798229243,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Trappeezy · Seattle Seahawks",
-   "body": "Trappeezy was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T19:44:45+00:00"
+ "updated": "2026-12-26T19:46:45+00:00"
 }
