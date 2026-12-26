@@ -627,7 +627,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 10,
+   "roster": 12,
    "w": 0,
    "l": 1,
    "players": [
@@ -700,6 +700,20 @@
      "role": "",
      "display": "Freddley",
      "discord": "Eaglesontop22"
+    },
+    {
+     "name": "D0mmy_12365",
+     "user": "",
+     "role": "",
+     "display": "D0mmy_12365",
+     "discord": "I_miss_A.J"
+    },
+    {
+     "name": "Chicletera67_Lascom",
+     "user": "",
+     "role": "",
+     "display": "ImaTakeYourStreak_AB",
+     "discord": "Waymo"
     }
    ]
   },
@@ -1851,11 +1865,6 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
-   "name": "Chicletera67_Lascom",
-   "display": "ImaTakeYourStreak_AB",
-   "discord": "Waymo"
-  },
-  {
    "name": "colinowl10",
    "display": "Ian137989",
    "discord": "Ian137989"
@@ -1869,11 +1878,6 @@
    "name": "coolcarterbald",
    "display": "Neon",
    "discord": "monkeydudeduke_82903"
-  },
-  {
-   "name": "D0mmy_12365",
-   "display": "D0mmy_12365",
-   "discord": "I_miss_A.J"
   },
   {
    "name": "D1G4TALS",
@@ -2573,6 +2577,20 @@
  ],
  "news": [
   {
+   "ts": 1798258270,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Chicletera67_Lascom · Minnesota Vikings",
+   "body": "Chicletera67_Lascom signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798258258,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: D0mmy_12365 · Minnesota Vikings",
+   "body": "D0mmy_12365 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798258104,
    "date": "Dec 25",
    "type": "Signing",
@@ -2977,20 +2995,6 @@
    "type": "Release",
    "title": "Release: vTether · Seattle Seahawks",
    "body": "vTether was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798225233,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: cja_u · Jacksonville Jaguars",
-   "body": "cja_u signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798225202,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: 3chargez · Jacksonville Jaguars",
-   "body": "3chargez was released by the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2999,5 +3003,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T04:08:40+00:00"
+ "updated": "2026-12-26T04:12:40+00:00"
 }
