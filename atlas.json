@@ -917,13 +917,6 @@
      "discord": "⟣"
     },
     {
-     "name": "camcamware14",
-     "user": "",
-     "role": "",
-     "display": "Camcam",
-     "discord": "Camcam 3.0"
-    },
-    {
      "name": "behfsnvh",
      "user": "",
      "role": "",
@@ -978,6 +971,13 @@
      "role": "",
      "display": "japenese",
      "discord": "Resaingun"
+    },
+    {
+     "name": "Dudes_DaGoat72",
+     "user": "",
+     "role": "",
+     "display": "Dudes_DaGoat72",
+     "discord": "dudes_the_goat72"
     }
    ]
   }
@@ -1848,6 +1848,11 @@
    "discord": "woaisland"
   },
   {
+   "name": "camcamware14",
+   "display": "Camcam",
+   "discord": "Camcam 3.0"
+  },
+  {
    "name": "Canadapower8",
    "display": "WX88",
    "discord": "⊰W⊱ ⊰X⊱"
@@ -1931,11 +1936,6 @@
    "name": "Draco123456kie",
    "display": "Jay4funny",
    "discord": "Jay"
-  },
-  {
-   "name": "Dudes_DaGoat72",
-   "display": "Dudes_DaGoat72",
-   "discord": "dudes_the_goat72"
   },
   {
    "name": "Egophonsee",
@@ -2595,6 +2595,20 @@
  ],
  "news": [
   {
+   "ts": 1798307560,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Dudes_DaGoat72 · Seattle Seahawks",
+   "body": "Dudes_DaGoat72 signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798307546,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: camcamware14 · Seattle Seahawks",
+   "body": "camcamware14 was released by the Seattle Seahawks."
+  },
+  {
    "ts": 1798297563,
    "date": "Dec 26",
    "type": "Signing",
@@ -2999,23 +3013,9 @@
    "type": "Release",
    "title": "Release: Tayyy0009 · New Orleans Saints",
    "body": "Tayyy0009 was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Txulps · New Orleans Saints",
-   "body": "Txulps was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: snaples · New Orleans Saints",
-   "body": "snaples was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T17:50:44+00:00"
+ "updated": "2026-12-26T17:52:45+00:00"
 }
