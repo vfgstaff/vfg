@@ -764,7 +764,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 3,
    "l": 1,
    "players": [
@@ -830,6 +830,13 @@
      "role": "",
      "display": "rahbizzy",
      "discord": "Rah"
+    },
+    {
+     "name": "Ahmed_Alt17",
+     "user": "",
+     "role": "",
+     "display": "Retired",
+     "discord": "Ahmed"
     }
    ]
   },
@@ -1663,11 +1670,6 @@
    "name": "Ady_WRLD",
    "display": "adyy",
    "discord": "adyy"
-  },
-  {
-   "name": "Ahmed_Alt17",
-   "display": "Retired",
-   "discord": "Ahmed"
   },
   {
    "name": "ailaissweet",
@@ -2572,6 +2574,13 @@
  ],
  "news": [
   {
+   "ts": 1798311623,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Ahmed_Alt17 · New York Giants",
+   "body": "Ahmed_Alt17 signed with the New York Giants."
+  },
+  {
    "ts": 1798311261,
    "date": "Dec 26",
    "type": "Release",
@@ -2983,16 +2992,9 @@
    "type": "Franchise",
    "title": "Pittsburgh Steelers disbanded",
    "body": "The Pittsburgh Steelers franchise was disbanded."
-  },
-  {
-   "ts": 1798229125,
-   "date": "Dec 25",
-   "type": "Suspension",
-   "title": "Suspension: l24h",
-   "body": "l24h was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T18:54:45+00:00"
+ "updated": "2026-12-26T19:00:45+00:00"
 }
