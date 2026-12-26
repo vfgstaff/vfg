@@ -317,7 +317,7 @@
    "color": "#0085CA",
    "owner": "Trappeezy",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 1,
    "players": [
@@ -327,6 +327,13 @@
      "role": "FO",
      "display": "calculatedshotss",
      "discord": "Brodie"
+    },
+    {
+     "name": "L4anDaG0at",
+     "user": "",
+     "role": "HC",
+     "display": "Luanisthegoat",
+     "discord": "tall special monke"
     }
    ]
   },
@@ -2088,11 +2095,6 @@
    "discord": "Kj"
   },
   {
-   "name": "L4anDaG0at",
-   "display": "Luanisthegoat",
-   "discord": "tall special monke"
-  },
-  {
    "name": "LethalHasJoined",
    "display": "amr",
    "discord": "amr"
@@ -2520,6 +2522,20 @@
  ],
  "news": [
   {
+   "ts": 1798245818,
+   "date": "Dec 25",
+   "type": "Promotion",
+   "title": "Promotion: L4anDaG0at · Carolina Panthers",
+   "body": "L4anDaG0at was named Head Coach of the Carolina Panthers."
+  },
+  {
+   "ts": 1798245783,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: L4anDaG0at · Carolina Panthers",
+   "body": "L4anDaG0at signed with the Carolina Panthers."
+  },
+  {
    "ts": 1798245469,
    "date": "Dec 25",
    "type": "Franchise",
@@ -2924,23 +2940,9 @@
    "type": "Trade",
    "title": "Trade: Jacksonville Jaguars ⇄ Pittsburgh Steelers",
    "body": "The Jacksonville Jaguars and the Pittsburgh Steelers made a trade."
-  },
-  {
-   "ts": 1798224262,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Barrieboy5678 · Kansas City Chiefs",
-   "body": "Barrieboy5678 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798224261,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Atlanta Falcons",
-   "body": "ToxicJuice576 signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:38:40+00:00"
+ "updated": "2026-12-26T00:44:41+00:00"
 }
