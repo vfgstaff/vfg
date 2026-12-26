@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -971,13 +971,6 @@
      "role": "",
      "display": "Yonko",
      "discord": "Yonko"
-    },
-    {
-     "name": "vTether",
-     "user": "",
-     "role": "",
-     "display": "drk",
-     "discord": "Sorryforyourloss"
     }
    ]
   }
@@ -2508,6 +2501,11 @@
    "discord": "p"
   },
   {
+   "name": "vTether",
+   "display": "drk",
+   "discord": "Sorryforyourloss"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2579,6 +2577,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798297393,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: vTether · Seattle Seahawks",
+   "body": "vTether was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798297301,
    "date": "Dec 26",
@@ -2991,16 +2996,9 @@
    "type": "Release",
    "title": "Release: 💰 · New Orleans Saints",
    "body": "💰 (rookvq) was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Franchise",
-   "title": "New Orleans Saints disbanded",
-   "body": "The New Orleans Saints franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T15:02:45+00:00"
+ "updated": "2026-12-26T15:04:45+00:00"
 }
