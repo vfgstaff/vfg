@@ -549,7 +549,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -622,6 +622,13 @@
      "role": "",
      "display": "o0o",
      "discord": "person"
+    },
+    {
+     "name": "DianaRader",
+     "user": "",
+     "role": "",
+     "display": "YTBsackBoy",
+     "discord": "Carvex"
     }
    ]
   },
@@ -1948,11 +1955,6 @@
    "discord": "doubled"
   },
   {
-   "name": "DianaRader",
-   "display": "YTBsackBoy",
-   "discord": "Carvex"
-  },
-  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -2660,6 +2662,13 @@
  ],
  "news": [
   {
+   "ts": 1798328493,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: DianaRader · Minnesota Vikings",
+   "body": "DianaRader signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798327670,
    "date": "Dec 26",
    "type": "Release",
@@ -3071,13 +3080,6 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · New England Patriots",
    "body": "Idotsfrl signed with the New England Patriots."
-  },
-  {
-   "ts": 1798258063,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: Idotsfrl · Jacksonville Jaguars",
-   "body": "Idotsfrl demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3086,5 +3088,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T23:29:50+00:00"
+ "updated": "2026-12-26T23:41:50+00:00"
 }
