@@ -245,7 +245,7 @@
    "user": "",
    "roster": 9,
    "w": 2,
-   "l": 3,
+   "l": 4,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -533,7 +533,7 @@
    "owner": "master_workerback",
    "user": "",
    "roster": 12,
-   "w": 3,
+   "w": 4,
    "l": 1,
    "players": [
     {
@@ -1385,8 +1385,8 @@
    "date": "By Dec 25",
    "away": "Buffalo Bills",
    "home": "Kansas City Chiefs",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 104,
@@ -2575,6 +2575,13 @@
  ],
  "news": [
   {
+   "ts": 1798265784,
+   "date": "Dec 26",
+   "type": "Final",
+   "title": "Final: Buffalo Bills 0-1 Kansas City Chiefs",
+   "body": "Week 4. The Kansas City Chiefs win."
+  },
+  {
    "ts": 1798265783,
    "date": "Dec 26",
    "type": "Final",
@@ -2986,13 +2993,6 @@
    "type": "Demand",
    "title": "Demand: Ahmed_Alt17 · Jacksonville Jaguars",
    "body": "Ahmed_Alt17 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798226466,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: DrD5p000 · Jacksonville Jaguars",
-   "body": "DrD5p000 demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3001,5 +3001,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:16:23+00:00"
+ "updated": "2026-12-26T06:16:24+00:00"
 }
