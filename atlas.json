@@ -859,7 +859,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 2,
    "players": [
@@ -890,13 +890,6 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
     },
     {
      "name": "Travishunter_15",
@@ -2474,6 +2467,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Tripgeekkee",
+   "display": "Trip",
+   "discord": "KilleM"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2575,6 +2573,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798314083,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Tripgeekkee · Seattle Seahawks",
+   "body": "Tripgeekkee was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798314008,
    "date": "Dec 26",
@@ -2987,16 +2992,9 @@
    "type": "Signing",
    "title": "Signing: wasoofs · New England Patriots",
    "body": "wasoofs signed with the New England Patriots."
-  },
-  {
-   "ts": 1798229143,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: 6eekerr · Pittsburgh Steelers",
-   "body": "6eekerr was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T19:40:44+00:00"
+ "updated": "2026-12-26T19:42:45+00:00"
 }
