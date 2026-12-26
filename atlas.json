@@ -412,7 +412,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 2,
    "l": 2,
    "players": [
@@ -478,6 +478,13 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2495,11 +2502,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2571,6 +2573,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798309604,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Jacksonville Jaguars",
+   "body": "wasoofs signed with the Jacksonville Jaguars."
+  },
   {
    "ts": 1798309562,
    "date": "Dec 26",
@@ -2983,16 +2992,9 @@
    "type": "Promotion",
    "title": "Promotion: Ryryon98fps · New England Patriots",
    "body": "Ryryon98fps was named Head Coach of the New England Patriots."
-  },
-  {
-   "ts": 1798228091,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: flooduh · Atlanta Falcons",
-   "body": "flooduh signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T18:26:45+00:00"
+ "updated": "2026-12-26T18:28:45+00:00"
 }
