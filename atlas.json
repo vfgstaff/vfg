@@ -1497,7 +1497,7 @@
    "away": "Seattle Seahawks",
    "home": "Jacksonville Jaguars",
    "as": 0,
-   "hs": 40
+   "hs": 21
   },
   {
    "id": 135,
@@ -2655,7 +2655,7 @@
    "ts": 1798323196,
    "date": "Dec 26",
    "type": "Final",
-   "title": "Final: Seattle Seahawks 0-40 Jacksonville Jaguars",
+   "title": "Final: Seattle Seahawks 0-21 Jacksonville Jaguars",
    "body": "Week 6. The Jacksonville Jaguars win."
   },
   {
@@ -3074,5 +3074,5 @@
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T22:13:17+00:00"
+ "updated": "2026-12-26T22:17:17+00:00"
 }
