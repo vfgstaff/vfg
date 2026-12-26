@@ -722,7 +722,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -795,6 +795,13 @@
      "role": "",
      "display": "Drd1",
      "discord": "PEEZY"
+    },
+    {
+     "name": "Eli6is",
+     "user": "",
+     "role": "",
+     "display": "the booler",
+     "discord": "barney"
     }
    ]
   },
@@ -1931,11 +1938,6 @@
    "discord": "Ego"
   },
   {
-   "name": "Eli6is",
-   "display": "the booler",
-   "discord": "barney"
-  },
-  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -2573,6 +2575,13 @@
  ],
  "news": [
   {
+   "ts": 1798265238,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Eli6is · New England Patriots",
+   "body": "Eli6is signed with the New England Patriots."
+  },
+  {
    "ts": 1798264417,
    "date": "Dec 25",
    "type": "Demand",
@@ -2984,13 +2993,6 @@
    "type": "Signing",
    "title": "Signing: Wifebxater · Jacksonville Jaguars",
    "body": "Wifebxater signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798226023,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: prevested · New England Patriots",
-   "body": "prevested signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -2998,6 +3000,6 @@
   "title": "Streamed by TheStoryOfFlapJack",
   "at": 1798254775
  },
- "api": "",
- "updated": "2026-12-26T06:06:46+00:00"
+ "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
+ "updated": "2026-12-26T06:08:44+00:00"
 }
