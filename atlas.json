@@ -1417,7 +1417,7 @@
   {
    "id": 121,
    "week": 5,
-   "date": "By Dec 27",
+   "date": "Dec 26 · 7:00 PM CT",
    "away": "New York Giants",
    "home": "Buffalo Bills",
    "as": "",
@@ -2574,6 +2574,13 @@
  ],
  "news": [
   {
+   "ts": 1798315036,
+   "date": "Dec 26",
+   "type": "Gametime",
+   "title": "Gametime: New York Giants vs Buffalo Bills",
+   "body": "Week 5 kicks off Dec 26 · 7:00 PM CT."
+  },
+  {
    "ts": 1798314314,
    "date": "Dec 26",
    "type": "Signing",
@@ -2985,16 +2992,9 @@
    "type": "Signing",
    "title": "Signing: l24h · New England Patriots",
    "body": "l24h signed with the New England Patriots."
-  },
-  {
-   "ts": 1798229258,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: cheese_idk2 · Seattle Seahawks",
-   "body": "cheese_idk2 signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T19:51:17+00:00"
+ "updated": "2026-12-26T19:57:16+00:00"
 }
