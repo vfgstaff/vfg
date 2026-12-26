@@ -313,6 +313,24 @@
    ]
   },
   {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "Trappeezy",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "Trappeezy",
+     "user": "",
+     "role": "FO",
+     "display": "calculatedshotss",
+     "discord": "Brodie"
+    }
+   ]
+  },
+  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -2395,11 +2413,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Trappeezy",
-   "display": "calculatedshotss",
-   "discord": "Brodie"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2506,6 +2519,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798245469,
+   "date": "Dec 25",
+   "type": "Franchise",
+   "title": "Carolina Panthers claimed",
+   "body": "Trappeezy is the new Franchise Owner of the Carolina Panthers."
+  },
   {
    "ts": 1798240626,
    "date": "Dec 25",
@@ -2918,16 +2938,9 @@
    "type": "Signing",
    "title": "Signing: ToxicJuice576 · Atlanta Falcons",
    "body": "ToxicJuice576 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798223014,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Ryryon98fps · New York Giants",
-   "body": "Ryryon98fps was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:08:41+00:00"
+ "updated": "2026-12-26T00:38:40+00:00"
 }
