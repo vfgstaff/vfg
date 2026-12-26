@@ -199,7 +199,7 @@
    "user": "",
    "roster": 5,
    "w": 1,
-   "l": 3,
+   "l": 4,
    "players": [
     {
      "name": "AGB_tfue",
@@ -364,7 +364,7 @@
    "owner": "RiftMaxPanda2009",
    "user": "",
    "roster": 12,
-   "w": 1,
+   "w": 2,
    "l": 3,
    "players": [
     {
@@ -1268,8 +1268,8 @@
    "date": "Dec 22 · 6:00 PM CT",
    "away": "Detroit Lions",
    "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 98,
@@ -2575,6 +2575,13 @@
  ],
  "news": [
   {
+   "ts": 1798265783,
+   "date": "Dec 26",
+   "type": "Final",
+   "title": "Final: Detroit Lions 1-0 Baltimore Ravens",
+   "body": "Week 3. The Detroit Lions win."
+  },
+  {
    "ts": 1798265238,
    "date": "Dec 26",
    "type": "Signing",
@@ -2986,13 +2993,6 @@
    "type": "Demand",
    "title": "Demand: DrD5p000 · Jacksonville Jaguars",
    "body": "DrD5p000 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798226245,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Wifebxater · Jacksonville Jaguars",
-   "body": "Wifebxater signed with the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3001,5 +3001,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:08:44+00:00"
+ "updated": "2026-12-26T06:16:23+00:00"
 }
