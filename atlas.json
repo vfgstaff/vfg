@@ -620,7 +620,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 0,
    "l": 1,
    "players": [
@@ -679,13 +679,6 @@
      "role": "",
      "display": "Jackson",
      "discord": "Randymos"
-    },
-    {
-     "name": "Kanyeishimm6",
-     "user": "",
-     "role": "",
-     "display": "Kanye_jr",
-     "discord": "Youngkanyebalright"
     },
     {
      "name": "ilovegoys674",
@@ -2064,6 +2057,11 @@
    "discord": "Juju"
   },
   {
+   "name": "Kanyeishimm6",
+   "display": "Kanye_jr",
+   "discord": "Youngkanyebalright"
+  },
+  {
    "name": "kaycenvicck",
    "display": "maskscat",
    "discord": "lulkaycenop99"
@@ -2536,6 +2534,13 @@
  ],
  "news": [
   {
+   "ts": 1798248945,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: Kanyeishimm6 · Minnesota Vikings",
+   "body": "Kanyeishimm6 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798247812,
    "date": "Dec 25",
    "type": "Signing",
@@ -2947,16 +2952,9 @@
    "type": "Trade",
    "title": "Trade: Jacksonville Jaguars ⇄ Kansas City Chiefs",
    "body": "The Jacksonville Jaguars and the Kansas City Chiefs made a trade."
-  },
-  {
-   "ts": 1798224573,
-   "date": "Dec 25",
-   "type": "Promotion",
-   "title": "Promotion: cja_u · Jacksonville Jaguars",
-   "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T01:18:41+00:00"
+ "updated": "2026-12-26T01:36:40+00:00"
 }
