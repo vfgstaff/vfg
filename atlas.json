@@ -279,7 +279,7 @@
    "owner": "RiftMaxPanda2009",
    "user": "",
    "roster": 12,
-   "w": 2,
+   "w": 3,
    "l": 3,
    "players": [
     {
@@ -551,7 +551,7 @@
    "user": "",
    "roster": 11,
    "w": 3,
-   "l": 3,
+   "l": 4,
    "players": [
     {
      "name": "Cipiful",
@@ -1406,8 +1406,8 @@
    "date": "Dec 26 · 5:00 PM CT",
    "away": "Minnesota Vikings",
    "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
+   "as": 6,
+   "hs": 47
   },
   {
    "id": 54,
@@ -2662,6 +2662,13 @@
  ],
  "news": [
   {
+   "ts": 1798327550,
+   "date": "Dec 26",
+   "type": "Final",
+   "title": "Final: Minnesota Vikings 6-47 Detroit Lions",
+   "body": "Week 5. The Detroit Lions win."
+  },
+  {
    "ts": 1798324961,
    "date": "Dec 26",
    "type": "Signing",
@@ -2681,13 +2688,6 @@
    "type": "Gametime",
    "title": "Gametime: New England Patriots vs Jacksonville Jaguars",
    "body": "Week 6 kicks off Dec 26 · 9:00 PM CT."
-  },
-  {
-   "ts": 1798324789,
-   "date": "Dec 26",
-   "type": "Gametime",
-   "title": "Gametime: Minnesota Vikings vs Detroit Lions",
-   "body": "Week 5 kicks off Dec 26 · 5:00 PM CT."
   },
   {
    "ts": 1798323196,
@@ -3088,5 +3088,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T23:05:50+00:00"
+ "updated": "2026-12-26T23:25:50+00:00"
 }
