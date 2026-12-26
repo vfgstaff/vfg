@@ -694,7 +694,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -774,6 +774,13 @@
      "role": "",
      "display": "",
      "discord": "⃟"
+    },
+    {
+     "name": "commandurrr",
+     "user": "",
+     "role": "",
+     "display": "commandurrr",
+     "discord": "commanding"
     }
    ]
   },
@@ -2520,6 +2527,13 @@
  ],
  "news": [
   {
+   "ts": 1798246412,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: commandurrr · New England Patriots",
+   "body": "commandurrr signed with the New England Patriots."
+  },
+  {
    "ts": 1798245818,
    "date": "Dec 25",
    "type": "Promotion",
@@ -2931,16 +2945,9 @@
    "type": "Release",
    "title": "Release: cja_u · Jacksonville Jaguars",
    "body": "cja_u was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798224466,
-   "date": "Dec 25",
-   "type": "Trade",
-   "title": "Trade: Jacksonville Jaguars ⇄ Pittsburgh Steelers",
-   "body": "The Jacksonville Jaguars and the Pittsburgh Steelers made a trade."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:52:40+00:00"
+ "updated": "2026-12-26T00:54:40+00:00"
 }
