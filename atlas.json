@@ -669,7 +669,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -721,13 +721,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "💰",
@@ -2502,6 +2495,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2573,6 +2571,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798309562,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: wasoofs · New England Patriots",
+   "body": "wasoofs was released by the New England Patriots."
+  },
   {
    "ts": 1798308770,
    "date": "Dec 26",
@@ -2985,16 +2990,9 @@
    "type": "Signing",
    "title": "Signing: flooduh · Atlanta Falcons",
    "body": "flooduh signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798227848,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Txulps · New England Patriots",
-   "body": "Txulps signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T18:14:45+00:00"
+ "updated": "2026-12-26T18:26:45+00:00"
 }
