@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "will",
      "discord": "flood"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -2972,5 +2979,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T03:36:41+00:00"
+ "updated": "2026-12-26T03:38:41+00:00"
 }
