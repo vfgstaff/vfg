@@ -317,7 +317,7 @@
    "color": "#0085CA",
    "owner": "Trappeezy",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 1,
    "players": [
@@ -348,6 +348,13 @@
      "role": "",
      "display": "",
      "discord": "5kslime"
+    },
+    {
+     "name": "08pnx",
+     "user": "",
+     "role": "",
+     "display": "Alexwashere",
+     "discord": "t"
     }
    ]
   },
@@ -1656,11 +1663,6 @@
    "discord": "⃟"
   },
   {
-   "name": "08pnx",
-   "display": "Alexwashere",
-   "discord": "t"
-  },
-  {
    "name": "12hud1212",
    "display": "12hud1212",
    "discord": "Every-fire4"
@@ -1854,6 +1856,11 @@
    "name": "cccmario",
    "display": "TTG_GIBBZCXMPWR",
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
+  },
+  {
+   "name": "Chicletera67_Lascom",
+   "display": "ImaTakeYourStreak_AB",
+   "discord": "Waymo"
   },
   {
    "name": "colinowl10",
@@ -2563,6 +2570,13 @@
  ],
  "news": [
   {
+   "ts": 1798257414,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: 08pnx · Carolina Panthers",
+   "body": "08pnx signed with the Carolina Panthers."
+  },
+  {
    "ts": 1798254956,
    "date": "Dec 25",
    "type": "Signing",
@@ -2974,13 +2988,6 @@
    "type": "Signing",
    "title": "Signing: BibiYahu271thousand · Jacksonville Jaguars",
    "body": "BibiYahu271thousand signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798224843,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Therealfattah6 · Jacksonville Jaguars",
-   "body": "Therealfattah6 was released by the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2989,5 +2996,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T03:48:40+00:00"
+ "updated": "2026-12-26T03:58:40+00:00"
 }
