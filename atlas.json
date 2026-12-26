@@ -317,7 +317,7 @@
    "color": "#0085CA",
    "owner": "Trappeezy",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 1,
    "players": [
@@ -341,6 +341,13 @@
      "role": "",
      "display": "Saint for6ix",
      "discord": "S a i n t"
+    },
+    {
+     "name": "5kslime",
+     "user": "t0pfloor",
+     "role": "",
+     "display": "",
+     "discord": "5kslime"
     }
    ]
   },
@@ -2539,6 +2546,13 @@
  ],
  "news": [
   {
+   "ts": 1798252082,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: 5kslime · Carolina Panthers",
+   "body": "5kslime (t0pfloor) signed with the Carolina Panthers."
+  },
+  {
    "ts": 1798248945,
    "date": "Dec 25",
    "type": "Release",
@@ -2950,16 +2964,9 @@
    "type": "Demand",
    "title": "Demand: BibiYahu271thousand · Pittsburgh Steelers",
    "body": "BibiYahu271thousand demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798224615,
-   "date": "Dec 25",
-   "type": "Trade",
-   "title": "Trade: Jacksonville Jaguars ⇄ Kansas City Chiefs",
-   "body": "The Jacksonville Jaguars and the Kansas City Chiefs made a trade."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T02:26:40+00:00"
+ "updated": "2026-12-26T02:28:41+00:00"
 }
