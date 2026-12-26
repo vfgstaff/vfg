@@ -500,7 +500,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -580,13 +580,6 @@
      "role": "",
      "display": "eastonbrewer21",
      "discord": "Easton brewer"
-    },
-    {
-     "name": "Noluckorwomen",
-     "user": "",
-     "role": "",
-     "display": "peroxen",
-     "discord": "peroxen"
     }
    ]
   },
@@ -2996,5 +2989,5 @@
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T19:57:16+00:00"
+ "updated": "2026-12-26T19:59:17+00:00"
 }
