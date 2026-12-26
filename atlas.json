@@ -627,7 +627,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 0,
    "l": 1,
    "players": [
@@ -693,6 +693,13 @@
      "role": "",
      "display": "donk666",
      "discord": "🔪"
+    },
+    {
+     "name": "Butteryalt5",
+     "user": "",
+     "role": "",
+     "display": "Freddley",
+     "discord": "Eaglesontop22"
     }
    ]
   },
@@ -1819,11 +1826,6 @@
    "discord": "RED"
   },
   {
-   "name": "Butteryalt5",
-   "display": "Freddley",
-   "discord": "Eaglesontop22"
-  },
-  {
    "name": "BXRIBE123",
    "display": "神を信じなさい",
    "discord": "woaisland"
@@ -2546,6 +2548,13 @@
  ],
  "news": [
   {
+   "ts": 1798254956,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Butteryalt5 · Minnesota Vikings",
+   "body": "Butteryalt5 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798252082,
    "date": "Dec 25",
    "type": "Signing",
@@ -2957,13 +2966,6 @@
    "type": "Release",
    "title": "Release: Therealfattah6 · Jacksonville Jaguars",
    "body": "Therealfattah6 was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798224777,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: BibiYahu271thousand · Pittsburgh Steelers",
-   "body": "BibiYahu271thousand demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2972,5 +2974,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T03:14:41+00:00"
+ "updated": "2026-12-26T03:16:41+00:00"
 }
