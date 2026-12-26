@@ -193,52 +193,6 @@
    ]
   },
   {
-   "name": "Baltimore Ravens",
-   "color": "#241773",
-   "owner": "AGB_tfue",
-   "user": "",
-   "roster": 5,
-   "w": 1,
-   "l": 4,
-   "players": [
-    {
-     "name": "AGB_tfue",
-     "user": "",
-     "role": "FO",
-     "display": "AGB_tfue",
-     "discord": "🇨🇱ャ"
-    },
-    {
-     "name": "urcasualplayer0",
-     "user": "",
-     "role": "GM",
-     "display": "Thecoolpigeon_II",
-     "discord": "drift"
-    },
-    {
-     "name": "GwappyBoy",
-     "user": "",
-     "role": "HC",
-     "display": "AGB",
-     "discord": "La peace"
-    },
-    {
-     "name": "Leeland112233",
-     "user": "",
-     "role": "",
-     "display": "2xrichboyjay",
-     "discord": "2x5star"
-    },
-    {
-     "name": "V1vuk",
-     "user": "",
-     "role": "",
-     "display": "JUMPPOWER",
-     "discord": "Tyrone💢"
-    }
-   ]
-  },
-  {
    "name": "Buffalo Bills",
    "color": "#00338D",
    "owner": "Camward_isbunz",
@@ -1665,6 +1619,11 @@
    "discord": "adyy"
   },
   {
+   "name": "AGB_tfue",
+   "display": "AGB_tfue",
+   "discord": "🇨🇱ャ"
+  },
+  {
    "name": "ailaissweet",
    "display": "rose",
    "discord": "rose"
@@ -2000,6 +1959,11 @@
    "discord": "?????"
   },
   {
+   "name": "GwappyBoy",
+   "display": "AGB",
+   "discord": "La peace"
+  },
+  {
    "name": "h2ba",
    "display": "h2ba",
    "discord": "durpioo"
@@ -2133,6 +2097,11 @@
    "name": "L4anDaG0at",
    "display": "Luanisthegoat",
    "discord": "tall special monke"
+  },
+  {
+   "name": "Leeland112233",
+   "display": "2xrichboyjay",
+   "discord": "2x5star"
   },
   {
    "name": "LethalHasJoined",
@@ -2480,6 +2449,16 @@
    "discord": "ultracorebloxXD"
   },
   {
+   "name": "urcasualplayer0",
+   "display": "Thecoolpigeon_II",
+   "discord": "drift"
+  },
+  {
+   "name": "V1vuk",
+   "display": "JUMPPOWER",
+   "discord": "Tyrone💢"
+  },
+  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2566,6 +2545,48 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: GwappyBoy · Baltimore Ravens",
+   "body": "GwappyBoy was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: V1vuk · Baltimore Ravens",
+   "body": "V1vuk was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: urcasualplayer0 · Baltimore Ravens",
+   "body": "urcasualplayer0 was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Leeland112233 · Baltimore Ravens",
+   "body": "Leeland112233 was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: AGB_tfue · Baltimore Ravens",
+   "body": "AGB_tfue was released by the Baltimore Ravens."
+  },
+  {
+   "ts": 1798315401,
+   "date": "Dec 26",
+   "type": "Franchise",
+   "title": "Baltimore Ravens disbanded",
+   "body": "The Baltimore Ravens franchise was disbanded."
+  },
   {
    "ts": 1798315036,
    "date": "Dec 26",
@@ -2943,51 +2964,9 @@
    "type": "Demand",
    "title": "Demand: Zazbug59 · New York Giants",
    "body": "Zazbug59 demanded out of the New York Giants."
-  },
-  {
-   "ts": 1798235920,
-   "date": "Dec 25",
-   "type": "Gametime",
-   "title": "Gametime: New England Patriots vs Jacksonville Jaguars",
-   "body": "Week 6 kicks off Dec 25 · 9:00 PM CT."
-  },
-  {
-   "ts": 1798235553,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: 💰 · New England Patriots",
-   "body": "💰 (rookvq) signed with the New England Patriots."
-  },
-  {
-   "ts": 1798235300,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: FreezeMud · Seattle Seahawks",
-   "body": "FreezeMud was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798235155,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · Jacksonville Jaguars",
-   "body": "Idotsfrl signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798232954,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798229648,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: l24h · New England Patriots",
-   "body": "l24h signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T19:59:17+00:00"
+ "updated": "2026-12-26T20:03:40+00:00"
 }
