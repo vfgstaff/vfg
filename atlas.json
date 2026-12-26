@@ -313,52 +313,6 @@
    ]
   },
   {
-   "name": "Carolina Panthers",
-   "color": "#0085CA",
-   "owner": "Trappeezy",
-   "user": "",
-   "roster": 5,
-   "w": 0,
-   "l": 1,
-   "players": [
-    {
-     "name": "Trappeezy",
-     "user": "",
-     "role": "FO",
-     "display": "calculatedshotss",
-     "discord": "Brodie"
-    },
-    {
-     "name": "L4anDaG0at",
-     "user": "",
-     "role": "",
-     "display": "Luanisthegoat",
-     "discord": "tall special monke"
-    },
-    {
-     "name": "JJmcleese",
-     "user": "",
-     "role": "",
-     "display": "Saint for6ix",
-     "discord": "S a i n t"
-    },
-    {
-     "name": "dumbnrichh",
-     "user": "",
-     "role": "",
-     "display": "dumbnrichh",
-     "discord": "5kslime"
-    },
-    {
-     "name": "08pnx",
-     "user": "",
-     "role": "",
-     "display": "Alexwashere",
-     "discord": "t"
-    }
-   ]
-  },
-  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -1663,6 +1617,11 @@
    "discord": "⃟"
   },
   {
+   "name": "08pnx",
+   "display": "Alexwashere",
+   "discord": "t"
+  },
+  {
    "name": "12hud1212",
    "display": "12hud1212",
    "discord": "Every-fire4"
@@ -1938,6 +1897,11 @@
    "discord": "Jay"
   },
   {
+   "name": "dumbnrichh",
+   "display": "dumbnrichh",
+   "discord": "5kslime"
+  },
+  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -2083,6 +2047,11 @@
    "discord": "Cowboys jj"
   },
   {
+   "name": "JJmcleese",
+   "display": "Saint for6ix",
+   "discord": "S a i n t"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2156,6 +2125,11 @@
    "name": "Kj8273917",
    "display": "Kj8273917",
    "discord": "Kj"
+  },
+  {
+   "name": "L4anDaG0at",
+   "display": "Luanisthegoat",
+   "discord": "tall special monke"
   },
   {
    "name": "LethalHasJoined",
@@ -2488,6 +2462,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "Brodie"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2594,6 +2573,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798308748,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: 08pnx · Carolina Panthers",
+   "body": "08pnx was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1798308748,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: dumbnrichh · Carolina Panthers",
+   "body": "dumbnrichh was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1798308748,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: JJmcleese · Carolina Panthers",
+   "body": "JJmcleese was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1798308748,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: L4anDaG0at · Carolina Panthers",
+   "body": "L4anDaG0at was released by the Carolina Panthers."
+  },
+  {
+   "ts": 1798308748,
+   "date": "Dec 26",
+   "type": "Franchise",
+   "title": "Carolina Panthers disbanded",
+   "body": "The Carolina Panthers franchise was disbanded."
+  },
   {
    "ts": 1798307560,
    "date": "Dec 26",
@@ -2978,44 +2992,9 @@
    "type": "Signing",
    "title": "Signing: ToxicJuice576 · New England Patriots",
    "body": "ToxicJuice576 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798227361,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: 47stars · New England Patriots",
-   "body": "47stars signed with the New England Patriots."
-  },
-  {
-   "ts": 1798227146,
-   "date": "Dec 25",
-   "type": "Suspension",
-   "title": "Suspension: flooduh",
-   "body": "flooduh was suspended indefinitely."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: y_ulc · New Orleans Saints",
-   "body": "y_ulc was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: wasoofs · New Orleans Saints",
-   "body": "wasoofs was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Tayyy0009 · New Orleans Saints",
-   "body": "Tayyy0009 was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T17:52:45+00:00"
+ "updated": "2026-12-26T18:12:44+00:00"
 }
