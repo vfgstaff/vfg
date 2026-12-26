@@ -458,7 +458,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 2,
    "l": 2,
    "players": [
@@ -531,13 +531,6 @@
      "role": "",
      "display": "heavenly",
      "discord": "zxch"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "PEEZY"
     }
    ]
   },
@@ -715,7 +708,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -795,6 +788,13 @@
      "role": "",
      "display": "commandurrr",
      "discord": "commanding"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "PEEZY"
     }
    ]
   },
@@ -2573,6 +2573,20 @@
  ],
  "news": [
   {
+   "ts": 1798258104,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · New England Patriots",
+   "body": "Idotsfrl signed with the New England Patriots."
+  },
+  {
+   "ts": 1798258063,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: Idotsfrl · Jacksonville Jaguars",
+   "body": "Idotsfrl demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798257784,
    "date": "Dec 25",
    "type": "Release",
@@ -2977,20 +2991,6 @@
    "type": "Release",
    "title": "Release: 3chargez · Jacksonville Jaguars",
    "body": "3chargez was released by the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798225075,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: cja_u · Kansas City Chiefs",
-   "body": "cja_u was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798224882,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: FreezeMud · Atlanta Falcons",
-   "body": "FreezeMud was released by the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -2999,5 +2999,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T04:04:41+00:00"
+ "updated": "2026-12-26T04:08:40+00:00"
 }
