@@ -2566,6 +2566,13 @@
  ],
  "news": [
   {
+   "ts": 1798263645,
+   "date": "Dec 25",
+   "type": "Suspension",
+   "title": "Suspension: Eli6is",
+   "body": "Eli6is was suspended indefinitely."
+  },
+  {
    "ts": 1798263410,
    "date": "Dec 25",
    "type": "Release",
@@ -2977,13 +2984,6 @@
    "type": "Signing",
    "title": "Signing: FreezeMud · Seattle Seahawks",
    "body": "FreezeMud signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798225701,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: thugfcts · Pittsburgh Steelers",
-   "body": "thugfcts demanded out of the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -2992,5 +2992,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T05:38:41+00:00"
+ "updated": "2026-12-26T05:42:40+00:00"
 }
