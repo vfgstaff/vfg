@@ -1931,6 +1931,11 @@
    "discord": "Ego"
   },
   {
+   "name": "Eli6is",
+   "display": "the booler",
+   "discord": "barney"
+  },
+  {
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
@@ -2568,6 +2573,13 @@
  ],
  "news": [
   {
+   "ts": 1798264417,
+   "date": "Dec 25",
+   "type": "Demand",
+   "title": "Demand: Eli6is · Kansas City Chiefs",
+   "body": "Eli6is demanded out of the Kansas City Chiefs."
+  },
+  {
    "ts": 1798264295,
    "date": "Dec 25",
    "type": "Signing",
@@ -2979,13 +2991,6 @@
    "type": "Signing",
    "title": "Signing: prevested · New England Patriots",
    "body": "prevested signed with the New England Patriots."
-  },
-  {
-   "ts": 1798226002,
-   "date": "Dec 25",
-   "type": "Franchise",
-   "title": "New England Patriots claimed",
-   "body": "thugfcts is the new Franchise Owner of the New England Patriots."
   }
  ],
  "stream": {
@@ -2993,6 +2998,6 @@
   "title": "Streamed by TheStoryOfFlapJack",
   "at": 1798254775
  },
- "api": "",
- "updated": "2026-12-26T05:51:53+00:00"
+ "api": "https://definitely-incredible-housewives-correction.trycloudflare.com",
+ "updated": "2026-12-26T05:55:24+00:00"
 }
