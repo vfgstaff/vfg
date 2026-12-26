@@ -2574,6 +2574,13 @@
  ],
  "news": [
   {
+   "ts": 1798308770,
+   "date": "Dec 26",
+   "type": "Suspension",
+   "title": "Suspension: Trappeezy",
+   "body": "Trappeezy was suspended indefinitely."
+  },
+  {
    "ts": 1798308748,
    "date": "Dec 26",
    "type": "Release",
@@ -2985,16 +2992,9 @@
    "type": "Signing",
    "title": "Signing: Txulps · New England Patriots",
    "body": "Txulps signed with the New England Patriots."
-  },
-  {
-   "ts": 1798227713,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · New England Patriots",
-   "body": "ToxicJuice576 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T18:12:44+00:00"
+ "updated": "2026-12-26T18:14:45+00:00"
 }
