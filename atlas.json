@@ -549,7 +549,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -629,6 +629,13 @@
      "role": "",
      "display": "YTBsackBoy",
      "discord": "Carvex"
+    },
+    {
+     "name": "Jck603",
+     "user": "",
+     "role": "",
+     "display": "q_pYTBJCK603",
+     "discord": "Jck603"
     }
    ]
   },
@@ -2135,11 +2142,6 @@
    "discord": "Kyr5"
   },
   {
-   "name": "Jck603",
-   "display": "q_pYTBJCK603",
-   "discord": "Jck603"
-  },
-  {
    "name": "Jjettas374",
    "display": "F4te_jjettas",
    "discord": "Cowboys jj"
@@ -2662,6 +2664,13 @@
  ],
  "news": [
   {
+   "ts": 1798328512,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Jck603 · Minnesota Vikings",
+   "body": "Jck603 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798328493,
    "date": "Dec 26",
    "type": "Signing",
@@ -3073,13 +3082,6 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · Minnesota Vikings",
    "body": "D0mmy_12365 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798258104,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3088,5 +3090,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T23:41:50+00:00"
+ "updated": "2026-12-26T23:43:50+00:00"
 }
