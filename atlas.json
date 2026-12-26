@@ -190,7 +190,7 @@
    "color": "#241773",
    "owner": "AGB_tfue",
    "user": "",
-   "roster": 6,
+   "roster": 5,
    "w": 1,
    "l": 3,
    "players": [
@@ -221,13 +221,6 @@
      "role": "",
      "display": "2xrichboyjay",
      "discord": "2x5star"
-    },
-    {
-     "name": "lubinski2222",
-     "user": "",
-     "role": "",
-     "display": "ToasterN00B2",
-     "discord": "Masonisaneaglesfan🦅"
     },
     {
      "name": "V1vuk",
@@ -3001,5 +2994,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T04:58:40+00:00"
+ "updated": "2026-12-26T05:20:41+00:00"
 }
