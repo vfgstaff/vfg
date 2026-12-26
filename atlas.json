@@ -458,7 +458,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 2,
    "players": [
@@ -524,13 +524,6 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
-    },
-    {
-     "name": "Wifebxater",
-     "user": "",
-     "role": "",
-     "display": "heavenly",
-     "discord": "zxch"
     }
    ]
   },
@@ -539,7 +532,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 1,
    "players": [
@@ -619,6 +612,13 @@
      "role": "",
      "display": "Void",
      "discord": "Val"
+    },
+    {
+     "name": "eastonbrewer21",
+     "user": "",
+     "role": "",
+     "display": "eastonbrewer21",
+     "discord": "Easton brewer"
     }
    ]
   },
@@ -722,7 +722,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -795,13 +795,6 @@
      "role": "",
      "display": "",
      "discord": "⃟"
-    },
-    {
-     "name": "commandurrr",
-     "user": "",
-     "role": "",
-     "display": "commandurrr",
-     "discord": "commanding"
     },
     {
      "name": "Idotsfrl",
@@ -1940,11 +1933,6 @@
    "discord": "dudes_the_goat72"
   },
   {
-   "name": "eastonbrewer21",
-   "display": "eastonbrewer21",
-   "discord": "Easton brewer"
-  },
-  {
    "name": "Egophonsee",
    "display": "Egophonsee",
    "discord": "Ego"
@@ -2587,6 +2575,13 @@
  ],
  "news": [
   {
+   "ts": 1798261056,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: eastonbrewer21 · Kansas City Chiefs",
+   "body": "eastonbrewer21 signed with the Kansas City Chiefs."
+  },
+  {
    "ts": 1798258270,
    "date": "Dec 25",
    "type": "Signing",
@@ -2998,13 +2993,6 @@
    "type": "Demand",
    "title": "Demand: prevested · Jacksonville Jaguars",
    "body": "prevested demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798225415,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: vTether · Seattle Seahawks",
-   "body": "vTether was released by the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3013,5 +3001,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T04:46:40+00:00"
+ "updated": "2026-12-26T04:58:40+00:00"
 }
