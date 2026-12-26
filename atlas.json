@@ -877,7 +877,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -957,6 +957,13 @@
      "role": "",
      "display": "cheese_idk2",
      "discord": "Țöć"
+    },
+    {
+     "name": "angxlluvi",
+     "user": "",
+     "role": "",
+     "display": "Yonko",
+     "discord": "Yonko"
     }
    ]
   }
@@ -1725,11 +1732,6 @@
    "name": "AmyIsCool475",
    "display": "Tay",
    "discord": "timmy"
-  },
-  {
-   "name": "angxlluvi",
-   "display": "Yonko",
-   "discord": "Yonko"
   },
   {
    "name": "Ant101yaknowytX2",
@@ -2534,6 +2536,13 @@
  ],
  "news": [
   {
+   "ts": 1798247812,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: angxlluvi · Seattle Seahawks",
+   "body": "angxlluvi signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798246546,
    "date": "Dec 25",
    "type": "Signing",
@@ -2945,16 +2954,9 @@
    "type": "Promotion",
    "title": "Promotion: cja_u · Jacksonville Jaguars",
    "body": "cja_u was named Head Coach of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798224492,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: cja_u · Jacksonville Jaguars",
-   "body": "cja_u signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T01:16:41+00:00"
+ "updated": "2026-12-26T01:18:41+00:00"
 }
