@@ -2631,6 +2631,13 @@
  ],
  "news": [
   {
+   "ts": 1798317064,
+   "date": "Dec 26",
+   "type": "Suspension",
+   "title": "Suspension: Idotsfrl",
+   "body": "Idotsfrl was suspended indefinitely."
+  },
+  {
    "ts": 1798316596,
    "date": "Dec 26",
    "type": "Gametime",
@@ -3042,16 +3049,9 @@
    "type": "Signing",
    "title": "Signing: l24h · New England Patriots",
    "body": "l24h signed with the New England Patriots."
-  },
-  {
-   "ts": 1798240381,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: l24h · New England Patriots",
-   "body": "l24h demanded out of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:23:17+00:00"
+ "updated": "2026-12-26T20:31:17+00:00"
 }
