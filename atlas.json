@@ -317,7 +317,7 @@
    "color": "#0085CA",
    "owner": "Trappeezy",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 1,
    "players": [
@@ -334,6 +334,13 @@
      "role": "",
      "display": "Luanisthegoat",
      "discord": "tall special monke"
+    },
+    {
+     "name": "JJmcleese",
+     "user": "",
+     "role": "",
+     "display": "Saint for6ix",
+     "discord": "S a i n t"
     }
    ]
   },
@@ -2035,11 +2042,6 @@
    "discord": "Cowboys jj"
   },
   {
-   "name": "JJmcleese",
-   "display": "Saint for6ix",
-   "discord": "S a i n t"
-  },
-  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2527,6 +2529,13 @@
  ],
  "news": [
   {
+   "ts": 1798246546,
+   "date": "Dec 25",
+   "type": "Signing",
+   "title": "Signing: JJmcleese · Carolina Panthers",
+   "body": "JJmcleese signed with the Carolina Panthers."
+  },
+  {
    "ts": 1798246412,
    "date": "Dec 25",
    "type": "Signing",
@@ -2938,16 +2947,9 @@
    "type": "Signing",
    "title": "Signing: cja_u · Jacksonville Jaguars",
    "body": "cja_u signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798224485,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: cja_u · Jacksonville Jaguars",
-   "body": "cja_u was released by the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:54:40+00:00"
+ "updated": "2026-12-26T00:56:41+00:00"
 }
