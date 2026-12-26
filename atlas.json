@@ -859,7 +859,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -876,13 +876,6 @@
      "role": "GM",
      "display": "king2exclus1ve",
      "discord": "King2exclusive"
-    },
-    {
-     "name": "CrxtedSoulz",
-     "user": "",
-     "role": "HC",
-     "display": "SoulzCZ",
-     "discord": "⟣"
     },
     {
      "name": "behfsnvh",
@@ -1861,6 +1854,11 @@
    "discord": "monkeydudeduke_82903"
   },
   {
+   "name": "CrxtedSoulz",
+   "display": "SoulzCZ",
+   "discord": "⟣"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2578,6 +2576,13 @@
  ],
  "news": [
   {
+   "ts": 1798314008,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: CrxtedSoulz · Seattle Seahawks",
+   "body": "CrxtedSoulz was released by the Seattle Seahawks."
+  },
+  {
    "ts": 1798312994,
    "date": "Dec 26",
    "type": "Signing",
@@ -2989,16 +2994,9 @@
    "type": "Release",
    "title": "Release: 6eekerr · Pittsburgh Steelers",
    "body": "6eekerr was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798229143,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: cheese_idk2 · Pittsburgh Steelers",
-   "body": "cheese_idk2 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T19:24:45+00:00"
+ "updated": "2026-12-26T19:40:44+00:00"
 }
