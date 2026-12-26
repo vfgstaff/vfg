@@ -694,7 +694,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -774,13 +774,6 @@
      "role": "",
      "display": "",
      "discord": "⃟"
-    },
-    {
-     "name": "l24h",
-     "user": "",
-     "role": "",
-     "display": "vrsz",
-     "discord": "commanding"
     }
    ]
   },
@@ -2949,5 +2942,5 @@
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:46:40+00:00"
+ "updated": "2026-12-26T00:52:40+00:00"
 }
