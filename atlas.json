@@ -455,7 +455,7 @@
    "owner": "master_workerback",
    "user": "",
    "roster": 11,
-   "w": 4,
+   "w": 5,
    "l": 1,
    "players": [
     {
@@ -1448,8 +1448,8 @@
    "date": "By Dec 27",
    "away": "Kansas City Chiefs",
    "home": "Baltimore Ravens",
-   "as": "",
-   "hs": ""
+   "as": 1,
+   "hs": 0
   },
   {
    "id": 127,
@@ -2546,6 +2546,13 @@
  ],
  "news": [
   {
+   "ts": 1798315466,
+   "date": "Dec 26",
+   "type": "Final",
+   "title": "Final: Kansas City Chiefs 1-0 Baltimore Ravens",
+   "body": "Week 6. The Kansas City Chiefs win."
+  },
+  {
    "ts": 1798315401,
    "date": "Dec 26",
    "type": "Release",
@@ -2957,16 +2964,9 @@
    "type": "Signing",
    "title": "Signing: Zazbug59 · Kansas City Chiefs",
    "body": "Zazbug59 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798237784,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: Zazbug59 · New York Giants",
-   "body": "Zazbug59 demanded out of the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:03:40+00:00"
+ "updated": "2026-12-26T20:04:26+00:00"
 }
