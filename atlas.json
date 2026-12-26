@@ -331,7 +331,7 @@
     {
      "name": "L4anDaG0at",
      "user": "",
-     "role": "HC",
+     "role": "",
      "display": "Luanisthegoat",
      "discord": "tall special monke"
     }
@@ -2035,6 +2035,11 @@
    "discord": "Cowboys jj"
   },
   {
+   "name": "JJmcleese",
+   "display": "Saint for6ix",
+   "discord": "S a i n t"
+  },
+  {
    "name": "Jlixkz",
    "display": "Yama",
    "discord": "koda"
@@ -2944,5 +2949,5 @@
  ],
  "stream": null,
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T00:44:41+00:00"
+ "updated": "2026-12-26T00:46:40+00:00"
 }
