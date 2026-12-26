@@ -627,7 +627,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 0,
    "l": 1,
    "players": [
@@ -679,13 +679,6 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
-    },
-    {
-     "name": "bryson65016",
-     "user": "",
-     "role": "",
-     "display": "Jackson",
-     "discord": "Randymos"
     },
     {
      "name": "ilovegoys674",
@@ -1831,6 +1824,11 @@
    "discord": "RED"
   },
   {
+   "name": "bryson65016",
+   "display": "Jackson",
+   "discord": "Randymos"
+  },
+  {
    "name": "BXRIBE123",
    "display": "神を信じなさい",
    "discord": "woaisland"
@@ -2573,6 +2571,13 @@
  ],
  "news": [
   {
+   "ts": 1798266553,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: bryson65016 · Minnesota Vikings",
+   "body": "bryson65016 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798265967,
    "date": "Dec 26",
    "type": "Release",
@@ -2984,13 +2989,6 @@
    "type": "Release",
    "title": "Release: loc_kk · New Orleans Saints",
    "body": "loc_kk was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798226482,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: DrD5p000 · New England Patriots",
-   "body": "DrD5p000 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -2999,5 +2997,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:20:45+00:00"
+ "updated": "2026-12-26T06:30:44+00:00"
 }
