@@ -163,10 +163,10 @@
      "discord": "desty"
     },
     {
-     "name": "Colipba_ph",
+     "name": "Tappzzzzzzz",
      "user": "",
      "role": "",
-     "display": "Colipba_ph",
+     "display": "Tappz",
      "discord": "Tappz"
     },
     {
@@ -799,7 +799,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 2,
    "l": 2,
    "players": [
@@ -872,6 +872,13 @@
      "role": "",
      "display": "Dudes_DaGoat72",
      "discord": "dudes_the_goat72"
+    },
+    {
+     "name": "we_lovebaconzz",
+     "user": "",
+     "role": "",
+     "display": "lazar",
+     "discord": "lazar"
     }
    ]
   }
@@ -2562,11 +2569,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "we_lovebaconzz",
-   "display": "lazar",
-   "discord": "lazar"
-  },
-  {
    "name": "Wes56653",
    "display": "Wes56653",
    "discord": "wesdreadsbiggestfan"
@@ -2628,6 +2630,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798317424,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: we_lovebaconzz · Seattle Seahawks",
+   "body": "we_lovebaconzz signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798317216,
    "date": "Dec 26",
@@ -3040,16 +3049,9 @@
    "type": "Signing",
    "title": "Signing: L4anDaG0at · Carolina Panthers",
    "body": "L4anDaG0at signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1798245469,
-   "date": "Dec 25",
-   "type": "Franchise",
-   "title": "Carolina Panthers claimed",
-   "body": "Trappeezy is the new Franchise Owner of the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:35:17+00:00"
+ "updated": "2026-12-26T20:37:17+00:00"
 }
