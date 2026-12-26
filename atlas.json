@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -971,6 +971,13 @@
      "role": "",
      "display": "Yonko",
      "discord": "Yonko"
+    },
+    {
+     "name": "lmjapenese",
+     "user": "",
+     "role": "",
+     "display": "japenese",
+     "discord": "Resaingun"
     }
    ]
   }
@@ -2578,6 +2585,13 @@
  ],
  "news": [
   {
+   "ts": 1798297563,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: lmjapenese · Seattle Seahawks",
+   "body": "lmjapenese signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798297393,
    "date": "Dec 26",
    "type": "Release",
@@ -2989,16 +3003,9 @@
    "type": "Release",
    "title": "Release: snaples · New Orleans Saints",
    "body": "snaples was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798227131,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: 💰 · New Orleans Saints",
-   "body": "💰 (rookvq) was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T15:04:45+00:00"
+ "updated": "2026-12-26T15:06:45+00:00"
 }
