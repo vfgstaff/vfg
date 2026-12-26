@@ -715,7 +715,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -788,6 +788,13 @@
      "role": "",
      "display": "the booler",
      "discord": "barney"
+    },
+    {
+     "name": "Idotsfrl",
+     "user": "",
+     "role": "",
+     "display": "Drd1",
+     "discord": "PEEZY"
     }
    ]
   },
@@ -2024,11 +2031,6 @@
    "discord": "vggggggggggggggg"
   },
   {
-   "name": "Idotsfrl",
-   "display": "Drd1",
-   "discord": "PEEZY"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2571,6 +2573,13 @@
  ],
  "news": [
   {
+   "ts": 1798267279,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Idotsfrl · New England Patriots",
+   "body": "Idotsfrl signed with the New England Patriots."
+  },
+  {
    "ts": 1798266553,
    "date": "Dec 26",
    "type": "Release",
@@ -2982,13 +2991,6 @@
    "type": "Signing",
    "title": "Signing: Ryryon98fps · New England Patriots",
    "body": "Ryryon98fps signed with the New England Patriots."
-  },
-  {
-   "ts": 1798226600,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: loc_kk · New Orleans Saints",
-   "body": "loc_kk was released by the New Orleans Saints."
   }
  ],
  "stream": {
@@ -2997,5 +2999,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:30:44+00:00"
+ "updated": "2026-12-26T06:42:44+00:00"
 }
