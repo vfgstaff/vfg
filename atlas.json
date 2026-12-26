@@ -500,7 +500,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 1,
    "players": [
@@ -566,13 +566,6 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
-    },
-    {
-     "name": "Barrieboy5678",
-     "user": "",
-     "role": "",
-     "display": "Barrie_Boi",
-     "discord": "Barrie"
     },
     {
      "name": "Zazbug59",
@@ -1742,6 +1735,11 @@
    "discord": "Sho_system"
   },
   {
+   "name": "Barrieboy5678",
+   "display": "Barrie_Boi",
+   "discord": "Barrie"
+  },
+  {
    "name": "Bdawg4lifee10",
    "display": "draco",
    "discord": "⃟"
@@ -2574,6 +2572,13 @@
  ],
  "news": [
   {
+   "ts": 1798314172,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Barrieboy5678 · Kansas City Chiefs",
+   "body": "Barrieboy5678 was released by the Kansas City Chiefs."
+  },
+  {
    "ts": 1798314083,
    "date": "Dec 26",
    "type": "Release",
@@ -2985,16 +2990,9 @@
    "type": "Release",
    "title": "Release: Trappeezy · Seattle Seahawks",
    "body": "Trappeezy was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798229165,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: wasoofs · New England Patriots",
-   "body": "wasoofs signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T19:42:45+00:00"
+ "updated": "2026-12-26T19:44:45+00:00"
 }
