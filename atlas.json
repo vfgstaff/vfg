@@ -1403,7 +1403,7 @@
   {
    "id": 134,
    "week": 5,
-   "date": "By Dec 27",
+   "date": "Dec 26 · 5:00 PM CT",
    "away": "Minnesota Vikings",
    "home": "Detroit Lions",
    "as": "",
@@ -2657,6 +2657,13 @@
  ],
  "news": [
   {
+   "ts": 1798324789,
+   "date": "Dec 26",
+   "type": "Gametime",
+   "title": "Gametime: Minnesota Vikings vs Detroit Lions",
+   "body": "Week 5 kicks off Dec 26 · 5:00 PM CT."
+  },
+  {
    "ts": 1798323196,
    "date": "Dec 26",
    "type": "Final",
@@ -3068,16 +3075,9 @@
    "type": "Signing",
    "title": "Signing: dumbnrichh · Carolina Panthers",
    "body": "dumbnrichh signed with the Carolina Panthers."
-  },
-  {
-   "ts": 1798248945,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: Kanyeishimm6 · Minnesota Vikings",
-   "body": "Kanyeishimm6 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T22:37:50+00:00"
+ "updated": "2026-12-26T22:39:50+00:00"
 }
