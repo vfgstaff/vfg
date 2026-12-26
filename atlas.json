@@ -722,7 +722,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 0,
    "players": [
@@ -788,13 +788,6 @@
      "role": "",
      "display": "",
      "discord": "⃟"
-    },
-    {
-     "name": "Idotsfrl",
-     "user": "",
-     "role": "",
-     "display": "Drd1",
-     "discord": "PEEZY"
     },
     {
      "name": "Eli6is",
@@ -2033,6 +2026,11 @@
    "discord": "vggggggggggggggg"
   },
   {
+   "name": "Idotsfrl",
+   "display": "Drd1",
+   "discord": "PEEZY"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2575,6 +2573,13 @@
  ],
  "news": [
   {
+   "ts": 1798265967,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Idotsfrl · New England Patriots",
+   "body": "Idotsfrl was released by the New England Patriots."
+  },
+  {
    "ts": 1798265784,
    "date": "Dec 26",
    "type": "Final",
@@ -2986,13 +2991,6 @@
    "type": "Signing",
    "title": "Signing: DrD5p000 · New England Patriots",
    "body": "DrD5p000 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798226473,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: Ahmed_Alt17 · Jacksonville Jaguars",
-   "body": "Ahmed_Alt17 demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3001,5 +2999,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:16:24+00:00"
+ "updated": "2026-12-26T06:20:45+00:00"
 }
