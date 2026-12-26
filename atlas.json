@@ -1508,11 +1508,56 @@
   {
    "id": 69,
    "week": 7,
-   "date": "TBD",
+   "date": "By Dec 30",
    "away": "San Francisco 49ers",
    "home": "Cleveland Browns",
    "as": 0,
    "hs": 1
+  },
+  {
+   "id": 136,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "Arizona Cardinals",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 137,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "Buffalo Bills",
+   "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 138,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "New York Giants",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 139,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "Kansas City Chiefs",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 140,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "New England Patriots",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
   },
   {
    "id": 70,
@@ -1535,11 +1580,56 @@
   {
    "id": 72,
    "week": 8,
-   "date": "TBD",
+   "date": "By Dec 30",
    "away": "Philadelphia Eagles",
    "home": "New England Patriots",
    "as": 1,
    "hs": 0
+  },
+  {
+   "id": 141,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Jacksonville Jaguars",
+   "home": "Arizona Cardinals",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 142,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Buffalo Bills",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 143,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Atlanta Falcons",
+   "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 144,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Detroit Lions",
+   "home": "Kansas City Chiefs",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 145,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "New York Giants",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -2968,5 +3058,5 @@
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:04:26+00:00"
+ "updated": "2026-12-26T20:05:16+00:00"
 }
