@@ -1463,7 +1463,7 @@
   {
    "id": 128,
    "week": 6,
-   "date": "By Dec 27",
+   "date": "Dec 26 · 8:15 PM CT",
    "away": "New York Giants",
    "home": "Detroit Lions",
    "as": "",
@@ -2631,6 +2631,13 @@
  ],
  "news": [
   {
+   "ts": 1798316596,
+   "date": "Dec 26",
+   "type": "Gametime",
+   "title": "Gametime: New York Giants vs Detroit Lions",
+   "body": "Week 6 kicks off Dec 26 · 8:15 PM CT."
+  },
+  {
    "ts": 1798315466,
    "date": "Dec 26",
    "type": "Final",
@@ -3042,16 +3049,9 @@
    "type": "Demand",
    "title": "Demand: l24h · New England Patriots",
    "body": "l24h demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1798237857,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Kansas City Chiefs",
-   "body": "Zazbug59 signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:09:17+00:00"
+ "updated": "2026-12-26T20:23:17+00:00"
 }
