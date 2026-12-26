@@ -715,7 +715,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 0,
    "players": [
@@ -774,13 +774,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "kennasalt26",
-     "user": "",
-     "role": "",
-     "display": "kennaaa",
-     "discord": "kennaaa"
     },
     {
      "name": "💰",
@@ -2126,6 +2119,11 @@
    "discord": "! Tec"
   },
   {
+   "name": "kennasalt26",
+   "display": "kennaaa",
+   "discord": "kennaaa"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2568,6 +2566,13 @@
  ],
  "news": [
   {
+   "ts": 1798263410,
+   "date": "Dec 25",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798261056,
    "date": "Dec 25",
    "type": "Signing",
@@ -2979,13 +2984,6 @@
    "type": "Demand",
    "title": "Demand: thugfcts · Pittsburgh Steelers",
    "body": "thugfcts demanded out of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798225621,
-   "date": "Dec 25",
-   "type": "Demand",
-   "title": "Demand: prevested · Jacksonville Jaguars",
-   "body": "prevested demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -2994,5 +2992,5 @@
   "at": 1798254775
  },
  "api": "https://speak-wing-mass-calcium.trycloudflare.com",
- "updated": "2026-12-26T05:20:41+00:00"
+ "updated": "2026-12-26T05:38:41+00:00"
 }
