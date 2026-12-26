@@ -549,7 +549,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 4,
    "players": [
@@ -615,13 +615,6 @@
      "role": "",
      "display": "D0mmy_12365",
      "discord": "I_miss_A.J"
-    },
-    {
-     "name": "Chicletera67_Lascom",
-     "user": "",
-     "role": "",
-     "display": "ImaTakeYourStreak_AB",
-     "discord": "Waymo"
     },
     {
      "name": "Ryry87450",
@@ -1900,6 +1893,11 @@
    "discord": "𝓟𝓾𝓻𝓭𝔂𝔂𝔂𝔂𝓼𝔃𝓷 ❄️"
   },
   {
+   "name": "Chicletera67_Lascom",
+   "display": "ImaTakeYourStreak_AB",
+   "discord": "Waymo"
+  },
+  {
    "name": "colinowl10",
    "display": "Ian137989",
    "discord": "Ian137989"
@@ -2662,6 +2660,13 @@
  ],
  "news": [
   {
+   "ts": 1798327670,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Chicletera67_Lascom · Minnesota Vikings",
+   "body": "Chicletera67_Lascom was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798327550,
    "date": "Dec 26",
    "type": "Final",
@@ -3073,13 +3078,6 @@
    "type": "Demand",
    "title": "Demand: Idotsfrl · Jacksonville Jaguars",
    "body": "Idotsfrl demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798257784,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: ToxicJuice576 · New England Patriots",
-   "body": "ToxicJuice576 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3088,5 +3086,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T23:25:50+00:00"
+ "updated": "2026-12-26T23:29:50+00:00"
 }
