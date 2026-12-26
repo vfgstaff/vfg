@@ -1502,7 +1502,7 @@
   {
    "id": 135,
    "week": 6,
-   "date": "Dec 25 · 9:00 PM CT",
+   "date": "Dec 26 · 9:00 PM CT",
    "away": "New England Patriots",
    "home": "Jacksonville Jaguars",
    "as": "",
@@ -2657,6 +2657,13 @@
  ],
  "news": [
   {
+   "ts": 1798324910,
+   "date": "Dec 26",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Jacksonville Jaguars",
+   "body": "Week 6 kicks off Dec 26 · 9:00 PM CT."
+  },
+  {
    "ts": 1798324789,
    "date": "Dec 26",
    "type": "Gametime",
@@ -3068,16 +3075,9 @@
    "type": "Signing",
    "title": "Signing: Butteryalt5 · Minnesota Vikings",
    "body": "Butteryalt5 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798252082,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: dumbnrichh · Carolina Panthers",
-   "body": "dumbnrichh signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T22:39:50+00:00"
+ "updated": "2026-12-26T22:41:50+00:00"
 }
