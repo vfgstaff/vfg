@@ -715,7 +715,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 0,
    "players": [
@@ -795,6 +795,13 @@
      "role": "",
      "display": "Drd1",
      "discord": "PEEZY"
+    },
+    {
+     "name": "snaples",
+     "user": "",
+     "role": "",
+     "display": "snaples",
+     "discord": "vajy"
     }
    ]
   },
@@ -2346,11 +2353,6 @@
    "discord": "7iinful"
   },
   {
-   "name": "snaples",
-   "display": "snaples",
-   "discord": "vajy"
-  },
-  {
    "name": "snowcutiee0",
    "display": "snow",
    "discord": "snow"
@@ -2572,6 +2574,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798267528,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: snaples · New England Patriots",
+   "body": "snaples signed with the New England Patriots."
+  },
   {
    "ts": 1798267279,
    "date": "Dec 26",
@@ -2984,13 +2993,6 @@
    "type": "Signing",
    "title": "Signing: loc_kk · New England Patriots",
    "body": "loc_kk signed with the New England Patriots."
-  },
-  {
-   "ts": 1798226789,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Ryryon98fps · New England Patriots",
-   "body": "Ryryon98fps signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -2999,5 +3001,5 @@
   "at": 1798254775
  },
  "api": "https://editorials-constitution-bags-liverpool.trycloudflare.com",
- "updated": "2026-12-26T06:44:44+00:00"
+ "updated": "2026-12-26T06:46:45+00:00"
 }
