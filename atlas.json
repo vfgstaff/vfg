@@ -799,7 +799,7 @@
    "color": "#69BE28",
    "owner": "Wokngjns",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 2,
    "l": 2,
    "players": [
@@ -879,6 +879,13 @@
      "role": "",
      "display": "lazar",
      "discord": "lazar"
+    },
+    {
+     "name": "urcasualplayer0",
+     "user": "",
+     "role": "",
+     "display": "Thecoolpigeon_II",
+     "discord": "drift"
     }
    ]
   }
@@ -2024,6 +2031,11 @@
    "discord": "frq"
   },
   {
+   "name": "G0PATRI0TS",
+   "display": "G0PATRI0TS",
+   "discord": "ben"
+  },
+  {
    "name": "gameplay122348",
    "display": "kozyy",
    "discord": "kozy"
@@ -2539,11 +2551,6 @@
    "discord": "ultracorebloxXD"
   },
   {
-   "name": "urcasualplayer0",
-   "display": "Thecoolpigeon_II",
-   "discord": "drift"
-  },
-  {
    "name": "V1vuk",
    "display": "JUMPPOWER",
    "discord": "Tyrone💢"
@@ -2630,6 +2637,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798317699,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: urcasualplayer0 · Seattle Seahawks",
+   "body": "urcasualplayer0 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798317424,
    "date": "Dec 26",
@@ -3042,16 +3056,9 @@
    "type": "Promotion",
    "title": "Promotion: L4anDaG0at · Carolina Panthers",
    "body": "L4anDaG0at was named Head Coach of the Carolina Panthers."
-  },
-  {
-   "ts": 1798245783,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: L4anDaG0at · Carolina Panthers",
-   "body": "L4anDaG0at signed with the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://speaks-miller-porcelain-rules.trycloudflare.com",
- "updated": "2026-12-26T20:37:17+00:00"
+ "updated": "2026-12-26T20:43:17+00:00"
 }
