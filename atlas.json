@@ -359,7 +359,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -369,6 +369,13 @@
      "role": "FO",
      "display": "Det",
      "discord": "Det"
+    },
+    {
+     "name": "thelukegaming8",
+     "user": "",
+     "role": "",
+     "display": "My_Madness",
+     "discord": "madness"
     }
    ]
   },
@@ -2562,11 +2569,6 @@
    "discord": "System❤️❤️"
   },
   {
-   "name": "thelukegaming8",
-   "display": "My_Madness",
-   "discord": "madness"
-  },
-  {
    "name": "TheMeg6000",
    "display": "Goff",
    "discord": "Goff"
@@ -2718,6 +2720,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798398236,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: thelukegaming8 · Green Bay Packers",
+   "body": "thelukegaming8 signed with the Green Bay Packers."
+  },
   {
    "ts": 1798398131,
    "date": "Dec 27",
@@ -3130,16 +3139,9 @@
    "type": "Signing",
    "title": "Signing: Txulps · New England Patriots",
    "body": "Txulps signed with the New England Patriots."
-  },
-  {
-   "ts": 1798354813,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: Txulps · New England Patriots",
-   "body": "Txulps demanded out of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:03:53+00:00"
+ "updated": "2026-12-27T19:05:53+00:00"
 }
