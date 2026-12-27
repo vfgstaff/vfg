@@ -553,7 +553,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 0,
    "players": [
@@ -563,13 +563,6 @@
      "role": "FO",
      "display": "thugfcts",
      "discord": "Thestoryofmir"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "GM",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB💔"
     },
     {
      "name": "Ryryon98fps",
@@ -635,11 +628,11 @@
      "discord": "vajy"
     },
     {
-     "name": "kennasalt26",
+     "name": "Txulps",
      "user": "",
      "role": "",
-     "display": "kennaaa",
-     "discord": "kennaaa"
+     "display": "Zonexrevamp",
+     "discord": "zonexGB💔"
     }
    ]
   },
@@ -2227,6 +2220,11 @@
    "discord": "yuh"
   },
   {
+   "name": "kennasalt26",
+   "display": "kennaaa",
+   "discord": "kennaaa"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2684,6 +2682,13 @@
  ],
  "news": [
   {
+   "ts": 1798366815,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798366739,
    "date": "Dec 27",
    "type": "Promotion",
@@ -3095,16 +3100,9 @@
    "type": "Release",
    "title": "Release: Jahstaywithit2 · Minnesota Vikings",
    "body": "Jahstaywithit2 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798341110,
-   "date": "Dec 26",
-   "type": "Final",
-   "title": "Final: New York Giants 62-27 Detroit Lions",
-   "body": "Week 6. The New York Giants win."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:19:50+00:00"
+ "updated": "2026-12-27T10:21:50+00:00"
 }
