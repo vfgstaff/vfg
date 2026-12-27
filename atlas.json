@@ -366,7 +366,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -383,6 +383,13 @@
      "role": "",
      "display": "My_Madness",
      "discord": "madness"
+    },
+    {
+     "name": "Fygo",
+     "user": "",
+     "role": "",
+     "display": "Fygo",
+     "discord": "frq"
     }
    ]
   },
@@ -2096,11 +2103,6 @@
    "discord": "fully"
   },
   {
-   "name": "Fygo",
-   "display": "Fygo",
-   "discord": "frq"
-  },
-  {
    "name": "gameplay122348",
    "display": "kozyy",
    "discord": "kozy"
@@ -2728,6 +2730,13 @@
  ],
  "news": [
   {
+   "ts": 1798400229,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Fygo · Green Bay Packers",
+   "body": "Fygo signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798400119,
    "date": "Dec 27",
    "type": "Signing",
@@ -3139,16 +3148,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798354985,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:35:53+00:00"
+ "updated": "2026-12-27T19:37:53+00:00"
 }
