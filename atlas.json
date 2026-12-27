@@ -750,7 +750,7 @@
     {
      "name": "tinu",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "tinu",
      "discord": "Tinu"
     },
@@ -2662,6 +2662,13 @@
  ],
  "news": [
   {
+   "ts": 1798360830,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: tinu · Pittsburgh Steelers",
+   "body": "tinu was named General Manager of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798360778,
    "date": "Dec 27",
    "type": "Signing",
@@ -3073,16 +3080,9 @@
    "type": "Signing",
    "title": "Signing: DianaRader · Minnesota Vikings",
    "body": "DianaRader signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798327670,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Chicletera67_Lascom · Minnesota Vikings",
-   "body": "Chicletera67_Lascom was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T08:39:50+00:00"
+ "updated": "2026-12-27T08:41:50+00:00"
 }
