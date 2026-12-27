@@ -1578,7 +1578,7 @@
   {
    "id": 140,
    "week": 7,
-   "date": "By Dec 30",
+   "date": "Dec 26 · 10:15 PM CT",
    "away": "New England Patriots",
    "home": "Minnesota Vikings",
    "as": "",
@@ -2686,6 +2686,13 @@
  ],
  "news": [
   {
+   "ts": 1798344830,
+   "date": "Dec 26",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Minnesota Vikings",
+   "body": "Week 7 kicks off Dec 26 · 10:15 PM CT."
+  },
+  {
    "ts": 1798343805,
    "date": "Dec 26",
    "type": "Demand",
@@ -3097,13 +3104,6 @@
    "type": "Signing",
    "title": "Signing: lmjapenese · Seattle Seahawks",
    "body": "lmjapenese signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798297393,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: vTether · Seattle Seahawks",
-   "body": "vTether was released by the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3112,5 +3112,5 @@
   "at": 1798341800
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T04:11:50+00:00"
+ "updated": "2026-12-27T04:13:50+00:00"
 }
