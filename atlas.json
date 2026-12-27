@@ -199,7 +199,7 @@
    "user": "",
    "roster": 10,
    "w": 2,
-   "l": 4,
+   "l": 5,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -751,7 +751,7 @@
    "owner": "veMir",
    "user": "",
    "roster": 11,
-   "w": 3,
+   "w": 4,
    "l": 1,
    "players": [
     {
@@ -1413,8 +1413,8 @@
    "date": "Dec 26 · 7:00 PM CT",
    "away": "New York Giants",
    "home": "Buffalo Bills",
-   "as": "",
-   "hs": ""
+   "as": 46,
+   "hs": 6
   },
   {
    "id": 122,
@@ -2335,11 +2335,6 @@
    "discord": "✝️𝟟𝔾𝕠𝕕𝟟𝔽𝕚𝕣𝕤𝕥𝟟✝️"
   },
   {
-   "name": "mynokera",
-   "display": "juniorjz",
-   "discord": "Juny0r"
-  },
-  {
    "name": "Mysterion534",
    "display": "uno2",
    "discord": "00mattsab"
@@ -2697,6 +2692,13 @@
  ],
  "news": [
   {
+   "ts": 1798335829,
+   "date": "Dec 26",
+   "type": "Final",
+   "title": "Final: New York Giants 46-6 Buffalo Bills",
+   "body": "Week 5. The New York Giants win."
+  },
+  {
    "ts": 1798335196,
    "date": "Dec 26",
    "type": "Signing",
@@ -2877,13 +2879,6 @@
    "type": "Franchise",
    "title": "Baltimore Ravens disbanded",
    "body": "The Baltimore Ravens franchise was disbanded."
-  },
-  {
-   "ts": 1798315036,
-   "date": "Dec 26",
-   "type": "Gametime",
-   "title": "Gametime: New York Giants vs Buffalo Bills",
-   "body": "Week 5 kicks off Dec 26 · 7:00 PM CT."
   },
   {
    "ts": 1798314314,
@@ -3123,5 +3118,5 @@
   "at": 1798334403
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T01:35:50+00:00"
+ "updated": "2026-12-27T01:43:50+00:00"
 }
