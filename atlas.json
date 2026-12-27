@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 2,
    "l": 5,
    "players": [
@@ -235,13 +235,6 @@
      "role": "",
      "display": "yammy",
      "discord": "yammy"
-    },
-    {
-     "name": "BigGbossMoney543",
-     "user": "",
-     "role": "",
-     "display": "toney",
-     "discord": "toney"
     },
     {
      "name": "Kingsteph97",
@@ -1883,6 +1876,11 @@
    "discord": "bossupppp"
   },
   {
+   "name": "BigGbossMoney543",
+   "display": "toney",
+   "discord": "toney"
+  },
+  {
    "name": "blntnn",
    "display": "blnt",
    "discord": "blnt"
@@ -2735,6 +2733,13 @@
  ],
  "news": [
   {
+   "ts": 1798401354,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: BigGbossMoney543 · Buffalo Bills",
+   "body": "BigGbossMoney543 demanded out of the Buffalo Bills."
+  },
+  {
    "ts": 1798401308,
    "date": "Dec 27",
    "type": "Signing",
@@ -3146,16 +3151,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798355049,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:55:53+00:00"
+ "updated": "2026-12-27T19:57:53+00:00"
 }
