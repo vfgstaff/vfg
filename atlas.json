@@ -262,7 +262,7 @@
      "user": "",
      "role": "",
      "display": "calculatedshotss",
-     "discord": "⃟"
+     "discord": "st#ydown cam"
     }
    ]
   },
@@ -539,7 +539,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 5,
    "players": [
@@ -577,13 +577,6 @@
      "role": "",
      "display": "Freddley",
      "discord": "Eaglesontop22"
-    },
-    {
-     "name": "D0mmy_12365",
-     "user": "",
-     "role": "",
-     "display": "D0mmy_12365",
-     "discord": "D0mmy_12365"
     },
     {
      "name": "Ryry87450",
@@ -1932,6 +1925,11 @@
    "discord": "⟣"
   },
   {
+   "name": "D0mmy_12365",
+   "display": "D0mmy_12365",
+   "discord": "D0mmy_12365"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2694,6 +2692,13 @@
  ],
  "news": [
   {
+   "ts": 1798349582,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · Minnesota Vikings",
+   "body": "D0mmy_12365 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798349369,
    "date": "Dec 26",
    "type": "Signing",
@@ -3105,13 +3110,6 @@
    "type": "Suspension",
    "title": "Suspension: Trappeezy",
    "body": "Trappeezy was suspended indefinitely."
-  },
-  {
-   "ts": 1798308748,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: 08pnx · Carolina Panthers",
-   "body": "08pnx was released by the Carolina Panthers."
   }
  ],
  "stream": {
@@ -3120,5 +3118,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T05:29:50+00:00"
+ "updated": "2026-12-27T05:33:50+00:00"
 }
