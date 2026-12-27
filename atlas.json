@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -344,6 +344,13 @@
      "role": "",
      "display": "Duke",
      "discord": "QX"
+    },
+    {
+     "name": "Lucasthecutest1",
+     "user": "",
+     "role": "",
+     "display": "ATOMIC",
+     "discord": "Dev"
     }
    ]
   },
@@ -2272,11 +2279,6 @@
    "discord": "laxo"
   },
   {
-   "name": "Lucasthecutest1",
-   "display": "ATOMIC",
-   "discord": "Dev"
-  },
-  {
    "name": "lucastutu0524",
    "display": "UnkN0wnFOOD",
    "discord": "Lucas"
@@ -2704,6 +2706,13 @@
  ],
  "news": [
   {
+   "ts": 1798395493,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Lucasthecutest1 · Detroit Lions",
+   "body": "Lucasthecutest1 signed with the Detroit Lions."
+  },
+  {
    "ts": 1798395465,
    "date": "Dec 27",
    "type": "Promotion",
@@ -3115,16 +3124,9 @@
    "type": "Signing",
    "title": "Signing: vBestwill · New York Giants",
    "body": "vBestwill signed with the New York Giants."
-  },
-  {
-   "ts": 1798345691,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: plujjnnz · New York Giants",
-   "body": "plujjnnz was released by the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:17:53+00:00"
+ "updated": "2026-12-27T18:19:54+00:00"
 }
