@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 4,
    "players": [
@@ -337,13 +337,6 @@
      "role": "",
      "display": "Desire",
      "discord": "Desire 🎸"
-    },
-    {
-     "name": "CryingPlxsma",
-     "user": "",
-     "role": "",
-     "display": "BimFitz",
-     "discord": "Freebim"
     },
     {
      "name": "Mewli777",
@@ -1932,6 +1925,11 @@
    "discord": "⟣"
   },
   {
+   "name": "CryingPlxsma",
+   "display": "BimFitz",
+   "discord": "Freebim"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2689,6 +2687,13 @@
  ],
  "news": [
   {
+   "ts": 1798381186,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: CryingPlxsma · Detroit Lions",
+   "body": "CryingPlxsma demanded out of the Detroit Lions."
+  },
+  {
    "ts": 1798367813,
    "date": "Dec 27",
    "type": "Signing",
@@ -3100,16 +3105,9 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · Minnesota Vikings",
    "body": "joeycolkid27 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798341664,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
-   "body": "Jahstaywithit2 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T13:51:50+00:00"
+ "updated": "2026-12-27T14:19:50+00:00"
 }
