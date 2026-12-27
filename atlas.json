@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 3,
    "l": 4,
    "players": [
@@ -281,6 +281,13 @@
      "role": "FO",
      "display": "justleavegng",
      "discord": "tape"
+    },
+    {
+     "name": "CrxtedSoulz",
+     "user": "",
+     "role": "GM",
+     "display": "SoulzCZ",
+     "discord": "⟣"
     },
     {
      "name": "gnoobers",
@@ -1920,11 +1927,6 @@
    "discord": "IDKFR_4KIsiah"
   },
   {
-   "name": "CrxtedSoulz",
-   "display": "SoulzCZ",
-   "discord": "⟣"
-  },
-  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -2702,6 +2704,20 @@
  ],
  "news": [
   {
+   "ts": 1798395465,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: CrxtedSoulz · Detroit Lions",
+   "body": "CrxtedSoulz was named General Manager of the Detroit Lions."
+  },
+  {
+   "ts": 1798395379,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: CrxtedSoulz · Detroit Lions",
+   "body": "CrxtedSoulz signed with the Detroit Lions."
+  },
+  {
    "ts": 1798393426,
    "date": "Dec 27",
    "type": "Signing",
@@ -3106,23 +3122,9 @@
    "type": "Release",
    "title": "Release: plujjnnz · New York Giants",
    "body": "plujjnnz was released by the New York Giants."
-  },
-  {
-   "ts": 1798345060,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: retired_dimes · Seattle Seahawks",
-   "body": "retired_dimes signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798345028,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: we_lovebaconzz · Seattle Seahawks",
-   "body": "we_lovebaconzz was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:15:53+00:00"
+ "updated": "2026-12-27T18:17:53+00:00"
 }
