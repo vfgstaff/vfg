@@ -359,7 +359,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 2,
    "players": [
@@ -369,13 +369,6 @@
      "role": "FO",
      "display": "a_Irongod",
      "discord": "Thizzinfu"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "GM",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "cja_u",
@@ -736,9 +729,9 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 3,
-   "w": 0,
-   "l": 5,
+   "roster": 4,
+   "w": 4,
+   "l": 4,
    "players": [
     {
      "name": "FaKeZ",
@@ -760,6 +753,13 @@
      "role": "",
      "display": "snowceany",
      "discord": "snowceany"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2662,6 +2662,20 @@
  ],
  "news": [
   {
+   "ts": 1798360961,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Pittsburgh Steelers",
+   "body": "wasoofs signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798360930,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: wasoofs · Jacksonville Jaguars",
+   "body": "wasoofs demanded out of the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798360830,
    "date": "Dec 27",
    "type": "Promotion",
@@ -3066,23 +3080,9 @@
    "type": "Franchise",
    "title": "Las Vegas Raiders claimed",
    "body": "OOsamudiamen3 is the new Franchise Owner of the Las Vegas Raiders."
-  },
-  {
-   "ts": 1798328512,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: Jck603 · Minnesota Vikings",
-   "body": "Jck603 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798328493,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: DianaRader · Minnesota Vikings",
-   "body": "DianaRader signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T08:41:50+00:00"
+ "updated": "2026-12-27T08:43:16+00:00"
 }
