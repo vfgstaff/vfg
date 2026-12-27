@@ -853,7 +853,7 @@
    "owner": "D4_D4NNY",
    "user": "",
    "roster": 12,
-   "w": 2,
+   "w": 3,
    "l": 3,
    "players": [
     {
@@ -3138,5 +3138,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T23:37:53+00:00"
+ "updated": "2026-12-27T23:44:48+00:00"
 }
