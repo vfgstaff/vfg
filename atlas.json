@@ -352,7 +352,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 4,
    "l": 4,
    "players": [
@@ -397,6 +397,13 @@
      "role": "",
      "display": "Bleuy",
      "discord": "TFBxBleuu"
+    },
+    {
+     "name": "Mewli777",
+     "user": "",
+     "role": "",
+     "display": "Duke",
+     "discord": "QX"
     }
    ]
   },
@@ -2305,11 +2312,6 @@
    "discord": "ᴋɪʟʟ ᴍʏ ᴘʀɪᴅᴇ"
   },
   {
-   "name": "Mewli777",
-   "display": "Duke",
-   "discord": "QX"
-  },
-  {
    "name": "MikeSenju7",
    "display": "ily proxy",
    "discord": "ily PRoxY"
@@ -2711,6 +2713,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798409692,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Mewli777 · Green Bay Packers",
+   "body": "Mewli777 signed with the Green Bay Packers."
+  },
   {
    "ts": 1798406873,
    "date": "Dec 27",
@@ -3123,16 +3132,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · Buffalo Bills",
    "body": "D0mmy_12365 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798355451,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T22:09:53+00:00"
+ "updated": "2026-12-27T22:15:54+00:00"
 }
