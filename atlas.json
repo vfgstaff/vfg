@@ -553,7 +553,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -584,13 +584,6 @@
      "role": "",
      "display": "ilyy_hinaaa",
      "discord": "Octanzy"
-    },
-    {
-     "name": "Jahstaywithit2",
-     "user": "",
-     "role": "",
-     "display": "LILTIMMYTHE4th",
-     "discord": "Jah💯❌🩸💯⭐"
     },
     {
      "name": "ilovegoys674",
@@ -2141,6 +2134,11 @@
    "discord": "Emmanuel’s big 4 eyes"
   },
   {
+   "name": "Jahstaywithit2",
+   "display": "LILTIMMYTHE4th",
+   "discord": "Jah💯❌🩸💯⭐"
+  },
+  {
    "name": "Jakejaleme",
    "display": "ily saturn",
    "discord": "Sarurn"
@@ -2683,6 +2681,13 @@
  ],
  "news": [
   {
+   "ts": 1798341285,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Jahstaywithit2 · Minnesota Vikings",
+   "body": "Jahstaywithit2 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798341110,
    "date": "Dec 26",
    "type": "Final",
@@ -3094,13 +3099,6 @@
    "type": "Release",
    "title": "Release: bryson65016 · Minnesota Vikings",
    "body": "bryson65016 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798265967,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3109,5 +3107,5 @@
   "at": 1798337823
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:11:50+00:00"
+ "updated": "2026-12-27T03:15:50+00:00"
 }
