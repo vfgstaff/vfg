@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -330,13 +330,6 @@
      "role": "",
      "display": "King",
      "discord": "Joshallen🔥🔥🔥"
-    },
-    {
-     "name": "RASHEED2880",
-     "user": "",
-     "role": "",
-     "display": "FORGIVVENRAH",
-     "discord": "𝓐𝓐 𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
     },
     {
      "name": "Mewli777",
@@ -583,7 +576,7 @@
      "user": "",
      "role": "HC",
      "display": "Ryy",
-     "discord": "Coach Ryy"
+     "discord": "Ryy"
     },
     {
      "name": "prevested",
@@ -2391,6 +2384,11 @@
    "discord": "mcbatman"
   },
   {
+   "name": "RASHEED2880",
+   "display": "FORGIVVENRAH",
+   "discord": "𝓐𝓐 𝑹𝒆𝒑𝒛𝒆𝒏𝒔"
+  },
+  {
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
@@ -2707,6 +2705,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798396053,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: RASHEED2880 · Detroit Lions",
+   "body": "RASHEED2880 was released by the Detroit Lions."
+  },
   {
    "ts": 1798395631,
    "date": "Dec 27",
@@ -3119,16 +3124,9 @@
    "type": "Demand",
    "title": "Demand: ilovegoys674 · Minnesota Vikings",
    "body": "ilovegoys674 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798349029,
-   "date": "Dec 26",
-   "type": "Final",
-   "title": "Final: New England Patriots 70-27 Minnesota Vikings",
-   "body": "Week 7. The New England Patriots win."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:25:53+00:00"
+ "updated": "2026-12-27T18:27:54+00:00"
 }
