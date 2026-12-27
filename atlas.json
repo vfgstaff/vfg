@@ -553,7 +553,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 0,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "D0mmy_12365",
+     "user": "",
+     "role": "",
+     "display": "D0mmy_12365",
+     "discord": "D0mmy_12365"
     }
    ]
   },
@@ -1902,11 +1909,6 @@
    "discord": "⟣"
   },
   {
-   "name": "D0mmy_12365",
-   "display": "D0mmy_12365",
-   "discord": "D0mmy_12365"
-  },
-  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2669,6 +2671,13 @@
  ],
  "news": [
   {
+   "ts": 1798362892,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 signed with the New England Patriots."
+  },
+  {
    "ts": 1798361270,
    "date": "Dec 27",
    "type": "Signing",
@@ -3080,16 +3089,9 @@
    "type": "Signing",
    "title": "Signing: bombird18 · Seattle Seahawks",
    "body": "bombird18 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798335184,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Travishunter_15 · Seattle Seahawks",
-   "body": "Travishunter_15 was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T08:49:50+00:00"
+ "updated": "2026-12-27T09:15:51+00:00"
 }
