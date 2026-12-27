@@ -729,7 +729,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 4,
    "l": 4,
    "players": [
@@ -774,6 +774,13 @@
      "role": "",
      "display": "Void",
      "discord": "Val"
+    },
+    {
+     "name": "Pr0tected4life",
+     "user": "",
+     "role": "",
+     "display": "Pr0tected4life",
+     "discord": "pro"
     }
    ]
   },
@@ -2349,11 +2356,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "Pr0tected4life",
-   "display": "Pr0tected4life",
-   "discord": "pro"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2675,6 +2677,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798364599,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Pr0tected4life · Pittsburgh Steelers",
+   "body": "Pr0tected4life signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798364043,
    "date": "Dec 27",
@@ -3087,16 +3096,9 @@
    "type": "Signing",
    "title": "Signing: Travishunter_15 · Seattle Seahawks",
    "body": "Travishunter_15 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798337620,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: behfsnvh · Seattle Seahawks",
-   "body": "behfsnvh was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T09:35:50+00:00"
+ "updated": "2026-12-27T09:43:50+00:00"
 }
