@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -351,6 +351,13 @@
      "role": "",
      "display": "ATOMIC",
      "discord": "Dev"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "Golden"
     }
    ]
   },
@@ -2309,11 +2316,6 @@
    "discord": "kam"
   },
   {
-   "name": "Mr_noobtotw",
-   "display": "Gl0ck",
-   "discord": "Golden"
-  },
-  {
    "name": "Mravi22",
    "display": "AmirUberEats",
    "discord": "AmirUberEats"
@@ -2705,6 +2707,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798395631,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Detroit Lions",
+   "body": "Mr_noobtotw signed with the Detroit Lions."
+  },
   {
    "ts": 1798395493,
    "date": "Dec 27",
@@ -3117,16 +3126,9 @@
    "type": "Final",
    "title": "Final: New England Patriots 70-27 Minnesota Vikings",
    "body": "Week 7. The New England Patriots win."
-  },
-  {
-   "ts": 1798345714,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: vBestwill · New York Giants",
-   "body": "vBestwill signed with the New York Giants."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:19:54+00:00"
+ "updated": "2026-12-27T18:21:54+00:00"
 }
