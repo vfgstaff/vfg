@@ -729,7 +729,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 4,
    "l": 4,
    "players": [
@@ -795,6 +795,13 @@
      "role": "",
      "display": "armaanini",
      "discord": "armaanini"
+    },
+    {
+     "name": "3chargez",
+     "user": "",
+     "role": "",
+     "display": "greif",
+     "discord": "grief"
     }
    ]
   },
@@ -1693,11 +1700,6 @@
    "name": "2gsoftren",
    "display": "thebignoobofpvp",
    "discord": "alamsurbantrees"
-  },
-  {
-   "name": "3chargez",
-   "display": "greif",
-   "discord": "grief"
   },
   {
    "name": "6eekerr",
@@ -2702,6 +2704,13 @@
  ],
  "news": [
   {
+   "ts": 1798391964,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: 3chargez · Pittsburgh Steelers",
+   "body": "3chargez signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798381186,
    "date": "Dec 27",
    "type": "Demand",
@@ -3113,16 +3122,9 @@
    "type": "Signing",
    "title": "Signing: hgoradia3331 · Minnesota Vikings",
    "body": "hgoradia3331 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798342780,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: joeycolkid27 · Minnesota Vikings",
-   "body": "joeycolkid27 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://oriented-textile-saturday-routers.trycloudflare.com",
- "updated": "2026-12-27T17:15:03+00:00"
+ "updated": "2026-12-27T17:20:50+00:00"
 }
