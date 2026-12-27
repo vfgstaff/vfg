@@ -736,7 +736,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 4,
    "l": 4,
    "players": [
@@ -774,6 +774,13 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
     }
    ]
   },
@@ -2671,6 +2678,13 @@
  ],
  "news": [
   {
+   "ts": 1798363480,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Zazbug59 · Pittsburgh Steelers",
+   "body": "Zazbug59 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798362892,
    "date": "Dec 27",
    "type": "Signing",
@@ -3082,16 +3096,9 @@
    "type": "Final",
    "title": "Final: New York Giants 46-6 Buffalo Bills",
    "body": "Week 5. The New York Giants win."
-  },
-  {
-   "ts": 1798335196,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: bombird18 · Seattle Seahawks",
-   "body": "bombird18 signed with the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T09:15:51+00:00"
+ "updated": "2026-12-27T09:25:50+00:00"
 }
