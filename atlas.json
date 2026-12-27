@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 5,
    "players": [
@@ -263,13 +263,6 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "st#ydown cam"
-    },
-    {
-     "name": "D0mmy_12365",
-     "user": "",
-     "role": "",
-     "display": "D0mmy_12365",
-     "discord": "D0mmy_12365"
     }
    ]
   },
@@ -1865,6 +1858,11 @@
    "discord": "⟣"
   },
   {
+   "name": "D0mmy_12365",
+   "display": "D0mmy_12365",
+   "discord": "D0mmy_12365"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2622,6 +2620,13 @@
  ],
  "news": [
   {
+   "ts": 1798355511,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · Buffalo Bills",
+   "body": "D0mmy_12365 was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798355473,
    "date": "Dec 27",
    "type": "Signing",
@@ -3033,13 +3038,6 @@
    "type": "Release",
    "title": "Release: urcasualplayer0 · Baltimore Ravens",
    "body": "urcasualplayer0 was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1798315401,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Leeland112233 · Baltimore Ravens",
-   "body": "Leeland112233 was released by the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -3048,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T07:11:50+00:00"
+ "updated": "2026-12-27T07:13:50+00:00"
 }
