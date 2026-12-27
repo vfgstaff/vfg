@@ -729,7 +729,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 4,
    "l": 4,
    "players": [
@@ -760,6 +760,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "plujjnnz",
+     "user": "",
+     "role": "",
+     "display": "Jmerle",
+     "discord": "Jmerle"
     }
    ]
   },
@@ -2335,11 +2342,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "plujjnnz",
-   "display": "Jmerle",
-   "discord": "Jmerle"
-  },
-  {
    "name": "Pr0tected4life",
    "display": "Pr0tected4life",
    "discord": "pro"
@@ -2666,6 +2668,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798361270,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: plujjnnz · Pittsburgh Steelers",
+   "body": "plujjnnz signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798360961,
    "date": "Dec 27",
@@ -3078,16 +3087,9 @@
    "type": "Release",
    "title": "Release: Travishunter_15 · Seattle Seahawks",
    "body": "Travishunter_15 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798330317,
-   "date": "Dec 26",
-   "type": "Franchise",
-   "title": "Las Vegas Raiders claimed",
-   "body": "OOsamudiamen3 is the new Franchise Owner of the Las Vegas Raiders."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T08:45:50+00:00"
+ "updated": "2026-12-27T08:49:50+00:00"
 }
