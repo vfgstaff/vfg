@@ -553,7 +553,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -577,13 +577,6 @@
      "role": "HC",
      "display": "YTBsackBoy",
      "discord": "Carvex"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -2181,6 +2174,11 @@
    "discord": "Joenuts"
   },
   {
+   "name": "joeycolkid27",
+   "display": "Itzjay",
+   "discord": "Ryan   Coleman - Williams"
+  },
+  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2688,6 +2686,13 @@
  ],
  "news": [
   {
+   "ts": 1798342780,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: joeycolkid27 · Minnesota Vikings",
+   "body": "joeycolkid27 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798341664,
    "date": "Dec 26",
    "type": "Signing",
@@ -3099,13 +3104,6 @@
    "type": "Release",
    "title": "Release: TOGOODLB · Seattle Seahawks",
    "body": "TOGOODLB was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798267528,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: snaples · New England Patriots",
-   "body": "snaples signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3114,5 +3112,5 @@
   "at": 1798341800
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:35:50+00:00"
+ "updated": "2026-12-27T03:39:50+00:00"
 }
