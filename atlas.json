@@ -359,7 +359,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 4,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -390,6 +390,20 @@
      "role": "",
      "display": "skilled",
      "discord": "skilled"
+    },
+    {
+     "name": "BigGbossMoney543",
+     "user": "",
+     "role": "",
+     "display": "toney",
+     "discord": "toney"
+    },
+    {
+     "name": "LilBoo482",
+     "user": "",
+     "role": "",
+     "display": "Bleuy",
+     "discord": "TFBxBleuu"
     }
    ]
   },
@@ -1876,11 +1890,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "BigGbossMoney543",
-   "display": "toney",
-   "discord": "toney"
-  },
-  {
    "name": "blntnn",
    "display": "blnt",
    "discord": "blnt"
@@ -2299,11 +2308,6 @@
    "name": "LightworkLaxo",
    "display": "拉克索達格雷特",
    "discord": "laxo"
-  },
-  {
-   "name": "LilBoo482",
-   "display": "Bleuy",
-   "discord": "TFBxBleuu"
   },
   {
    "name": "lucastutu0524",
@@ -2733,6 +2737,20 @@
  ],
  "news": [
   {
+   "ts": 1798401861,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: LilBoo482 · Green Bay Packers",
+   "body": "LilBoo482 signed with the Green Bay Packers."
+  },
+  {
+   "ts": 1798401857,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: BigGbossMoney543 · Green Bay Packers",
+   "body": "BigGbossMoney543 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798401354,
    "date": "Dec 27",
    "type": "Demand",
@@ -3137,23 +3155,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798355329,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798355252,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:57:53+00:00"
+ "updated": "2026-12-27T20:05:54+00:00"
 }
