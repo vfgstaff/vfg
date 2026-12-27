@@ -2632,6 +2632,11 @@
    "discord": "PUERKER"
   },
   {
+   "name": "XenLorex",
+   "display": "SK Xen",
+   "discord": "xen"
+  },
+  {
    "name": "XxKexnBmx",
    "display": "kjx",
    "discord": "yuji itadori"
@@ -3106,5 +3111,5 @@
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:37:51+00:00"
+ "updated": "2026-12-27T10:51:50+00:00"
 }
