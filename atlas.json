@@ -776,13 +776,6 @@
      "discord": "Butters cotch"
     },
     {
-     "name": "plujjnnz",
-     "user": "",
-     "role": "",
-     "display": "Jmerle",
-     "discord": "Jmerle"
-    },
-    {
      "name": "rahbizzyvq",
      "user": "",
      "role": "",
@@ -802,6 +795,13 @@
      "role": "",
      "display": "jgkdfapwpqzz",
      "discord": "apolo"
+    },
+    {
+     "name": "vBestwill",
+     "user": "",
+     "role": "",
+     "display": "Bestwill",
+     "discord": "vBestwill"
     }
    ]
   },
@@ -2357,6 +2357,11 @@
    "discord": "pledgia"
   },
   {
+   "name": "plujjnnz",
+   "display": "Jmerle",
+   "discord": "Jmerle"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2587,11 +2592,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vBestwill",
-   "display": "Bestwill",
-   "discord": "vBestwill"
-  },
-  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2683,6 +2683,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798345714,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: vBestwill · New York Giants",
+   "body": "vBestwill signed with the New York Giants."
+  },
+  {
+   "ts": 1798345691,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: plujjnnz · New York Giants",
+   "body": "plujjnnz was released by the New York Giants."
+  },
   {
    "ts": 1798345060,
    "date": "Dec 26",
@@ -3088,20 +3102,6 @@
    "type": "Release",
    "title": "Release: JJmcleese · Carolina Panthers",
    "body": "JJmcleese was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1798308748,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: L4anDaG0at · Carolina Panthers",
-   "body": "L4anDaG0at was released by the Carolina Panthers."
-  },
-  {
-   "ts": 1798308748,
-   "date": "Dec 26",
-   "type": "Franchise",
-   "title": "Carolina Panthers disbanded",
-   "body": "The Carolina Panthers franchise was disbanded."
   }
  ],
  "stream": {
@@ -3110,5 +3110,5 @@
   "at": 1798345614
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T04:27:50+00:00"
+ "updated": "2026-12-27T04:29:50+00:00"
 }
