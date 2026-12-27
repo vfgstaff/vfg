@@ -565,6 +565,13 @@
      "discord": "Thestoryofmir"
     },
     {
+     "name": "Txulps",
+     "user": "",
+     "role": "GM",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB💔"
+    },
+    {
      "name": "Ryryon98fps",
      "user": "",
      "role": "HC",
@@ -626,13 +633,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB💔"
     }
    ]
   },
@@ -2682,6 +2682,13 @@
  ],
  "news": [
   {
+   "ts": 1798367690,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: Txulps · New England Patriots",
+   "body": "Txulps was named General Manager of the New England Patriots."
+  },
+  {
    "ts": 1798366815,
    "date": "Dec 27",
    "type": "Release",
@@ -3093,16 +3100,9 @@
    "type": "Promotion",
    "title": "Promotion: DianaRader · Minnesota Vikings",
    "body": "DianaRader was named Head Coach of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798341285,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Jahstaywithit2 · Minnesota Vikings",
-   "body": "Jahstaywithit2 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:21:50+00:00"
+ "updated": "2026-12-27T10:35:50+00:00"
 }
