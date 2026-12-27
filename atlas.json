@@ -2620,6 +2620,20 @@
  ],
  "news": [
   {
+   "ts": 1798355364,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 was released by the New England Patriots."
+  },
+  {
+   "ts": 1798355329,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 signed with the New England Patriots."
+  },
+  {
    "ts": 1798355252,
    "date": "Dec 27",
    "type": "Release",
@@ -3024,20 +3038,6 @@
    "type": "Signing",
    "title": "Signing: Noluckorwomen · Kansas City Chiefs",
    "body": "Noluckorwomen signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798314172,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Barrieboy5678 · Kansas City Chiefs",
-   "body": "Barrieboy5678 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798314083,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Tripgeekkee · Seattle Seahawks",
-   "body": "Tripgeekkee was released by the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3046,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T07:07:50+00:00"
+ "updated": "2026-12-27T07:09:50+00:00"
 }
