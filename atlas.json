@@ -607,13 +607,6 @@
      "discord": "valentine"
     },
     {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB💔"
-    },
-    {
      "name": "💰",
      "user": "rookvq",
      "role": "",
@@ -640,6 +633,13 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB💔"
     }
    ]
   },
@@ -2620,6 +2620,20 @@
  ],
  "news": [
   {
+   "ts": 1798354851,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Txulps · New England Patriots",
+   "body": "Txulps signed with the New England Patriots."
+  },
+  {
+   "ts": 1798354813,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: Txulps · New England Patriots",
+   "body": "Txulps demanded out of the New England Patriots."
+  },
+  {
    "ts": 1798353754,
    "date": "Dec 27",
    "type": "Signing",
@@ -3024,20 +3038,6 @@
    "type": "Signing",
    "title": "Signing: Ahmed_Alt17 · New York Giants",
    "body": "Ahmed_Alt17 signed with the New York Giants."
-  },
-  {
-   "ts": 1798311261,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: blntnn · New York Giants",
-   "body": "blntnn was released by the New York Giants."
-  },
-  {
-   "ts": 1798309604,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Jacksonville Jaguars",
-   "body": "wasoofs signed with the Jacksonville Jaguars."
   }
  ],
  "stream": {
@@ -3046,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T06:47:50+00:00"
+ "updated": "2026-12-27T07:01:50+00:00"
 }
