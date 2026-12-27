@@ -553,7 +553,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 0,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
+    },
+    {
+     "name": "D0mmy_12365",
+     "user": "",
+     "role": "",
+     "display": "D0mmy_12365",
+     "discord": "D0mmy_12365"
     }
    ]
   },
@@ -1925,11 +1932,6 @@
    "discord": "⟣"
   },
   {
-   "name": "D0mmy_12365",
-   "display": "D0mmy_12365",
-   "discord": "D0mmy_12365"
-  },
-  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2682,6 +2684,13 @@
  ],
  "news": [
   {
+   "ts": 1798367813,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 signed with the New England Patriots."
+  },
+  {
    "ts": 1798367690,
    "date": "Dec 27",
    "type": "Promotion",
@@ -3093,16 +3102,9 @@
    "type": "Signing",
    "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
    "body": "Jahstaywithit2 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798341367,
-   "date": "Dec 26",
-   "type": "Promotion",
-   "title": "Promotion: DianaRader · Minnesota Vikings",
-   "body": "DianaRader was named Head Coach of the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:35:50+00:00"
+ "updated": "2026-12-27T10:37:51+00:00"
 }
