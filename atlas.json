@@ -1883,6 +1883,11 @@
    "discord": "nyx"
   },
   {
+   "name": "Deadgoofys9",
+   "display": "chucky",
+   "discord": "chucky"
+  },
+  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "952 vmercy"
@@ -2488,6 +2493,11 @@
    "discord": "Jjjhhjhhnnnnn"
   },
   {
+   "name": "tinu",
+   "display": "tinu",
+   "discord": "Tinu"
+  },
+  {
    "name": "Tj_QB4life",
    "display": "Sl33py_ISAAC",
    "discord": "𝓒𝓱𝓻𝓸𝓶𝓮𝓭𝓫𝔂_𝓥𝓘𝓟𝓔𝓡"
@@ -2619,6 +2629,76 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798358680,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs disbanded",
+   "body": "The Kansas City Chiefs franchise was disbanded."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: eastonbrewer21 · Kansas City Chiefs",
+   "body": "eastonbrewer21 was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Zazbug59 · Kansas City Chiefs",
+   "body": "Zazbug59 was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: armaanini · Kansas City Chiefs",
+   "body": "armaanini was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: FaKeZ · Kansas City Chiefs",
+   "body": "FaKeZ was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: XenLorex · Kansas City Chiefs",
+   "body": "XenLorex was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: snoceany · Kansas City Chiefs",
+   "body": "snoceany was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: tinu · Kansas City Chiefs",
+   "body": "tinu was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Deadgoofys9 · Kansas City Chiefs",
+   "body": "Deadgoofys9 was released by the Kansas City Chiefs."
+  },
+  {
+   "ts": 1798358658,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs disbanded",
+   "body": "The Kansas City Chiefs franchise was disbanded."
+  },
   {
    "ts": 1798356152,
    "date": "Dec 27",
@@ -2968,76 +3048,6 @@
    "type": "Release",
    "title": "Release: Kingkrusher06 · Seattle Seahawks",
    "body": "Kingkrusher06 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798324910,
-   "date": "Dec 26",
-   "type": "Gametime",
-   "title": "Gametime: New England Patriots vs Jacksonville Jaguars",
-   "body": "Week 6 kicks off Dec 26 · 9:00 PM CT."
-  },
-  {
-   "ts": 1798323196,
-   "date": "Dec 26",
-   "type": "Final",
-   "title": "Final: Seattle Seahawks 0-21 Jacksonville Jaguars",
-   "body": "Week 6. The Jacksonville Jaguars win."
-  },
-  {
-   "ts": 1798321156,
-   "date": "Dec 26",
-   "type": "Gametime",
-   "title": "Gametime: Kansas City Chiefs vs Seattle Seahawks",
-   "body": "Week 5 kicks off Dec 26 · 9:00 PM CT."
-  },
-  {
-   "ts": 1798320992,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: Ryry87450 · Minnesota Vikings",
-   "body": "Ryry87450 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798320188,
-   "date": "Dec 26",
-   "type": "Promotion",
-   "title": "Promotion: wasoofs · Jacksonville Jaguars",
-   "body": "wasoofs was named General Manager of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798317699,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: urcasualplayer0 · Seattle Seahawks",
-   "body": "urcasualplayer0 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798317424,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: we_lovebaconzz · Seattle Seahawks",
-   "body": "we_lovebaconzz signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798317216,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: ExaltedExalo · Minnesota Vikings",
-   "body": "ExaltedExalo was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798317064,
-   "date": "Dec 26",
-   "type": "Suspension",
-   "title": "Suspension: Idotsfrl",
-   "body": "Idotsfrl was suspended indefinitely."
-  },
-  {
-   "ts": 1798315466,
-   "date": "Dec 26",
-   "type": "Final",
-   "title": "Final: Kansas City Chiefs 1-0 Baltimore Ravens",
-   "body": "Week 6. The Kansas City Chiefs win."
   }
  ],
  "stream": {
@@ -3046,5 +3056,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T07:49:50+00:00"
+ "updated": "2026-12-27T08:04:41+00:00"
 }
