@@ -2692,6 +2692,13 @@
  ],
  "news": [
   {
+   "ts": 1798349649,
+   "date": "Dec 26",
+   "type": "Suspension",
+   "title": "Suspension: master_workerback",
+   "body": "master_workerback was suspended indefinitely."
+  },
+  {
    "ts": 1798349582,
    "date": "Dec 26",
    "type": "Release",
@@ -3103,13 +3110,6 @@
    "type": "Release",
    "title": "Release: wasoofs · New England Patriots",
    "body": "wasoofs was released by the New England Patriots."
-  },
-  {
-   "ts": 1798308770,
-   "date": "Dec 26",
-   "type": "Suspension",
-   "title": "Suspension: Trappeezy",
-   "body": "Trappeezy was suspended indefinitely."
   }
  ],
  "stream": {
@@ -3118,5 +3118,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T05:33:50+00:00"
+ "updated": "2026-12-27T05:35:50+00:00"
 }
