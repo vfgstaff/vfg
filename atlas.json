@@ -366,7 +366,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -390,6 +390,13 @@
      "role": "",
      "display": "Fygo",
      "discord": "frq"
+    },
+    {
+     "name": "Alwaysbizzymadness41",
+     "user": "",
+     "role": "",
+     "display": "skilled",
+     "discord": "skilled"
     }
    ]
   },
@@ -687,7 +694,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 1,
    "players": [
@@ -739,13 +746,6 @@
      "role": "",
      "display": "Binarytoucher",
      "discord": "Butters cotch"
-    },
-    {
-     "name": "rahbizzyvq",
-     "user": "",
-     "role": "",
-     "display": "rahbizzy",
-     "discord": "Rah"
     },
     {
      "name": "Ahmed_Alt17",
@@ -1803,11 +1803,6 @@
    "discord": "Cara"
   },
   {
-   "name": "Alwaysbizzymadness41",
-   "display": "skilled",
-   "discord": "skilled"
-  },
-  {
    "name": "AmyIsCool475",
    "display": "Tay",
    "discord": "timmy"
@@ -2740,6 +2735,13 @@
  ],
  "news": [
   {
+   "ts": 1798401308,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Alwaysbizzymadness41 · Green Bay Packers",
+   "body": "Alwaysbizzymadness41 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798400229,
    "date": "Dec 27",
    "type": "Signing",
@@ -3151,16 +3153,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798355006,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:53:54+00:00"
+ "updated": "2026-12-27T19:55:53+00:00"
 }
