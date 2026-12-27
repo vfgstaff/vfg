@@ -1858,6 +1858,11 @@
    "discord": "⟣"
   },
   {
+   "name": "D0mmy_12365",
+   "display": "D0mmy_12365",
+   "discord": "D0mmy_12365"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2615,6 +2620,20 @@
  ],
  "news": [
   {
+   "ts": 1798356152,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · New Orleans Saints",
+   "body": "D0mmy_12365 was released by the New Orleans Saints."
+  },
+  {
+   "ts": 1798356135,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: D0mmy_12365 · New Orleans Saints",
+   "body": "D0mmy_12365 was named General Manager of the New Orleans Saints."
+  },
+  {
    "ts": 1798355824,
    "date": "Dec 27",
    "type": "Signing",
@@ -3019,20 +3038,6 @@
    "type": "Final",
    "title": "Final: Kansas City Chiefs 1-0 Baltimore Ravens",
    "body": "Week 6. The Kansas City Chiefs win."
-  },
-  {
-   "ts": 1798315401,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: GwappyBoy · Baltimore Ravens",
-   "body": "GwappyBoy was released by the Baltimore Ravens."
-  },
-  {
-   "ts": 1798315401,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: V1vuk · Baltimore Ravens",
-   "body": "V1vuk was released by the Baltimore Ravens."
   }
  ],
  "stream": {
@@ -3041,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T07:17:50+00:00"
+ "updated": "2026-12-27T07:23:51+00:00"
 }
