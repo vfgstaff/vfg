@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 4,
    "players": [
@@ -330,13 +330,6 @@
      "role": "",
      "display": "King",
      "discord": "Joshallen🔥🔥🔥"
-    },
-    {
-     "name": "Mewli777",
-     "user": "",
-     "role": "",
-     "display": "Duke",
-     "discord": "QX"
     },
     {
      "name": "Lucasthecutest1",
@@ -2299,6 +2292,11 @@
    "discord": "ᴋɪʟʟ ᴍʏ ᴘʀɪᴅᴇ"
   },
   {
+   "name": "Mewli777",
+   "display": "Duke",
+   "discord": "QX"
+  },
+  {
    "name": "MikeSenju7",
    "display": "ily proxy",
    "discord": "ily PRoxY"
@@ -2705,6 +2703,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798396347,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Mewli777 · Detroit Lions",
+   "body": "Mewli777 was released by the Detroit Lions."
+  },
   {
    "ts": 1798396053,
    "date": "Dec 27",
@@ -3117,16 +3122,9 @@
    "type": "Signing",
    "title": "Signing: ilovegoys674 · Minnesota Vikings",
    "body": "ilovegoys674 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798349144,
-   "date": "Dec 26",
-   "type": "Demand",
-   "title": "Demand: ilovegoys674 · Minnesota Vikings",
-   "body": "ilovegoys674 demanded out of the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:27:54+00:00"
+ "updated": "2026-12-27T18:33:54+00:00"
 }
