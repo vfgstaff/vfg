@@ -553,7 +553,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 0,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "kennasalt26",
+     "user": "",
+     "role": "",
+     "display": "kennaaa",
+     "discord": "kennaaa"
     }
    ]
   },
@@ -2220,11 +2227,6 @@
    "discord": "yuh"
   },
   {
-   "name": "kennasalt26",
-   "display": "kennaaa",
-   "discord": "kennaaa"
-  },
-  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2682,6 +2684,13 @@
  ],
  "news": [
   {
+   "ts": 1798366455,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
    "ts": 1798366144,
    "date": "Dec 27",
    "type": "Signing",
@@ -3093,16 +3102,9 @@
    "type": "Release",
    "title": "Release: retired_dimes · Kansas City Chiefs",
    "body": "retired_dimes was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798340894,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: retired_dimes · Kansas City Chiefs",
-   "body": "retired_dimes signed with the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:09:50+00:00"
+ "updated": "2026-12-27T10:15:50+00:00"
 }
