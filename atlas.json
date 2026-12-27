@@ -553,7 +553,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "LILTIMMYTHE4th",
      "discord": "Jah💯❌🩸💯⭐"
+    },
+    {
+     "name": "hgoradia3331",
+     "user": "",
+     "role": "",
+     "display": "Circular Blox",
+     "discord": "CircularBlox"
     }
    ]
   },
@@ -2114,11 +2121,6 @@
    "discord": "vggggggggggggggg"
   },
   {
-   "name": "hgoradia3331",
-   "display": "Circular Blox",
-   "discord": "CircularBlox"
-  },
-  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -2686,6 +2688,13 @@
  ],
  "news": [
   {
+   "ts": 1798342805,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: hgoradia3331 · Minnesota Vikings",
+   "body": "hgoradia3331 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798342780,
    "date": "Dec 26",
    "type": "Release",
@@ -3097,13 +3106,6 @@
    "type": "Signing",
    "title": "Signing: vTether · Seattle Seahawks",
    "body": "vTether signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798297283,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: TOGOODLB · Seattle Seahawks",
-   "body": "TOGOODLB was released by the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3112,5 +3114,5 @@
   "at": 1798341800
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:39:50+00:00"
+ "updated": "2026-12-27T03:41:50+00:00"
 }
