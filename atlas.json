@@ -572,6 +572,13 @@
      "discord": "Woahisthatamonkey??"
     },
     {
+     "name": "DianaRader",
+     "user": "",
+     "role": "HC",
+     "display": "YTBsackBoy",
+     "discord": "Carvex"
+    },
+    {
      "name": "joeycolkid27",
      "user": "",
      "role": "",
@@ -612,13 +619,6 @@
      "role": "",
      "display": "o0o",
      "discord": "person"
-    },
-    {
-     "name": "DianaRader",
-     "user": "",
-     "role": "",
-     "display": "YTBsackBoy",
-     "discord": "Carvex"
     },
     {
      "name": "Jck603",
@@ -2681,6 +2681,13 @@
  ],
  "news": [
   {
+   "ts": 1798341367,
+   "date": "Dec 26",
+   "type": "Promotion",
+   "title": "Promotion: DianaRader · Minnesota Vikings",
+   "body": "DianaRader was named Head Coach of the Minnesota Vikings."
+  },
+  {
    "ts": 1798341285,
    "date": "Dec 26",
    "type": "Release",
@@ -3092,13 +3099,6 @@
    "type": "Signing",
    "title": "Signing: Idotsfrl · New England Patriots",
    "body": "Idotsfrl signed with the New England Patriots."
-  },
-  {
-   "ts": 1798266553,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: bryson65016 · Minnesota Vikings",
-   "body": "bryson65016 was released by the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -3107,5 +3107,5 @@
   "at": 1798337823
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:15:50+00:00"
+ "updated": "2026-12-27T03:17:50+00:00"
 }
