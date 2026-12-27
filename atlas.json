@@ -729,7 +729,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 4,
    "l": 4,
    "players": [
@@ -788,6 +788,13 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
     }
    ]
   },
@@ -1768,11 +1775,6 @@
    "discord": "wahbizzy"
   },
   {
-   "name": "armaanini",
-   "display": "armaanini",
-   "discord": "armaanini"
-  },
-  {
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
@@ -2680,6 +2682,13 @@
  ],
  "news": [
   {
+   "ts": 1798366144,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: armaanini · Pittsburgh Steelers",
+   "body": "armaanini signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798365284,
    "date": "Dec 27",
    "type": "Signing",
@@ -3091,16 +3100,9 @@
    "type": "Signing",
    "title": "Signing: retired_dimes · Kansas City Chiefs",
    "body": "retired_dimes signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798340630,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: retired_dimes · Detroit Lions",
-   "body": "retired_dimes was released by the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T09:55:50+00:00"
+ "updated": "2026-12-27T10:09:50+00:00"
 }
