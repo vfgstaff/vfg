@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 3,
    "players": [
@@ -281,13 +281,6 @@
      "role": "FO",
      "display": "justleavegng",
      "discord": "tape"
-    },
-    {
-     "name": "retired_dimes",
-     "user": "",
-     "role": "GM",
-     "display": "Blizzxrd",
-     "discord": "Blizzxrd"
     },
     {
      "name": "gnoobers",
@@ -2408,6 +2401,11 @@
    "discord": "x_x"
   },
   {
+   "name": "retired_dimes",
+   "display": "Blizzxrd",
+   "discord": "Blizzxrd"
+  },
+  {
    "name": "ritz4648",
    "display": "OnirAhker",
    "discord": "Ahker_lestar"
@@ -2684,6 +2682,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798340630,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: retired_dimes · Detroit Lions",
+   "body": "retired_dimes was released by the Detroit Lions."
+  },
   {
    "ts": 1798337628,
    "date": "Dec 26",
@@ -3096,13 +3101,6 @@
    "type": "Demand",
    "title": "Demand: Eli6is · Kansas City Chiefs",
    "body": "Eli6is demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798264295,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Atlanta Falcons",
-   "body": "ToxicJuice576 signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -3111,5 +3109,5 @@
   "at": 1798337823
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:01:50+00:00"
+ "updated": "2026-12-27T03:05:51+00:00"
 }
