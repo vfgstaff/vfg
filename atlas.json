@@ -764,7 +764,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 4,
    "players": [
@@ -837,6 +837,13 @@
      "role": "",
      "display": "greif",
      "discord": "grief"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
     }
    ]
   },
@@ -2527,11 +2534,6 @@
    "discord": "Rxgret0"
   },
   {
-   "name": "Tayyy0009",
-   "display": "Tay",
-   "discord": "Tay"
-  },
-  {
    "name": "thanosbiggistfan",
    "display": "bowlcut",
    "discord": "sararu"
@@ -2713,6 +2715,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798412082,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Tayyy0009 · Pittsburgh Steelers",
+   "body": "Tayyy0009 signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798409692,
    "date": "Dec 27",
@@ -3125,16 +3134,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · Buffalo Bills",
    "body": "D0mmy_12365 was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798355473,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · Buffalo Bills",
-   "body": "D0mmy_12365 signed with the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T22:51:53+00:00"
+ "updated": "2026-12-27T22:55:54+00:00"
 }
