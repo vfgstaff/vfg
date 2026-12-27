@@ -447,7 +447,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 5,
    "l": 1,
    "players": [
@@ -485,13 +485,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "vBestwill",
-     "user": "",
-     "role": "",
-     "display": "Bestwill",
-     "discord": "vBestwill"
     },
     {
      "name": "FaKeZ",
@@ -871,13 +864,6 @@
      "discord": "dudes_the_goat72"
     },
     {
-     "name": "we_lovebaconzz",
-     "user": "",
-     "role": "",
-     "display": "lazar",
-     "discord": "lazar"
-    },
-    {
      "name": "urcasualplayer0",
      "user": "",
      "role": "",
@@ -904,6 +890,13 @@
      "role": "",
      "display": "Kam_100",
      "discord": "Kam"
+    },
+    {
+     "name": "retired_dimes",
+     "user": "",
+     "role": "",
+     "display": "Blizzxrd",
+     "discord": "Blizzxrd"
     }
    ]
   }
@@ -2394,11 +2387,6 @@
    "discord": "x_x"
   },
   {
-   "name": "retired_dimes",
-   "display": "Blizzxrd",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "ritz4648",
    "display": "OnirAhker",
    "discord": "Ahker_lestar"
@@ -2599,6 +2587,11 @@
    "discord": "Tyrone💢"
   },
   {
+   "name": "vBestwill",
+   "display": "Bestwill",
+   "discord": "vBestwill"
+  },
+  {
    "name": "vevoyn",
    "display": "vevoyn",
    "discord": "Yama"
@@ -2617,6 +2610,11 @@
    "name": "vTether",
    "display": "drk",
    "discord": "Sorryforyourloss"
+  },
+  {
+   "name": "we_lovebaconzz",
+   "display": "lazar",
+   "discord": "lazar"
   },
   {
    "name": "Wes56653",
@@ -2685,6 +2683,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798345060,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: retired_dimes · Seattle Seahawks",
+   "body": "retired_dimes signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798345028,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: we_lovebaconzz · Seattle Seahawks",
+   "body": "we_lovebaconzz was released by the Seattle Seahawks."
+  },
+  {
+   "ts": 1798345008,
+   "date": "Dec 26",
+   "type": "Demand",
+   "title": "Demand: vBestwill · Kansas City Chiefs",
+   "body": "vBestwill demanded out of the Kansas City Chiefs."
+  },
   {
    "ts": 1798344830,
    "date": "Dec 26",
@@ -3083,27 +3102,6 @@
    "type": "Franchise",
    "title": "Carolina Panthers disbanded",
    "body": "The Carolina Panthers franchise was disbanded."
-  },
-  {
-   "ts": 1798307560,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: Dudes_DaGoat72 · Seattle Seahawks",
-   "body": "Dudes_DaGoat72 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798307546,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: camcamware14 · Seattle Seahawks",
-   "body": "camcamware14 was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798297563,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: lmjapenese · Seattle Seahawks",
-   "body": "lmjapenese signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3112,5 +3110,5 @@
   "at": 1798341800
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T04:13:50+00:00"
+ "updated": "2026-12-27T04:17:50+00:00"
 }
