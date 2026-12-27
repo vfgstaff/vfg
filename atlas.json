@@ -489,24 +489,6 @@
    ]
   },
   {
-   "name": "Las Vegas Raiders",
-   "color": "#A5ACAF",
-   "owner": "OOsamudiamen3",
-   "user": "",
-   "roster": 1,
-   "w": 0,
-   "l": 0,
-   "players": [
-    {
-     "name": "OOsamudiamen3",
-     "user": "",
-     "role": "FO",
-     "display": "N00B",
-     "discord": "N00B_"
-    }
-   ]
-  },
-  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "Cipiful",
@@ -3159,5 +3141,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T20:16:57+00:00"
+ "updated": "2026-12-27T20:27:53+00:00"
 }
