@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -351,6 +351,13 @@
      "role": "",
      "display": "Itzjay",
      "discord": "Ryan   Coleman - Williams"
+    },
+    {
+     "name": "D0mmy_12365",
+     "user": "",
+     "role": "",
+     "display": "D0mmy_12365",
+     "discord": "D0mmy_12365"
     }
    ]
   },
@@ -1959,11 +1966,6 @@
    "discord": "Freebim"
   },
   {
-   "name": "D0mmy_12365",
-   "display": "D0mmy_12365",
-   "discord": "D0mmy_12365"
-  },
-  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2726,6 +2728,13 @@
  ],
  "news": [
   {
+   "ts": 1798400119,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: D0mmy_12365 · Detroit Lions",
+   "body": "D0mmy_12365 signed with the Detroit Lions."
+  },
+  {
    "ts": 1798398236,
    "date": "Dec 27",
    "type": "Signing",
@@ -3137,16 +3146,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798354851,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Txulps · New England Patriots",
-   "body": "Txulps signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T19:33:53+00:00"
+ "updated": "2026-12-27T19:35:53+00:00"
 }
