@@ -732,6 +732,24 @@
    ]
   },
   {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "FaKeZ",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 5,
+   "players": [
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "FO",
+     "display": "FaKeZ",
+     "discord": "fakez"
+    }
+   ]
+  },
+  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "D4_D4NNY",
@@ -2635,6 +2653,13 @@
  ],
  "news": [
   {
+   "ts": 1798360639,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers claimed",
+   "body": "FaKeZ is the new Franchise Owner of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798358680,
    "date": "Dec 27",
    "type": "Franchise",
@@ -3046,16 +3071,9 @@
    "type": "Signing",
    "title": "Signing: Tripgeekkee · Seattle Seahawks",
    "body": "Tripgeekkee signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798324952,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Kingkrusher06 · Seattle Seahawks",
-   "body": "Kingkrusher06 was released by the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T08:31:50+00:00"
+ "updated": "2026-12-27T08:37:50+00:00"
 }
