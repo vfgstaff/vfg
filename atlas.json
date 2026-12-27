@@ -360,8 +360,8 @@
    "owner": "bobthebuilder23633",
    "user": "",
    "roster": 6,
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 4,
    "players": [
     {
      "name": "bobthebuilder23633",
@@ -3141,5 +3141,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T20:43:53+00:00"
+ "updated": "2026-12-27T20:44:04+00:00"
 }
