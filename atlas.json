@@ -553,7 +553,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -633,6 +633,13 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
+    },
+    {
+     "name": "Jahstaywithit2",
+     "user": "",
+     "role": "",
+     "display": "LILTIMMYTHE4th",
+     "discord": "Jah💯❌🩸💯⭐"
     }
    ]
   },
@@ -2134,11 +2141,6 @@
    "discord": "Emmanuel’s big 4 eyes"
   },
   {
-   "name": "Jahstaywithit2",
-   "display": "LILTIMMYTHE4th",
-   "discord": "Jah💯❌🩸💯⭐"
-  },
-  {
    "name": "Jakejaleme",
    "display": "ily saturn",
    "discord": "Sarurn"
@@ -2681,6 +2683,13 @@
  ],
  "news": [
   {
+   "ts": 1798341664,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Jahstaywithit2 · Minnesota Vikings",
+   "body": "Jahstaywithit2 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798341367,
    "date": "Dec 26",
    "type": "Promotion",
@@ -3092,13 +3101,6 @@
    "type": "Signing",
    "title": "Signing: snaples · New England Patriots",
    "body": "snaples signed with the New England Patriots."
-  },
-  {
-   "ts": 1798267279,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: Idotsfrl · New England Patriots",
-   "body": "Idotsfrl signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3107,5 +3109,5 @@
   "at": 1798337823
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T03:17:50+00:00"
+ "updated": "2026-12-27T03:21:50+00:00"
 }
