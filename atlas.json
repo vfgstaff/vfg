@@ -465,7 +465,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 5,
    "players": [
@@ -545,6 +545,13 @@
      "role": "",
      "display": "donk666",
      "discord": "Иди нахуй"
+    },
+    {
+     "name": "d3mialt13",
+     "user": "",
+     "role": "",
+     "display": "solzz",
+     "discord": "ykKJ"
     }
    ]
   },
@@ -1861,11 +1868,6 @@
    "discord": "digital"
   },
   {
-   "name": "d3mialt13",
-   "display": "solzz",
-   "discord": "ykKJ"
-  },
-  {
    "name": "daevon2000",
    "display": "freestyle",
    "discord": "🫯"
@@ -2618,6 +2620,13 @@
  ],
  "news": [
   {
+   "ts": 1798353754,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: d3mialt13 · Minnesota Vikings",
+   "body": "d3mialt13 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798349649,
    "date": "Dec 26",
    "type": "Suspension",
@@ -3029,13 +3038,6 @@
    "type": "Signing",
    "title": "Signing: wasoofs · Jacksonville Jaguars",
    "body": "wasoofs signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798309562,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: wasoofs · New England Patriots",
-   "body": "wasoofs was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3044,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T06:27:50+00:00"
+ "updated": "2026-12-27T06:43:50+00:00"
 }
