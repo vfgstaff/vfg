@@ -635,11 +635,11 @@
      "discord": "vajy"
     },
     {
-     "name": "D0mmy_12365",
+     "name": "XenLorex",
      "user": "",
      "role": "",
-     "display": "D0mmy_12365",
-     "discord": "D0mmy_12365"
+     "display": "SK Xen",
+     "discord": "xen"
     }
    ]
   },
@@ -1939,6 +1939,11 @@
    "discord": "Freebim"
   },
   {
+   "name": "D0mmy_12365",
+   "display": "D0mmy_12365",
+   "discord": "D0mmy_12365"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2649,11 +2654,6 @@
    "discord": "PUERKER"
   },
   {
-   "name": "XenLorex",
-   "display": "SK Xen",
-   "discord": "xen"
-  },
-  {
    "name": "XxKexnBmx",
    "display": "kjx",
    "discord": "yuji itadori"
@@ -2705,6 +2705,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798397030,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: XenLorex · New England Patriots",
+   "body": "XenLorex signed with the New England Patriots."
+  },
+  {
+   "ts": 1798396980,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 was released by the New England Patriots."
+  },
   {
    "ts": 1798396884,
    "date": "Dec 27",
@@ -3110,23 +3124,9 @@
    "type": "Signing",
    "title": "Signing: d3mialt13 · Minnesota Vikings",
    "body": "d3mialt13 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798349649,
-   "date": "Dec 26",
-   "type": "Suspension",
-   "title": "Suspension: master_workerback",
-   "body": "master_workerback was suspended indefinitely."
-  },
-  {
-   "ts": 1798349582,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · Minnesota Vikings",
-   "body": "D0mmy_12365 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:41:54+00:00"
+ "updated": "2026-12-27T18:43:54+00:00"
 }
