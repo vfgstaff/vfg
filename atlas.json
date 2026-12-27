@@ -864,13 +864,6 @@
      "discord": "GTR_Hayden"
     },
     {
-     "name": "Travishunter_15",
-     "user": "",
-     "role": "",
-     "display": "Kam_100",
-     "discord": "Kam"
-    },
-    {
      "name": "HxavenlyAce",
      "user": "heavenlystar_.",
      "role": "",
@@ -925,6 +918,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "bombird18",
+     "user": "",
+     "role": "",
+     "display": "bombird18",
+     "discord": "bombird18"
     }
    ]
   }
@@ -1880,11 +1880,6 @@
    "discord": "BMONEY"
   },
   {
-   "name": "bombird18",
-   "display": "bombird18",
-   "discord": "bombird18"
-  },
-  {
    "name": "Boung21",
    "display": "Bounce",
    "discord": "Bounce_123"
@@ -2595,6 +2590,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Travishunter_15",
+   "display": "Kam_100",
+   "discord": "Kam"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2696,6 +2696,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798335196,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: bombird18 · Seattle Seahawks",
+   "body": "bombird18 signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798335184,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: Travishunter_15 · Seattle Seahawks",
+   "body": "Travishunter_15 was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798330317,
    "date": "Dec 26",
@@ -3101,20 +3115,6 @@
    "type": "Release",
    "title": "Release: kennasalt26 · New England Patriots",
    "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798261056,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: eastonbrewer21 · Kansas City Chiefs",
-   "body": "eastonbrewer21 signed with the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798258270,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: Chicletera67_Lascom · Minnesota Vikings",
-   "body": "Chicletera67_Lascom signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -3123,5 +3123,5 @@
   "at": 1798334403
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T01:31:50+00:00"
+ "updated": "2026-12-27T01:33:50+00:00"
 }
