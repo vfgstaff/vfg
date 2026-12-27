@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 2,
    "l": 5,
    "players": [
@@ -235,13 +235,6 @@
      "role": "",
      "display": "yammy",
      "discord": "yammy"
-    },
-    {
-     "name": "21dollarsfornobody",
-     "user": "",
-     "role": "",
-     "display": "khan",
-     "discord": "khan"
     },
     {
      "name": "BigGbossMoney543",
@@ -3118,5 +3111,5 @@
   "at": 1798334403
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T01:43:50+00:00"
+ "updated": "2026-12-27T01:47:50+00:00"
 }
