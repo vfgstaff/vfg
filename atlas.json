@@ -373,7 +373,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 2,
    "players": [
@@ -446,6 +446,13 @@
      "role": "",
      "display": "BibiYahu271thousand",
      "discord": "Big NM"
+    },
+    {
+     "name": "Wifebxater",
+     "user": "",
+     "role": "",
+     "display": "heavenly",
+     "discord": "zxch"
     }
    ]
   },
@@ -3113,5 +3120,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T00:59:50+00:00"
+ "updated": "2026-12-27T01:05:50+00:00"
 }
