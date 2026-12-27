@@ -560,7 +560,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 0,
    "players": [
@@ -640,13 +640,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
-    },
-    {
-     "name": "D0mmy_12365",
-     "user": "",
-     "role": "",
-     "display": "D0mmy_12365",
-     "discord": "D0mmy_12365"
     }
    ]
   },
@@ -1865,6 +1858,11 @@
    "discord": "⟣"
   },
   {
+   "name": "D0mmy_12365",
+   "display": "D0mmy_12365",
+   "discord": "D0mmy_12365"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2622,6 +2620,13 @@
  ],
  "news": [
   {
+   "ts": 1798355252,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: D0mmy_12365 · New England Patriots",
+   "body": "D0mmy_12365 was released by the New England Patriots."
+  },
+  {
    "ts": 1798355049,
    "date": "Dec 27",
    "type": "Signing",
@@ -3033,13 +3038,6 @@
    "type": "Release",
    "title": "Release: Tripgeekkee · Seattle Seahawks",
    "body": "Tripgeekkee was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798314008,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: CrxtedSoulz · Seattle Seahawks",
-   "body": "CrxtedSoulz was released by the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3048,5 +3046,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T07:05:50+00:00"
+ "updated": "2026-12-27T07:07:50+00:00"
 }
