@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 4,
    "players": [
@@ -344,6 +344,13 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "Golden"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -1949,7 +1956,7 @@
   {
    "name": "DatNkJelly",
    "display": "x_x0",
-   "discord": "nyx"
+   "discord": "help N silence"
   },
   {
    "name": "Deadgoofys9",
@@ -2170,11 +2177,6 @@
    "name": "JoepeanutsXV",
    "display": "JoepeanutsXV",
    "discord": "Joenuts"
-  },
-  {
-   "name": "joeycolkid27",
-   "display": "Itzjay",
-   "discord": "Ryan   Coleman - Williams"
   },
   {
    "name": "Jujuking2k258",
@@ -2704,6 +2706,13 @@
  ],
  "news": [
   {
+   "ts": 1798396884,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · Detroit Lions",
+   "body": "joeycolkid27 signed with the Detroit Lions."
+  },
+  {
    "ts": 1798396347,
    "date": "Dec 27",
    "type": "Release",
@@ -3115,16 +3124,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · Minnesota Vikings",
    "body": "D0mmy_12365 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798349369,
-   "date": "Dec 26",
-   "type": "Signing",
-   "title": "Signing: ilovegoys674 · Minnesota Vikings",
-   "body": "ilovegoys674 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:33:54+00:00"
+ "updated": "2026-12-27T18:41:54+00:00"
 }
