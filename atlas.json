@@ -545,6 +545,24 @@
    ]
   },
   {
+   "name": "Las Vegas Raiders",
+   "color": "#A5ACAF",
+   "owner": "OOsamudiamen3",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "OOsamudiamen3",
+     "user": "",
+     "role": "FO",
+     "display": "N00B",
+     "discord": "N00B_"
+    }
+   ]
+  },
+  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "Cipiful",
@@ -2342,11 +2360,6 @@
    "discord": "blossom"
   },
   {
-   "name": "OOsamudiamen3",
-   "display": "N00B",
-   "discord": "N00B_"
-  },
-  {
    "name": "OrangeJuiceKoala",
    "display": "hhh",
    "discord": "koalaism"
@@ -2663,6 +2676,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798330317,
+   "date": "Dec 26",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders claimed",
+   "body": "OOsamudiamen3 is the new Franchise Owner of the Las Vegas Raiders."
+  },
   {
    "ts": 1798328512,
    "date": "Dec 26",
@@ -3075,13 +3095,6 @@
    "type": "Signing",
    "title": "Signing: Chicletera67_Lascom · Minnesota Vikings",
    "body": "Chicletera67_Lascom signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798258258,
-   "date": "Dec 25",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · Minnesota Vikings",
-   "body": "D0mmy_12365 signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -3090,5 +3103,5 @@
   "at": 1798326245
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-26T23:43:50+00:00"
+ "updated": "2026-12-27T00:13:50+00:00"
 }
