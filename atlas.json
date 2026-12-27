@@ -850,13 +850,6 @@
      "discord": "King2exclusive"
     },
     {
-     "name": "behfsnvh",
-     "user": "",
-     "role": "",
-     "display": "GTR_Hayden",
-     "discord": "GTR_Hayden"
-    },
-    {
      "name": "HxavenlyAce",
      "user": "heavenlystar_.",
      "role": "",
@@ -918,6 +911,13 @@
      "role": "",
      "display": "bombird18",
      "discord": "bombird18"
+    },
+    {
+     "name": "Travishunter_15",
+     "user": "",
+     "role": "",
+     "display": "Kam_100",
+     "discord": "Kam"
     }
    ]
   }
@@ -1838,6 +1838,11 @@
    "discord": "⃟"
   },
   {
+   "name": "behfsnvh",
+   "display": "GTR_Hayden",
+   "discord": "GTR_Hayden"
+  },
+  {
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
@@ -2578,11 +2583,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Travishunter_15",
-   "display": "Kam_100",
-   "discord": "Kam"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2684,6 +2684,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798337628,
+   "date": "Dec 26",
+   "type": "Signing",
+   "title": "Signing: Travishunter_15 · Seattle Seahawks",
+   "body": "Travishunter_15 signed with the Seattle Seahawks."
+  },
+  {
+   "ts": 1798337620,
+   "date": "Dec 26",
+   "type": "Release",
+   "title": "Release: behfsnvh · Seattle Seahawks",
+   "body": "behfsnvh was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798335829,
    "date": "Dec 26",
@@ -3089,20 +3103,6 @@
    "type": "Signing",
    "title": "Signing: ToxicJuice576 · Atlanta Falcons",
    "body": "ToxicJuice576 signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798263645,
-   "date": "Dec 25",
-   "type": "Suspension",
-   "title": "Suspension: Eli6is",
-   "body": "Eli6is was suspended indefinitely."
-  },
-  {
-   "ts": 1798263410,
-   "date": "Dec 25",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3111,5 +3111,5 @@
   "at": 1798334403
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T01:47:50+00:00"
+ "updated": "2026-12-27T02:13:50+00:00"
 }
