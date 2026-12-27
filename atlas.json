@@ -2719,6 +2719,13 @@
  ],
  "news": [
   {
+   "ts": 1798403390,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Las Vegas Raiders disbanded",
+   "body": "The Las Vegas Raiders franchise was disbanded."
+  },
+  {
    "ts": 1798401861,
    "date": "Dec 27",
    "type": "Signing",
@@ -3130,16 +3137,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798355364,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T20:27:53+00:00"
+ "updated": "2026-12-27T20:29:52+00:00"
 }
