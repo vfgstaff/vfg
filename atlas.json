@@ -355,6 +355,24 @@
    ]
   },
   {
+   "name": "Green Bay Packers",
+   "color": "#203731",
+   "owner": "bobthebuilder23633",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "bobthebuilder23633",
+     "user": "",
+     "role": "FO",
+     "display": "Det",
+     "discord": "Det"
+    }
+   ]
+  },
+  {
    "name": "Jacksonville Jaguars",
    "color": "#006778",
    "owner": "Thizzboy9",
@@ -1859,11 +1877,6 @@
    "discord": "BMONEY"
   },
   {
-   "name": "bobthebuilder23633",
-   "display": "Det",
-   "discord": "Det"
-  },
-  {
    "name": "Boung21",
    "display": "Bounce",
    "discord": "Bounce_123"
@@ -2706,6 +2719,13 @@
  ],
  "news": [
   {
+   "ts": 1798398131,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Green Bay Packers claimed",
+   "body": "bobthebuilder23633 is the new Franchise Owner of the Green Bay Packers."
+  },
+  {
    "ts": 1798397030,
    "date": "Dec 27",
    "type": "Signing",
@@ -3117,16 +3137,9 @@
    "type": "Demand",
    "title": "Demand: Txulps · New England Patriots",
    "body": "Txulps demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1798353754,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: d3mialt13 · Minnesota Vikings",
-   "body": "d3mialt13 signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T18:57:54+00:00"
+ "updated": "2026-12-27T19:03:53+00:00"
 }
