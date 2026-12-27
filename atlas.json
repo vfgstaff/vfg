@@ -461,7 +461,7 @@
    "color": "#E31837",
    "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 1,
    "players": [
@@ -541,13 +541,6 @@
      "role": "",
      "display": "eastonbrewer21",
      "discord": "Easton brewer"
-    },
-    {
-     "name": "Noluckorwomen",
-     "user": "",
-     "role": "",
-     "display": "peroxen",
-     "discord": "peroxen"
     }
    ]
   },
@@ -1747,6 +1740,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "Acanizalez2014",
+   "display": "REAL_unc",
+   "discord": "Therealunc574"
+  },
+  {
    "name": "Acetocool671",
    "display": "Ace",
    "discord": "Ace"
@@ -2014,7 +2012,7 @@
   {
    "name": "dumbnrichh",
    "display": "dumbnrichh",
-   "discord": "dracoooo"
+   "discord": "6"
   },
   {
    "name": "Egophonsee",
@@ -2455,6 +2453,11 @@
    "name": "seeknsecureee",
    "display": "HopeIsOutOfSight",
    "discord": "seek"
+  },
+  {
+   "name": "Sekhon_3212",
+   "display": "Vo1d",
+   "discord": "VLT Raj"
   },
   {
    "name": "shroioa",
@@ -3120,5 +3123,5 @@
   "at": 1798334403
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T01:25:50+00:00"
+ "updated": "2026-12-27T01:27:50+00:00"
 }
