@@ -142,13 +142,6 @@
      "discord": "kAi"
     },
     {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "Golden"
-    },
-    {
      "name": "benmosetablet",
      "user": "",
      "role": "",
@@ -189,6 +182,13 @@
      "role": "",
      "display": "Juice",
      "discord": "Juice"
+    },
+    {
+     "name": "Red123true",
+     "user": "",
+     "role": "",
+     "display": "RED",
+     "discord": "buzzball"
     }
    ]
   },
@@ -2305,6 +2305,11 @@
    "discord": "kam"
   },
   {
+   "name": "Mr_noobtotw",
+   "display": "Gl0ck",
+   "discord": "Golden"
+  },
+  {
    "name": "Mravi22",
    "display": "AmirUberEats",
    "discord": "AmirUberEats"
@@ -2383,11 +2388,6 @@
    "name": "Rea1M4drid",
    "display": "jhl",
    "discord": "hihl"
-  },
-  {
-   "name": "Red123true",
-   "display": "RED",
-   "discord": "buzzball"
   },
   {
    "name": "remindmeofthelies",
@@ -2701,6 +2701,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798393426,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Red123true · Atlanta Falcons",
+   "body": "Red123true signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1798393417,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Atlanta Falcons",
+   "body": "Mr_noobtotw was released by the Atlanta Falcons."
+  },
   {
    "ts": 1798393034,
    "date": "Dec 27",
@@ -3106,23 +3120,9 @@
    "type": "Release",
    "title": "Release: we_lovebaconzz · Seattle Seahawks",
    "body": "we_lovebaconzz was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798345008,
-   "date": "Dec 26",
-   "type": "Demand",
-   "title": "Demand: vBestwill · Kansas City Chiefs",
-   "body": "vBestwill demanded out of the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798343805,
-   "date": "Dec 26",
-   "type": "Demand",
-   "title": "Demand: Ybxkame · Kansas City Chiefs",
-   "body": "Ybxkame demanded out of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T17:37:53+00:00"
+ "updated": "2026-12-27T17:43:53+00:00"
 }
