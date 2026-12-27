@@ -443,80 +443,6 @@
    ]
   },
   {
-   "name": "Kansas City Chiefs",
-   "color": "#E31837",
-   "owner": "master_workerback",
-   "user": "",
-   "roster": 9,
-   "w": 5,
-   "l": 1,
-   "players": [
-    {
-     "name": "master_workerback",
-     "user": "",
-     "role": "FO",
-     "display": "master_workerback",
-     "discord": "sealio"
-    },
-    {
-     "name": "Deadgoofys9",
-     "user": "",
-     "role": "",
-     "display": "chucky",
-     "discord": "chucky"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "",
-     "display": "tinu",
-     "discord": "Tinu"
-    },
-    {
-     "name": "snoceany",
-     "user": "",
-     "role": "",
-     "display": "snowceany",
-     "discord": "snowceany"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
-    },
-    {
-     "name": "FaKeZ",
-     "user": "",
-     "role": "",
-     "display": "FaKeZ",
-     "discord": "fakez"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Val"
-    },
-    {
-     "name": "eastonbrewer21",
-     "user": "",
-     "role": "",
-     "display": "eastonbrewer21",
-     "discord": "Easton brewer"
-    }
-   ]
-  },
-  {
    "name": "Las Vegas Raiders",
    "color": "#A5ACAF",
    "owner": "OOsamudiamen3",
@@ -3118,5 +3044,5 @@
   "at": 1798345869
  },
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T05:59:50+00:00"
+ "updated": "2026-12-27T06:17:50+00:00"
 }
