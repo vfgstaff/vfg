@@ -2684,6 +2684,20 @@
  ],
  "news": [
   {
+   "ts": 1798366619,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798366590,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798366455,
    "date": "Dec 27",
    "type": "Signing",
@@ -3088,23 +3102,9 @@
    "type": "Signing",
    "title": "Signing: Stealabrainrot57528 · Minnesota Vikings",
    "body": "Stealabrainrot57528 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798340947,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: Stealabrainrot57528 · Minnesota Vikings",
-   "body": "Stealabrainrot57528 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798340940,
-   "date": "Dec 26",
-   "type": "Release",
-   "title": "Release: retired_dimes · Kansas City Chiefs",
-   "body": "retired_dimes was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://segments-downloaded-seem-notebook.trycloudflare.com",
- "updated": "2026-12-27T10:15:50+00:00"
+ "updated": "2026-12-27T10:17:50+00:00"
 }
