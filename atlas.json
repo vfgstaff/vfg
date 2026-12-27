@@ -1601,7 +1601,7 @@
    "id": 141,
    "week": 8,
    "date": "By Dec 30",
-   "away": "Jacksonville Jaguars",
+   "away": "Detroit Lions",
    "home": "Arizona Cardinals",
    "as": "",
    "hs": ""
@@ -1628,7 +1628,7 @@
    "id": 144,
    "week": 8,
    "date": "By Dec 30",
-   "away": "Detroit Lions",
+   "away": "Jacksonville Jaguars",
    "home": "New York Giants",
    "as": "",
    "hs": ""
@@ -3123,6 +3123,6 @@
   }
  ],
  "stream": null,
- "api": "https://grande-difficulties-info-circumstances.trycloudflare.com",
- "updated": "2026-12-27T17:09:19+00:00"
+ "api": "",
+ "updated": "2026-12-27T17:14:49+00:00"
 }
