@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 6,
    "l": 0,
    "players": [
@@ -119,13 +119,6 @@
      "role": "GM",
      "display": "NOVA",
      "discord": "ᴰᶻ"
-    },
-    {
-     "name": "cuzofzeik",
-     "user": "",
-     "role": "",
-     "display": "Noble_Mrstewey1236",
-     "discord": "Mrstewey1236"
     },
     {
      "name": "TrueFxct",
@@ -168,13 +161,6 @@
      "role": "",
      "display": "RED",
      "discord": "buzzball"
-    },
-    {
-     "name": "Pr0tected4life",
-     "user": "",
-     "role": "",
-     "display": "Pr0tected4life",
-     "discord": "pro"
     },
     {
      "name": "850hitem",
@@ -616,7 +602,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 7,
    "l": 0,
    "players": [
@@ -626,13 +612,6 @@
      "role": "FO",
      "display": "thugfcts",
      "discord": "Thestoryofmir"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "GM",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB❤️‍🩹"
     },
     {
      "name": "Ryryon98fps",
@@ -2046,6 +2025,11 @@
    "discord": "IDKFR_4KIsiah"
   },
   {
+   "name": "cuzofzeik",
+   "display": "Noble_Mrstewey1236",
+   "discord": "Mrstewey1236"
+  },
+  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2481,6 +2465,11 @@
    "discord": "Jmerle"
   },
   {
+   "name": "Pr0tected4life",
+   "display": "Pr0tected4life",
+   "discord": "pro"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2691,6 +2680,11 @@
    "discord": "mack"
   },
   {
+   "name": "Txulps",
+   "display": "Zonexrevamp",
+   "discord": "zonexGB❤️‍🩹"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2797,6 +2791,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798496494,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: Pr0tected4life · Atlanta Falcons",
+   "body": "Pr0tected4life was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798496483,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: Txulps · New England Patriots",
+   "body": "Txulps demanded out of the New England Patriots."
+  },
+  {
+   "ts": 1798496428,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: cuzofzeik · Atlanta Falcons",
+   "body": "cuzofzeik was released by the Atlanta Falcons."
+  },
   {
    "ts": 1798496240,
    "date": "Dec 28",
@@ -3195,30 +3210,9 @@
    "type": "Release",
    "title": "Release: Mewli777 · Green Bay Packers",
    "body": "Mewli777 was released by the Green Bay Packers."
-  },
-  {
-   "ts": 1798429206,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Jck603 · Minnesota Vikings",
-   "body": "Jck603 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798427200,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: yeetme5454 · Green Bay Packers",
-   "body": "yeetme5454 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798426913,
-   "date": "Dec 27",
-   "type": "Final",
-   "title": "Final: Pittsburgh Steelers 49-26 Minnesota Vikings",
-   "body": "Week 8. The Pittsburgh Steelers win."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T22:17:53+00:00"
+ "updated": "2026-12-28T22:21:54+00:00"
 }
