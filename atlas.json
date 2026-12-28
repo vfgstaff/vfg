@@ -1757,7 +1757,7 @@
   {
    "id": 141,
    "week": 8,
-   "date": "By Dec 30",
+   "date": "Dec 28 · 8:00 PM CT",
    "away": "Detroit Lions",
    "home": "Arizona Cardinals",
    "as": "",
@@ -2348,7 +2348,7 @@
   {
    "name": "kenami",
    "display": "kenami",
-   "discord": "yuh"
+   "discord": "OPG28"
   },
   {
    "name": "kennasalt26",
@@ -2808,6 +2808,13 @@
  ],
  "news": [
   {
+   "ts": 1798491113,
+   "date": "Dec 28",
+   "type": "Gametime",
+   "title": "Gametime: Detroit Lions vs Arizona Cardinals",
+   "body": "Week 8 kicks off Dec 28 · 8:00 PM CT."
+  },
+  {
    "ts": 1798480850,
    "date": "Dec 28",
    "type": "Signing",
@@ -3219,16 +3226,9 @@
    "type": "Signing",
    "title": "Signing: thelukegaming8 · Green Bay Packers",
    "body": "thelukegaming8 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798398131,
-   "date": "Dec 27",
-   "type": "Franchise",
-   "title": "Green Bay Packers claimed",
-   "body": "bobthebuilder23633 is the new Franchise Owner of the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T20:43:54+00:00"
+ "updated": "2026-12-28T20:51:54+00:00"
 }
