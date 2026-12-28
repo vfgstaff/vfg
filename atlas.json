@@ -968,7 +968,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -992,6 +992,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "lmjapenese",
+     "user": "",
+     "role": "",
+     "display": "japenese",
+     "discord": "Resaingun"
     }
    ]
   }
@@ -2337,11 +2344,6 @@
    "discord": "laxo"
   },
   {
-   "name": "lmjapenese",
-   "display": "japenese",
-   "discord": "Resaingun"
-  },
-  {
    "name": "lucastutu0524",
    "display": "UnkN0wnFOOD",
    "discord": "Lucas"
@@ -2754,6 +2756,13 @@
  ],
  "news": [
   {
+   "ts": 1798435583,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: lmjapenese · Tennessee Titans",
+   "body": "lmjapenese signed with the Tennessee Titans."
+  },
+  {
    "ts": 1798435529,
    "date": "Dec 27",
    "type": "Demand",
@@ -3165,16 +3174,9 @@
    "type": "Release",
    "title": "Release: kennasalt26 · New England Patriots",
    "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798366455,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:25:53+00:00"
+ "updated": "2026-12-28T05:27:53+00:00"
 }
