@@ -103,7 +103,7 @@
    "owner": "zupmuk",
    "user": "",
    "roster": 10,
-   "w": 5,
+   "w": 6,
    "l": 0,
    "players": [
     {
@@ -372,7 +372,7 @@
    "user": "",
    "roster": 12,
    "w": 4,
-   "l": 4,
+   "l": 5,
    "players": [
     {
      "name": "bobthebuilder23633",
@@ -1784,8 +1784,8 @@
    "date": "By Dec 30",
    "away": "Green Bay Packers",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 26,
+   "hs": 66
   }
  ],
  "playoffs": null,
@@ -2797,6 +2797,13 @@
  ],
  "news": [
   {
+   "ts": 1798469873,
+   "date": "Dec 28",
+   "type": "Final",
+   "title": "Final: Green Bay Packers 26-66 Atlanta Falcons",
+   "body": "Week 8. The Atlanta Falcons win."
+  },
+  {
    "ts": 1798453572,
    "date": "Dec 28",
    "type": "Signing",
@@ -3208,16 +3215,9 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · Detroit Lions",
    "body": "joeycolkid27 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798396347,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Mewli777 · Detroit Lions",
-   "body": "Mewli777 was released by the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T14:43:53+00:00"
+ "updated": "2026-12-28T14:57:53+00:00"
 }
