@@ -891,7 +891,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 3,
    "players": [
@@ -964,6 +964,13 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
+    },
+    {
+     "name": "CryingPlxsma",
+     "user": "",
+     "role": "",
+     "display": "BimFitz",
+     "discord": "Freebim"
     }
    ]
   },
@@ -2054,11 +2061,6 @@
    "discord": "IDKFR_4KIsiah"
   },
   {
-   "name": "CryingPlxsma",
-   "display": "BimFitz",
-   "discord": "Freebim"
-  },
-  {
    "name": "D1G4TALS",
    "display": "digitals",
    "discord": "digital"
@@ -2806,6 +2808,13 @@
  ],
  "news": [
   {
+   "ts": 1798480850,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: CryingPlxsma · Seattle Seahawks",
+   "body": "CryingPlxsma signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798479905,
    "date": "Dec 28",
    "type": "Signing",
@@ -3217,16 +3226,9 @@
    "type": "Franchise",
    "title": "Green Bay Packers claimed",
    "body": "bobthebuilder23633 is the new Franchise Owner of the Green Bay Packers."
-  },
-  {
-   "ts": 1798397030,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: XenLorex · New England Patriots",
-   "body": "XenLorex signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T17:45:54+00:00"
+ "updated": "2026-12-28T18:01:53+00:00"
 }
