@@ -972,7 +972,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -1017,6 +1017,13 @@
      "role": "",
      "display": "Mochi",
      "discord": "The Dark Knight"
+    },
+    {
+     "name": "ROADTOGLOBALsystem",
+     "user": "",
+     "role": "",
+     "display": "gunjr",
+     "discord": "Systemmmm;)"
     }
    ]
   }
@@ -2510,11 +2517,6 @@
    "discord": "Ahker_iiiii"
   },
   {
-   "name": "ROADTOGLOBALsystem",
-   "display": "gunjr",
-   "discord": "6sys"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2801,6 +2803,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798478635,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: ROADTOGLOBALsystem · Tennessee Titans",
+   "body": "ROADTOGLOBALsystem signed with the Tennessee Titans."
+  },
   {
    "ts": 1798469873,
    "date": "Dec 28",
@@ -3213,16 +3222,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798396884,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · Detroit Lions",
-   "body": "joeycolkid27 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T17:11:53+00:00"
+ "updated": "2026-12-28T17:25:54+00:00"
 }
