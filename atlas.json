@@ -542,6 +542,24 @@
    ]
   },
   {
+   "name": "Kansas City Chiefs",
+   "color": "#E31837",
+   "owner": "master_workerback",
+   "user": "",
+   "roster": 1,
+   "w": 5,
+   "l": 1,
+   "players": [
+    {
+     "name": "master_workerback",
+     "user": "",
+     "role": "FO",
+     "display": "master_workerback",
+     "discord": "sealio"
+    }
+   ]
+  },
+  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "Cipiful",
@@ -3228,5 +3246,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:23:53+00:00"
+ "updated": "2026-12-28T21:37:54+00:00"
 }
