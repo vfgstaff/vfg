@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 0,
    "players": [
@@ -140,13 +140,6 @@
      "role": "",
      "display": "Kai",
      "discord": "kAi"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
     },
     {
      "name": "destrxyrxd",
@@ -1955,6 +1948,11 @@
    "discord": "notbrayden"
   },
   {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
+  },
+  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2797,6 +2795,13 @@
  ],
  "news": [
   {
+   "ts": 1798451503,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: benmosetablet · Atlanta Falcons",
+   "body": "benmosetablet demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1798451154,
    "date": "Dec 28",
    "type": "Release",
@@ -3208,16 +3213,9 @@
    "type": "Signing",
    "title": "Signing: CrxtedSoulz · Detroit Lions",
    "body": "CrxtedSoulz signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798393426,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Red123true · Atlanta Falcons",
-   "body": "Red123true signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T09:47:53+00:00"
+ "updated": "2026-12-28T09:51:53+00:00"
 }
