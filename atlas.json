@@ -852,7 +852,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 3,
    "players": [
@@ -932,6 +932,13 @@
      "role": "",
      "display": "BimFitz",
      "discord": "Freebim"
+    },
+    {
+     "name": "6eekerr",
+     "user": "",
+     "role": "",
+     "display": "6eekerr",
+     "discord": "6eeker"
     }
    ]
   },
@@ -1827,11 +1834,6 @@
    "discord": "grief"
   },
   {
-   "name": "6eekerr",
-   "display": "6eekerr",
-   "discord": "6eeker"
-  },
-  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -2224,7 +2226,7 @@
   {
    "name": "IlluminatedBox",
    "display": "BAND1T",
-   "discord": "toxic"
+   "discord": "toxicK"
   },
   {
    "name": "Ipsdanesy",
@@ -2794,6 +2796,13 @@
  ],
  "news": [
   {
+   "ts": 1798498872,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: 6eekerr · Seattle Seahawks",
+   "body": "6eekerr signed with the Seattle Seahawks."
+  },
+  {
    "ts": 1798496517,
    "date": "Dec 28",
    "type": "Signing",
@@ -3205,16 +3214,9 @@
    "type": "Suspension",
    "title": "Suspension: Eli6is",
    "body": "Eli6is was suspended indefinitely."
-  },
-  {
-   "ts": 1798429945,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: DianaRader · Minnesota Vikings",
-   "body": "DianaRader was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T22:45:53+00:00"
+ "updated": "2026-12-28T23:01:54+00:00"
 }
