@@ -366,7 +366,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 4,
    "l": 4,
    "players": [
@@ -425,6 +425,13 @@
      "role": "",
      "display": "Godfearing",
      "discord": "✞"
+    },
+    {
+     "name": "rack",
+     "user": "rackcept",
+     "role": "",
+     "display": "",
+     "discord": "rack"
     }
    ]
   },
@@ -2718,6 +2725,13 @@
  ],
  "news": [
   {
+   "ts": 1798434379,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: rack · Green Bay Packers",
+   "body": "rack (rackcept) signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798433925,
    "date": "Dec 27",
    "type": "Release",
@@ -3129,16 +3143,9 @@
    "type": "Demand",
    "title": "Demand: wasoofs · Jacksonville Jaguars",
    "body": "wasoofs demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798360830,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: tinu · Pittsburgh Steelers",
-   "body": "tinu was named General Manager of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T04:59:53+00:00"
+ "updated": "2026-12-28T05:07:53+00:00"
 }
