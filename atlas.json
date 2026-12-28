@@ -961,7 +961,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 0,
    "l": 0,
    "players": [
@@ -999,6 +999,13 @@
      "role": "",
      "display": "ryuk",
      "discord": "r"
+    },
+    {
+     "name": "Mochi_isback1",
+     "user": "",
+     "role": "",
+     "display": "Mochi",
+     "discord": "The Dark Knight"
     }
    ]
   }
@@ -2369,11 +2376,6 @@
    "discord": "ily PRoxY"
   },
   {
-   "name": "Mochi_isback1",
-   "display": "Mochi",
-   "discord": "The Dark Knight"
-  },
-  {
    "name": "motty",
    "display": "motty",
    "discord": "kam"
@@ -2446,7 +2448,7 @@
   {
    "name": "Qpka61",
    "display": "meonster",
-   "discord": "M"
+   "discord": "Captain meon"
   },
   {
    "name": "R3L1VIN",
@@ -2755,6 +2757,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798438097,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Mochi_isback1 · Tennessee Titans",
+   "body": "Mochi_isback1 signed with the Tennessee Titans."
+  },
   {
    "ts": 1798438034,
    "date": "Dec 28",
@@ -3167,16 +3176,9 @@
    "type": "Release",
    "title": "Release: kennasalt26 · New England Patriots",
    "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798366739,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: Txulps · New England Patriots",
-   "body": "Txulps was named General Manager of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T06:07:53+00:00"
+ "updated": "2026-12-28T06:09:53+00:00"
 }
