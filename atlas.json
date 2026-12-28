@@ -345,7 +345,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 4,
    "l": 4,
    "players": [
@@ -397,6 +397,13 @@
      "role": "",
      "display": "Duke",
      "discord": "QX"
+    },
+    {
+     "name": "Reallybra8den",
+     "user": "",
+     "role": "",
+     "display": "Reallybra8den",
+     "discord": ","
     }
    ]
   },
@@ -2414,11 +2421,6 @@
    "discord": "hihl"
   },
   {
-   "name": "Reallybra8den",
-   "display": "Reallybra8den",
-   "discord": ","
-  },
-  {
    "name": "remindmeofthelies",
    "display": "jace balla",
    "discord": "x_x"
@@ -2715,6 +2717,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798416578,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Reallybra8den · Green Bay Packers",
+   "body": "Reallybra8den signed with the Green Bay Packers."
+  },
   {
    "ts": 1798416468,
    "date": "Dec 27",
@@ -3127,16 +3136,9 @@
    "type": "Release",
    "title": "Release: Deadgoofys9 · Kansas City Chiefs",
    "body": "Deadgoofys9 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs disbanded",
-   "body": "The Kansas City Chiefs franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T00:07:53+00:00"
+ "updated": "2026-12-28T00:09:53+00:00"
 }
