@@ -260,6 +260,24 @@
    ]
   },
   {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "XxKexnBmx",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "XxKexnBmx",
+     "user": "",
+     "role": "FO",
+     "display": "kjx",
+     "discord": "kjx0032"
+    }
+   ]
+  },
+  {
    "name": "Detroit Lions",
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
@@ -2716,11 +2734,6 @@
    "discord": "PUERKER"
   },
   {
-   "name": "XxKexnBmx",
-   "display": "kjx",
-   "discord": "kjx0032"
-  },
-  {
    "name": "y_ulc",
    "display": "Dpt_yulc",
    "discord": "yulc"
@@ -2767,6 +2780,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798443121,
+   "date": "Dec 28",
+   "type": "Franchise",
+   "title": "Carolina Panthers claimed",
+   "body": "XxKexnBmx is the new Franchise Owner of the Carolina Panthers."
+  },
   {
    "ts": 1798439210,
    "date": "Dec 28",
@@ -3179,16 +3199,9 @@
    "type": "Signing",
    "title": "Signing: 3chargez · Pittsburgh Steelers",
    "body": "3chargez signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798381186,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: CryingPlxsma · Detroit Lions",
-   "body": "CryingPlxsma demanded out of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T07:31:54+00:00"
+ "updated": "2026-12-28T07:33:53+00:00"
 }
