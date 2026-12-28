@@ -1750,15 +1750,6 @@
    "hs": ""
   },
   {
-   "id": 143,
-   "week": 8,
-   "date": "By Dec 30",
-   "away": "Atlanta Falcons",
-   "home": "Seattle Seahawks",
-   "as": "",
-   "hs": ""
-  },
-  {
    "id": 144,
    "week": 8,
    "date": "By Dec 30",
@@ -1775,6 +1766,15 @@
    "home": "Minnesota Vikings",
    "as": 49,
    "hs": 26
+  },
+  {
+   "id": 147,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Tennessee Titans",
+   "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -3203,5 +3203,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T08:27:53+00:00"
+ "updated": "2026-12-28T08:45:53+00:00"
 }
