@@ -781,6 +781,101 @@
    ]
   },
   {
+   "name": "Pittsburgh Steelers",
+   "color": "#FFB612",
+   "owner": "FaKeZ",
+   "user": "",
+   "roster": 12,
+   "w": 5,
+   "l": 4,
+   "players": [
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "FO",
+     "display": "FaKeZ",
+     "discord": "fakez"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "GM",
+     "display": "tinu",
+     "discord": "Tinu"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "HC",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
+     "name": "snoceany",
+     "user": "",
+     "role": "",
+     "display": "snowceany",
+     "discord": "snowceany"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
+    },
+    {
+     "name": "plujjnnz",
+     "user": "",
+     "role": "",
+     "display": "Jmerle",
+     "discord": "Jmerle"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Val"
+    },
+    {
+     "name": "Pr0tected4life",
+     "user": "",
+     "role": "",
+     "display": "Pr0tected4life",
+     "discord": "pro"
+    },
+    {
+     "name": "Kingkrusher06",
+     "user": "",
+     "role": "",
+     "display": "XO_Kingkrusher06",
+     "discord": "Kingkrusher"
+    },
+    {
+     "name": "3chargez",
+     "user": "",
+     "role": "",
+     "display": "greif",
+     "discord": "grief"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
+    },
+    {
+     "name": "vevoyn",
+     "user": "",
+     "role": "",
+     "display": "vevoyn",
+     "discord": "Yama"
+    }
+   ]
+  },
+  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "D4_D4NNY",
@@ -3051,5 +3146,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T03:23:53+00:00"
+ "updated": "2026-12-28T03:37:53+00:00"
 }
