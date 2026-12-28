@@ -507,7 +507,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 6,
    "players": [
@@ -524,13 +524,6 @@
      "role": "GM",
      "display": "Plain_kree",
      "discord": "Kree"
-    },
-    {
-     "name": "DianaRader",
-     "user": "",
-     "role": "HC",
-     "display": "YTBsackBoy",
-     "discord": "Carvex"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -2018,6 +2011,11 @@
    "discord": "doubled"
   },
   {
+   "name": "DianaRader",
+   "display": "YTBsackBoy",
+   "discord": "Carvex"
+  },
+  {
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
@@ -2720,6 +2718,13 @@
  ],
  "news": [
   {
+   "ts": 1798429945,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: DianaRader · Minnesota Vikings",
+   "body": "DianaRader was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798429271,
    "date": "Dec 27",
    "type": "Release",
@@ -3131,16 +3136,9 @@
    "type": "Release",
    "title": "Release: Zazbug59 · Kansas City Chiefs",
    "body": "Zazbug59 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: armaanini · Kansas City Chiefs",
-   "body": "armaanini was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T03:41:53+00:00"
+ "updated": "2026-12-28T03:53:53+00:00"
 }
