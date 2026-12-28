@@ -887,7 +887,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 3,
    "players": [
@@ -925,13 +925,6 @@
      "role": "",
      "display": "Yonko",
      "discord": "Yonko"
-    },
-    {
-     "name": "lmjapenese",
-     "user": "",
-     "role": "",
-     "display": "japenese",
-     "discord": "Resaingun"
     },
     {
      "name": "Dudes_DaGoat72",
@@ -975,7 +968,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -992,6 +985,13 @@
      "role": "GM",
      "display": "crud",
      "discord": "Sore"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   }
@@ -2337,6 +2337,11 @@
    "discord": "laxo"
   },
   {
+   "name": "lmjapenese",
+   "display": "japenese",
+   "discord": "Resaingun"
+  },
+  {
    "name": "lucastutu0524",
    "display": "UnkN0wnFOOD",
    "discord": "Lucas"
@@ -2637,11 +2642,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Tripgeekkee",
-   "display": "Trip",
-   "discord": "KilleM"
-  },
-  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
@@ -2753,6 +2753,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798435529,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: lmjapenese · Seattle Seahawks",
+   "body": "lmjapenese demanded out of the Seattle Seahawks."
+  },
+  {
+   "ts": 1798435490,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Tennessee Titans",
+   "body": "Tripgeekkee signed with the Tennessee Titans."
+  },
   {
    "ts": 1798435417,
    "date": "Dec 27",
@@ -3158,23 +3172,9 @@
    "type": "Signing",
    "title": "Signing: kennasalt26 · New England Patriots",
    "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798366144,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: armaanini · Pittsburgh Steelers",
-   "body": "armaanini signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798365284,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Kingkrusher06 · Pittsburgh Steelers",
-   "body": "Kingkrusher06 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:23:53+00:00"
+ "updated": "2026-12-28T05:25:53+00:00"
 }
