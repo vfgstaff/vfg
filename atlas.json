@@ -366,7 +366,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 4,
    "l": 4,
    "players": [
@@ -432,6 +432,13 @@
      "role": "",
      "display": "",
      "discord": "rack"
+    },
+    {
+     "name": "Garb ✞",
+     "user": "garbantisgames",
+     "role": "",
+     "display": "",
+     "discord": "Garb ✞"
     }
    ]
   },
@@ -2725,6 +2732,13 @@
  ],
  "news": [
   {
+   "ts": 1798434537,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Garb ✞ · Green Bay Packers",
+   "body": "Garb ✞ (garbantisgames) signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798434379,
    "date": "Dec 27",
    "type": "Signing",
@@ -3136,16 +3150,9 @@
    "type": "Signing",
    "title": "Signing: wasoofs · Pittsburgh Steelers",
    "body": "wasoofs signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798360930,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: wasoofs · Jacksonville Jaguars",
-   "body": "wasoofs demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:07:53+00:00"
+ "updated": "2026-12-28T05:09:53+00:00"
 }
