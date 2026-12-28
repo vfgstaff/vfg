@@ -448,10 +448,10 @@
      "discord": "EaglexStarx"
     },
     {
-     "name": "jjspeed",
-     "user": "jjspeed",
+     "name": "Jordan678221",
+     "user": "",
      "role": "",
-     "display": "",
+     "display": "JJspeed",
      "discord": "jjspeed"
     }
    ]
@@ -974,6 +974,24 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
+    }
+   ]
+  },
+  {
+   "name": "Tennessee Titans",
+   "color": "#4B92DB",
+   "owner": "blntnn",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "blntnn",
+     "user": "",
+     "role": "FO",
+     "display": "blnt",
+     "discord": "blnt"
     }
    ]
   }
@@ -1909,11 +1927,6 @@
    "discord": "bossupppp"
   },
   {
-   "name": "blntnn",
-   "display": "blnt",
-   "discord": "blnt"
-  },
-  {
    "name": "blues",
    "display": "blues",
    "discord": "f"
@@ -2741,11 +2754,18 @@
  ],
  "news": [
   {
+   "ts": 1798435155,
+   "date": "Dec 27",
+   "type": "Franchise",
+   "title": "Tennessee Titans claimed",
+   "body": "blntnn is the new Franchise Owner of the Tennessee Titans."
+  },
+  {
    "ts": 1798434841,
    "date": "Dec 27",
    "type": "Signing",
-   "title": "Signing: jjspeed · Green Bay Packers",
-   "body": "jjspeed signed with the Green Bay Packers."
+   "title": "Signing: Jordan678221 · Green Bay Packers",
+   "body": "Jordan678221 signed with the Green Bay Packers."
   },
   {
    "ts": 1798434834,
@@ -3152,16 +3172,9 @@
    "type": "Signing",
    "title": "Signing: Zazbug59 · Pittsburgh Steelers",
    "body": "Zazbug59 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798362892,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:17:53+00:00"
+ "updated": "2026-12-28T05:19:53+00:00"
 }
