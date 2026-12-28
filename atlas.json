@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 5,
    "players": [
@@ -242,13 +242,6 @@
      "role": "",
      "display": "Stephan",
      "discord": "Can’t m1ss3"
-    },
-    {
-     "name": "Reallybra8den",
-     "user": "",
-     "role": "",
-     "display": "Reallybra8den",
-     "discord": ","
     },
     {
      "name": "Trappeezy",
@@ -2421,6 +2414,11 @@
    "discord": "hihl"
   },
   {
+   "name": "Reallybra8den",
+   "display": "Reallybra8den",
+   "discord": ","
+  },
+  {
    "name": "remindmeofthelies",
    "display": "jace balla",
    "discord": "x_x"
@@ -2717,6 +2715,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798416468,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: Reallybra8den · Buffalo Bills",
+   "body": "Reallybra8den demanded out of the Buffalo Bills."
+  },
   {
    "ts": 1798416353,
    "date": "Dec 27",
@@ -3129,16 +3134,9 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs disbanded",
    "body": "The Kansas City Chiefs franchise was disbanded."
-  },
-  {
-   "ts": 1798356152,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New Orleans Saints",
-   "body": "D0mmy_12365 was released by the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T00:05:54+00:00"
+ "updated": "2026-12-28T00:07:53+00:00"
 }
