@@ -887,7 +887,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 3,
    "players": [
@@ -948,13 +948,6 @@
      "discord": "drift"
     },
     {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
-    },
-    {
      "name": "bombird18",
      "user": "",
      "role": "",
@@ -996,7 +989,7 @@
     {
      "name": "BepdidntTan",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "crud",
      "discord": "Sore"
     }
@@ -2644,6 +2637,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Tripgeekkee",
+   "display": "Trip",
+   "discord": "KilleM"
+  },
+  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
@@ -2755,6 +2753,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798435417,
+   "date": "Dec 27",
+   "type": "Demand",
+   "title": "Demand: Tripgeekkee · Seattle Seahawks",
+   "body": "Tripgeekkee demanded out of the Seattle Seahawks."
+  },
+  {
+   "ts": 1798435348,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: BepdidntTan · Tennessee Titans",
+   "body": "BepdidntTan was named General Manager of the Tennessee Titans."
+  },
   {
    "ts": 1798435234,
    "date": "Dec 27",
@@ -3160,23 +3172,9 @@
    "type": "Signing",
    "title": "Signing: Kingkrusher06 · Pittsburgh Steelers",
    "body": "Kingkrusher06 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798364599,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Pr0tected4life · Pittsburgh Steelers",
-   "body": "Pr0tected4life signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798364043,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:21:55+00:00"
+ "updated": "2026-12-28T05:23:53+00:00"
 }
