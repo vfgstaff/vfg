@@ -366,7 +366,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 10,
+   "roster": 12,
    "w": 4,
    "l": 4,
    "players": [
@@ -439,6 +439,20 @@
      "role": "",
      "display": "",
      "discord": "Garb ✞"
+    },
+    {
+     "name": "EaglexStarx",
+     "user": "eaglexstarx",
+     "role": "",
+     "display": "",
+     "discord": "EaglexStarx"
+    },
+    {
+     "name": "jjspeed",
+     "user": "jjspeed",
+     "role": "",
+     "display": "",
+     "discord": "jjspeed"
     }
    ]
   },
@@ -2732,6 +2746,20 @@
  ],
  "news": [
   {
+   "ts": 1798434841,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: jjspeed · Green Bay Packers",
+   "body": "jjspeed signed with the Green Bay Packers."
+  },
+  {
+   "ts": 1798434834,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: EaglexStarx · Green Bay Packers",
+   "body": "EaglexStarx signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798434537,
    "date": "Dec 27",
    "type": "Signing",
@@ -3136,23 +3164,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798361270,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: plujjnnz · Pittsburgh Steelers",
-   "body": "plujjnnz signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798360961,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: wasoofs · Pittsburgh Steelers",
-   "body": "wasoofs signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:13:53+00:00"
+ "updated": "2026-12-28T05:15:53+00:00"
 }
