@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 6,
    "l": 0,
    "players": [
@@ -168,6 +168,13 @@
      "role": "",
      "display": "RED",
      "discord": "buzzball"
+    },
+    {
+     "name": "Pr0tected4life",
+     "user": "",
+     "role": "",
+     "display": "Pr0tected4life",
+     "discord": "pro"
     }
    ]
   },
@@ -2494,11 +2501,6 @@
    "discord": "Jmerle"
   },
   {
-   "name": "Pr0tected4life",
-   "display": "Pr0tected4life",
-   "discord": "pro"
-  },
-  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2810,6 +2812,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798494912,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Pr0tected4life · Atlanta Falcons",
+   "body": "Pr0tected4life signed with the Atlanta Falcons."
+  },
   {
    "ts": 1798494202,
    "date": "Dec 28",
@@ -3222,16 +3231,9 @@
    "type": "Final",
    "title": "Final: New England Patriots 45-38 Jacksonville Jaguars",
    "body": "Week 6. The New England Patriots win."
-  },
-  {
-   "ts": 1798403390,
-   "date": "Dec 27",
-   "type": "Franchise",
-   "title": "Las Vegas Raiders disbanded",
-   "body": "The Las Vegas Raiders franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:43:53+00:00"
+ "updated": "2026-12-28T21:55:53+00:00"
 }
