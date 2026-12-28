@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 6,
    "l": 0,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "will",
      "discord": "flood"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     },
     {
      "name": "ToxicJuice576",
@@ -1866,6 +1859,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -2808,6 +2806,13 @@
  ],
  "news": [
   {
+   "ts": 1798491189,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: 850hitem · Atlanta Falcons",
+   "body": "850hitem demanded out of the Atlanta Falcons."
+  },
+  {
    "ts": 1798491113,
    "date": "Dec 28",
    "type": "Gametime",
@@ -3219,16 +3224,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · Detroit Lions",
    "body": "D0mmy_12365 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798398236,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: thelukegaming8 · Green Bay Packers",
-   "body": "thelukegaming8 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T20:51:54+00:00"
+ "updated": "2026-12-28T20:53:53+00:00"
 }
