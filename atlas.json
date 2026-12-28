@@ -184,11 +184,11 @@
      "discord": "Darnell"
     },
     {
-     "name": "benmosetablet",
+     "name": "XenLorex",
      "user": "",
      "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
+     "display": "SK Xen",
+     "discord": "xen"
     }
    ]
   },
@@ -616,7 +616,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 0,
    "players": [
@@ -696,13 +696,6 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
     }
    ]
   },
@@ -1963,6 +1956,11 @@
    "discord": "notbrayden"
   },
   {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
+  },
+  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2800,6 +2798,27 @@
  ],
  "news": [
   {
+   "ts": 1798496240,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: XenLorex · Atlanta Falcons",
+   "body": "XenLorex signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1798496233,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: benmosetablet · Atlanta Falcons",
+   "body": "benmosetablet was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798496168,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: XenLorex · New England Patriots",
+   "body": "XenLorex demanded out of the New England Patriots."
+  },
+  {
    "ts": 1798495429,
    "date": "Dec 28",
    "type": "Franchise",
@@ -3197,30 +3216,9 @@
    "type": "Final",
    "title": "Final: Pittsburgh Steelers 49-26 Minnesota Vikings",
    "body": "Week 8. The Pittsburgh Steelers win."
-  },
-  {
-   "ts": 1798418909,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Jacobsrivera2016 · Buffalo Bills",
-   "body": "Jacobsrivera2016 signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798418882,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: L4anDaG0at · Buffalo Bills",
-   "body": "L4anDaG0at signed with the Buffalo Bills."
-  },
-  {
-   "ts": 1798416578,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Reallybra8den · Green Bay Packers",
-   "body": "Reallybra8den signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T22:03:53+00:00"
+ "updated": "2026-12-28T22:17:53+00:00"
 }
