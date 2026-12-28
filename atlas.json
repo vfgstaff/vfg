@@ -968,7 +968,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 4,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -999,6 +999,13 @@
      "role": "",
      "display": "japenese",
      "discord": "Resaingun"
+    },
+    {
+     "name": "ineed_comp5",
+     "user": "",
+     "role": "",
+     "display": "ryuk",
+     "discord": "r"
     }
    ]
   }
@@ -2199,11 +2206,6 @@
    "discord": "cinderella"
   },
   {
-   "name": "ineed_comp5",
-   "display": "ryuk",
-   "discord": "r"
-  },
-  {
    "name": "Ipsdanesy",
    "display": "YoBaconStar",
    "discord": "RealYoLightStar"
@@ -2756,6 +2758,13 @@
  ],
  "news": [
   {
+   "ts": 1798437805,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: ineed_comp5 · Tennessee Titans",
+   "body": "ineed_comp5 signed with the Tennessee Titans."
+  },
+  {
    "ts": 1798435583,
    "date": "Dec 27",
    "type": "Signing",
@@ -3167,16 +3176,9 @@
    "type": "Signing",
    "title": "Signing: kennasalt26 · New England Patriots",
    "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798366590,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:59:54+00:00"
+ "updated": "2026-12-28T06:03:55+00:00"
 }
