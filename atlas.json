@@ -764,7 +764,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 4,
    "players": [
@@ -844,6 +844,13 @@
      "role": "",
      "display": "Tay",
      "discord": "Tay"
+    },
+    {
+     "name": "vevoyn",
+     "user": "",
+     "role": "",
+     "display": "vevoyn",
+     "discord": "Yama"
     }
    ]
   },
@@ -1685,7 +1692,7 @@
   {
    "id": 145,
    "week": 8,
-   "date": "By Dec 30",
+   "date": "Dec 27 · 9:00 PM CT",
    "away": "Pittsburgh Steelers",
    "home": "Minnesota Vikings",
    "as": "",
@@ -2624,11 +2631,6 @@
    "discord": "Tyrone💢"
   },
   {
-   "name": "vevoyn",
-   "display": "vevoyn",
-   "discord": "Yama"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2715,6 +2717,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798416353,
+   "date": "Dec 27",
+   "type": "Gametime",
+   "title": "Gametime: Pittsburgh Steelers vs Minnesota Vikings",
+   "body": "Week 8 kicks off Dec 27 · 9:00 PM CT."
+  },
+  {
+   "ts": 1798416295,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: vevoyn · Pittsburgh Steelers",
+   "body": "vevoyn signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798416193,
    "date": "Dec 27",
@@ -3120,23 +3136,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New Orleans Saints",
    "body": "D0mmy_12365 was released by the New Orleans Saints."
-  },
-  {
-   "ts": 1798356135,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: D0mmy_12365 · New Orleans Saints",
-   "body": "D0mmy_12365 was named General Manager of the New Orleans Saints."
-  },
-  {
-   "ts": 1798355824,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New Orleans Saints",
-   "body": "D0mmy_12365 signed with the New Orleans Saints."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T00:03:53+00:00"
+ "updated": "2026-12-28T00:05:54+00:00"
 }
