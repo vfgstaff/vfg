@@ -803,7 +803,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 4,
    "players": [
@@ -862,13 +862,6 @@
      "role": "",
      "display": "Pr0tected4life",
      "discord": "pro"
-    },
-    {
-     "name": "Kingkrusher06",
-     "user": "",
-     "role": "",
-     "display": "XO_Kingkrusher06",
-     "discord": "Kingkrusher"
     },
     {
      "name": "3chargez",
@@ -2342,6 +2335,11 @@
    "discord": "kennaaa"
   },
   {
+   "name": "Kingkrusher06",
+   "display": "XO_Kingkrusher06",
+   "discord": "Kingkrusher"
+  },
+  {
    "name": "Kiwi1uv",
    "display": "Aurora",
    "discord": "Noxify"
@@ -2799,6 +2797,13 @@
  ],
  "news": [
   {
+   "ts": 1798451154,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: Kingkrusher06 · Pittsburgh Steelers",
+   "body": "Kingkrusher06 was released by the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798443384,
    "date": "Dec 28",
    "type": "Signing",
@@ -3210,16 +3215,9 @@
    "type": "Signing",
    "title": "Signing: Red123true · Atlanta Falcons",
    "body": "Red123true signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798393417,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Atlanta Falcons",
-   "body": "Mr_noobtotw was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T09:19:54+00:00"
+ "updated": "2026-12-28T09:47:53+00:00"
 }
