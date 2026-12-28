@@ -789,7 +789,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 4,
    "players": [
@@ -813,6 +813,13 @@
      "role": "HC",
      "display": "tinu",
      "discord": "Tinu"
+    },
+    {
+     "name": "master_workerback",
+     "user": "",
+     "role": "AC",
+     "display": "master_workerback",
+     "discord": "sealio"
     },
     {
      "name": "snoceany",
@@ -2402,11 +2409,6 @@
    "discord": "Manman"
   },
   {
-   "name": "master_workerback",
-   "display": "master_workerback",
-   "discord": "sealio"
-  },
-  {
    "name": "mec43216",
    "display": "greedz",
    "discord": "ᴋɪʟʟ ᴍʏ ᴘʀɪᴅᴇ"
@@ -2808,6 +2810,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798494202,
+   "date": "Dec 28",
+   "type": "Promotion",
+   "title": "Promotion: master_workerback · Pittsburgh Steelers",
+   "body": "master_workerback was named Assistant Coach of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798494166,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: master_workerback · Pittsburgh Steelers",
+   "body": "master_workerback signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798494125,
    "date": "Dec 28",
@@ -3213,23 +3229,9 @@
    "type": "Franchise",
    "title": "Las Vegas Raiders disbanded",
    "body": "The Las Vegas Raiders franchise was disbanded."
-  },
-  {
-   "ts": 1798401861,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: LilBoo482 · Green Bay Packers",
-   "body": "LilBoo482 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798401857,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: BigGbossMoney543 · Green Bay Packers",
-   "body": "BigGbossMoney543 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:42:09+00:00"
+ "updated": "2026-12-28T21:43:53+00:00"
 }
