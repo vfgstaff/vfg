@@ -371,6 +371,13 @@
      "discord": "Det"
     },
     {
+     "name": "LilBoo482",
+     "user": "",
+     "role": "GM",
+     "display": "Bleuy",
+     "discord": "TFBxBleuu"
+    },
+    {
      "name": "thelukegaming8",
      "user": "",
      "role": "",
@@ -397,13 +404,6 @@
      "role": "",
      "display": "toney",
      "discord": "toney"
-    },
-    {
-     "name": "LilBoo482",
-     "user": "",
-     "role": "",
-     "display": "Bleuy",
-     "discord": "TFBxBleuu"
     },
     {
      "name": "Reallybra8den",
@@ -2471,6 +2471,11 @@
    "discord": "Ahker_iiiii"
   },
   {
+   "name": "ROADTOGLOBALsystem",
+   "display": "gunjr",
+   "discord": "6sys"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2757,6 +2762,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798439210,
+   "date": "Dec 28",
+   "type": "Promotion",
+   "title": "Promotion: LilBoo482 · Green Bay Packers",
+   "body": "LilBoo482 was named General Manager of the Green Bay Packers."
+  },
   {
    "ts": 1798438618,
    "date": "Dec 28",
@@ -3169,16 +3181,9 @@
    "type": "Demand",
    "title": "Demand: CryingPlxsma · Detroit Lions",
    "body": "CryingPlxsma demanded out of the Detroit Lions."
-  },
-  {
-   "ts": 1798367813,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 signed with the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T06:19:53+00:00"
+ "updated": "2026-12-28T06:27:53+00:00"
 }
