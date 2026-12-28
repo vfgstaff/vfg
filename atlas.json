@@ -271,7 +271,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 4,
    "players": [
@@ -351,6 +351,13 @@
      "role": "",
      "display": "Itzjay",
      "discord": "Ryan   Coleman - Williams"
+    },
+    {
+     "name": "Jck603",
+     "user": "",
+     "role": "",
+     "display": "q_pYTBJCK603",
+     "discord": "Jck603"
     }
    ]
   },
@@ -2191,11 +2198,6 @@
    "discord": "Kyr5"
   },
   {
-   "name": "Jck603",
-   "display": "q_pYTBJCK603",
-   "discord": "Jck603"
-  },
-  {
    "name": "Jjettas374",
    "display": "F4te_jjettas",
    "discord": "Cowboys jj"
@@ -2288,7 +2290,7 @@
   {
    "name": "LethalHasJoined",
    "display": "amr",
-   "discord": "amr"
+   "discord": "godfather"
   },
   {
    "name": "LettuceDealer13",
@@ -2718,6 +2720,13 @@
  ],
  "news": [
   {
+   "ts": 1798430723,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Jck603 · Detroit Lions",
+   "body": "Jck603 signed with the Detroit Lions."
+  },
+  {
    "ts": 1798430611,
    "date": "Dec 27",
    "type": "Suspension",
@@ -3129,16 +3138,9 @@
    "type": "Franchise",
    "title": "Pittsburgh Steelers claimed",
    "body": "FaKeZ is the new Franchise Owner of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798358680,
-   "date": "Dec 27",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs disbanded",
-   "body": "The Kansas City Chiefs franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T04:03:53+00:00"
+ "updated": "2026-12-28T04:05:53+00:00"
 }
