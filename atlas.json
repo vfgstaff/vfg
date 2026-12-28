@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 0,
    "players": [
@@ -175,6 +175,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB❤️‍🩹"
     }
    ]
   },
@@ -2680,11 +2687,6 @@
    "discord": "mack"
   },
   {
-   "name": "Txulps",
-   "display": "Zonexrevamp",
-   "discord": "zonexGB❤️‍🩹"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2791,6 +2793,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798496517,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Txulps · Atlanta Falcons",
+   "body": "Txulps signed with the Atlanta Falcons."
+  },
   {
    "ts": 1798496494,
    "date": "Dec 28",
@@ -3203,16 +3212,9 @@
    "type": "Release",
    "title": "Release: DianaRader · Minnesota Vikings",
    "body": "DianaRader was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798429271,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Mewli777 · Green Bay Packers",
-   "body": "Mewli777 was released by the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T22:21:54+00:00"
+ "updated": "2026-12-28T22:23:54+00:00"
 }
