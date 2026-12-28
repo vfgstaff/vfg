@@ -796,7 +796,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 5,
    "l": 4,
    "players": [
@@ -876,6 +876,13 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -1948,11 +1955,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2795,6 +2797,13 @@
  ],
  "news": [
   {
+   "ts": 1798451521,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Pittsburgh Steelers",
+   "body": "benmosetablet signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798451503,
    "date": "Dec 28",
    "type": "Demand",
@@ -3206,16 +3215,9 @@
    "type": "Promotion",
    "title": "Promotion: CrxtedSoulz · Detroit Lions",
    "body": "CrxtedSoulz was named General Manager of the Detroit Lions."
-  },
-  {
-   "ts": 1798395379,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: CrxtedSoulz · Detroit Lions",
-   "body": "CrxtedSoulz signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T09:51:53+00:00"
+ "updated": "2026-12-28T09:53:53+00:00"
 }
