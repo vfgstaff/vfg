@@ -885,11 +885,11 @@
      "discord": "Tay"
     },
     {
-     "name": "vevoyn",
+     "name": "Deadgoofys9",
      "user": "",
      "role": "",
-     "display": "vevoyn",
-     "discord": "Yama"
+     "display": "chucky",
+     "discord": "chucky"
     }
    ]
   },
@@ -2059,11 +2059,6 @@
    "discord": "help N silence"
   },
   {
-   "name": "Deadgoofys9",
-   "display": "chucky",
-   "discord": "chucky"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "952 vmercy"
@@ -2699,6 +2694,11 @@
    "discord": "Tyrone💢"
   },
   {
+   "name": "vevoyn",
+   "display": "vevoyn",
+   "discord": "Yama"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2780,6 +2780,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798443384,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Deadgoofys9 · Pittsburgh Steelers",
+   "body": "Deadgoofys9 signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798443369,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: vevoyn · Pittsburgh Steelers",
+   "body": "vevoyn was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1798443121,
    "date": "Dec 28",
@@ -3185,23 +3199,9 @@
    "type": "Release",
    "title": "Release: Mr_noobtotw · Atlanta Falcons",
    "body": "Mr_noobtotw was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798393034,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: superanima2012 · Detroit Lions",
-   "body": "superanima2012 demanded out of the Detroit Lions."
-  },
-  {
-   "ts": 1798391964,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: 3chargez · Pittsburgh Steelers",
-   "body": "3chargez signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T07:33:53+00:00"
+ "updated": "2026-12-28T07:37:53+00:00"
 }
