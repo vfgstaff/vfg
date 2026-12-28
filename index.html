@@ -1059,7 +1059,9 @@ const VFG = {
   ],
   results: [                // finals ATLAS can't record because the matchup changed. id = the scheduled game it replaces. Skipped if ATLAS ever has the same final.
     {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34},
+    {season:5, id:"W5", week:5, date:"Dec 26", away:"Seattle Seahawks", home:"Kansas City Chiefs", as:24, hs:35},   // not on the ATLAS schedule; week 5 is the Chiefs' only open week
   ],
+  heirs: {"Kansas City Chiefs":"Pittsburgh Steelers"},   // a team that became another: hand-entered results count for the new team, old scores keep the old name
   renames: {                // a franchise that moved this season: "Old Name": "New Name". Its games and results count for the new team.
   },
   playoffSpots: 0,
@@ -1617,11 +1619,11 @@ const loadLive=async()=>{
         VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||NFL_AB[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
       if(Array.isArray(A.games)){const g0=(VFG.firstGame||{})[A.season]||0;A.games=A.games.filter(g=>+g.id>=g0);const RN=VFG.renames||{},have=new Set(VFG.teams.map(t=>t.name));A.games.forEach(g=>["away","home"].forEach(sd=>{const o=g[sd];if(!RN[o]||have.has(o))return;g[sd]=RN[o];if(g.hs===""||g.hs==null||g.as===""||g.as==null)return;const t=VFG.teams.find(x=>x.name===RN[o]);if(!t)return;const me=sd==="away"?+g.as:+g.hs,op=sd==="away"?+g.hs:+g.as;if(me>op)t.w=(+t.w||0)+1;else t.l=(+t.l||0)+1;}));const live=new Set(VFG.teams.map(t=>t.name));
         /* results: finals entered by hand (see VFG.results) */
-        (VFG.results||[]).forEach(f=>{if(f.season!==A.season)return;const sc=x=>x.hs!==""&&x.hs!=null&&x.as!==""&&x.as!=null;
-          if(A.games.some(x=>sc(x)&&((x.away===f.away&&x.home===f.home&&+x.as===f.as&&+x.hs===f.hs)||(x.away===f.home&&x.home===f.away&&+x.as===f.hs&&+x.hs===f.as))))return;
+        (VFG.results||[]).forEach(f=>{if(f.season!==A.season)return;const hr=n=>(VFG.heirs||{})[n]||n,sc=x=>x.hs!==""&&x.hs!=null&&x.as!==""&&x.as!=null;
+          if(A.games.some(x=>sc(x)&&((hr(x.away)===hr(f.away)&&hr(x.home)===hr(f.home)&&+x.as===f.as&&+x.hs===f.hs)||(hr(x.away)===hr(f.home)&&hr(x.home)===hr(f.away)&&+x.as===f.hs&&+x.hs===f.as))))return;
           const old=A.games.find(x=>+x.id===f.id),was=old&&sc(old)?(+old.as>+old.hs?old.away:old.home):null,win=f.as>f.hs?f.away:f.home,lose=win===f.away?f.home:f.away;
           const {season,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
-          const W=VFG.teams.find(x=>x.name===win),L=VFG.teams.find(x=>x.name===lose);if(W&&was!==win)W.w=(+W.w||0)+1;if(L)L.l=(+L.l||0)+1;});
+          const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win)W.w=(+W.w||0)+1;if(L)L.l=(+L.l||0)+1;});
         /* forfeits: unplayed games a team wins because the opponent folded */
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
         VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
