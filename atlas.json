@@ -783,6 +783,13 @@
      "discord": "Tinu"
     },
     {
+     "name": "armaanini",
+     "user": "",
+     "role": "HC",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
      "name": "snoceany",
      "user": "",
      "role": "",
@@ -823,13 +830,6 @@
      "role": "",
      "display": "XO_Kingkrusher06",
      "discord": "Kingkrusher"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
     },
     {
      "name": "3chargez",
@@ -2716,6 +2716,13 @@
  ],
  "news": [
   {
+   "ts": 1798416193,
+   "date": "Dec 27",
+   "type": "Promotion",
+   "title": "Promotion: armaanini · Pittsburgh Steelers",
+   "body": "armaanini was named Head Coach of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798412082,
    "date": "Dec 27",
    "type": "Signing",
@@ -3127,16 +3134,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New Orleans Saints",
    "body": "D0mmy_12365 signed with the New Orleans Saints."
-  },
-  {
-   "ts": 1798355511,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · Buffalo Bills",
-   "body": "D0mmy_12365 was released by the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-27T23:44:48+00:00"
+ "updated": "2026-12-28T00:03:53+00:00"
 }
