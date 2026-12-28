@@ -771,7 +771,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 5,
    "l": 4,
    "players": [
@@ -844,6 +844,13 @@
      "role": "",
      "display": "Che",
      "discord": "݁ᛪ༙"
+    },
+    {
+     "name": "plujjnnz",
+     "user": "",
+     "role": "",
+     "display": "Jmerle",
+     "discord": "Jmerle"
     }
    ]
   },
@@ -2469,11 +2476,6 @@
    "discord": "pledgia"
   },
   {
-   "name": "plujjnnz",
-   "display": "Jmerle",
-   "discord": "Jmerle"
-  },
-  {
    "name": "Pr0tected4life",
    "display": "Pr0tected4life",
    "discord": "pro"
@@ -2795,6 +2797,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798500474,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: plujjnnz · Pittsburgh Steelers",
+   "body": "plujjnnz signed with the Pittsburgh Steelers."
+  },
   {
    "ts": 1798498872,
    "date": "Dec 28",
@@ -3207,16 +3216,9 @@
    "type": "Suspension",
    "title": "Suspension: Wifebxater",
    "body": "Wifebxater was suspended indefinitely."
-  },
-  {
-   "ts": 1798430593,
-   "date": "Dec 27",
-   "type": "Suspension",
-   "title": "Suspension: Eli6is",
-   "body": "Eli6is was suspended indefinitely."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T23:13:53+00:00"
+ "updated": "2026-12-28T23:29:54+00:00"
 }
