@@ -2170,6 +2170,11 @@
    "discord": "vggggggggggggggg"
   },
   {
+   "name": "IlluminatedBox",
+   "display": "BAND1T",
+   "discord": "toxic"
+  },
+  {
    "name": "ineed_comp5",
    "display": "ryuk",
    "discord": "r"
@@ -3144,5 +3149,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T00:49:54+00:00"
+ "updated": "2026-12-28T00:53:53+00:00"
 }
