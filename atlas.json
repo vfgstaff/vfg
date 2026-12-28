@@ -359,7 +359,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 4,
    "l": 4,
    "players": [
@@ -418,6 +418,13 @@
      "role": "",
      "display": "Reallybra8den",
      "discord": ","
+    },
+    {
+     "name": "yeetme5454",
+     "user": "",
+     "role": "",
+     "display": "Godfearing",
+     "discord": "✞"
     }
    ]
   },
@@ -2717,6 +2724,13 @@
  ],
  "news": [
   {
+   "ts": 1798427200,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: yeetme5454 · Green Bay Packers",
+   "body": "yeetme5454 signed with the Green Bay Packers."
+  },
+  {
    "ts": 1798426913,
    "date": "Dec 27",
    "type": "Final",
@@ -3128,16 +3142,9 @@
    "type": "Release",
    "title": "Release: XenLorex · Kansas City Chiefs",
    "body": "XenLorex was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: snoceany · Kansas City Chiefs",
-   "body": "snoceany was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T03:01:53+00:00"
+ "updated": "2026-12-28T03:07:53+00:00"
 }
