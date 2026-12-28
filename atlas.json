@@ -808,18 +808,18 @@
      "discord": "fakez"
     },
     {
-     "name": "tinu",
+     "name": "benmosetablet",
      "user": "",
      "role": "GM",
-     "display": "tinu",
-     "discord": "Tinu"
+     "display": "Benmose",
+     "discord": "Benmose"
     },
     {
-     "name": "armaanini",
+     "name": "tinu",
      "user": "",
      "role": "HC",
-     "display": "armaanini",
-     "discord": "armaanini"
+     "display": "tinu",
+     "discord": "Tinu"
     },
     {
      "name": "snoceany",
@@ -857,6 +857,13 @@
      "discord": "pro"
     },
     {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
      "name": "3chargez",
      "user": "",
      "role": "",
@@ -876,13 +883,6 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
     }
    ]
   },
@@ -2797,6 +2797,20 @@
  ],
  "news": [
   {
+   "ts": 1798451870,
+   "date": "Dec 28",
+   "type": "Promotion",
+   "title": "Promotion: benmosetablet · Pittsburgh Steelers",
+   "body": "benmosetablet was named General Manager of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798451843,
+   "date": "Dec 28",
+   "type": "Promotion",
+   "title": "Promotion: tinu · Pittsburgh Steelers",
+   "body": "tinu was named Head Coach of the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798451521,
    "date": "Dec 28",
    "type": "Signing",
@@ -3201,23 +3215,9 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Detroit Lions",
    "body": "Mr_noobtotw signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798395493,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Lucasthecutest1 · Detroit Lions",
-   "body": "Lucasthecutest1 signed with the Detroit Lions."
-  },
-  {
-   "ts": 1798395465,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: CrxtedSoulz · Detroit Lions",
-   "body": "CrxtedSoulz was named General Manager of the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T09:53:53+00:00"
+ "updated": "2026-12-28T09:57:54+00:00"
 }
