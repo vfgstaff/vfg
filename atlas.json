@@ -850,13 +850,6 @@
      "discord": "armaanini"
     },
     {
-     "name": "3chargez",
-     "user": "",
-     "role": "",
-     "display": "greif",
-     "discord": "grief"
-    },
-    {
      "name": "Tayyy0009",
      "user": "",
      "role": "",
@@ -876,6 +869,13 @@
      "role": "",
      "display": "Che",
      "discord": "݁ᛪ༙"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1854,14 +1854,14 @@
    "discord": "alamsurbantrees"
   },
   {
+   "name": "3chargez",
+   "display": "greif",
+   "discord": "grief"
+  },
+  {
    "name": "6eekerr",
    "display": "6eekerr",
    "discord": "6eeker"
-  },
-  {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
   },
   {
    "name": "Acanizalez2014",
@@ -2806,6 +2806,20 @@
  ],
  "news": [
   {
+   "ts": 1798491301,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Pittsburgh Steelers",
+   "body": "850hitem signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798491237,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: 3chargez · Pittsburgh Steelers",
+   "body": "3chargez was released by the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798491189,
    "date": "Dec 28",
    "type": "Demand",
@@ -3210,23 +3224,9 @@
    "type": "Signing",
    "title": "Signing: Alwaysbizzymadness41 · Green Bay Packers",
    "body": "Alwaysbizzymadness41 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798400229,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Fygo · Green Bay Packers",
-   "body": "Fygo signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798400119,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: D0mmy_12365 · Detroit Lions",
-   "body": "D0mmy_12365 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T20:53:53+00:00"
+ "updated": "2026-12-28T20:55:53+00:00"
 }
