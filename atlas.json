@@ -972,7 +972,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 0,
    "l": 0,
    "players": [
@@ -1024,6 +1024,13 @@
      "role": "",
      "display": "gunjr",
      "discord": "Systemmmm;)"
+    },
+    {
+     "name": "Qpka61",
+     "user": "",
+     "role": "",
+     "display": "meonster",
+     "discord": "⃟"
     }
    ]
   }
@@ -2492,11 +2499,6 @@
    "discord": "q3"
   },
   {
-   "name": "Qpka61",
-   "display": "meonster",
-   "discord": "⃟"
-  },
-  {
    "name": "R3L1VIN",
    "display": "Xerated",
    "discord": "mcbatman"
@@ -2803,6 +2805,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798479905,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Qpka61 · Tennessee Titans",
+   "body": "Qpka61 signed with the Tennessee Titans."
+  },
   {
    "ts": 1798478635,
    "date": "Dec 28",
@@ -3215,16 +3224,9 @@
    "type": "Signing",
    "title": "Signing: XenLorex · New England Patriots",
    "body": "XenLorex signed with the New England Patriots."
-  },
-  {
-   "ts": 1798396980,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: D0mmy_12365 · New England Patriots",
-   "body": "D0mmy_12365 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T17:25:54+00:00"
+ "updated": "2026-12-28T17:45:54+00:00"
 }
