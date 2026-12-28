@@ -2718,6 +2718,20 @@
  ],
  "news": [
   {
+   "ts": 1798430611,
+   "date": "Dec 27",
+   "type": "Suspension",
+   "title": "Suspension: Wifebxater",
+   "body": "Wifebxater was suspended indefinitely."
+  },
+  {
+   "ts": 1798430593,
+   "date": "Dec 27",
+   "type": "Suspension",
+   "title": "Suspension: Eli6is",
+   "body": "Eli6is was suspended indefinitely."
+  },
+  {
    "ts": 1798429945,
    "date": "Dec 27",
    "type": "Release",
@@ -3122,23 +3136,9 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs disbanded",
    "body": "The Kansas City Chiefs franchise was disbanded."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: eastonbrewer21 · Kansas City Chiefs",
-   "body": "eastonbrewer21 was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Zazbug59 · Kansas City Chiefs",
-   "body": "Zazbug59 was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T03:53:53+00:00"
+ "updated": "2026-12-28T04:03:53+00:00"
 }
