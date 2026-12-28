@@ -982,7 +982,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 0,
    "players": [
@@ -992,6 +992,13 @@
      "role": "FO",
      "display": "blnt",
      "discord": "blnt"
+    },
+    {
+     "name": "BepdidntTan",
+     "user": "",
+     "role": "",
+     "display": "crud",
+     "discord": "Sore"
     }
    ]
   }
@@ -1912,11 +1919,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "BepdidntTan",
-   "display": "crud",
-   "discord": "^"
-  },
-  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2754,6 +2756,13 @@
  ],
  "news": [
   {
+   "ts": 1798435234,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: BepdidntTan · Tennessee Titans",
+   "body": "BepdidntTan signed with the Tennessee Titans."
+  },
+  {
    "ts": 1798435155,
    "date": "Dec 27",
    "type": "Franchise",
@@ -3165,16 +3174,9 @@
    "type": "Release",
    "title": "Release: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798363480,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Zazbug59 · Pittsburgh Steelers",
-   "body": "Zazbug59 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T05:19:53+00:00"
+ "updated": "2026-12-28T05:21:55+00:00"
 }
