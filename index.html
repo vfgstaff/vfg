@@ -1566,9 +1566,12 @@ const EXTRA_GAMES=[
   QBs:[["ScytheReign",1,22,31,528,7,2,73,0],["Jjettas374",1,3,5,12,0,2,8,0],["NKP_26",1,0,1,0,0,0,0,0]],
   WRs:[["retired_dimes",1,9,262,4,60],["CryingPlxsma",1,4,90,0,35],["ilovegoys674",1,1,13,0,13],["godbless_mari",1,1,16,0,16],["Ryry87450",1,1,4,0,4],["Ffvbhfgvhggf3",1,1,6,0,6]],
   DEFs:[["D0mmy_12365",1,6,0,0,0,0],["CryingPlxsma",1,3,3,0,0,0],["Ryry87450",1,2,0,0,0,0],["godbless_mari",1,2,0,0,0,0],["Mewli777",1,1,0,0,0,0],["retired_dimes",1,1,3,0,0,0],["ilovegoys674",1,1,0,0,0,0],["Butteryalt5",1,1,0,0,0,0]]},
- /* Only the defense screenshot was sent. armaanini was the Steelers OL (4 sacks allowed); his plays wait on the passing screenshot. */
+ /* Only the defense screenshot was sent. Passing is from the league owner: completions, attempts and longs not given (0 for now).
+    TDs and the Vikings' 5 INT match the score and the defense tab. fakez_2x's 4 sacks are from Butteryalt5's 4; the Vikings' 2 sacks are not assigned.
+    armaanini was the Steelers OL (4 sacks allowed); his plays wait on the passing screenshot. */
  {season:5, game:145, note:"Steelers 49-26 Vikings",
-  inSheet:(pos,find)=>!!find("Jjettas374")&&((find("Butteryalt5")||[])[2]||0)>=2,
+  inSheet:(pos,find)=>pos==="QBs"?!!find("fakez_2x")&&!!find("fkapoloszon"):!!find("Jjettas374")&&((find("Butteryalt5")||[])[2]||0)>=2,
+  QBs:[["fakez_2x",1,0,0,549,7,3,0,4],["fkapoloszon",1,0,0,251,3,3,0,0],["warrstarrr",1,0,0,187,1,2,0,0]],
   DEFs:[["warrstarrr",1,10,0,0,0,0],["fkapoloszon",1,6,0,0,0,0],["tinu",1,6,0,0,0,0],["Butteryalt5",1,6,0,0,0,4],["Zazbug59",1,5,1,0,0,0],["Tayyy0009",1,5,0,0,0,0],["3chargez",1,5,1,0,0,0],["Ryryon98fps",1,4,1,0,0,0],["Jjettas374",1,4,0,0,0,0],["fakez_2x",1,4,2,0,0,0],["Astro3goat",1,3,0,0,0,2],["ayzum",1,1,1,0,0,0]]},
  /* Not on the ATLAS schedule when this was added. kai27xfox is kaix27xfox. ayzum left before the receiving screenshot: his 7 for 115 is the Falcons' passing total minus the listed receivers (long unknown).
     A Packers player who left is missing 5 catches, 179 yds, 1 TD and 1 INT. 2 Falcons INT are also unlisted. */
