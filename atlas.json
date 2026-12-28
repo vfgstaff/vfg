@@ -1705,6 +1705,15 @@
    "hs": 27
   },
   {
+   "id": 149,
+   "week": 7,
+   "date": "By Dec 30",
+   "away": "Green Bay Packers",
+   "home": "Tennessee Titans",
+   "as": "",
+   "hs": ""
+  },
+  {
    "id": 70,
    "week": 8,
    "date": "Dec 11 · 9:00 PM CT",
@@ -1773,6 +1782,15 @@
    "date": "By Dec 30",
    "away": "Tennessee Titans",
    "home": "Seattle Seahawks",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 148,
+   "week": 8,
+   "date": "By Dec 30",
+   "away": "Green Bay Packers",
+   "home": "Atlanta Falcons",
    "as": "",
    "hs": ""
   }
@@ -3203,5 +3221,5 @@
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T08:45:53+00:00"
+ "updated": "2026-12-28T08:47:53+00:00"
 }
