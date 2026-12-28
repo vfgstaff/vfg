@@ -850,13 +850,6 @@
      "discord": "Val"
     },
     {
-     "name": "Pr0tected4life",
-     "user": "",
-     "role": "",
-     "display": "Pr0tected4life",
-     "discord": "pro"
-    },
-    {
      "name": "armaanini",
      "user": "",
      "role": "",
@@ -883,6 +876,13 @@
      "role": "",
      "display": "chucky",
      "discord": "chucky"
+    },
+    {
+     "name": "Ybxkame",
+     "user": "",
+     "role": "",
+     "display": "Che",
+     "discord": "݁ᛪ༙"
     }
    ]
   },
@@ -2470,6 +2470,11 @@
    "discord": "pledgia"
   },
   {
+   "name": "Pr0tected4life",
+   "display": "Pr0tected4life",
+   "discord": "pro"
+  },
+  {
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
@@ -2755,11 +2760,6 @@
    "discord": "yulc"
   },
   {
-   "name": "Ybxkame",
-   "display": "Che",
-   "discord": "݁ᛪ༙"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2796,6 +2796,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798453572,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Ybxkame · Pittsburgh Steelers",
+   "body": "Ybxkame signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798453560,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: Pr0tected4life · Pittsburgh Steelers",
+   "body": "Pr0tected4life was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1798451870,
    "date": "Dec 28",
@@ -3201,23 +3215,9 @@
    "type": "Release",
    "title": "Release: Mewli777 · Detroit Lions",
    "body": "Mewli777 was released by the Detroit Lions."
-  },
-  {
-   "ts": 1798396053,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: RASHEED2880 · Detroit Lions",
-   "body": "RASHEED2880 was released by the Detroit Lions."
-  },
-  {
-   "ts": 1798395631,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Detroit Lions",
-   "body": "Mr_noobtotw signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T09:57:54+00:00"
+ "updated": "2026-12-28T10:27:53+00:00"
 }
