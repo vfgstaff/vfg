@@ -542,24 +542,6 @@
    ]
   },
   {
-   "name": "Kansas City Chiefs",
-   "color": "#E31837",
-   "owner": "master_workerback",
-   "user": "",
-   "roster": 1,
-   "w": 5,
-   "l": 1,
-   "players": [
-    {
-     "name": "master_workerback",
-     "user": "",
-     "role": "FO",
-     "display": "master_workerback",
-     "discord": "sealio"
-    }
-   ]
-  },
-  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "Cipiful",
@@ -2420,6 +2402,11 @@
    "discord": "Manman"
   },
   {
+   "name": "master_workerback",
+   "display": "master_workerback",
+   "discord": "sealio"
+  },
+  {
    "name": "mec43216",
    "display": "greedz",
    "discord": "ᴋɪʟʟ ᴍʏ ᴘʀɪᴅᴇ"
@@ -2821,6 +2808,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798494125,
+   "date": "Dec 28",
+   "type": "Franchise",
+   "title": "Kansas City Chiefs disbanded",
+   "body": "The Kansas City Chiefs franchise was disbanded."
+  },
   {
    "ts": 1798493991,
    "date": "Dec 28",
@@ -3233,16 +3227,9 @@
    "type": "Signing",
    "title": "Signing: BigGbossMoney543 · Green Bay Packers",
    "body": "BigGbossMoney543 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798401354,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: BigGbossMoney543 · Buffalo Bills",
-   "body": "BigGbossMoney543 demanded out of the Buffalo Bills."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:39:53+00:00"
+ "updated": "2026-12-28T21:42:09+00:00"
 }
