@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 0,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
-    },
-    {
-     "name": "Tappzzzzzzz",
-     "user": "",
-     "role": "",
-     "display": "Tappz",
-     "discord": "Tappz"
     },
     {
      "name": "flooduh",
@@ -461,7 +454,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 3,
    "players": [
@@ -534,6 +527,13 @@
      "role": "",
      "display": "ImaTakeYourStreak_AB",
      "discord": "Waymo"
+    },
+    {
+     "name": "Tappzzzzzzz",
+     "user": "",
+     "role": "",
+     "display": "Tappz",
+     "discord": "Tappz"
     }
    ]
   },
@@ -2448,7 +2448,7 @@
   {
    "name": "Qpka61",
    "display": "meonster",
-   "discord": "Captain meon"
+   "discord": "meon"
   },
   {
    "name": "R3L1VIN",
@@ -2757,6 +2757,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798438618,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Tappzzzzzzz · Jacksonville Jaguars",
+   "body": "Tappzzzzzzz signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798438590,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: Tappzzzzzzz · Atlanta Falcons",
+   "body": "Tappzzzzzzz demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1798438097,
    "date": "Dec 28",
@@ -3162,23 +3176,9 @@
    "type": "Signing",
    "title": "Signing: D0mmy_12365 · New England Patriots",
    "body": "D0mmy_12365 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798367690,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: Txulps · New England Patriots",
-   "body": "Txulps was named General Manager of the New England Patriots."
-  },
-  {
-   "ts": 1798366815,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T06:09:53+00:00"
+ "updated": "2026-12-28T06:17:53+00:00"
 }
