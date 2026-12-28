@@ -1660,7 +1660,7 @@
   {
    "id": 137,
    "week": 7,
-   "date": "By Dec 30",
+   "date": "Dec 28 · 9:00 PM CT",
    "away": "Buffalo Bills",
    "home": "Seattle Seahawks",
    "as": "",
@@ -2798,6 +2798,13 @@
  ],
  "news": [
   {
+   "ts": 1798502033,
+   "date": "Dec 28",
+   "type": "Gametime",
+   "title": "Gametime: Buffalo Bills vs Seattle Seahawks",
+   "body": "Week 7 kicks off Dec 28 · 9:00 PM CT."
+  },
+  {
    "ts": 1798500713,
    "date": "Dec 28",
    "type": "Gametime",
@@ -3209,16 +3216,9 @@
    "type": "Signing",
    "title": "Signing: Chicletera67_Lascom · Jacksonville Jaguars",
    "body": "Chicletera67_Lascom signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798430723,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Jck603 · Detroit Lions",
-   "body": "Jck603 signed with the Detroit Lions."
   }
  ],
  "stream": null,
  "api": "",
- "updated": "2026-12-28T23:51:53+00:00"
+ "updated": "2026-12-28T23:53:53+00:00"
 }
