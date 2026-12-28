@@ -796,7 +796,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 12,
+   "roster": 10,
    "w": 5,
    "l": 4,
    "players": [
@@ -808,11 +808,11 @@
      "discord": "fakez"
     },
     {
-     "name": "benmosetablet",
+     "name": "master_workerback",
      "user": "",
      "role": "GM",
-     "display": "Benmose",
-     "discord": "Benmose"
+     "display": "master_workerback",
+     "discord": "sealio"
     },
     {
      "name": "tinu",
@@ -820,13 +820,6 @@
      "role": "HC",
      "display": "tinu",
      "discord": "Tinu"
-    },
-    {
-     "name": "master_workerback",
-     "user": "",
-     "role": "AC",
-     "display": "master_workerback",
-     "discord": "sealio"
     },
     {
      "name": "snoceany",
@@ -876,13 +869,6 @@
      "role": "",
      "display": "Che",
      "discord": "݁ᛪ༙"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -1871,6 +1857,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -1979,6 +1970,11 @@
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
+  },
+  {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
   },
   {
    "name": "Bfowhatbru",
@@ -2813,6 +2809,27 @@
  ],
  "news": [
   {
+   "ts": 1798495307,
+   "date": "Dec 28",
+   "type": "Promotion",
+   "title": "Promotion: master_workerback · Pittsburgh Steelers",
+   "body": "master_workerback was named General Manager of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798495258,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: benmosetablet · Pittsburgh Steelers",
+   "body": "benmosetablet was released by the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798495257,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: 850hitem · Pittsburgh Steelers",
+   "body": "850hitem was released by the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798494912,
    "date": "Dec 28",
    "type": "Signing",
@@ -3210,30 +3227,9 @@
    "type": "Promotion",
    "title": "Promotion: armaanini · Pittsburgh Steelers",
    "body": "armaanini was named Head Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798412082,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Tayyy0009 · Pittsburgh Steelers",
-   "body": "Tayyy0009 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798409692,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Mewli777 · Green Bay Packers",
-   "body": "Mewli777 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798406873,
-   "date": "Dec 27",
-   "type": "Final",
-   "title": "Final: New England Patriots 45-38 Jacksonville Jaguars",
-   "body": "Week 6. The New England Patriots win."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:55:53+00:00"
+ "updated": "2026-12-28T22:01:53+00:00"
 }
