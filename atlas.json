@@ -359,7 +359,7 @@
    "color": "#203731",
    "owner": "bobthebuilder23633",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 4,
    "l": 4,
    "players": [
@@ -404,13 +404,6 @@
      "role": "",
      "display": "Bleuy",
      "discord": "TFBxBleuu"
-    },
-    {
-     "name": "Mewli777",
-     "user": "",
-     "role": "",
-     "display": "Duke",
-     "discord": "QX"
     },
     {
      "name": "Reallybra8den",
@@ -514,7 +507,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 6,
    "players": [
@@ -559,13 +552,6 @@
      "role": "",
      "display": "o0o",
      "discord": "person"
-    },
-    {
-     "name": "Jck603",
-     "user": "",
-     "role": "",
-     "display": "q_pYTBJCK603",
-     "discord": "Jck603"
     },
     {
      "name": "Stealabrainrot57528",
@@ -2207,6 +2193,11 @@
    "discord": "Kyr5"
   },
   {
+   "name": "Jck603",
+   "display": "q_pYTBJCK603",
+   "discord": "Jck603"
+  },
+  {
    "name": "Jjettas374",
    "display": "F4te_jjettas",
    "discord": "Cowboys jj"
@@ -2335,6 +2326,11 @@
    "name": "mec43216",
    "display": "greedz",
    "discord": "ᴋɪʟʟ ᴍʏ ᴘʀɪᴅᴇ"
+  },
+  {
+   "name": "Mewli777",
+   "display": "Duke",
+   "discord": "QX"
   },
   {
    "name": "MikeSenju7",
@@ -2723,6 +2719,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798429271,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Mewli777 · Green Bay Packers",
+   "body": "Mewli777 was released by the Green Bay Packers."
+  },
+  {
+   "ts": 1798429206,
+   "date": "Dec 27",
+   "type": "Release",
+   "title": "Release: Jck603 · Minnesota Vikings",
+   "body": "Jck603 was released by the Minnesota Vikings."
+  },
   {
    "ts": 1798427200,
    "date": "Dec 27",
@@ -3128,23 +3138,9 @@
    "type": "Release",
    "title": "Release: armaanini · Kansas City Chiefs",
    "body": "armaanini was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: FaKeZ · Kansas City Chiefs",
-   "body": "FaKeZ was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: XenLorex · Kansas City Chiefs",
-   "body": "XenLorex was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T03:37:53+00:00"
+ "updated": "2026-12-28T03:41:53+00:00"
 }
