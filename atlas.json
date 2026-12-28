@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 9,
    "w": 2,
    "l": 5,
    "players": [
@@ -249,6 +249,20 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "st#ydown cam"
+    },
+    {
+     "name": "L4anDaG0at",
+     "user": "",
+     "role": "",
+     "display": "Luanisthegoat",
+     "discord": "tall special monke"
+    },
+    {
+     "name": "Jacobsrivera2016",
+     "user": "",
+     "role": "",
+     "display": "Oh_my",
+     "discord": "Emmanuel’s big 4 eyes"
     }
    ]
   },
@@ -2166,11 +2180,6 @@
    "discord": "RealYoLightStar"
   },
   {
-   "name": "Jacobsrivera2016",
-   "display": "Oh_my",
-   "discord": "Emmanuel’s big 4 eyes"
-  },
-  {
    "name": "Jakejaleme",
    "display": "ily saturn",
    "discord": "Sarurn"
@@ -2274,11 +2283,6 @@
    "name": "Kj8273917",
    "display": "Kj8273917",
    "discord": "Kj"
-  },
-  {
-   "name": "L4anDaG0at",
-   "display": "Luanisthegoat",
-   "discord": "tall special monke"
   },
   {
    "name": "Leeland112233",
@@ -2718,6 +2722,20 @@
  ],
  "news": [
   {
+   "ts": 1798418909,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: Jacobsrivera2016 · Buffalo Bills",
+   "body": "Jacobsrivera2016 signed with the Buffalo Bills."
+  },
+  {
+   "ts": 1798418882,
+   "date": "Dec 27",
+   "type": "Signing",
+   "title": "Signing: L4anDaG0at · Buffalo Bills",
+   "body": "L4anDaG0at signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798416578,
    "date": "Dec 27",
    "type": "Signing",
@@ -3122,23 +3140,9 @@
    "type": "Release",
    "title": "Release: snoceany · Kansas City Chiefs",
    "body": "snoceany was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: tinu · Kansas City Chiefs",
-   "body": "tinu was released by the Kansas City Chiefs."
-  },
-  {
-   "ts": 1798358658,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Deadgoofys9 · Kansas City Chiefs",
-   "body": "Deadgoofys9 was released by the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T00:41:53+00:00"
+ "updated": "2026-12-28T00:49:54+00:00"
 }
