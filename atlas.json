@@ -807,7 +807,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 4,
    "players": [
@@ -845,13 +845,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "plujjnnz",
-     "user": "",
-     "role": "",
-     "display": "Jmerle",
-     "discord": "Jmerle"
     },
     {
      "name": "Zazbug59",
@@ -2507,6 +2500,11 @@
    "discord": "pledgia"
   },
   {
+   "name": "plujjnnz",
+   "display": "Jmerle",
+   "discord": "Jmerle"
+  },
+  {
    "name": "Pr0tected4life",
    "display": "Pr0tected4life",
    "discord": "pro"
@@ -2823,6 +2821,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798493991,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: plujjnnz · Pittsburgh Steelers",
+   "body": "plujjnnz was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1798491301,
    "date": "Dec 28",
@@ -3235,16 +3240,9 @@
    "type": "Demand",
    "title": "Demand: BigGbossMoney543 · Buffalo Bills",
    "body": "BigGbossMoney543 demanded out of the Buffalo Bills."
-  },
-  {
-   "ts": 1798401308,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Alwaysbizzymadness41 · Green Bay Packers",
-   "body": "Alwaysbizzymadness41 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://corner-may-version-pixel.trycloudflare.com",
- "updated": "2026-12-28T21:37:54+00:00"
+ "updated": "2026-12-28T21:39:53+00:00"
 }
