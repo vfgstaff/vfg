@@ -704,7 +704,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 1,
    "players": [
@@ -721,13 +721,6 @@
      "role": "",
      "display": "Looping",
      "discord": "Looping"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
     },
     {
      "name": "deadlywombat4",
@@ -2195,6 +2188,11 @@
    "discord": "kozy"
   },
   {
+   "name": "geek_67676767",
+   "display": "goop",
+   "discord": "veryproandyes"
+  },
+  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -2807,6 +2805,13 @@
  ],
  "news": [
   {
+   "ts": 1798510334,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: geek_67676767 · New York Giants",
+   "body": "geek_67676767 demanded out of the New York Giants."
+  },
+  {
    "ts": 1798510208,
    "date": "Dec 28",
    "type": "Demand",
@@ -3218,16 +3223,9 @@
    "type": "Signing",
    "title": "Signing: BepdidntTan · Tennessee Titans",
    "body": "BepdidntTan signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798435155,
-   "date": "Dec 27",
-   "type": "Franchise",
-   "title": "Tennessee Titans claimed",
-   "body": "blntnn is the new Franchise Owner of the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T02:11:53+00:00"
+ "updated": "2026-12-29T02:13:53+00:00"
 }
