@@ -616,7 +616,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 0,
    "players": [
@@ -696,13 +696,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
-    },
-    {
-     "name": "kennasalt26",
-     "user": "",
-     "role": "",
-     "display": "kennaaa",
-     "discord": "kennaaa"
     }
    ]
   },
@@ -2343,6 +2336,11 @@
    "discord": "romance"
   },
   {
+   "name": "kennasalt26",
+   "display": "kennaaa",
+   "discord": "kennaaa"
+  },
+  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -2805,6 +2803,13 @@
  ],
  "news": [
   {
+   "ts": 1798534069,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798530050,
    "date": "Dec 29",
    "type": "Signing",
@@ -3216,16 +3221,9 @@
    "type": "Promotion",
    "title": "Promotion: tinu · Pittsburgh Steelers",
    "body": "tinu was named Head Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798451521,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Pittsburgh Steelers",
-   "body": "benmosetablet signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T08:45:53+00:00"
+ "updated": "2026-12-29T08:47:53+00:00"
 }
