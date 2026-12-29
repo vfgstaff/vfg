@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 1,
    "players": [
@@ -175,13 +175,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "Txulps",
-     "user": "",
-     "role": "",
-     "display": "Zonexrevamp",
-     "discord": "zonexGB❤️‍🩹"
     },
     {
      "name": "benmosetablet",
@@ -2693,6 +2686,11 @@
    "discord": "mack"
   },
   {
+   "name": "Txulps",
+   "display": "Zonexrevamp",
+   "discord": "zonexGB❤️‍🩹"
+  },
+  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2799,6 +2797,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798513989,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: Txulps · Atlanta Falcons",
+   "body": "Txulps was released by the Atlanta Falcons."
+  },
   {
    "ts": 1798513913,
    "date": "Dec 28",
@@ -3211,16 +3216,9 @@
    "type": "Promotion",
    "title": "Promotion: BepdidntTan · Tennessee Titans",
    "body": "BepdidntTan was named General Manager of the Tennessee Titans."
-  },
-  {
-   "ts": 1798435234,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: BepdidntTan · Tennessee Titans",
-   "body": "BepdidntTan signed with the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:11:54+00:00"
+ "updated": "2026-12-29T03:13:53+00:00"
 }
