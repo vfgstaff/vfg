@@ -535,7 +535,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 3,
    "l": 6,
    "players": [
@@ -594,6 +594,13 @@
      "role": "",
      "display": "OnirAhker",
      "discord": "Ahker_iiiii"
+    },
+    {
+     "name": "deadlywombat4",
+     "user": "",
+     "role": "",
+     "display": "Trellypoo",
+     "discord": "Pepperlikesdick"
     }
    ]
   },
@@ -2059,11 +2066,6 @@
    "discord": "help N silence"
   },
   {
-   "name": "deadlywombat4",
-   "display": "Trellypoo",
-   "discord": "Pepperlikesdick"
-  },
-  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "952 vmercy"
@@ -2806,6 +2808,13 @@
  ],
  "news": [
   {
+   "ts": 1798585739,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: deadlywombat4 · Minnesota Vikings",
+   "body": "deadlywombat4 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798585257,
    "date": "Dec 29",
    "type": "Release",
@@ -3217,16 +3226,9 @@
    "type": "Promotion",
    "title": "Promotion: master_workerback · Pittsburgh Steelers",
    "body": "master_workerback was named General Manager of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798495258,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: benmosetablet · Pittsburgh Steelers",
-   "body": "benmosetablet was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T23:01:54+00:00"
+ "updated": "2026-12-29T23:09:53+00:00"
 }
