@@ -542,7 +542,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 3,
    "l": 6,
    "players": [
@@ -594,6 +594,13 @@
      "role": "",
      "display": "donk666",
      "discord": "Смерть"
+    },
+    {
+     "name": "daevon2000",
+     "user": "",
+     "role": "",
+     "display": "freestyle",
+     "discord": "🫯"
     }
    ]
   },
@@ -2056,11 +2063,6 @@
    "discord": "KJ “Dual Shot” Wortham"
   },
   {
-   "name": "daevon2000",
-   "display": "freestyle",
-   "discord": "🫯"
-  },
-  {
    "name": "Dafishydory",
    "display": "Milkcookies",
    "discord": "0hsamaa"
@@ -2803,6 +2805,13 @@
  ],
  "news": [
   {
+   "ts": 1798509095,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: daevon2000 · Minnesota Vikings",
+   "body": "daevon2000 signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798506473,
    "date": "Dec 28",
    "type": "Gametime",
@@ -3214,16 +3223,9 @@
    "type": "Signing",
    "title": "Signing: Garb ✞ · Green Bay Packers",
    "body": "Garb ✞ (garbantisgames) signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798434379,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: rack · Green Bay Packers",
-   "body": "rack (rackcept) signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T01:39:53+00:00"
+ "updated": "2026-12-29T01:51:54+00:00"
 }
