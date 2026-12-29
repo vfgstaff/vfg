@@ -2798,6 +2798,20 @@
  ],
  "news": [
   {
+   "ts": 1798530050,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798530016,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798529966,
    "date": "Dec 29",
    "type": "Signing",
@@ -3202,23 +3216,9 @@
    "type": "Signing",
    "title": "Signing: benmosetablet · Pittsburgh Steelers",
    "body": "benmosetablet signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798451503,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: benmosetablet · Atlanta Falcons",
-   "body": "benmosetablet demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798451154,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: Kingkrusher06 · Pittsburgh Steelers",
-   "body": "Kingkrusher06 was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T07:39:54+00:00"
+ "updated": "2026-12-29T07:41:53+00:00"
 }
