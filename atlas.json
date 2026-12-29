@@ -873,7 +873,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 3,
    "players": [
@@ -953,6 +953,13 @@
      "role": "",
      "display": "6eekerr",
      "discord": "6eeker"
+    },
+    {
+     "name": "Stealabrainrot57528",
+     "user": "",
+     "role": "",
+     "display": "CANTCATCHM3",
+     "discord": "jay2savage99"
     }
    ]
   },
@@ -2571,11 +2578,6 @@
    "discord": "Alexander5236"
   },
   {
-   "name": "Stealabrainrot57528",
-   "display": "CANTCATCHM3",
-   "discord": "jay2savage99"
-  },
-  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -2792,6 +2794,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798517138,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Stealabrainrot57528 · Seattle Seahawks",
+   "body": "Stealabrainrot57528 signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798514873,
    "date": "Dec 28",
@@ -3204,16 +3213,9 @@
    "type": "Signing",
    "title": "Signing: lmjapenese · Tennessee Titans",
    "body": "lmjapenese signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798435529,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: lmjapenese · Seattle Seahawks",
-   "body": "lmjapenese demanded out of the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:45:53+00:00"
+ "updated": "2026-12-29T04:05:54+00:00"
 }
