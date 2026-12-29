@@ -542,7 +542,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 3,
    "l": 6,
    "players": [
@@ -601,6 +601,13 @@
      "role": "",
      "display": "freestyle",
      "discord": "🫯"
+    },
+    {
+     "name": "ritz4648",
+     "user": "",
+     "role": "",
+     "display": "OnirAhker",
+     "discord": "Ahker_iiiii"
     }
    ]
   },
@@ -2503,11 +2510,6 @@
    "discord": "x_x"
   },
   {
-   "name": "ritz4648",
-   "display": "OnirAhker",
-   "discord": "Ahker_iiiii"
-  },
-  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2804,6 +2806,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798509413,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: ritz4648 · Minnesota Vikings",
+   "body": "ritz4648 signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798509095,
    "date": "Dec 28",
@@ -3216,16 +3225,9 @@
    "type": "Signing",
    "title": "Signing: EaglexStarx · Green Bay Packers",
    "body": "EaglexStarx signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798434537,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Garb ✞ · Green Bay Packers",
-   "body": "Garb ✞ (garbantisgames) signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T01:51:54+00:00"
+ "updated": "2026-12-29T01:57:53+00:00"
 }
