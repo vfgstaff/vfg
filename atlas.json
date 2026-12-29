@@ -625,7 +625,7 @@
      "user": "",
      "role": "",
      "display": "warstar",
-     "discord": "Warstar"
+     "discord": "warstar"
     },
     {
      "name": "DrD5p000",
@@ -2363,7 +2363,7 @@
   {
    "name": "LethalHasJoined",
    "display": "amr",
-   "discord": "wvnld"
+   "discord": "amari"
   },
   {
    "name": "LettuceDealer13",
@@ -3225,5 +3225,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T00:55:54+00:00"
+ "updated": "2026-12-29T00:57:53+00:00"
 }
