@@ -711,7 +711,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 6,
    "l": 1,
    "players": [
@@ -741,7 +741,7 @@
      "user": "",
      "role": "",
      "display": "Miles",
-     "discord": "Ron stoofs"
+     "discord": "Miles"
     },
     {
      "name": "Binarytoucher",
@@ -777,6 +777,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -3220,5 +3227,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T07:41:53+00:00"
+ "updated": "2026-12-29T08:11:54+00:00"
 }
