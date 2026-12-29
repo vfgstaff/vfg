@@ -704,7 +704,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 6,
    "l": 1,
    "players": [
@@ -770,13 +770,6 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
-    },
-    {
-     "name": "rxhlurx",
-     "user": "",
-     "role": "",
-     "display": "wisn",
-     "discord": "rahbizzy"
     }
    ]
   },
@@ -3225,5 +3218,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T17:17:17+00:00"
+ "updated": "2026-12-29T17:29:53+00:00"
 }
