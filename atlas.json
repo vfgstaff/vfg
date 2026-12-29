@@ -9,7 +9,7 @@
    "user": "",
    "roster": 12,
    "w": 5,
-   "l": 2,
+   "l": 3,
    "players": [
     {
      "name": "xcalliussss",
@@ -455,7 +455,7 @@
    "owner": "Thizzboy9",
    "user": "",
    "roster": 11,
-   "w": 3,
+   "w": 4,
    "l": 3,
    "players": [
     {
@@ -1681,8 +1681,8 @@
    "date": "Dec 28 · 9:30 PM CT",
    "away": "Arizona Cardinals",
    "home": "Jacksonville Jaguars",
-   "as": "",
-   "hs": ""
+   "as": 41,
+   "hs": 59
   },
   {
    "id": 140,
@@ -2793,6 +2793,13 @@
  ],
  "news": [
   {
+   "ts": 1798520753,
+   "date": "Dec 28",
+   "type": "Final",
+   "title": "Final: Arizona Cardinals 41-59 Jacksonville Jaguars",
+   "body": "Week 7. The Jacksonville Jaguars win."
+  },
+  {
    "ts": 1798520629,
    "date": "Dec 28",
    "type": "Demand",
@@ -2917,13 +2924,6 @@
    "type": "Demand",
    "title": "Demand: Stealabrainrot57528 · Minnesota Vikings",
    "body": "Stealabrainrot57528 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798500713,
-   "date": "Dec 28",
-   "type": "Gametime",
-   "title": "Gametime: Arizona Cardinals vs Jacksonville Jaguars",
-   "body": "Week 7 kicks off Dec 28 · 9:30 PM CT."
   },
   {
    "ts": 1798500474,
@@ -3215,5 +3215,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T05:03:53+00:00"
+ "updated": "2026-12-29T05:05:53+00:00"
 }
