@@ -697,7 +697,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 6,
    "l": 1,
    "players": [
@@ -721,13 +721,6 @@
      "role": "",
      "display": "Glo DK",
      "discord": "DK"
-    },
-    {
-     "name": "Astro3goat",
-     "user": "",
-     "role": "",
-     "display": "Miles",
-     "discord": "Miles"
     },
     {
      "name": "Binarytoucher",
@@ -1914,6 +1907,11 @@
    "discord": "𝒮𝒾𝓃"
   },
   {
+   "name": "Astro3goat",
+   "display": "Miles",
+   "discord": "Miles"
+  },
+  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "heart broken"
@@ -2449,11 +2447,6 @@
    "discord": "Halioux"
   },
   {
-   "name": "nicelikebryce",
-   "display": "nicelikebryce",
-   "discord": "THE STORY OF THE STORY"
-  },
-  {
    "name": "NKP_26",
    "display": "Plain_kree",
    "discord": "Kree"
@@ -2810,6 +2803,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798582787,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Astro3goat · New York Giants",
+   "body": "Astro3goat was released by the New York Giants."
+  },
   {
    "ts": 1798580588,
    "date": "Dec 29",
@@ -3222,16 +3222,9 @@
    "type": "Promotion",
    "title": "Promotion: master_workerback · Pittsburgh Steelers",
    "body": "master_workerback was named Assistant Coach of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798494166,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: master_workerback · Pittsburgh Steelers",
-   "body": "master_workerback signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T22:15:53+00:00"
+ "updated": "2026-12-29T22:19:55+00:00"
 }
