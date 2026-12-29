@@ -704,7 +704,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 6,
    "l": 1,
    "players": [
@@ -770,6 +770,13 @@
      "role": "",
      "display": "wasef",
      "discord": "wasef"
+    },
+    {
+     "name": "rxhlurx",
+     "user": "",
+     "role": "",
+     "display": "wisn",
+     "discord": "rahbizzy"
     }
    ]
   },
@@ -2714,6 +2721,11 @@
    "discord": "Yama"
   },
   {
+   "name": "VFGSUPERBOWL",
+   "display": "IHEARTJAPAN",
+   "discord": "s"
+  },
+  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2795,6 +2807,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798566674,
+   "date": "Dec 29",
+   "type": "Demand",
+   "title": "Demand: VFGSUPERBOWL · New York Giants",
+   "body": "VFGSUPERBOWL demanded out of the New York Giants."
+  },
   {
    "ts": 1798534069,
    "date": "Dec 29",
@@ -3207,16 +3226,9 @@
    "type": "Promotion",
    "title": "Promotion: benmosetablet · Pittsburgh Steelers",
    "body": "benmosetablet was named General Manager of the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798451843,
-   "date": "Dec 28",
-   "type": "Promotion",
-   "title": "Promotion: tinu · Pittsburgh Steelers",
-   "body": "tinu was named Head Coach of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T17:29:53+00:00"
+ "updated": "2026-12-29T17:51:53+00:00"
 }
