@@ -873,7 +873,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 3,
    "players": [
@@ -925,13 +925,6 @@
      "role": "",
      "display": "Thecoolpigeon_II",
      "discord": "drift"
-    },
-    {
-     "name": "bombird18",
-     "user": "",
-     "role": "",
-     "display": "bombird18",
-     "discord": "bombird18"
     },
     {
      "name": "Travishunter_15",
@@ -3222,5 +3215,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:35:53+00:00"
+ "updated": "2026-12-29T03:45:53+00:00"
 }
