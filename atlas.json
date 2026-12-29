@@ -704,7 +704,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 1,
    "players": [
@@ -777,6 +777,13 @@
      "role": "",
      "display": "rahbizzy",
      "discord": "Clic"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2726,11 +2733,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2797,6 +2799,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798514435,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: wasoofs · New York Giants",
+   "body": "wasoofs signed with the New York Giants."
+  },
   {
    "ts": 1798514277,
    "date": "Dec 28",
@@ -3209,16 +3218,9 @@
    "type": "Demand",
    "title": "Demand: lmjapenese · Seattle Seahawks",
    "body": "lmjapenese demanded out of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798435490,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Tripgeekkee · Tennessee Titans",
-   "body": "Tripgeekkee signed with the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:19:53+00:00"
+ "updated": "2026-12-29T03:21:53+00:00"
 }
