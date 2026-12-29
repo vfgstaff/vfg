@@ -264,7 +264,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 6,
    "players": [
@@ -337,13 +337,6 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "Golden"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
     },
     {
      "name": "Jck603",
@@ -2286,6 +2279,11 @@
    "discord": "Joenuts"
   },
   {
+   "name": "joeycolkid27",
+   "display": "Itzjay",
+   "discord": "Ryan   Coleman - Williams"
+  },
+  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2808,6 +2806,13 @@
  ],
  "news": [
   {
+   "ts": 1798577194,
+   "date": "Dec 29",
+   "type": "Demand",
+   "title": "Demand: joeycolkid27 · Detroit Lions",
+   "body": "joeycolkid27 demanded out of the Detroit Lions."
+  },
+  {
    "ts": 1798572866,
    "date": "Dec 29",
    "type": "Suspension",
@@ -3219,16 +3224,9 @@
    "type": "Signing",
    "title": "Signing: Ybxkame · Pittsburgh Steelers",
    "body": "Ybxkame signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798453560,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: Pr0tected4life · Pittsburgh Steelers",
-   "body": "Pr0tected4life was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T20:43:53+00:00"
+ "updated": "2026-12-29T20:47:53+00:00"
 }
