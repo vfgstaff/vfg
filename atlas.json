@@ -616,7 +616,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 7,
    "l": 0,
    "players": [
@@ -689,6 +689,13 @@
      "role": "",
      "display": "snaples",
      "discord": "vajy"
+    },
+    {
+     "name": "Txulps",
+     "user": "",
+     "role": "",
+     "display": "Zonexrevamp",
+     "discord": "zonexGB❤️‍🩹"
     }
    ]
   },
@@ -2679,11 +2686,6 @@
    "discord": "mack"
   },
   {
-   "name": "Txulps",
-   "display": "Zonexrevamp",
-   "discord": "zonexGB❤️‍🩹"
-  },
-  {
    "name": "ty453521",
    "display": "gtr_x2Jay",
    "discord": "X2Jay"
@@ -2795,6 +2797,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798514277,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Txulps · New England Patriots",
+   "body": "Txulps signed with the New England Patriots."
+  },
   {
    "ts": 1798514059,
    "date": "Dec 28",
@@ -3207,16 +3216,9 @@
    "type": "Signing",
    "title": "Signing: Tripgeekkee · Tennessee Titans",
    "body": "Tripgeekkee signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798435417,
-   "date": "Dec 27",
-   "type": "Demand",
-   "title": "Demand: Tripgeekkee · Seattle Seahawks",
-   "body": "Tripgeekkee demanded out of the Seattle Seahawks."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:15:53+00:00"
+ "updated": "2026-12-29T03:19:53+00:00"
 }
