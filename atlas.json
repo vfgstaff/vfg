@@ -192,7 +192,7 @@
    "user": "",
    "roster": 9,
    "w": 2,
-   "l": 5,
+   "l": 6,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -873,8 +873,8 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 12,
-   "w": 3,
+   "roster": 11,
+   "w": 4,
    "l": 3,
    "players": [
     {
@@ -946,13 +946,6 @@
      "role": "",
      "display": "BimFitz",
      "discord": "Freebim"
-    },
-    {
-     "name": "6eekerr",
-     "user": "",
-     "role": "",
-     "display": "6eekerr",
-     "discord": "6eeker"
     },
     {
      "name": "Stealabrainrot57528",
@@ -1670,8 +1663,8 @@
    "date": "Dec 28 · 9:00 PM CT",
    "away": "Buffalo Bills",
    "home": "Seattle Seahawks",
-   "as": "",
-   "hs": ""
+   "as": 24,
+   "hs": 66
   },
   {
    "id": 138,
@@ -1846,6 +1839,11 @@
    "name": "3chargez",
    "display": "greif",
    "discord": "grief"
+  },
+  {
+   "name": "6eekerr",
+   "display": "6eekerr",
+   "discord": "6eeker"
   },
   {
    "name": "Acanizalez2014",
@@ -2795,6 +2793,20 @@
  ],
  "news": [
   {
+   "ts": 1798518233,
+   "date": "Dec 28",
+   "type": "Final",
+   "title": "Final: Buffalo Bills 24-66 Seattle Seahawks",
+   "body": "Week 7. The Seattle Seahawks win."
+  },
+  {
+   "ts": 1798518207,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: 6eekerr · Seattle Seahawks",
+   "body": "6eekerr was released by the Seattle Seahawks."
+  },
+  {
    "ts": 1798517633,
    "date": "Dec 28",
    "type": "Final",
@@ -2891,13 +2903,6 @@
    "type": "Demand",
    "title": "Demand: Stealabrainrot57528 · Minnesota Vikings",
    "body": "Stealabrainrot57528 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798502033,
-   "date": "Dec 28",
-   "type": "Gametime",
-   "title": "Gametime: Buffalo Bills vs Seattle Seahawks",
-   "body": "Week 7 kicks off Dec 28 · 9:00 PM CT."
   },
   {
    "ts": 1798500713,
@@ -3206,16 +3211,9 @@
    "type": "Signing",
    "title": "Signing: ineed_comp5 · Tennessee Titans",
    "body": "ineed_comp5 signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798435583,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: lmjapenese · Tennessee Titans",
-   "body": "lmjapenese signed with the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T04:13:55+00:00"
+ "updated": "2026-12-29T04:23:54+00:00"
 }
