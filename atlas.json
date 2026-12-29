@@ -1676,7 +1676,7 @@
   {
    "id": 138,
    "week": 7,
-   "date": "By Dec 30",
+   "date": "Dec 28 · 8:00 PM CT",
    "away": "New York Giants",
    "home": "Atlanta Falcons",
    "as": "",
@@ -2805,6 +2805,13 @@
  ],
  "news": [
   {
+   "ts": 1798503833,
+   "date": "Dec 28",
+   "type": "Gametime",
+   "title": "Gametime: New York Giants vs Atlanta Falcons",
+   "body": "Week 7 kicks off Dec 28 · 8:00 PM CT."
+  },
+  {
    "ts": 1798502033,
    "date": "Dec 28",
    "type": "Gametime",
@@ -3216,16 +3223,9 @@
    "type": "Release",
    "title": "Release: Jahstaywithit2 · Minnesota Vikings",
    "body": "Jahstaywithit2 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798432263,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Chicletera67_Lascom · Jacksonville Jaguars",
-   "body": "Chicletera67_Lascom signed with the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T00:17:53+00:00"
+ "updated": "2026-12-29T00:23:53+00:00"
 }
