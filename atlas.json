@@ -2808,6 +2808,13 @@
  ],
  "news": [
   {
+   "ts": 1798572866,
+   "date": "Dec 29",
+   "type": "Suspension",
+   "title": "Suspension: VFGSUPERBOWL",
+   "body": "VFGSUPERBOWL was suspended indefinitely."
+  },
+  {
    "ts": 1798566674,
    "date": "Dec 29",
    "type": "Demand",
@@ -3219,16 +3226,9 @@
    "type": "Release",
    "title": "Release: Pr0tected4life · Pittsburgh Steelers",
    "body": "Pr0tected4life was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798451870,
-   "date": "Dec 28",
-   "type": "Promotion",
-   "title": "Promotion: benmosetablet · Pittsburgh Steelers",
-   "body": "benmosetablet was named General Manager of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T19:09:53+00:00"
+ "updated": "2026-12-29T19:35:53+00:00"
 }
