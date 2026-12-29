@@ -609,7 +609,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 0,
    "players": [
@@ -689,6 +689,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -2279,11 +2286,6 @@
    "discord": "Joenuts"
   },
   {
-   "name": "joeycolkid27",
-   "display": "Itzjay",
-   "discord": "Ryan   Coleman - Williams"
-  },
-  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2352,6 +2354,11 @@
    "name": "Kj8273917",
    "display": "Kj8273917",
    "discord": "Kj"
+  },
+  {
+   "name": "lazyweeluis23",
+   "display": "Despair",
+   "discord": "despair"
   },
   {
    "name": "leah2turnt",
@@ -2552,11 +2559,6 @@
    "name": "shroioa",
    "display": "shroioa",
    "discord": "ida."
-  },
-  {
-   "name": "Silas",
-   "display": "Silas",
-   "discord": "despair"
   },
   {
    "name": "silentvetements",
@@ -2805,6 +2807,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798577740,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 signed with the New England Patriots."
+  },
   {
    "ts": 1798577630,
    "date": "Dec 29",
@@ -3217,16 +3226,9 @@
    "type": "Signing",
    "title": "Signing: 850hitem · Pittsburgh Steelers",
    "body": "850hitem signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798491237,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: 3chargez · Pittsburgh Steelers",
-   "body": "3chargez was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T20:53:54+00:00"
+ "updated": "2026-12-29T20:55:53+00:00"
 }
