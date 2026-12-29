@@ -616,7 +616,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 0,
    "players": [
@@ -696,6 +696,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB❤️‍🩹"
+    },
+    {
+     "name": "kennasalt26",
+     "user": "",
+     "role": "",
+     "display": "kennaaa",
+     "discord": "kennaaa"
     }
    ]
   },
@@ -2329,11 +2336,6 @@
    "discord": "romance"
   },
   {
-   "name": "kennasalt26",
-   "display": "kennaaa",
-   "discord": "kennaaa"
-  },
-  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -2796,6 +2798,13 @@
  ],
  "news": [
   {
+   "ts": 1798529789,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
    "ts": 1798529631,
    "date": "Dec 29",
    "type": "Release",
@@ -3207,16 +3216,9 @@
    "type": "Release",
    "title": "Release: vevoyn · Pittsburgh Steelers",
    "body": "vevoyn was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798443121,
-   "date": "Dec 28",
-   "type": "Franchise",
-   "title": "Carolina Panthers claimed",
-   "body": "XxKexnBmx is the new Franchise Owner of the Carolina Panthers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T07:33:53+00:00"
+ "updated": "2026-12-29T07:37:53+00:00"
 }
