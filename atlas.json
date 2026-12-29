@@ -104,7 +104,7 @@
    "user": "",
    "roster": 12,
    "w": 6,
-   "l": 0,
+   "l": 1,
    "players": [
     {
      "name": "zupmuk",
@@ -705,7 +705,7 @@
    "owner": "veMir",
    "user": "",
    "roster": 10,
-   "w": 5,
+   "w": 6,
    "l": 1,
    "players": [
     {
@@ -1679,8 +1679,8 @@
    "date": "Dec 28 · 8:00 PM CT",
    "away": "New York Giants",
    "home": "Atlanta Falcons",
-   "as": "",
-   "hs": ""
+   "as": 52,
+   "hs": 24
   },
   {
    "id": 139,
@@ -2800,6 +2800,13 @@
  ],
  "news": [
   {
+   "ts": 1798513913,
+   "date": "Dec 28",
+   "type": "Final",
+   "title": "Final: New York Giants 52-24 Atlanta Falcons",
+   "body": "Week 7. The New York Giants win."
+  },
+  {
    "ts": 1798510334,
    "date": "Dec 28",
    "type": "Demand",
@@ -2847,13 +2854,6 @@
    "type": "Demand",
    "title": "Demand: Stealabrainrot57528 · Minnesota Vikings",
    "body": "Stealabrainrot57528 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798503833,
-   "date": "Dec 28",
-   "type": "Gametime",
-   "title": "Gametime: New York Giants vs Atlanta Falcons",
-   "body": "Week 7 kicks off Dec 28 · 8:00 PM CT."
   },
   {
    "ts": 1798502033,
@@ -3222,5 +3222,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T02:45:53+00:00"
+ "updated": "2026-12-29T03:11:54+00:00"
 }
