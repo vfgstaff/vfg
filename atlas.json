@@ -2808,6 +2808,20 @@
  ],
  "news": [
   {
+   "ts": 1798577807,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798577771,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 was released by the New England Patriots."
+  },
+  {
    "ts": 1798577740,
    "date": "Dec 29",
    "type": "Signing",
@@ -3212,23 +3226,9 @@
    "type": "Franchise",
    "title": "Kansas City Chiefs disbanded",
    "body": "The Kansas City Chiefs franchise was disbanded."
-  },
-  {
-   "ts": 1798493991,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: plujjnnz · Pittsburgh Steelers",
-   "body": "plujjnnz was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798491301,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Pittsburgh Steelers",
-   "body": "850hitem signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T20:55:53+00:00"
+ "updated": "2026-12-29T20:57:53+00:00"
 }
