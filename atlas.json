@@ -704,7 +704,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 1,
    "players": [
@@ -720,13 +720,6 @@
      "user": "",
      "role": "",
      "display": "Looping",
-     "discord": "Looping"
-    },
-    {
-     "name": "deadlywombat4",
-     "user": "",
-     "role": "",
-     "display": "Trellypoo",
      "discord": "Looping"
     },
     {
@@ -2073,6 +2066,11 @@
    "discord": "help N silence"
   },
   {
+   "name": "deadlywombat4",
+   "display": "Trellypoo",
+   "discord": "Looping"
+  },
+  {
    "name": "Desiredbottega",
    "display": "cjj",
    "discord": "952 vmercy"
@@ -2795,6 +2793,13 @@
  ],
  "news": [
   {
+   "ts": 1798520629,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: deadlywombat4 · New York Giants",
+   "body": "deadlywombat4 demanded out of the New York Giants."
+  },
+  {
    "ts": 1798520470,
    "date": "Dec 28",
    "type": "Signing",
@@ -3206,16 +3211,9 @@
    "type": "Signing",
    "title": "Signing: Mochi_isback1 · Tennessee Titans",
    "body": "Mochi_isback1 signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798438034,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: Mochi_isback1 · Jacksonville Jaguars",
-   "body": "Mochi_isback1 demanded out of the Jacksonville Jaguars."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T05:01:53+00:00"
+ "updated": "2026-12-29T05:03:53+00:00"
 }
