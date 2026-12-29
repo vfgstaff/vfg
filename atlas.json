@@ -1651,7 +1651,7 @@
   {
    "id": 136,
    "week": 7,
-   "date": "By Dec 30",
+   "date": "Dec 28 · 9:00 PM CT",
    "away": "Pittsburgh Steelers",
    "home": "Detroit Lions",
    "as": "",
@@ -2803,6 +2803,13 @@
  ],
  "news": [
   {
+   "ts": 1798506473,
+   "date": "Dec 28",
+   "type": "Gametime",
+   "title": "Gametime: Pittsburgh Steelers vs Detroit Lions",
+   "body": "Week 7 kicks off Dec 28 · 9:00 PM CT."
+  },
+  {
    "ts": 1798505673,
    "date": "Dec 28",
    "type": "Demand",
@@ -3214,16 +3221,9 @@
    "type": "Signing",
    "title": "Signing: rack · Green Bay Packers",
    "body": "rack (rackcept) signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798433925,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: d3mialt13 · Minnesota Vikings",
-   "body": "d3mialt13 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T00:57:53+00:00"
+ "updated": "2026-12-29T01:07:53+00:00"
 }
