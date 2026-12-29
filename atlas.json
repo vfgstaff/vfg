@@ -697,7 +697,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 10,
+   "roster": 9,
    "w": 6,
    "l": 1,
    "players": [
@@ -749,13 +749,6 @@
      "role": "",
      "display": "Bestwill",
      "discord": "vBestwill"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "rxhlurx",
@@ -2741,6 +2734,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2807,6 +2805,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798585257,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: wasoofs · New York Giants",
+   "body": "wasoofs was released by the New York Giants."
+  },
   {
    "ts": 1798585162,
    "date": "Dec 29",
@@ -3219,16 +3224,9 @@
    "type": "Release",
    "title": "Release: benmosetablet · Pittsburgh Steelers",
    "body": "benmosetablet was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798495257,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: 850hitem · Pittsburgh Steelers",
-   "body": "850hitem was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T22:59:53+00:00"
+ "updated": "2026-12-29T23:01:54+00:00"
 }
