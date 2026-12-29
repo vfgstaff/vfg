@@ -1058,7 +1058,7 @@ const VFG = {
   forfeits: [               // free wins this season: {id: game number, winner: "Team Name"}
   ],
   results: [                // finals ATLAS can't record because the matchup changed. id = the scheduled game it replaces. Skipped if ATLAS ever has the same final.
-    {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34},
+    {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34, lossCounted:true},   // ATLAS added this loss to the Falcons itself on Dec 28; the Steelers' win is still only here
     {season:5, id:"W5", week:5, date:"Dec 26", away:"Seattle Seahawks", home:"Kansas City Chiefs", as:24, hs:35},   // not on the ATLAS schedule; week 5 is the Chiefs' only open week
   ],
   heirs: {"Kansas City Chiefs":"Pittsburgh Steelers"},   // a team that became another: hand-entered results count for the new team, old scores keep the old name
@@ -1463,7 +1463,7 @@ const drawCmp=()=>{
 ["#c1","#c2"].forEach(id=>$(id).addEventListener("input",drawCmp));
 
 /* live data from Google Sheets */
-const ALIAS={bibiyahu:"nutmilk bibiyahu bibiyahu271thousand",Diztancedd:"diztancedd diztanced distanced nova",sonsonsonsonsz:"sonsonson sonsosnonsonsons sonsonsonsonsz",wasef:"wasef wasefs wasoofs cyberlazi tailiced 5a1vs fylnnlee flynn",fakez:"fakez fakez_2x d4m3dd",Facts:"facts truefxct trxefacts",twentyfournights:"alam ali zupmuk zupmunk panshore itsramaiz twentyfournights twenty twentyfourdreams",Miles:"miles astro1goat astro3goat",kindfaze:"mega megaballz kindfaze",Thizzboy:"thissboy thissboy9 thissboy9alt thizz thizzboy thizzboy9alt itzthizzman thizzyboi",Warstar:"warstar ayywarstar warrstarrr prevested",Apolo:"apolo zerofearzzz7 fkapoloszon",Tappz:"tapps tappz tappzs tapzzz",Naugy:"naugy/mrz nuagy mrz1221 naugy",warywase:"wary warywase424 warywase896 warywase",Jaymerle:"jaymerle subto_jaymerle",jeaty:"jeaty fyjeaty",kenneth:"kenneth kennethyoidel kennethyondial",Kame:"kame ybkame ybxkame",Benmose:"ben benmoose benmooseblocker benmose benmosetablet benmose7",Ryryon98fps:"ryryon98fps ryyon98fps",Tay:"tay tayy tayyy0009 tayyyy tayisecreltkoda tayisscretlykoda",Zazbug:"zazbug zazbug59",ToxicJuice:"toxicjucie toxicjuice toxicjuice576",Sealio:"sealio sealiomuncher",RobloxianSigmaSavesU:"robloxiansig robloxiansigmasavesu",Red123true:"red red123true",swagboyatms7:"swag swagboyatms7",william720:"william william720",sticky:"sticky stickyrobertbanks",desty:"desty flisverygood/desty flisverygood",DrD5P000:"drd5p000 drd5p0000",AKi5a_sad:"aki5_sad aki5a_sad",esdee:"alteriormotive/esdee alteriormotivve/esdee",Xcalliuss:"xcallius xcalliuss",V90i2:"v90i2 v9012",vzsonder:"vzsonder vzsonderr",Trollage:"trollage trollageboy",lock:"lock loc_kk",MrColor:"mrcolor mrcolor33 color",Koda:"koda kodaderp21",trelly:"trelly phantomtrelly",NF_GRIM7:"nf_grim7 nfgrim",NicholasIsBack:"nicholas_isback nicholasisback",wife:"wife wifebeater wifebxater"};
+const ALIAS={bibiyahu:"nutmilk bibiyahu bibiyahu271thousand",Diztancedd:"diztancedd diztanced distanced nova",sonsonsonsonsz:"sonsonson sonsosnonsonsons sonsonsonsonsz",wasef:"wasef wasefs wasoofs cyberlazi tailiced 5a1vs fylnnlee flynn",fakez:"fakez fakez_2x d4m3dd",Facts:"facts truefxct trxefacts",twentyfournights:"alam ali zupmuk zupmunk panshore itsramaiz twentyfournights twenty twentyfourdreams",Miles:"miles astro1goat astro3goat",kindfaze:"mega megaballz kindfaze",Thizzboy:"thissboy thissboy9 thissboy9alt thizz thizzboy thizzboy9alt itzthizzman thizzyboi",Warstar:"warstar ayywarstar warrstarrr prevested",Apolo:"apolo zerofearzzz7 fkapoloszon apoloololol7",Tappz:"tapps tappz tappzs tapzzz",Naugy:"naugy/mrz nuagy mrz1221 naugy",warywase:"wary warywase424 warywase896 warywase",Jaymerle:"jaymerle subto_jaymerle",jeaty:"jeaty fyjeaty",kenneth:"kenneth kennethyoidel kennethyondial",Kame:"kame ybkame ybxkame",Benmose:"ben benmoose benmooseblocker benmose benmosetablet benmose7",Ryryon98fps:"ryryon98fps ryyon98fps",Tay:"tay tayy tayyy0009 tayyyy tayisecreltkoda tayisscretlykoda",Zazbug:"zazbug zazbug59",ToxicJuice:"toxicjucie toxicjuice toxicjuice576",Sealio:"sealio sealiomuncher",RobloxianSigmaSavesU:"robloxiansig robloxiansigmasavesu",Red123true:"red red123true",swagboyatms7:"swag swagboyatms7",william720:"william william720",sticky:"sticky stickyrobertbanks",desty:"desty flisverygood/desty flisverygood",DrD5P000:"drd5p000 drd5p0000",AKi5a_sad:"aki5_sad aki5a_sad",esdee:"alteriormotive/esdee alteriormotivve/esdee",Xcalliuss:"xcallius xcalliuss",V90i2:"v90i2 v9012",vzsonder:"vzsonder vzsonderr",Trollage:"trollage trollageboy",lock:"lock loc_kk",MrColor:"mrcolor mrcolor33 color",Koda:"koda kodaderp21",trelly:"trelly phantomtrelly",NF_GRIM7:"nf_grim7 nfgrim",NicholasIsBack:"nicholas_isback nicholasisback",wife:"wife wifebeater wifebxater"};
 const AL={};for(const [c,l] of Object.entries(ALIAS)) for(const n of l.split(" ")) AL[n]=c;
 /* sheet names with spaces that belong to a known player */
 AL["dr (sonsonsonsonsonsz)"]="sonsonsonsonsz";
@@ -1595,6 +1595,36 @@ const EXTRA_GAMES=[
   TEs:[["tinu",1,7,72,2,20],["king2exclus1ve",1,3,75,0,40]],
   OLs:[["armaanini",1,1,44,44]],
   DEFs:[["tinu",1,12,3,0,0,0],["D4_D4NNY",1,8,0,0,0,0],["24ch0sen",1,5,1,0,0,0],["master_workerback",1,5,0,0,0,0],["vBestwill",1,5,1,0,0,0],["Lovetheuseryt2",1,4,0,0,0,1],["ToxicJuice576",1,4,0,0,0,0],["Acetocool671",1,3,2,0,0,0],["Kam100atitagain",1,3,0,0,0,0],["retired_dimes",1,2,0,0,0,0],["Zazbug59",1,1,0,0,0,0],["darigwishin",1,1,1,0,0,0],["bombird18",1,1,0,0,0,0],["armaanini",1,0,0,0,0,3]]},
+ /* Dec 28 games. The stat sheet is disconnected, so these are always added; remove them if a sheet that already has them is connected again.
+    OL plays = the team's throws. TEs and OLs named by the league owner or as in earlier games. */
+ /* Lions' QB, TE truyz (gritsnomnom) and OL Joshallen02 (Ffvbhfgvhggf3) left before the screenshots: no lines yet. Defense shows the Lions threw 11 INT and took 4 sacks. */
+ {season:5, game:136, note:"Steelers 66-48 Lions", inSheet:()=>false,
+  QBs:[["master_workerback",1,37,52,600,9,2,59,1],["Zazbug59",1,0,1,0,0,0,0,0]],
+  WRs:[["Lolprinceandking",1,10,193,3,39],["fakez_2x",1,8,149,4,33],["Ybxkame",1,8,95,2,21],["darigwishin",1,5,75,2,22],["Zazbug59",1,3,59,0,35],["godbless_mari",1,2,17,0,13],["Mrcolor33",1,2,105,0,59]],
+  TEs:[["tinu",1,11,117,1,16]],
+  OLs:[["armaanini",1,1,53,53]],
+  DEFs:[["master_workerback",1,13,2,0,0,0],["Lolprinceandking",1,10,0,0,0,0],["fakez_2x",1,6,4,0,0,0],["godbless_mari",1,5,0,0,0,0],["darigwishin",1,5,1,0,0,0],["tinu",1,4,2,0,0,0],["Mrcolor33",1,2,0,0,0,0],["Zazbug59",1,1,2,0,0,0],["Ybxkame",1,1,0,0,0,2],["Jck603",1,1,0,0,0,0],["armaanini",1,0,0,0,0,2]],
+  Kickers:[["Ybxkame",1,0,2,0],["master_workerback",1,0,1,0]]},
+ /* Receiving and kicking were not sent. The Bills' main QB left. */
+ {season:5, game:137, note:"Seahawks 66-24 Bills", inSheet:()=>false,
+  QBs:[["D4_D4NNY",1,36,49,680,8,2,60,0],["Astro3goat",1,0,1,0,0,0,0,0],["Acetocool671",1,0,1,0,0,0,0,0],["angxlluvi",1,0,1,0,0,0,0,0],["JWiLLthegamer",1,1,10,7,0,2,7,1]],
+  DEFs:[["urcasualplayer0",1,10,0,0,0,0],["Reallybra8den",1,6,0,0,0,0],["JWiLLthegamer",1,6,1,0,0,0],["king2exclus1ve",1,3,0,0,0,0],["D4_D4NNY",1,3,0,0,0,0],["L4anDaG0at",1,3,0,0,0,0],["ayzum",1,3,0,0,0,0],["Acetocool671",1,2,2,0,0,0],["Astro3goat",1,2,0,0,0,0],["Lovetheuseryt2",1,1,1,0,0,0],["Binarytoucher",1,1,0,0,0,0],["Stealabrainrot57528",1,1,0,0,0,0]]},
+ /* A Cardinals receiver below the cut-off is missing 2 catches, 24 yds. Jaguars OL not known. */
+ {season:5, game:139, note:"Jaguars 59-41 Cardinals", inSheet:()=>false,
+  QBs:[["roblox_user_3009664700",1,39,54,711,9,3,58,0],["xcaliusss",1,32,53,605,6,5,49,0],["realaimbxtter",1,0,1,0,0,0,0,0]],
+  WRs:[["Wifebxater",1,10,226,3,58],["fwly",1,10,190,2,28],["qlickked",1,9,127,2,29],["BibiYahu271thousand",1,8,182,3,53],["kennethyodiel",1,5,102,2,29],["Lolprinceandking",1,4,132,0,49],["Chicletera67_Lascom",1,3,9,0,5],["Shinybacon07907",1,2,31,1,24],["yoboicurry1",1,1,40,1,40]],
+  TEs:[["realaimbxtter",1,10,117,1,36],["tinu",1,7,136,0,35]],
+  OLs:[["Mrcolor33",1,0,54,54]],
+  DEFs:[["fwly",1,10,0,0,0,0],["Mrcolor33",1,7,0,0,0,0],["qlickked",1,6,2,0,0,0],["Tappzzzzzzz",1,6,1,0,0,0],["kennethyodiel",1,6,0,0,0,0],["BibiYahu271thousand",1,5,0,0,0,0],["tinu",1,5,0,0,0,0],["xcaliusss",1,5,1,0,0,0],["Lolprinceandking",1,5,1,0,0,0],["Wifebxater",1,4,2,0,0,0],["yoboicurry1",1,3,1,0,0,0],["realaimbxtter",1,2,0,0,0,0],["roblox_user_3009664700",1,2,0,0,0,0],["Chicletera67_Lascom",1,1,0,0,0,0]],
+  Kickers:[["xcaliusss",1,5,6,32],["roblox_user_3009664700",1,1,6,32]]},
+ /* A second Falcons QB left before the screenshots: at least 9 comp and 6 INT belong to him (Giants have 10 INT, benmose7 threw 4). gepm's OL plays wait on his attempts. */
+ {season:5, game:138, note:"Giants 52-24 Falcons", inSheet:()=>false,
+  QBs:[["veMir",1,28,44,681,8,6,62,2],["benmose7",1,16,30,365,4,4,75,0],["gepm",1,0,1,0,0,0,0,0]],
+  WRs:[["hiiiii074",1,10,346,3,62],["apoloololol7",1,10,215,3,51],["850hitem",1,9,160,1,39],["benmose7",1,4,47,0,23],["ToxicJuice576",1,4,80,0,30],["123Dontmindme12",1,3,54,1,29],["vBestwill",1,2,32,1,21],["Diztancedd",1,2,90,2,62],["Ahmed_Alt17",1,2,29,0,18],["kaix27xfox",1,2,20,0,13],["Binarytoucher",1,1,5,0,5]],
+  TEs:[["KodaDerp21",1,4,31,0,11]],
+  OLs:[["Binarytoucher",1,2,44,44]],
+  DEFs:[["Diztancedd",1,11,2,0,0,0],["apoloololol7",1,9,6,0,0,0],["hiiiii074",1,8,3,0,0,0],["850hitem",1,8,1,0,0,0],["123Dontmindme12",1,7,1,0,0,0],["veMir",1,7,0,0,0,0],["benmose7",1,7,1,0,0,0],["vBestwill",1,6,0,0,0,0],["gepm",1,5,0,0,0,0],["ToxicJuice576",1,5,0,0,0,0],["Ahmed_Alt17",1,3,0,0,0,0],["Binarytoucher",1,2,0,0,0,0],["KodaDerp21",1,1,0,0,0,1],["qlickked",1,1,1,0,0,0]],
+  Kickers:[["veMir",1,2,5,32],["ToxicJuice576",1,0,1,0],["Diztancedd",1,0,1,0],["KodaDerp21",1,0,1,0]]},
  /* League owner set twentyfournights to 31 TD, 14 INT on Dec 24 (site had 31-12). Adds the 2 missing INT, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 INT are ever put on the stat sheet or into a game above. */
  {season:5, note:"twentyfournights INT correction", inSheet:()=>false, QBs:[["twentyfournights",0,0,0,0,0,2,0,0]]},
@@ -1625,7 +1655,7 @@ const loadLive=async()=>{
           if(A.games.some(x=>sc(x)&&((hr(x.away)===hr(f.away)&&hr(x.home)===hr(f.home)&&+x.as===f.as&&+x.hs===f.hs)||(hr(x.away)===hr(f.home)&&hr(x.home)===hr(f.away)&&+x.as===f.hs&&+x.hs===f.as))))return;
           const old=A.games.find(x=>+x.id===f.id),was=old&&sc(old)?(+old.as>+old.hs?old.away:old.home):null,win=f.as>f.hs?f.away:f.home,lose=win===f.away?f.home:f.away;
           const {season,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
-          const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win)W.w=(+W.w||0)+1;if(L)L.l=(+L.l||0)+1;});
+          const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win)W.w=(+W.w||0)+1;if(L&&!f.lossCounted)L.l=(+L.l||0)+1;});
         /* forfeits: unplayed games a team wins because the opponent folded */
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
         VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
