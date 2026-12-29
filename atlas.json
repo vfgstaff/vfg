@@ -616,7 +616,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 0,
    "players": [
@@ -696,13 +696,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB❤️‍🩹"
-    },
-    {
-     "name": "kennasalt26",
-     "user": "",
-     "role": "",
-     "display": "kennaaa",
-     "discord": "kennaaa"
     }
    ]
   },
@@ -2336,6 +2329,11 @@
    "discord": "romance"
   },
   {
+   "name": "kennasalt26",
+   "display": "kennaaa",
+   "discord": "kennaaa"
+  },
+  {
    "name": "Kingkrusher06",
    "display": "XO_Kingkrusher06",
    "discord": "Kingkrusher"
@@ -2798,6 +2796,27 @@
  ],
  "news": [
   {
+   "ts": 1798529631,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
+   "ts": 1798529586,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798529541,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798529372,
    "date": "Dec 29",
    "type": "Signing",
@@ -3195,30 +3214,9 @@
    "type": "Franchise",
    "title": "Carolina Panthers claimed",
    "body": "XxKexnBmx is the new Franchise Owner of the Carolina Panthers."
-  },
-  {
-   "ts": 1798439210,
-   "date": "Dec 28",
-   "type": "Promotion",
-   "title": "Promotion: LilBoo482 · Green Bay Packers",
-   "body": "LilBoo482 was named General Manager of the Green Bay Packers."
-  },
-  {
-   "ts": 1798438618,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Tappzzzzzzz · Jacksonville Jaguars",
-   "body": "Tappzzzzzzz signed with the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798438590,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: Tappzzzzzzz · Atlanta Falcons",
-   "body": "Tappzzzzzzz demanded out of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T07:29:53+00:00"
+ "updated": "2026-12-29T07:33:53+00:00"
 }
