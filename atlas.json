@@ -535,7 +535,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 3,
    "l": 6,
    "players": [
@@ -545,13 +545,6 @@
      "role": "FO",
      "display": "ygz_acorn",
      "discord": "Capi papi"
-    },
-    {
-     "name": "NKP_26",
-     "user": "",
-     "role": "GM",
-     "display": "Plain_kree",
-     "discord": "Kree"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -2456,6 +2449,16 @@
    "discord": "Halioux"
   },
   {
+   "name": "nicelikebryce",
+   "display": "nicelikebryce",
+   "discord": "THE STORY OF THE STORY"
+  },
+  {
+   "name": "NKP_26",
+   "display": "Plain_kree",
+   "discord": "Kree"
+  },
+  {
    "name": "noka",
    "display": "noka",
    "discord": "youwhatbro3"
@@ -2807,6 +2810,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798580588,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: NKP_26 · Minnesota Vikings",
+   "body": "NKP_26 was released by the Minnesota Vikings."
+  },
   {
    "ts": 1798577807,
    "date": "Dec 29",
@@ -3219,16 +3229,9 @@
    "type": "Signing",
    "title": "Signing: master_workerback · Pittsburgh Steelers",
    "body": "master_workerback signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798494125,
-   "date": "Dec 28",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs disbanded",
-   "body": "The Kansas City Chiefs franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T21:29:53+00:00"
+ "updated": "2026-12-29T21:43:53+00:00"
 }
