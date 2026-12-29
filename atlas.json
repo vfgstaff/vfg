@@ -975,7 +975,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 0,
    "l": 0,
    "players": [
@@ -992,13 +992,6 @@
      "role": "GM",
      "display": "crud",
      "discord": "Sore"
-    },
-    {
-     "name": "Tripgeekkee",
-     "user": "",
-     "role": "",
-     "display": "Trip",
-     "discord": "KilleM"
     },
     {
      "name": "lmjapenese",
@@ -2697,6 +2690,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Tripgeekkee",
+   "display": "Trip",
+   "discord": "KilleM"
+  },
+  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
@@ -2808,6 +2806,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798510208,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: Tripgeekkee · Tennessee Titans",
+   "body": "Tripgeekkee demanded out of the Tennessee Titans."
+  },
   {
    "ts": 1798509831,
    "date": "Dec 28",
@@ -3220,16 +3225,9 @@
    "type": "Franchise",
    "title": "Tennessee Titans claimed",
    "body": "blntnn is the new Franchise Owner of the Tennessee Titans."
-  },
-  {
-   "ts": 1798434841,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: Jordan678221 · Green Bay Packers",
-   "body": "Jordan678221 signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T02:03:54+00:00"
+ "updated": "2026-12-29T02:11:53+00:00"
 }
