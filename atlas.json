@@ -2806,6 +2806,20 @@
  ],
  "news": [
   {
+   "ts": 1798577344,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 was released by the New England Patriots."
+  },
+  {
+   "ts": 1798577315,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 signed with the New England Patriots."
+  },
+  {
    "ts": 1798577194,
    "date": "Dec 29",
    "type": "Demand",
@@ -3210,23 +3224,9 @@
    "type": "Signing",
    "title": "Signing: ROADTOGLOBALsystem · Tennessee Titans",
    "body": "ROADTOGLOBALsystem signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798469873,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: Green Bay Packers 26-66 Atlanta Falcons",
-   "body": "Week 8. The Atlanta Falcons win."
-  },
-  {
-   "ts": 1798453572,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Ybxkame · Pittsburgh Steelers",
-   "body": "Ybxkame signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T20:47:53+00:00"
+ "updated": "2026-12-29T20:49:53+00:00"
 }
