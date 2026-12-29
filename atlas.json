@@ -266,7 +266,7 @@
    "user": "",
    "roster": 12,
    "w": 3,
-   "l": 4,
+   "l": 5,
    "players": [
     {
      "name": "RiftMaxPanda2009",
@@ -800,7 +800,7 @@
    "owner": "FaKeZ",
    "user": "",
    "roster": 10,
-   "w": 5,
+   "w": 6,
    "l": 4,
    "players": [
     {
@@ -1668,8 +1668,8 @@
    "date": "Dec 28 · 9:00 PM CT",
    "away": "Pittsburgh Steelers",
    "home": "Detroit Lions",
-   "as": "",
-   "hs": ""
+   "as": 66,
+   "hs": 48
   },
   {
    "id": 137,
@@ -2807,6 +2807,13 @@
  ],
  "news": [
   {
+   "ts": 1798514873,
+   "date": "Dec 28",
+   "type": "Final",
+   "title": "Final: Pittsburgh Steelers 66-48 Detroit Lions",
+   "body": "Week 7. The Pittsburgh Steelers win."
+  },
+  {
    "ts": 1798514435,
    "date": "Dec 28",
    "type": "Signing",
@@ -2875,13 +2882,6 @@
    "type": "Signing",
    "title": "Signing: daevon2000 · Minnesota Vikings",
    "body": "daevon2000 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798506473,
-   "date": "Dec 28",
-   "type": "Gametime",
-   "title": "Gametime: Pittsburgh Steelers vs Detroit Lions",
-   "body": "Week 7 kicks off Dec 28 · 9:00 PM CT."
   },
   {
    "ts": 1798505673,
@@ -3229,5 +3229,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:25:53+00:00"
+ "updated": "2026-12-29T03:27:53+00:00"
 }
