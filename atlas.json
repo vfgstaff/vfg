@@ -2798,6 +2798,20 @@
  ],
  "news": [
   {
+   "ts": 1798529966,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 signed with the New England Patriots."
+  },
+  {
+   "ts": 1798529941,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kennasalt26 · New England Patriots",
+   "body": "kennasalt26 was released by the New England Patriots."
+  },
+  {
    "ts": 1798529789,
    "date": "Dec 29",
    "type": "Signing",
@@ -3202,23 +3216,9 @@
    "type": "Release",
    "title": "Release: Kingkrusher06 · Pittsburgh Steelers",
    "body": "Kingkrusher06 was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798443384,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Deadgoofys9 · Pittsburgh Steelers",
-   "body": "Deadgoofys9 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798443369,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: vevoyn · Pittsburgh Steelers",
-   "body": "vevoyn was released by the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T07:37:53+00:00"
+ "updated": "2026-12-29T07:39:54+00:00"
 }
