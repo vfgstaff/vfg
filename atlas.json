@@ -873,7 +873,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -953,6 +953,13 @@
      "role": "",
      "display": "CANTCATCHM3",
      "discord": "jay2savage99"
+    },
+    {
+     "name": "Tripgeekkee",
+     "user": "",
+     "role": "",
+     "display": "Trip",
+     "discord": "KilleM"
     }
    ]
   },
@@ -2676,11 +2683,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "Tripgeekkee",
-   "display": "Trip",
-   "discord": "KilleM"
-  },
-  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
@@ -2792,6 +2794,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798520470,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: Tripgeekkee · Seattle Seahawks",
+   "body": "Tripgeekkee signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798518233,
    "date": "Dec 28",
@@ -3204,16 +3213,9 @@
    "type": "Demand",
    "title": "Demand: Mochi_isback1 · Jacksonville Jaguars",
    "body": "Mochi_isback1 demanded out of the Jacksonville Jaguars."
-  },
-  {
-   "ts": 1798437805,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: ineed_comp5 · Tennessee Titans",
-   "body": "ineed_comp5 signed with the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T04:59:53+00:00"
+ "updated": "2026-12-29T05:01:53+00:00"
 }
