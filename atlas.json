@@ -697,7 +697,7 @@
    "color": "#0B2265",
    "owner": "veMir",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 6,
    "l": 1,
    "players": [
@@ -763,6 +763,13 @@
      "role": "",
      "display": "wisn",
      "discord": "rahbizzy"
+    },
+    {
+     "name": "Astro3goat",
+     "user": "",
+     "role": "",
+     "display": "Miles",
+     "discord": "Miles"
     }
    ]
   },
@@ -947,7 +954,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 3,
    "l": 3,
    "players": [
@@ -999,6 +1006,13 @@
      "role": "",
      "display": "meonster",
      "discord": "⃟"
+    },
+    {
+     "name": "envypurp",
+     "user": "",
+     "role": "",
+     "display": "ilovetootossggame123",
+     "discord": "cam"
     }
    ]
   }
@@ -1907,11 +1921,6 @@
    "discord": "𝒮𝒾𝓃"
   },
   {
-   "name": "Astro3goat",
-   "display": "Miles",
-   "discord": "Miles"
-  },
-  {
    "name": "autoheaIerzz",
    "display": "ily exo",
    "discord": "heart broken"
@@ -2115,11 +2124,6 @@
    "name": "Elijahfanspys2",
    "display": "Dpt_Eli",
    "discord": "Dpt_eli"
-  },
-  {
-   "name": "envypurp",
-   "display": "ilovetootossggame123",
-   "discord": "cam"
   },
   {
    "name": "EpiclyBaconHair1",
@@ -2804,6 +2808,20 @@
  ],
  "news": [
   {
+   "ts": 1798585162,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Astro3goat · New York Giants",
+   "body": "Astro3goat signed with the New York Giants."
+  },
+  {
+   "ts": 1798585122,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: envypurp · Tennessee Titans",
+   "body": "envypurp signed with the Tennessee Titans."
+  },
+  {
    "ts": 1798582787,
    "date": "Dec 29",
    "type": "Release",
@@ -3208,23 +3226,9 @@
    "type": "Release",
    "title": "Release: 850hitem · Pittsburgh Steelers",
    "body": "850hitem was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798494912,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Pr0tected4life · Atlanta Falcons",
-   "body": "Pr0tected4life signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798494202,
-   "date": "Dec 28",
-   "type": "Promotion",
-   "title": "Promotion: master_workerback · Pittsburgh Steelers",
-   "body": "master_workerback was named Assistant Coach of the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T22:51:53+00:00"
+ "updated": "2026-12-29T22:59:53+00:00"
 }
