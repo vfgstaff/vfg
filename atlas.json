@@ -778,7 +778,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 5,
    "l": 4,
    "players": [
@@ -809,13 +809,6 @@
      "role": "",
      "display": "snowceany",
      "discord": "snowceany"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     },
     {
      "name": "Zazbug59",
@@ -2008,7 +2001,7 @@
   {
    "name": "cangruadkaiTik",
    "display": "ihyxyris",
-   "discord": "KXRRI"
+   "discord": "₉⁹₉"
   },
   {
    "name": "cartiergrief",
@@ -2731,6 +2724,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2797,6 +2795,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798514059,
+   "date": "Dec 28",
+   "type": "Release",
+   "title": "Release: wasoofs · Pittsburgh Steelers",
+   "body": "wasoofs was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1798513989,
    "date": "Dec 28",
@@ -3209,16 +3214,9 @@
    "type": "Demand",
    "title": "Demand: Tripgeekkee · Seattle Seahawks",
    "body": "Tripgeekkee demanded out of the Seattle Seahawks."
-  },
-  {
-   "ts": 1798435348,
-   "date": "Dec 27",
-   "type": "Promotion",
-   "title": "Promotion: BepdidntTan · Tennessee Titans",
-   "body": "BepdidntTan was named General Manager of the Tennessee Titans."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T03:13:53+00:00"
+ "updated": "2026-12-29T03:15:53+00:00"
 }
