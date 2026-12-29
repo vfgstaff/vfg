@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 0,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB❤️‍🩹"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -1965,11 +1972,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2807,6 +2809,13 @@
  ],
  "news": [
   {
+   "ts": 1798509831,
+   "date": "Dec 28",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Atlanta Falcons",
+   "body": "benmosetablet signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798509413,
    "date": "Dec 28",
    "type": "Signing",
@@ -3218,16 +3227,9 @@
    "type": "Signing",
    "title": "Signing: Jordan678221 · Green Bay Packers",
    "body": "Jordan678221 signed with the Green Bay Packers."
-  },
-  {
-   "ts": 1798434834,
-   "date": "Dec 27",
-   "type": "Signing",
-   "title": "Signing: EaglexStarx · Green Bay Packers",
-   "body": "EaglexStarx signed with the Green Bay Packers."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T01:57:53+00:00"
+ "updated": "2026-12-29T02:03:54+00:00"
 }
