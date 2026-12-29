@@ -542,7 +542,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 6,
    "players": [
@@ -580,13 +580,6 @@
      "role": "",
      "display": "o0o",
      "discord": "person"
-    },
-    {
-     "name": "Stealabrainrot57528",
-     "user": "",
-     "role": "",
-     "display": "CANTCATCHM3",
-     "discord": "jay2savage99"
     },
     {
      "name": "hgoradia3331",
@@ -2593,6 +2586,11 @@
    "discord": "Alexander5236"
   },
   {
+   "name": "Stealabrainrot57528",
+   "display": "CANTCATCHM3",
+   "discord": "jay2savage99"
+  },
+  {
    "name": "stopsuspendingme67",
    "display": "Solo_K2",
    "discord": "coitus"
@@ -2804,6 +2802,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798505673,
+   "date": "Dec 28",
+   "type": "Demand",
+   "title": "Demand: Stealabrainrot57528 · Minnesota Vikings",
+   "body": "Stealabrainrot57528 demanded out of the Minnesota Vikings."
+  },
   {
    "ts": 1798503833,
    "date": "Dec 28",
@@ -3216,16 +3221,9 @@
    "type": "Release",
    "title": "Release: d3mialt13 · Minnesota Vikings",
    "body": "d3mialt13 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798433897,
-   "date": "Dec 27",
-   "type": "Release",
-   "title": "Release: Jahstaywithit2 · Minnesota Vikings",
-   "body": "Jahstaywithit2 was released by the Minnesota Vikings."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-29T00:23:53+00:00"
+ "updated": "2026-12-29T00:55:54+00:00"
 }
