@@ -1638,6 +1638,10 @@ const EXTRA_GAMES=[
  /* League owner set twentyfournights to 31 TD, 14 INT on Dec 24 (site had 31-12). Adds the 2 missing INT, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 INT are ever put on the stat sheet or into a game above. */
  {season:5, note:"twentyfournights INT correction", inSheet:()=>false, QBs:[["twentyfournights",0,0,0,0,0,2,0,0]]},
+ /* Games played fix, Dec 30: these players were in more games than the defense tab counted (they left early, had no defense line, or no defense screenshot was sent).
+    Real games = the stat sheet's highest GP for the player + each screenshot game above that lists him at any position. This only adds GP on defense, no stats.
+    If a missing defense line is added to a game above later, take 1 off that player here. */
+ {season:5, note:"defense games played fix", inSheet:()=>false, DEFs:[["rahbizzy",2,0,0,0,0,0],["twentyfournights",3,0,0,0,0,0],["armaanini",2,0,0,0,0,0],["fakez",1,0,0,0,0,0],["realaimbxtter",3,0,0,0,0,0],["123Dontmindme12",1,0,0,0,0,0],["Ahmed_Alt17",2,0,0,0,0,0],["Benmose",1,0,0,0,0,0],["Binarytoucher",1,0,0,0,0,0],["Koda",1,0,0,0,0,0],["ScytheReign",1,0,0,0,0,0],["Shinybacon07907",1,0,0,0,0,0],["yoboicurry1",1,0,0,0,0,0],["Tappzzzzzzz",1,0,0,0,0,0],["ayzum",2,0,0,0,0,0],["qlickked",1,0,0,0,0,0],["Apolo",1,0,0,0,0,0],["JWiLLthegamer",1,0,0,0,0,0],["MundoAlex08",1,0,0,0,0,0],["Reallybra8den",1,0,0,0,0,0],["kaix27xfox",2,0,0,0,0,0],["king2exclus1ve",1,0,0,0,0,0],["snoceany",3,0,0,0,0,0],["veMir",1,0,0,0,0,0],["ArtfulCape4015",1,0,0,0,0,0],["hiiiii074",1,0,0,0,0,0],["urcasualplayer0",2,0,0,0,0,0],["wasef",1,0,0,0,0,0],["Ffvbhfgvhggf3",1,0,0,0,0,0],["Jjettas374",1,0,0,0,0,0],["Kam100atitagain",1,0,0,0,0,0]]},
  /* League owner set armaanini to 5 sacks allowed on Dec 30. The games above and the stat sheet add up to 10 (sheet 3, Falcons 1, Vikings 4, Seahawks 1, Lions 1), so this takes 5 off. GP 0 so no extra game is counted.
     Remove or lower this entry if those game lines are ever corrected. */
  {season:5, note:"armaanini sacks allowed correction", inSheet:()=>false, OLs:[["armaanini",0,-5,0,0]]},
