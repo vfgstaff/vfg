@@ -190,7 +190,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 6,
    "players": [
@@ -242,13 +242,6 @@
      "role": "",
      "display": "WSP",
      "discord": "Wsp"
-    },
-    {
-     "name": "21dollarsfornobody",
-     "user": "",
-     "role": "",
-     "display": "khan",
-     "discord": "khan"
     }
    ]
   },
@@ -685,13 +678,6 @@
      "discord": "Eaglesontop22"
     },
     {
-     "name": "Ryry87450",
-     "user": "",
-     "role": "",
-     "display": "o0o",
-     "discord": "person"
-    },
-    {
      "name": "hgoradia3331",
      "user": "",
      "role": "",
@@ -732,6 +718,13 @@
      "role": "",
      "display": "calculatedshotss",
      "discord": "that goat"
+    },
+    {
+     "name": "yahir01289",
+     "user": "",
+     "role": "",
+     "display": "yammy",
+     "discord": "yammy"
     }
    ]
   },
@@ -1910,6 +1903,11 @@
    "discord": "VYNツ"
   },
   {
+   "name": "21dollarsfornobody",
+   "display": "khan",
+   "discord": "khan"
+  },
+  {
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
@@ -2320,6 +2318,11 @@
    "discord": "Hcbb_nate2"
   },
   {
+   "name": "iinexistence",
+   "display": "iinexistence",
+   "discord": "warywase424"
+  },
+  {
    "name": "IlluminatedBox",
    "display": "BAND1T",
    "discord": "toxic"
@@ -2650,6 +2653,11 @@
    "discord": "ライカー"
   },
   {
+   "name": "Ryry87450",
+   "display": "o0o",
+   "discord": "person"
+  },
+  {
    "name": "s0whatiffffwe_died",
    "display": "rita",
    "discord": "ritas"
@@ -2890,11 +2898,6 @@
    "discord": "yulc"
   },
   {
-   "name": "yahir01289",
-   "display": "yammy",
-   "discord": "yammy"
-  },
-  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2936,6 +2939,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798671392,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: yahir01289 · Minnesota Vikings",
+   "body": "yahir01289 signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798671390,
+   "date": "Dec 30",
+   "type": "Demand",
+   "title": "Demand: 21dollarsfornobody · Buffalo Bills",
+   "body": "21dollarsfornobody demanded out of the Buffalo Bills."
+  },
+  {
+   "ts": 1798671381,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: Ryry87450 · Minnesota Vikings",
+   "body": "Ryry87450 was released by the Minnesota Vikings."
+  },
   {
    "ts": 1798671291,
    "date": "Dec 30",
@@ -3334,30 +3358,9 @@
    "type": "Release",
    "title": "Release: JWiLLthegamer · Buffalo Bills",
    "body": "JWiLLthegamer was released by the Buffalo Bills."
-  },
-  {
-   "ts": 1798604033,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Seattle Seahawks",
-   "body": "Mr_noobtotw signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798604024,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: CryingPlxsma · Seattle Seahawks",
-   "body": "CryingPlxsma was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798604011,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
   }
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T22:55:47+00:00"
+ "updated": "2026-12-30T22:57:47+00:00"
 }
