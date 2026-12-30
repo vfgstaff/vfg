@@ -156,13 +156,6 @@
      "discord": "TheTrollage"
     },
     {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
      "name": "benmosetablet",
      "user": "",
      "role": "",
@@ -189,6 +182,13 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2472,6 +2472,11 @@
    "discord": "bobo"
   },
   {
+   "name": "PentUpSorrow",
+   "display": "pack",
+   "discord": "pack"
+  },
+  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -2737,11 +2742,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2808,6 +2808,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798609137,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: wasoofs · Atlanta Falcons",
+   "body": "wasoofs signed with the Atlanta Falcons."
+  },
+  {
+   "ts": 1798609121,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: PentUpSorrow · Atlanta Falcons",
+   "body": "PentUpSorrow was released by the Atlanta Falcons."
+  },
   {
    "ts": 1798608763,
    "date": "Dec 29",
@@ -3213,20 +3227,6 @@
    "type": "Franchise",
    "title": "Atlanta Falcons claimed",
    "body": "VFGSUPERBOWL is the new Franchise Owner of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798600554,
-   "date": "Dec 29",
-   "type": "Demand",
-   "title": "Demand: flooduh · Atlanta Falcons",
-   "body": "flooduh demanded out of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798595773,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: wasoofs · New England Patriots",
-   "body": "wasoofs signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3235,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T05:33:36+00:00"
+ "updated": "2026-12-30T05:39:36+00:00"
 }
