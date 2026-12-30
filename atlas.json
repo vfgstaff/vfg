@@ -778,7 +778,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 2,
    "players": [
@@ -851,13 +851,6 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
-    },
-    {
-     "name": "hamsik226",
-     "user": "",
-     "role": "",
-     "display": "DirtyMonster2556",
-     "discord": "AnthonyTeblet"
     }
    ]
   },
@@ -3242,5 +3235,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T02:09:54+00:00"
+ "updated": "2026-12-30T02:19:53+00:00"
 }
