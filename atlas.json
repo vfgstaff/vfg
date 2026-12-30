@@ -183,7 +183,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 6,
    "w": 2,
    "l": 6,
    "players": [
@@ -193,13 +193,6 @@
      "role": "FO",
      "display": "Camward_isbunz",
      "discord": "JoshAllen17"
-    },
-    {
-     "name": "ArtfulCape4015",
-     "user": "",
-     "role": "",
-     "display": "ArtfulCape4015",
-     "discord": "Arthur"
     },
     {
      "name": "Kingsteph97",
@@ -1923,6 +1916,11 @@
    "discord": "grief"
   },
   {
+   "name": "7ktrashio",
+   "display": "7ktrashio",
+   "discord": "7ktrashio"
+  },
+  {
    "name": "850hitem",
    "display": "850",
    "discord": "Darnell"
@@ -1996,6 +1994,11 @@
    "name": "aro_real3",
    "display": "V0c_aro",
    "discord": "aro"
+  },
+  {
+   "name": "ArtfulCape4015",
+   "display": "ArtfulCape4015",
+   "discord": "Arthur"
   },
   {
    "name": "ashblonyfr1",
@@ -2176,6 +2179,11 @@
    "name": "DiscoverSoul",
    "display": "JAMALTHEFOURTH",
    "discord": "MiamiMadd"
+  },
+  {
+   "name": "divinenovap",
+   "display": "divinenovap",
+   "discord": "ynn"
   },
   {
    "name": "Diztanced",
@@ -2940,6 +2948,13 @@
  ],
  "news": [
   {
+   "ts": 1798671794,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: ArtfulCape4015 · Buffalo Bills",
+   "body": "ArtfulCape4015 was released by the Buffalo Bills."
+  },
+  {
    "ts": 1798671756,
    "date": "Dec 30",
    "type": "Gametime",
@@ -3351,16 +3366,9 @@
    "type": "Signing",
    "title": "Signing: TheTrollageBoy · Cincinnati Bengals",
    "body": "TheTrollageBoy signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798604134,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: FaKeZ · Cincinnati Bengals",
-   "body": "FaKeZ signed with the Cincinnati Bengals."
   }
  ],
  "stream": null,
- "api": "https://roughly-earned-societies-biographies.trycloudflare.com",
- "updated": "2026-12-30T23:02:36+00:00"
+ "api": "https://rna-licenses-wallpapers-robinson.trycloudflare.com",
+ "updated": "2026-12-30T23:04:36+00:00"
 }
