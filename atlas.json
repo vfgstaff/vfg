@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "zupmuk",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 2,
    "players": [
@@ -140,13 +140,6 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
-    },
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": "",
-     "display": "will",
-     "discord": "flood"
     },
     {
      "name": "ToxicJuice576",
@@ -256,6 +249,31 @@
      "role": "",
      "display": "Oh_my",
      "discord": "Emmanuel’s big 4 eyes"
+    }
+   ]
+  },
+  {
+   "name": "Cincinnati Bengals",
+   "color": "#FB4F14",
+   "owner": "VFGSUPERBOWL",
+   "user": "",
+   "roster": 2,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "VFGSUPERBOWL",
+     "user": "",
+     "role": "FO",
+     "display": "IHEARTJAPAN",
+     "discord": "s"
+    },
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "",
+     "display": "will",
+     "discord": "flood"
     }
    ]
   },
@@ -2724,11 +2742,6 @@
    "discord": "Yama"
   },
   {
-   "name": "VFGSUPERBOWL",
-   "display": "IHEARTJAPAN",
-   "discord": "s"
-  },
-  {
    "name": "VividExplorer3541",
    "display": "Lost",
    "discord": "Løst"
@@ -2810,6 +2823,27 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798600607,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: flooduh · Cincinnati Bengals",
+   "body": "flooduh signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798600578,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Cincinnati Bengals claimed",
+   "body": "VFGSUPERBOWL is the new Franchise Owner of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798600554,
+   "date": "Dec 29",
+   "type": "Demand",
+   "title": "Demand: flooduh · Atlanta Falcons",
+   "body": "flooduh demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1798596593,
    "date": "Dec 29",
@@ -3208,27 +3242,6 @@
    "type": "Demand",
    "title": "Demand: Txulps · New England Patriots",
    "body": "Txulps demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1798496428,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: cuzofzeik · Atlanta Falcons",
-   "body": "cuzofzeik was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798496240,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: XenLorex · Atlanta Falcons",
-   "body": "XenLorex signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798496233,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: benmosetablet · Atlanta Falcons",
-   "body": "benmosetablet was released by the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -3237,5 +3250,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T03:15:53+00:00"
+ "updated": "2026-12-30T03:17:53+00:00"
 }
