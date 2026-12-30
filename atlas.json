@@ -98,87 +98,6 @@
    ]
   },
   {
-   "name": "Atlanta Falcons",
-   "color": "#A71930",
-   "owner": "zupmuk",
-   "user": "",
-   "roster": 10,
-   "w": 6,
-   "l": 2,
-   "players": [
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "FO",
-     "display": "alam",
-     "discord": "ali"
-    },
-    {
-     "name": "Diztancedd",
-     "user": "",
-     "role": "GM",
-     "display": "NOVA",
-     "discord": "ᴰᶻ"
-    },
-    {
-     "name": "TrueFxct",
-     "user": "",
-     "role": "",
-     "display": "Facts",
-     "discord": "Facts"
-    },
-    {
-     "name": "kaix27xfox",
-     "user": "",
-     "role": "",
-     "display": "Kai",
-     "discord": "kAi"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
-    },
-    {
-     "name": "Red123true",
-     "user": "",
-     "role": "",
-     "display": "RED",
-     "discord": "buzzball"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
-    }
-   ]
-  },
-  {
    "name": "Buffalo Bills",
    "color": "#00338D",
    "owner": "Camward_isbunz",
@@ -1883,6 +1802,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -1991,6 +1915,11 @@
    "name": "bengals4lifer",
    "display": "bengals4lifer",
    "discord": "notbrayden"
+  },
+  {
+   "name": "benmosetablet",
+   "display": "Benmose",
+   "discord": "Benmose"
   },
   {
    "name": "Bfowhatbru",
@@ -2113,6 +2042,11 @@
    "discord": "doubled"
   },
   {
+   "name": "destrxyrxd",
+   "display": "Jay",
+   "discord": "desty"
+  },
+  {
    "name": "DianaRader",
    "display": "YTBsackBoy",
    "discord": "Carvex"
@@ -2126,6 +2060,11 @@
    "name": "Diztanced",
    "display": "Diztanced",
    "discord": "Nova"
+  },
+  {
+   "name": "Diztancedd",
+   "display": "NOVA",
+   "discord": "ᴰᶻ"
   },
   {
    "name": "DPT_Z34",
@@ -2316,6 +2255,11 @@
    "name": "Jujuthemenace28",
    "display": "gnpju",
    "discord": "net saved us"
+  },
+  {
+   "name": "kaix27xfox",
+   "display": "Kai",
+   "discord": "kAi"
   },
   {
    "name": "kaycenvicck",
@@ -2533,6 +2477,11 @@
    "discord": "hihl"
   },
   {
+   "name": "Red123true",
+   "display": "RED",
+   "discord": "buzzball"
+  },
+  {
    "name": "remindmeofthelies",
    "display": "jace balla",
    "discord": "x_x"
@@ -2718,9 +2667,19 @@
    "discord": "Sensi core"
   },
   {
+   "name": "ToxicJuice576",
+   "display": "Juice",
+   "discord": "Juice"
+  },
+  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
+  },
+  {
+   "name": "TrueFxct",
+   "display": "Facts",
+   "discord": "Facts"
   },
   {
    "name": "ty453521",
@@ -2788,6 +2747,11 @@
    "discord": "PUERKER"
   },
   {
+   "name": "XenLorex",
+   "display": "SK Xen",
+   "discord": "xen"
+  },
+  {
    "name": "XxKexnBmx",
    "display": "kjx",
    "discord": "Shark_👽🌊"
@@ -2836,9 +2800,91 @@
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
+  },
+  {
+   "name": "zupmuk",
+   "display": "alam",
+   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: benmosetablet · Atlanta Falcons",
+   "body": "benmosetablet was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: XenLorex · Atlanta Falcons",
+   "body": "XenLorex was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: 850hitem · Atlanta Falcons",
+   "body": "850hitem was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Red123true · Atlanta Falcons",
+   "body": "Red123true was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: ToxicJuice576 · Atlanta Falcons",
+   "body": "ToxicJuice576 was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: destrxyrxd · Atlanta Falcons",
+   "body": "destrxyrxd was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: kaix27xfox · Atlanta Falcons",
+   "body": "kaix27xfox was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: TrueFxct · Atlanta Falcons",
+   "body": "TrueFxct was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Diztancedd · Atlanta Falcons",
+   "body": "Diztancedd was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: zupmuk · Atlanta Falcons",
+   "body": "zupmuk was released by the Atlanta Falcons."
+  },
+  {
+   "ts": 1798603708,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Atlanta Falcons disbanded",
+   "body": "The Atlanta Falcons franchise was disbanded."
+  },
   {
    "ts": 1798602841,
    "date": "Dec 29",
@@ -3181,83 +3227,6 @@
    "type": "Signing",
    "title": "Signing: wasoofs · New York Giants",
    "body": "wasoofs signed with the New York Giants."
-  },
-  {
-   "ts": 1798514277,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Txulps · New England Patriots",
-   "body": "Txulps signed with the New England Patriots."
-  },
-  {
-   "ts": 1798514059,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: wasoofs · Pittsburgh Steelers",
-   "body": "wasoofs was released by the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798513989,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: Txulps · Atlanta Falcons",
-   "body": "Txulps was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798513913,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: New York Giants 52-24 Atlanta Falcons",
-   "body": "Week 7. The New York Giants win."
-  },
-  {
-   "ts": 1798510334,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: geek_67676767 · New York Giants",
-   "body": "geek_67676767 demanded out of the New York Giants."
-  },
-  {
-   "ts": 1798510208,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: Tripgeekkee · Tennessee Titans",
-   "body": "Tripgeekkee demanded out of the Tennessee Titans."
-  },
-  {
-   "ts": 1798509831,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Atlanta Falcons",
-   "body": "benmosetablet signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798509413,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: ritz4648 · Minnesota Vikings",
-   "body": "ritz4648 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798509095,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: daevon2000 · Minnesota Vikings",
-   "body": "daevon2000 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798505673,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: Stealabrainrot57528 · Minnesota Vikings",
-   "body": "Stealabrainrot57528 demanded out of the Minnesota Vikings."
-  },
-  {
-   "ts": 1798500474,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: plujjnnz · Pittsburgh Steelers",
-   "body": "plujjnnz signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -3266,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:05:53+00:00"
+ "updated": "2026-12-30T04:08:59+00:00"
 }
