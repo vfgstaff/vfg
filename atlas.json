@@ -864,7 +864,7 @@
    "owner": "D4_D4NNY",
    "user": "",
    "roster": 12,
-   "w": 4,
+   "w": 5,
    "l": 3,
    "players": [
     {
@@ -1708,8 +1708,8 @@
    "date": "Dec 29 · 9:00 PM CT",
    "away": "Tennessee Titans",
    "home": "Seattle Seahawks",
-   "as": "",
-   "hs": ""
+   "as": 0,
+   "hs": 1
   },
   {
    "id": 148,
@@ -2790,6 +2790,13 @@
  ],
  "news": [
   {
+   "ts": 1798607226,
+   "date": "Dec 29",
+   "type": "Final",
+   "title": "Final: Tennessee Titans 0-1 Seattle Seahawks",
+   "body": "Week 8. The Seattle Seahawks win."
+  },
+  {
    "ts": 1798606977,
    "date": "Dec 29",
    "type": "Signing",
@@ -3140,13 +3147,6 @@
    "body": "hamsik226 signed with the Pittsburgh Steelers."
   },
   {
-   "ts": 1798589033,
-   "date": "Dec 29",
-   "type": "Gametime",
-   "title": "Gametime: Tennessee Titans vs Seattle Seahawks",
-   "body": "Week 8 kicks off Dec 29 · 9:00 PM CT."
-  },
-  {
    "ts": 1798585739,
    "date": "Dec 29",
    "type": "Signing",
@@ -3216,5 +3216,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T05:05:21+00:00"
+ "updated": "2026-12-30T05:07:06+00:00"
 }
