@@ -223,18 +223,18 @@
      "discord": "TheTrollage"
     },
     {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
-    },
-    {
      "name": "PentUpSorrow",
      "user": "",
      "role": "",
      "display": "pack",
      "discord": "pack"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
     }
    ]
   },
@@ -354,7 +354,7 @@
      "user": "",
      "role": "",
      "display": "My_Madness",
-     "discord": "madness"
+     "discord": "madness retired"
     },
     {
      "name": "Fygo",
@@ -1905,11 +1905,6 @@
    "discord": "notbrayden"
   },
   {
-   "name": "benmosetablet",
-   "display": "Benmose",
-   "discord": "Benmose"
-  },
-  {
    "name": "Bfowhatbru",
    "display": "Bfowhatbru RSPN",
    "discord": "The story of bdotfam"
@@ -2792,6 +2787,20 @@
  ],
  "news": [
   {
+   "ts": 1798608159,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: 850hitem · Cincinnati Bengals",
+   "body": "850hitem was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798608154,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: benmosetablet · Cincinnati Bengals",
+   "body": "benmosetablet signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1798607303,
    "date": "Dec 29",
    "type": "Signing",
@@ -3196,20 +3205,6 @@
    "type": "Release",
    "title": "Release: Astro3goat · New York Giants",
    "body": "Astro3goat was released by the New York Giants."
-  },
-  {
-   "ts": 1798580588,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: NKP_26 · Minnesota Vikings",
-   "body": "NKP_26 was released by the Minnesota Vikings."
-  },
-  {
-   "ts": 1798577807,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3217,6 +3212,6 @@
   "title": "Streamed by KODARETURNING2027",
   "at": 1798600174
  },
- "api": "",
- "updated": "2026-12-30T05:20:42+00:00"
+ "api": "https://decide-parameters-moves-attended.trycloudflare.com",
+ "updated": "2026-12-30T05:24:09+00:00"
 }
