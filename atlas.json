@@ -944,7 +944,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 7,
+   "roster": 5,
    "w": 3,
    "l": 3,
    "players": [
@@ -956,25 +956,11 @@
      "discord": "blnt"
     },
     {
-     "name": "lmjapenese",
-     "user": "",
-     "role": "",
-     "display": "japenese",
-     "discord": "Resaingun"
-    },
-    {
      "name": "ineed_comp5",
      "user": "",
      "role": "",
      "display": "ryuk",
      "discord": "r"
-    },
-    {
-     "name": "Mochi_isback1",
-     "user": "",
-     "role": "",
-     "display": "Mochi",
-     "discord": "The Dark Knight"
     },
     {
      "name": "ROADTOGLOBALsystem",
@@ -3257,5 +3243,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:33:54+00:00"
+ "updated": "2026-12-30T04:35:53+00:00"
 }
