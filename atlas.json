@@ -271,7 +271,7 @@
     {
      "name": "flooduh",
      "user": "",
-     "role": "",
+     "role": "GM",
      "display": "will",
      "discord": "flood"
     },
@@ -2801,6 +2801,11 @@
    "discord": "miah"
   },
   {
+   "name": "Yng_DT2",
+   "display": "Yng_DT2",
+   "discord": "Yngcord"
+  },
+  {
    "name": "YT_Raxy",
    "display": "Rhory",
    "discord": "rhory dingleberry"
@@ -2832,6 +2837,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798602646,
+   "date": "Dec 29",
+   "type": "Promotion",
+   "title": "Promotion: flooduh · Cincinnati Bengals",
+   "body": "flooduh was named General Manager of the Cincinnati Bengals."
+  },
   {
    "ts": 1798601938,
    "date": "Dec 29",
@@ -3244,13 +3256,6 @@
    "type": "Signing",
    "title": "Signing: 6eekerr · Seattle Seahawks",
    "body": "6eekerr signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798496517,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Txulps · Atlanta Falcons",
-   "body": "Txulps signed with the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -3259,5 +3264,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T03:39:53+00:00"
+ "updated": "2026-12-30T03:51:53+00:00"
 }
