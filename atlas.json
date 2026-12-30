@@ -2482,11 +2482,6 @@
    "discord": "pack"
   },
   {
-   "name": "Pledgia",
-   "display": "Pledgia",
-   "discord": "pledgia"
-  },
-  {
    "name": "Pr0tected4life",
    "display": "Pr0tected4life",
    "discord": "pro"
@@ -3240,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T06:23:36+00:00"
+ "updated": "2026-12-30T06:27:36+00:00"
 }
