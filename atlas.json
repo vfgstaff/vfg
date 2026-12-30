@@ -423,7 +423,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -496,6 +496,13 @@
      "role": "",
      "display": "Tappz",
      "discord": "Tappz"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -2012,11 +2019,6 @@
    "discord": "doubled"
   },
   {
-   "name": "destrxyrxd",
-   "display": "Jay",
-   "discord": "desty"
-  },
-  {
    "name": "DianaRader",
    "display": "YTBsackBoy",
    "discord": "Carvex"
@@ -2115,6 +2117,11 @@
    "name": "FreezeMud",
    "display": "creed",
    "discord": "tee"
+  },
+  {
+   "name": "Freezey199",
+   "display": "真の愛",
+   "discord": "Swift"
   },
   {
    "name": "fullyklw",
@@ -2345,6 +2352,11 @@
    "name": "Mewli777",
    "display": "Duke",
    "discord": "QX"
+  },
+  {
+   "name": "Mike_342668",
+   "display": "Mike_342668",
+   "discord": "mike45362"
   },
   {
    "name": "MikeSenju7",
@@ -2774,6 +2786,13 @@
  ],
  "news": [
   {
+   "ts": 1798606730,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Jacksonville Jaguars",
+   "body": "destrxyrxd signed with the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798606532,
    "date": "Dec 29",
    "type": "Release",
@@ -3185,13 +3204,6 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798577445,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3200,5 +3212,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:55:53+00:00"
+ "updated": "2026-12-30T04:59:54+00:00"
 }
