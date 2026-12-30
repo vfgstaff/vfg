@@ -187,7 +187,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -260,6 +260,13 @@
      "role": "",
      "display": "NOVA",
      "discord": "ᴰᶻ"
+    },
+    {
+     "name": "XenLorex",
+     "user": "",
+     "role": "",
+     "display": "SK Xen",
+     "discord": "xen"
     }
    ]
   },
@@ -726,7 +733,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 8,
    "l": 0,
    "players": [
@@ -806,13 +813,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
     }
    ]
   },
@@ -1820,6 +1820,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -2802,6 +2807,20 @@
  ],
  "news": [
   {
+   "ts": 1798608575,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: XenLorex · Cincinnati Bengals",
+   "body": "XenLorex signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798608575,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: XenLorex · New England Patriots",
+   "body": "XenLorex was released by the New England Patriots."
+  },
+  {
    "ts": 1798608466,
    "date": "Dec 29",
    "type": "Signing",
@@ -3206,20 +3225,6 @@
    "type": "Signing",
    "title": "Signing: deadlywombat4 · Minnesota Vikings",
    "body": "deadlywombat4 signed with the Minnesota Vikings."
-  },
-  {
-   "ts": 1798585257,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: wasoofs · New York Giants",
-   "body": "wasoofs was released by the New York Giants."
-  },
-  {
-   "ts": 1798585162,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: Astro3goat · New York Giants",
-   "body": "Astro3goat signed with the New York Giants."
   }
  ],
  "stream": {
@@ -3228,5 +3233,5 @@
   "at": 1798600174
  },
  "api": "",
- "updated": "2026-12-30T05:27:47+00:00"
+ "updated": "2026-12-30T05:29:37+00:00"
 }
