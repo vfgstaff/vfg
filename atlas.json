@@ -796,7 +796,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -869,6 +869,13 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
+    },
+    {
+     "name": "coolcarterbald",
+     "user": "",
+     "role": "",
+     "display": "Neon",
+     "discord": "IDKFR_4KIsiah"
     }
    ]
   },
@@ -2057,11 +2064,6 @@
    "discord": "z"
   },
   {
-   "name": "coolcarterbald",
-   "display": "Neon",
-   "discord": "IDKFR_4KIsiah"
-  },
-  {
    "name": "cuzofzeik",
    "display": "Noble_Mrstewey1236",
    "discord": "Mrstewey1236"
@@ -2824,6 +2826,13 @@
  ],
  "news": [
   {
+   "ts": 1798600909,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: coolcarterbald · Pittsburgh Steelers",
+   "body": "coolcarterbald signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798600607,
    "date": "Dec 29",
    "type": "Signing",
@@ -3235,13 +3244,6 @@
    "type": "Release",
    "title": "Release: Pr0tected4life · Atlanta Falcons",
    "body": "Pr0tected4life was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798496483,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: Txulps · New England Patriots",
-   "body": "Txulps demanded out of the New England Patriots."
   }
  ],
  "stream": {
@@ -3250,5 +3252,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T03:17:53+00:00"
+ "updated": "2026-12-30T03:21:54+00:00"
 }
