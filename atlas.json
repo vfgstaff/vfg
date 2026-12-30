@@ -199,7 +199,7 @@
    "user": "",
    "roster": 6,
    "w": 2,
-   "l": 7,
+   "l": 6,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -3234,5 +3234,5 @@
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:24:09+00:00"
+ "updated": "2026-12-30T07:24:25+00:00"
 }
