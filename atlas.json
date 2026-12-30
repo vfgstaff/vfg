@@ -1751,6 +1751,114 @@
    "home": "Cincinnati Bengals",
    "as": 26,
    "hs": 66
+  },
+  {
+   "id": 150,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "Arizona Cardinals",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 151,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "Buffalo Bills",
+   "home": "Houston Texans",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 152,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "Seattle Seahawks",
+   "home": "Detroit Lions",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 153,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "New York Giants",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 154,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "Green Bay Packers",
+   "home": "Carolina Panthers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 155,
+   "week": 9,
+   "date": "By Jan 3",
+   "away": "Kansas City Chiefs",
+   "home": "New England Patriots",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 156,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "Arizona Cardinals",
+   "home": "Green Bay Packers",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 157,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "Kansas City Chiefs",
+   "home": "Buffalo Bills",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 158,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "Detroit Lions",
+   "home": "Jacksonville Jaguars",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 159,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "Seattle Seahawks",
+   "home": "Minnesota Vikings",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 160,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "New England Patriots",
+   "home": "Atlanta Falcons",
+   "as": "",
+   "hs": ""
+  },
+  {
+   "id": 161,
+   "week": 10,
+   "date": "By Jan 3",
+   "away": "New York Giants",
+   "home": "Houston Texans",
+   "as": "",
+   "hs": ""
   }
  ],
  "playoffs": null,
@@ -3234,5 +3342,5 @@
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T20:19:47+00:00"
+ "updated": "2026-12-30T20:27:47+00:00"
 }
