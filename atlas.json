@@ -183,7 +183,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 2,
    "l": 6,
    "players": [
@@ -235,6 +235,13 @@
      "role": "",
      "display": "drakesnakeee",
      "discord": "𝓥𝓔𝓧𝓢𝓣𝓐𝓡"
+    },
+    {
+     "name": "joeycolkid27",
+     "user": "",
+     "role": "",
+     "display": "Itzjay",
+     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -1836,7 +1843,7 @@
   {
    "id": 159,
    "week": 10,
-   "date": "By Jan 3",
+   "date": "Dec 30 · 9:00 PM CT",
    "away": "Seattle Seahawks",
    "home": "Minnesota Vikings",
    "as": "",
@@ -2393,11 +2400,6 @@
    "discord": "Joenuts"
   },
   {
-   "name": "joeycolkid27",
-   "display": "Itzjay",
-   "discord": "Ryan   Coleman - Williams"
-  },
-  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2950,6 +2952,20 @@
  ],
  "news": [
   {
+   "ts": 1798673130,
+   "date": "Dec 30",
+   "type": "Gametime",
+   "title": "Gametime: Seattle Seahawks vs Minnesota Vikings",
+   "body": "Week 10 kicks off Dec 30 · 9:00 PM CT."
+  },
+  {
+   "ts": 1798673058,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: joeycolkid27 · Buffalo Bills",
+   "body": "joeycolkid27 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798672097,
    "date": "Dec 30",
    "type": "Signing",
@@ -3354,23 +3370,9 @@
    "type": "Promotion",
    "title": "Promotion: zupmuk · Atlanta Falcons",
    "body": "zupmuk was named Head Coach of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798604417,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: zupmuk · Cincinnati Bengals",
-   "body": "zupmuk signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798604392,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: jakethesavage_agent · Minnesota Vikings",
-   "body": "jakethesavage_agent signed with the Minnesota Vikings."
   }
  ],
  "stream": null,
- "api": "",
- "updated": "2026-12-30T23:23:32+00:00"
+ "api": "https://lee-strange-off-eau.trycloudflare.com",
+ "updated": "2026-12-30T23:25:30+00:00"
 }
