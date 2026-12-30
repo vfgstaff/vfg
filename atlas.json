@@ -888,7 +888,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 5,
    "l": 3,
    "players": [
@@ -947,13 +947,6 @@
      "role": "",
      "display": "Kam_100",
      "discord": "Kam"
-    },
-    {
-     "name": "retired_dimes",
-     "user": "",
-     "role": "",
-     "display": "Blizzxrd",
-     "discord": "Blizzxrd"
     },
     {
      "name": "Stealabrainrot57528",
@@ -2503,6 +2496,11 @@
    "discord": "x_x"
   },
   {
+   "name": "retired_dimes",
+   "display": "Blizzxrd",
+   "discord": "Blizzxrd"
+  },
+  {
    "name": "RuthlessHub",
    "display": "RuthlessHub",
    "discord": "Ruthless"
@@ -2809,6 +2807,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798650406,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: retired_dimes · Seattle Seahawks",
+   "body": "retired_dimes was released by the Seattle Seahawks."
+  },
   {
    "ts": 1798618267,
    "date": "Dec 30",
@@ -3221,16 +3226,9 @@
    "type": "Release",
    "title": "Release: destrxyrxd · Atlanta Falcons",
    "body": "destrxyrxd was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kaix27xfox · Atlanta Falcons",
-   "body": "kaix27xfox was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T16:49:36+00:00"
+ "updated": "2026-12-30T17:07:36+00:00"
 }
