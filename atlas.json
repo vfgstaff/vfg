@@ -162,7 +162,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 6,
    "l": 2,
    "players": [
@@ -200,6 +200,13 @@
      "role": "",
      "display": "FaKeZ",
      "discord": "fakez"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "",
+     "display": "Trollage",
+     "discord": "TheTrollage"
     }
    ]
   },
@@ -490,7 +497,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 3,
    "l": 6,
    "players": [
@@ -556,6 +563,13 @@
      "role": "",
      "display": "Trellypoo",
      "discord": "Looping larp"
+    },
+    {
+     "name": "jakethesavage_agent",
+     "user": "",
+     "role": "",
+     "display": "Slimereborn",
+     "discord": "Slime"
     }
    ]
   },
@@ -2216,11 +2230,6 @@
    "discord": "Sarurn"
   },
   {
-   "name": "jakethesavage_agent",
-   "display": "Slimereborn",
-   "discord": "Slime"
-  },
-  {
    "name": "JAMElSWINSTON",
    "display": "skyler",
    "discord": "skyler"
@@ -2818,6 +2827,20 @@
  ],
  "news": [
   {
+   "ts": 1798604392,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: jakethesavage_agent · Minnesota Vikings",
+   "body": "jakethesavage_agent signed with the Minnesota Vikings."
+  },
+  {
+   "ts": 1798604377,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: TheTrollageBoy · Cincinnati Bengals",
+   "body": "TheTrollageBoy signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1798604134,
    "date": "Dec 29",
    "type": "Signing",
@@ -3222,20 +3245,6 @@
    "type": "Signing",
    "title": "Signing: kennasalt26 · New England Patriots",
    "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798529941,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798529789,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3244,5 +3253,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:18:25+00:00"
+ "updated": "2026-12-30T04:19:53+00:00"
 }
