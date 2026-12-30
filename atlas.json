@@ -197,7 +197,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 5,
+   "roster": 6,
    "w": 2,
    "l": 7,
    "players": [
@@ -235,6 +235,13 @@
      "role": "",
      "display": "LILTIMMYTHE4th",
      "discord": "Jah💯❌🩸💯⭐"
+    },
+    {
+     "name": "Gatorid75",
+     "user": "",
+     "role": "",
+     "display": "Gatorid75",
+     "discord": "lebron"
     }
    ]
   },
@@ -244,8 +251,8 @@
    "owner": "XxKexnBmx",
    "user": "",
    "roster": 2,
-   "w": 0,
-   "l": 1,
+   "w": 4,
+   "l": 4,
    "players": [
     {
      "name": "XxKexnBmx",
@@ -2163,11 +2170,6 @@
    "discord": "kozy"
   },
   {
-   "name": "Gatorid75",
-   "display": "Gatorid75",
-   "discord": "lebron"
-  },
-  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -2810,6 +2812,13 @@
  ],
  "news": [
   {
+   "ts": 1798615413,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: Gatorid75 · Buffalo Bills",
+   "body": "Gatorid75 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798615216,
    "date": "Dec 30",
    "type": "Signing",
@@ -3221,16 +3230,9 @@
    "type": "Release",
    "title": "Release: TrueFxct · Atlanta Falcons",
    "body": "TrueFxct was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: Diztancedd · Atlanta Falcons",
-   "body": "Diztancedd was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:23:24+00:00"
+ "updated": "2026-12-30T07:23:36+00:00"
 }
