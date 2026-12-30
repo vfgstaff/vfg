@@ -277,7 +277,7 @@
    "user": "",
    "roster": 11,
    "w": 3,
-   "l": 6,
+   "l": 5,
    "players": [
     {
      "name": "RiftMaxPanda2009",
@@ -3234,5 +3234,5 @@
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:24:52+00:00"
+ "updated": "2026-12-30T07:25:22+00:00"
 }
