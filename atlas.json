@@ -190,7 +190,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 7,
    "players": [
@@ -207,13 +207,6 @@
      "role": "",
      "display": "ArtfulCape4015",
      "discord": "Arthur"
-    },
-    {
-     "name": "yahir01289",
-     "user": "",
-     "role": "",
-     "display": "yammy",
-     "discord": "cncbunni"
     },
     {
      "name": "Kingsteph97",
@@ -2182,6 +2175,11 @@
    "discord": "kozy"
   },
   {
+   "name": "Gatorid75",
+   "display": "Gatorid75",
+   "discord": "lebron"
+  },
+  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -2767,6 +2765,11 @@
    "discord": "yulc"
   },
   {
+   "name": "yahir01289",
+   "display": "yammy",
+   "discord": "yammy"
+  },
+  {
    "name": "yearnmiah",
    "display": "miah",
    "discord": "miah"
@@ -2808,6 +2811,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798615023,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: yahir01289 · Buffalo Bills",
+   "body": "yahir01289 was released by the Buffalo Bills."
+  },
   {
    "ts": 1798614271,
    "date": "Dec 30",
@@ -3220,16 +3230,9 @@
    "type": "Signing",
    "title": "Signing: Kanyeishimm6 · Pittsburgh Steelers",
    "body": "Kanyeishimm6 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798602646,
-   "date": "Dec 29",
-   "type": "Promotion",
-   "title": "Promotion: flooduh · Atlanta Falcons",
-   "body": "flooduh was named General Manager of the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:11:36+00:00"
+ "updated": "2026-12-30T07:17:36+00:00"
 }
