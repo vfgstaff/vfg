@@ -638,7 +638,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 5,
    "players": [
@@ -648,6 +648,13 @@
      "role": "FO",
      "display": "ygz_acorn",
      "discord": "Capi papi"
+    },
+    {
+     "name": "retired_dimes",
+     "user": "",
+     "role": "GM",
+     "display": "Blizzxrd",
+     "discord": "Blizzxrd"
     },
     {
      "name": "Ttrrredfdrrrrr",
@@ -2501,11 +2508,6 @@
    "discord": "x_x"
   },
   {
-   "name": "retired_dimes",
-   "display": "Blizzxrd",
-   "discord": "Blizzxrd"
-  },
-  {
    "name": "Rey2lit3",
    "display": "Reaper",
    "discord": "Reaper"
@@ -2817,6 +2819,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798653274,
+   "date": "Dec 30",
+   "type": "Promotion",
+   "title": "Promotion: retired_dimes · Minnesota Vikings",
+   "body": "retired_dimes was named General Manager of the Minnesota Vikings."
+  },
+  {
+   "ts": 1798653247,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: retired_dimes · Minnesota Vikings",
+   "body": "retired_dimes signed with the Minnesota Vikings."
+  },
   {
    "ts": 1798650406,
    "date": "Dec 30",
@@ -3222,23 +3238,9 @@
    "type": "Release",
    "title": "Release: Red123true · Atlanta Falcons",
    "body": "Red123true was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: ToxicJuice576 · Atlanta Falcons",
-   "body": "ToxicJuice576 was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: destrxyrxd · Atlanta Falcons",
-   "body": "destrxyrxd was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T17:53:36+00:00"
+ "updated": "2026-12-30T17:55:36+00:00"
 }
