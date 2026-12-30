@@ -2809,6 +2809,13 @@
  ],
  "news": [
   {
+   "ts": 1798609366,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: hamsik226 · Pittsburgh Steelers",
+   "body": "hamsik226 was released by the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798609137,
    "date": "Dec 29",
    "type": "Signing",
@@ -3220,13 +3227,6 @@
    "type": "Signing",
    "title": "Signing: flooduh · Cincinnati Bengals",
    "body": "flooduh signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798600578,
-   "date": "Dec 29",
-   "type": "Franchise",
-   "title": "Atlanta Falcons claimed",
-   "body": "VFGSUPERBOWL is the new Franchise Owner of the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -3235,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T05:39:36+00:00"
+ "updated": "2026-12-30T05:43:36+00:00"
 }
