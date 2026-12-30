@@ -423,7 +423,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 3,
    "players": [
@@ -447,13 +447,6 @@
      "role": "AC",
      "display": "Epicly",
      "discord": "90cent"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
     },
     {
      "name": "xXGamingwitAustinXx",
@@ -2429,6 +2422,11 @@
    "discord": "bobo"
   },
   {
+   "name": "PentUpSorrow",
+   "display": "pack",
+   "discord": "pack"
+  },
+  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -2775,6 +2773,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798606532,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: PentUpSorrow · Jacksonville Jaguars",
+   "body": "PentUpSorrow was released by the Jacksonville Jaguars."
+  },
   {
    "ts": 1798606324,
    "date": "Dec 29",
@@ -3187,13 +3192,6 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798577420,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3202,5 +3200,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:53:53+00:00"
+ "updated": "2026-12-30T04:55:53+00:00"
 }
