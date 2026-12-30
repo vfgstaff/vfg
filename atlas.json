@@ -365,7 +365,7 @@
    "user": "",
    "roster": 12,
    "w": 5,
-   "l": 5,
+   "l": 3,
    "players": [
     {
      "name": "bobthebuilder23633",
@@ -3234,5 +3234,5 @@
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:24:25+00:00"
+ "updated": "2026-12-30T07:24:52+00:00"
 }
