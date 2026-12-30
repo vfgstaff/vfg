@@ -740,7 +740,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 8,
    "l": 0,
    "players": [
@@ -820,6 +820,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "CryingPlxsma",
+     "user": "",
+     "role": "",
+     "display": "BimFitz",
+     "discord": "Freebim"
     }
    ]
   },
@@ -2133,11 +2140,6 @@
    "discord": "IDKFR_4KIsiah"
   },
   {
-   "name": "CryingPlxsma",
-   "display": "BimFitz",
-   "discord": "Freebim"
-  },
-  {
    "name": "cuzofzeik",
    "display": "Noble_Mrstewey1236",
    "discord": "Mrstewey1236"
@@ -2930,6 +2932,13 @@
  ],
  "news": [
   {
+   "ts": 1798671032,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: CryingPlxsma · New England Patriots",
+   "body": "CryingPlxsma signed with the New England Patriots."
+  },
+  {
    "ts": 1798670983,
    "date": "Dec 30",
    "type": "Demand",
@@ -3341,16 +3350,9 @@
    "type": "Release",
    "title": "Release: wasoofs · New England Patriots",
    "body": "wasoofs was released by the New England Patriots."
-  },
-  {
-   "ts": 1798603910,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
-   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
   }
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T22:49:47+00:00"
+ "updated": "2026-12-30T22:51:47+00:00"
 }
