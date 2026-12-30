@@ -104,7 +104,7 @@
    "user": "",
    "roster": 7,
    "w": 2,
-   "l": 6,
+   "l": 7,
    "players": [
     {
      "name": "Camward_isbunz",
@@ -162,7 +162,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 6,
+   "roster": 7,
    "w": 6,
    "l": 2,
    "players": [
@@ -179,6 +179,13 @@
      "role": "GM",
      "display": "will",
      "discord": "flood"
+    },
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "HC",
+     "display": "alam",
+     "discord": "ali"
     },
     {
      "name": "geek_67676767",
@@ -579,7 +586,7 @@
    "owner": "thugfcts",
    "user": "",
    "roster": 12,
-   "w": 7,
+   "w": 8,
    "l": 0,
    "players": [
     {
@@ -1713,8 +1720,8 @@
    "date": "Dec 29 · 9:00 PM CT",
    "away": "Buffalo Bills",
    "home": "New England Patriots",
-   "as": "",
-   "hs": ""
+   "as": 39,
+   "hs": 54
   },
   {
    "id": 144,
@@ -2818,14 +2825,30 @@
    "name": "zqwer999",
    "display": "zq4mvp",
    "discord": "jjma"
-  },
-  {
-   "name": "zupmuk",
-   "display": "alam",
-   "discord": "ali"
   }
  ],
  "news": [
+  {
+   "ts": 1798604513,
+   "date": "Dec 29",
+   "type": "Final",
+   "title": "Final: Buffalo Bills 39-54 New England Patriots",
+   "body": "Week 8. The New England Patriots win."
+  },
+  {
+   "ts": 1798604439,
+   "date": "Dec 29",
+   "type": "Promotion",
+   "title": "Promotion: zupmuk · Cincinnati Bengals",
+   "body": "zupmuk was named Head Coach of the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798604417,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: zupmuk · Cincinnati Bengals",
+   "body": "zupmuk signed with the Cincinnati Bengals."
+  },
   {
    "ts": 1798604392,
    "date": "Dec 29",
@@ -3058,13 +3081,6 @@
    "body": "flooduh demanded out of the Atlanta Falcons."
   },
   {
-   "ts": 1798596593,
-   "date": "Dec 29",
-   "type": "Gametime",
-   "title": "Gametime: Buffalo Bills vs New England Patriots",
-   "body": "Week 8 kicks off Dec 29 · 9:00 PM CT."
-  },
-  {
    "ts": 1798595773,
    "date": "Dec 29",
    "type": "Signing",
@@ -3231,20 +3247,6 @@
    "type": "Signing",
    "title": "Signing: kennasalt26 · New England Patriots",
    "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798530016,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798529966,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3253,5 +3255,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:19:53+00:00"
+ "updated": "2026-12-30T04:21:55+00:00"
 }
