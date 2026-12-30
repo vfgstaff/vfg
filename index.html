@@ -1638,6 +1638,9 @@ const EXTRA_GAMES=[
  /* League owner set twentyfournights to 31 TD, 14 INT on Dec 24 (site had 31-12). Adds the 2 missing INT, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 INT are ever put on the stat sheet or into a game above. */
  {season:5, note:"twentyfournights INT correction", inSheet:()=>false, QBs:[["twentyfournights",0,0,0,0,0,2,0,0]]},
+ /* League owner set twentyfournights to 5,512 passing yards on Dec 30 (site had 5,323). Adds the 189 missing, GP 0 so no extra game is counted.
+    Always added: remove this entry if those yards are ever put on the stat sheet or into a game above. */
+ {season:5, note:"twentyfournights yards correction", inSheet:()=>false, QBs:[["twentyfournights",0,0,0,189,0,0,0,0]]},
  /* League owner set Shinybacon07907 to 9 sacks on Dec 30 (site had 7). Adds the 2 missing, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 sacks are ever put on the stat sheet or into a game above. */
  {season:5, note:"Shinybacon07907 sacks correction", inSheet:()=>false, DEFs:[["Shinybacon07907",0,0,0,0,0,2]]},
