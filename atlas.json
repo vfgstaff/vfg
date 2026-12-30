@@ -128,6 +128,13 @@
      "discord": "ali"
     },
     {
+     "name": "wasoofs",
+     "user": "",
+     "role": "AC",
+     "display": "wasef",
+     "discord": "wasef"
+    },
+    {
      "name": "geek_67676767",
      "user": "",
      "role": "",
@@ -182,13 +189,6 @@
      "role": "",
      "display": "Jay",
      "discord": "desty"
-    },
-    {
-     "name": "wasoofs",
-     "user": "",
-     "role": "",
-     "display": "wasef",
-     "discord": "wasef"
     }
    ]
   },
@@ -2809,6 +2809,13 @@
  ],
  "news": [
   {
+   "ts": 1798609555,
+   "date": "Dec 29",
+   "type": "Promotion",
+   "title": "Promotion: wasoofs · Atlanta Falcons",
+   "body": "wasoofs was named Assistant Coach of the Atlanta Falcons."
+  },
+  {
    "ts": 1798609366,
    "date": "Dec 29",
    "type": "Release",
@@ -3220,13 +3227,6 @@
    "type": "Signing",
    "title": "Signing: coolcarterbald · Pittsburgh Steelers",
    "body": "coolcarterbald signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798600607,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: flooduh · Cincinnati Bengals",
-   "body": "flooduh signed with the Cincinnati Bengals."
   }
  ],
  "stream": {
@@ -3235,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T05:43:36+00:00"
+ "updated": "2026-12-30T05:47:36+00:00"
 }
