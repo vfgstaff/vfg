@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 2,
    "players": [
@@ -182,6 +182,13 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
+    },
+    {
+     "name": "850hitem",
+     "user": "",
+     "role": "",
+     "display": "850",
+     "discord": "Darnell"
     }
    ]
   },
@@ -1923,11 +1930,6 @@
    "discord": "grief"
   },
   {
-   "name": "850hitem",
-   "display": "850",
-   "discord": "Darnell"
-  },
-  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -2925,6 +2927,13 @@
  ],
  "news": [
   {
+   "ts": 1798664884,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: 850hitem · Atlanta Falcons",
+   "body": "850hitem signed with the Atlanta Falcons."
+  },
+  {
    "ts": 1798659770,
    "date": "Dec 30",
    "type": "Signing",
@@ -3336,16 +3345,9 @@
    "type": "Release",
    "title": "Release: benmosetablet · Atlanta Falcons",
    "body": "benmosetablet was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: XenLorex · Atlanta Falcons",
-   "body": "XenLorex was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T21:03:47+00:00"
+ "updated": "2026-12-30T21:09:47+00:00"
 }
