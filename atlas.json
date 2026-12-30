@@ -645,7 +645,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 3,
    "l": 5,
    "players": [
@@ -690,13 +690,6 @@
      "role": "",
      "display": "Circular Blox",
      "discord": "CircularBlox"
-    },
-    {
-     "name": "ilovegoys674",
-     "user": "",
-     "role": "",
-     "display": "donk666",
-     "discord": "Смерть"
     },
     {
      "name": "daevon2000",
@@ -2320,6 +2313,11 @@
    "discord": "toxic"
   },
   {
+   "name": "ilovegoys674",
+   "display": "donk666",
+   "discord": "Смерть"
+  },
+  {
    "name": "Ipsdanesy",
    "display": "YoBaconStar",
    "discord": "RealYoLightStar"
@@ -2932,6 +2930,13 @@
  ],
  "news": [
   {
+   "ts": 1798671199,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: ilovegoys674 · Minnesota Vikings",
+   "body": "ilovegoys674 was released by the Minnesota Vikings."
+  },
+  {
    "ts": 1798671032,
    "date": "Dec 30",
    "type": "Signing",
@@ -3343,16 +3348,9 @@
    "type": "Signing",
    "title": "Signing: XenLorex · New England Patriots",
    "body": "XenLorex signed with the New England Patriots."
-  },
-  {
-   "ts": 1798603927,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: wasoofs · New England Patriots",
-   "body": "wasoofs was released by the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T22:51:47+00:00"
+ "updated": "2026-12-30T22:53:47+00:00"
 }
