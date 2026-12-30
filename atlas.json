@@ -98,6 +98,101 @@
    ]
   },
   {
+   "name": "Atlanta Falcons",
+   "color": "#A71930",
+   "owner": "VFGSUPERBOWL",
+   "user": "",
+   "roster": 12,
+   "w": 6,
+   "l": 2,
+   "players": [
+    {
+     "name": "VFGSUPERBOWL",
+     "user": "",
+     "role": "FO",
+     "display": "IHEARTJAPAN",
+     "discord": "s"
+    },
+    {
+     "name": "flooduh",
+     "user": "",
+     "role": "GM",
+     "display": "will",
+     "discord": "flood"
+    },
+    {
+     "name": "zupmuk",
+     "user": "",
+     "role": "HC",
+     "display": "alam",
+     "discord": "ali"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
+    },
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "",
+     "display": "FaKeZ",
+     "discord": "fakez"
+    },
+    {
+     "name": "TheTrollageBoy",
+     "user": "",
+     "role": "",
+     "display": "Trollage",
+     "discord": "TheTrollage"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
+    },
+    {
+     "name": "benmosetablet",
+     "user": "",
+     "role": "",
+     "display": "Benmose",
+     "discord": "Benmose"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
+    },
+    {
+     "name": "XenLorex",
+     "user": "",
+     "role": "",
+     "display": "SK Xen",
+     "discord": "xen"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
+    }
+   ]
+  },
+  {
    "name": "Buffalo Bills",
    "color": "#00338D",
    "owner": "Camward_isbunz",
@@ -179,94 +274,6 @@
      "role": "FO",
      "display": "kjx",
      "discord": "Shark_👽🌊"
-    }
-   ]
-  },
-  {
-   "name": "Cincinnati Bengals",
-   "color": "#FB4F14",
-   "owner": "VFGSUPERBOWL",
-   "user": "",
-   "roster": 11,
-   "w": 6,
-   "l": 2,
-   "players": [
-    {
-     "name": "VFGSUPERBOWL",
-     "user": "",
-     "role": "FO",
-     "display": "IHEARTJAPAN",
-     "discord": "s"
-    },
-    {
-     "name": "flooduh",
-     "user": "",
-     "role": "GM",
-     "display": "will",
-     "discord": "flood"
-    },
-    {
-     "name": "zupmuk",
-     "user": "",
-     "role": "HC",
-     "display": "alam",
-     "discord": "ali"
-    },
-    {
-     "name": "geek_67676767",
-     "user": "",
-     "role": "",
-     "display": "goop",
-     "discord": "veryproandyes"
-    },
-    {
-     "name": "ToxicJuice576",
-     "user": "",
-     "role": "",
-     "display": "Juice",
-     "discord": "Juice"
-    },
-    {
-     "name": "FaKeZ",
-     "user": "",
-     "role": "",
-     "display": "FaKeZ",
-     "discord": "fakez"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "",
-     "display": "Trollage",
-     "discord": "TheTrollage"
-    },
-    {
-     "name": "PentUpSorrow",
-     "user": "",
-     "role": "",
-     "display": "pack",
-     "discord": "pack"
-    },
-    {
-     "name": "benmosetablet",
-     "user": "",
-     "role": "",
-     "display": "Benmose",
-     "discord": "Benmose"
-    },
-    {
-     "name": "Diztancedd",
-     "user": "",
-     "role": "",
-     "display": "NOVA",
-     "discord": "ᴰᶻ"
-    },
-    {
-     "name": "XenLorex",
-     "user": "",
-     "role": "",
-     "display": "SK Xen",
-     "discord": "xen"
     }
    ]
   },
@@ -476,7 +483,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 4,
    "l": 3,
    "players": [
@@ -549,13 +556,6 @@
      "role": "",
      "display": "Tappz",
      "discord": "Tappz"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
     }
    ]
   },
@@ -1046,7 +1046,7 @@
    "week": 1,
    "date": "Dec 21 · 6:00 PM CT",
    "away": "Chicago Bears",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 43,
    "hs": 62
   },
@@ -1108,7 +1108,7 @@
    "id": 9,
    "week": 2,
    "date": "By Dec 23",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "San Francisco 49ers",
    "as": 21,
    "hs": 0
@@ -1144,7 +1144,7 @@
    "id": 89,
    "week": 2,
    "date": "By Dec 23",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "Dallas Cowboys",
    "as": 21,
    "hs": 0
@@ -1243,7 +1243,7 @@
    "id": 31,
    "week": 3,
    "date": "Dec 5 · 9:00 PM CT",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "Philadelphia Eagles",
    "as": 58,
    "hs": 29
@@ -1351,7 +1351,7 @@
    "id": 38,
    "week": 4,
    "date": "Dec 6 · 8:00 PM CT",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "New England Patriots",
    "as": 1,
    "hs": 0
@@ -1379,7 +1379,7 @@
    "week": 4,
    "date": "By Dec 25",
    "away": "Baltimore Ravens",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 32,
    "hs": 72
   },
@@ -1406,7 +1406,7 @@
    "week": 5,
    "date": "Dec 9 · 8:00 PM CT",
    "away": "Las Vegas Raiders",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 44,
    "hs": 42
   },
@@ -1450,7 +1450,7 @@
    "id": 119,
    "week": 5,
    "date": "Dec 24 · 10:00 PM CT",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "Arizona Cardinals",
    "as": 45,
    "hs": 41
@@ -1496,7 +1496,7 @@
    "week": 6,
    "date": "Dec 10 · 9:00 PM CT",
    "away": "Cleveland Browns",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 36,
    "hs": 62
   },
@@ -1558,7 +1558,7 @@
    "id": 127,
    "week": 6,
    "date": "Dec 24 · 6:00 PM CT",
-   "away": "Atlanta Falcons",
+   "away": "Cincinnati Bengals",
    "home": "Buffalo Bills",
    "as": 59,
    "hs": 19
@@ -1595,7 +1595,7 @@
    "week": 7,
    "date": "Dec 11 · 8:00 PM CT",
    "away": "Tampa Bay Buccaneers",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 68,
    "hs": 80
   },
@@ -1640,7 +1640,7 @@
    "week": 7,
    "date": "Dec 28 · 8:00 PM CT",
    "away": "New York Giants",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 52,
    "hs": 24
   },
@@ -1748,7 +1748,7 @@
    "week": 8,
    "date": "By Dec 30",
    "away": "Green Bay Packers",
-   "home": "Atlanta Falcons",
+   "home": "Cincinnati Bengals",
    "as": 26,
    "hs": 66
   }
@@ -2807,6 +2807,20 @@
  ],
  "news": [
   {
+   "ts": 1798608576,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Cincinnati Bengals",
+   "body": "destrxyrxd signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798608576,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: destrxyrxd · Jacksonville Jaguars",
+   "body": "destrxyrxd was released by the Jacksonville Jaguars."
+  },
+  {
    "ts": 1798608575,
    "date": "Dec 29",
    "type": "Signing",
@@ -2957,8 +2971,8 @@
    "ts": 1798604439,
    "date": "Dec 29",
    "type": "Promotion",
-   "title": "Promotion: zupmuk · Cincinnati Bengals",
-   "body": "zupmuk was named Head Coach of the Cincinnati Bengals."
+   "title": "Promotion: zupmuk · Atlanta Falcons",
+   "body": "zupmuk was named Head Coach of the Atlanta Falcons."
   },
   {
    "ts": 1798604417,
@@ -3146,8 +3160,8 @@
    "ts": 1798603708,
    "date": "Dec 29",
    "type": "Franchise",
-   "title": "Atlanta Falcons disbanded",
-   "body": "The Atlanta Falcons franchise was disbanded."
+   "title": "Cincinnati Bengals disbanded",
+   "body": "The Cincinnati Bengals franchise was disbanded."
   },
   {
    "ts": 1798602841,
@@ -3160,8 +3174,8 @@
    "ts": 1798602646,
    "date": "Dec 29",
    "type": "Promotion",
-   "title": "Promotion: flooduh · Cincinnati Bengals",
-   "body": "flooduh was named General Manager of the Cincinnati Bengals."
+   "title": "Promotion: flooduh · Atlanta Falcons",
+   "body": "flooduh was named General Manager of the Atlanta Falcons."
   },
   {
    "ts": 1798601938,
@@ -3188,8 +3202,8 @@
    "ts": 1798600578,
    "date": "Dec 29",
    "type": "Franchise",
-   "title": "Cincinnati Bengals claimed",
-   "body": "VFGSUPERBOWL is the new Franchise Owner of the Cincinnati Bengals."
+   "title": "Atlanta Falcons claimed",
+   "body": "VFGSUPERBOWL is the new Franchise Owner of the Atlanta Falcons."
   },
   {
    "ts": 1798600554,
@@ -3211,20 +3225,6 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798594505,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: hamsik226 · Pittsburgh Steelers",
-   "body": "hamsik226 signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798585739,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: deadlywombat4 · Minnesota Vikings",
-   "body": "deadlywombat4 signed with the Minnesota Vikings."
   }
  ],
  "stream": {
@@ -3232,6 +3232,6 @@
   "title": "Streamed by KODARETURNING2027",
   "at": 1798600174
  },
- "api": "",
- "updated": "2026-12-30T05:29:37+00:00"
+ "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
+ "updated": "2026-12-30T05:31:36+00:00"
 }
