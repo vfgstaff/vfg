@@ -165,6 +165,24 @@
    ]
   },
   {
+   "name": "Carolina Panthers",
+   "color": "#0085CA",
+   "owner": "XxKexnBmx",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 1,
+   "players": [
+    {
+     "name": "XxKexnBmx",
+     "user": "",
+     "role": "FO",
+     "display": "kjx",
+     "discord": "Shark_👽🌊"
+    }
+   ]
+  },
+  {
    "name": "Cincinnati Bengals",
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
@@ -678,7 +696,7 @@
      "user": "",
      "role": "",
      "display": "Trellypoo",
-     "discord": "Looping larp"
+     "discord": "Looping"
     },
     {
      "name": "jakethesavage_agent",
@@ -2735,11 +2753,6 @@
    "discord": "PUERKER"
   },
   {
-   "name": "XxKexnBmx",
-   "display": "kjx",
-   "discord": "Shark_👽🌊"
-  },
-  {
    "name": "y_ulc",
    "display": "Dpt_yulc",
    "discord": "yulc"
@@ -2786,6 +2799,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798608254,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Carolina Panthers claimed",
+   "body": "XxKexnBmx is the new Franchise Owner of the Carolina Panthers."
+  },
   {
    "ts": 1798608159,
    "date": "Dec 29",
@@ -3198,13 +3218,6 @@
    "type": "Signing",
    "title": "Signing: envypurp · Tennessee Titans",
    "body": "envypurp signed with the Tennessee Titans."
-  },
-  {
-   "ts": 1798582787,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: Astro3goat · New York Giants",
-   "body": "Astro3goat was released by the New York Giants."
   }
  ],
  "stream": {
@@ -3213,5 +3226,5 @@
   "at": 1798600174
  },
  "api": "https://decide-parameters-moves-attended.trycloudflare.com",
- "updated": "2026-12-30T05:24:09+00:00"
+ "updated": "2026-12-30T05:26:09+00:00"
 }
