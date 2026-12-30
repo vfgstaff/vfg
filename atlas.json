@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -182,13 +182,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "850hitem",
-     "user": "",
-     "role": "",
-     "display": "850",
-     "discord": "Darnell"
     }
    ]
   },
@@ -1820,6 +1813,11 @@
    "discord": "6eeker"
   },
   {
+   "name": "850hitem",
+   "display": "850",
+   "discord": "Darnell"
+  },
+  {
    "name": "Acanizalez2014",
    "display": "REAL_unc",
    "discord": "Therealunc574"
@@ -2750,6 +2748,11 @@
    "discord": "wesdreadsbiggestfan"
   },
   {
+   "name": "wild_child91",
+   "display": "drakesnakeee",
+   "discord": "𝓥𝓔𝓧𝓢𝓣𝓐𝓡"
+  },
+  {
    "name": "wyatt128122",
    "display": "wyatt",
    "discord": "Wyattisthebest"
@@ -2811,6 +2814,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798618267,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: 850hitem · Atlanta Falcons",
+   "body": "850hitem was released by the Atlanta Falcons."
+  },
   {
    "ts": 1798615413,
    "date": "Dec 30",
@@ -3223,16 +3233,9 @@
    "type": "Release",
    "title": "Release: kaix27xfox · Atlanta Falcons",
    "body": "kaix27xfox was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: TrueFxct · Atlanta Falcons",
-   "body": "TrueFxct was released by the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:41:36+00:00"
+ "updated": "2026-12-30T08:11:36+00:00"
 }
