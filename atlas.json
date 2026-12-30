@@ -609,7 +609,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 7,
    "l": 0,
    "players": [
@@ -689,13 +689,6 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
-    },
-    {
-     "name": "joeycolkid27",
-     "user": "",
-     "role": "",
-     "display": "Itzjay",
-     "discord": "Ryan   Coleman - Williams"
     }
    ]
   },
@@ -2283,6 +2276,11 @@
    "discord": "Joenuts"
   },
   {
+   "name": "joeycolkid27",
+   "display": "Itzjay",
+   "discord": "Ryan   Coleman - Williams"
+  },
+  {
    "name": "Jujuking2k258",
    "display": "Juju",
    "discord": "Juju"
@@ -2820,6 +2818,13 @@
  ],
  "news": [
   {
+   "ts": 1798595738,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: joeycolkid27 · New England Patriots",
+   "body": "joeycolkid27 was released by the New England Patriots."
+  },
+  {
    "ts": 1798594505,
    "date": "Dec 29",
    "type": "Signing",
@@ -3231,16 +3236,9 @@
    "type": "Franchise",
    "title": "Carolina Panthers disbanded",
    "body": "The Carolina Panthers franchise was disbanded."
-  },
-  {
-   "ts": 1798495373,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: benmosetablet · Atlanta Falcons",
-   "body": "benmosetablet signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T01:35:53+00:00"
+ "updated": "2026-12-30T01:55:53+00:00"
 }
