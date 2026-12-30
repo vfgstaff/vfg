@@ -102,7 +102,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 2,
    "l": 6,
    "players": [
@@ -112,13 +112,6 @@
      "role": "FO",
      "display": "Camward_isbunz",
      "discord": "JoshAllen17"
-    },
-    {
-     "name": "JWiLLthegamer",
-     "user": "",
-     "role": "AC",
-     "display": "Gerald",
-     "discord": "Gerald"
     },
     {
      "name": "ArtfulCape4015",
@@ -169,7 +162,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 3,
+   "roster": 5,
    "w": 0,
    "l": 0,
    "players": [
@@ -193,6 +186,20 @@
      "role": "",
      "display": "goop",
      "discord": "veryproandyes"
+    },
+    {
+     "name": "ToxicJuice576",
+     "user": "",
+     "role": "",
+     "display": "Juice",
+     "discord": "Juice"
+    },
+    {
+     "name": "FaKeZ",
+     "user": "",
+     "role": "",
+     "display": "FaKeZ",
+     "discord": "fakez"
     }
    ]
   },
@@ -369,6 +376,24 @@
      "role": "",
      "display": "JJspeed",
      "discord": "jjspeed"
+    }
+   ]
+  },
+  {
+   "name": "Houston Texans",
+   "color": "#03202F",
+   "owner": "unescaping",
+   "user": "",
+   "roster": 1,
+   "w": 0,
+   "l": 0,
+   "players": [
+    {
+     "name": "unescaping",
+     "user": "",
+     "role": "FO",
+     "display": "unescaping",
+     "discord": "unescaping"
     }
    ]
   },
@@ -796,7 +821,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 4,
    "l": 3,
    "players": [
@@ -876,6 +901,13 @@
      "role": "",
      "display": "Trip",
      "discord": "KilleM"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "Golden"
     }
    ]
   },
@@ -2099,11 +2131,6 @@
    "discord": "⃟"
   },
   {
-   "name": "FaKeZ",
-   "display": "FaKeZ",
-   "discord": "fakez"
-  },
-  {
    "name": "fakez_2x",
    "display": "fakez",
    "discord": "f"
@@ -2244,6 +2271,11 @@
    "discord": "net saved us"
   },
   {
+   "name": "JWiLLthegamer",
+   "display": "Gerald",
+   "discord": "Gerald"
+  },
+  {
    "name": "kaix27xfox",
    "display": "Kai",
    "discord": "kAi"
@@ -2372,11 +2404,6 @@
    "name": "motty",
    "display": "motty",
    "discord": "kam"
-  },
-  {
-   "name": "Mr_noobtotw",
-   "display": "Gl0ck",
-   "discord": "Golden"
   },
   {
    "name": "Mravi22",
@@ -2659,11 +2686,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "ToxicJuice576",
-   "display": "Juice",
-   "discord": "Juice"
-  },
-  {
    "name": "trisfrezy482",
    "display": "andy",
    "discord": "mack"
@@ -2687,11 +2709,6 @@
    "name": "ultracorebloxXD",
    "display": "ultracorebloxXD",
    "discord": "ultracorebloxXD"
-  },
-  {
-   "name": "unescaping",
-   "display": "unescaping",
-   "discord": "unescaping"
   },
   {
    "name": "V1vuk",
@@ -2800,6 +2817,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798604134,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: FaKeZ · Cincinnati Bengals",
+   "body": "FaKeZ signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798604082,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: ToxicJuice576 · Cincinnati Bengals",
+   "body": "ToxicJuice576 signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798604079,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Houston Texans claimed",
+   "body": "unescaping is the new Franchise Owner of the Houston Texans."
+  },
+  {
+   "ts": 1798604049,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: JWiLLthegamer · Buffalo Bills",
+   "body": "JWiLLthegamer was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1798604033,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Seattle Seahawks",
+   "body": "Mr_noobtotw signed with the Seattle Seahawks."
+  },
   {
    "ts": 1798604024,
    "date": "Dec 29",
@@ -3184,41 +3236,6 @@
    "type": "Signing",
    "title": "Signing: kennasalt26 · New England Patriots",
    "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798529631,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798529586,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798529541,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798529372,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798520753,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: Arizona Cardinals 41-59 Jacksonville Jaguars",
-   "body": "Week 7. The Jacksonville Jaguars win."
   }
  ],
  "stream": {
@@ -3227,5 +3244,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:13:53+00:00"
+ "updated": "2026-12-30T04:15:53+00:00"
 }
