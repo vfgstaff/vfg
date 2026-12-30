@@ -190,7 +190,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 5,
    "w": 2,
    "l": 7,
    "players": [
@@ -216,25 +216,11 @@
      "discord": "Can’t m1ss3"
     },
     {
-     "name": "Trappeezy",
-     "user": "",
-     "role": "",
-     "display": "calculatedshotss",
-     "discord": "that goat"
-    },
-    {
      "name": "L4anDaG0at",
      "user": "",
      "role": "",
      "display": "Luanisthegoat",
      "discord": "tall special monke"
-    },
-    {
-     "name": "Jacobsrivera2016",
-     "user": "",
-     "role": "",
-     "display": "Oh_my",
-     "discord": "Emmanuel’s big 4 eyes"
     },
     {
      "name": "Jahstaywithit2",
@@ -2225,6 +2211,11 @@
    "discord": "RealYoLightStar"
   },
   {
+   "name": "Jacobsrivera2016",
+   "display": "Oh_my",
+   "discord": "Emmanuel’s big 4 eyes"
+  },
+  {
    "name": "Jakejaleme",
    "display": "ily saturn",
    "discord": "Sarurn"
@@ -2695,6 +2686,11 @@
    "discord": "Sensi core"
   },
   {
+   "name": "Trappeezy",
+   "display": "calculatedshotss",
+   "discord": "that goat"
+  },
+  {
    "name": "TrueFxct",
    "display": "Facts",
    "discord": "Facts"
@@ -2811,6 +2807,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798615167,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: Trappeezy · Buffalo Bills",
+   "body": "Trappeezy was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1798615129,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: Jacobsrivera2016 · Buffalo Bills",
+   "body": "Jacobsrivera2016 was released by the Buffalo Bills."
+  },
   {
    "ts": 1798615023,
    "date": "Dec 30",
@@ -3216,23 +3226,9 @@
    "type": "Release",
    "title": "Release: zupmuk · Atlanta Falcons",
    "body": "zupmuk was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798603708,
-   "date": "Dec 29",
-   "type": "Franchise",
-   "title": "Cincinnati Bengals disbanded",
-   "body": "The Cincinnati Bengals franchise was disbanded."
-  },
-  {
-   "ts": 1798602841,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: Kanyeishimm6 · Pittsburgh Steelers",
-   "body": "Kanyeishimm6 signed with the Pittsburgh Steelers."
   }
  ],
  "stream": null,
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T07:17:36+00:00"
+ "updated": "2026-12-30T07:19:36+00:00"
 }
