@@ -257,7 +257,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 2,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -274,6 +274,13 @@
      "role": "",
      "display": "will",
      "discord": "flood"
+    },
+    {
+     "name": "geek_67676767",
+     "user": "",
+     "role": "",
+     "display": "goop",
+     "discord": "veryproandyes"
     }
    ]
   },
@@ -2204,11 +2211,6 @@
    "discord": "kozy"
   },
   {
-   "name": "geek_67676767",
-   "display": "goop",
-   "discord": "veryproandyes"
-  },
-  {
    "name": "gftedhtrde5",
    "display": "Quan",
    "discord": "Quan"
@@ -2831,6 +2833,13 @@
  ],
  "news": [
   {
+   "ts": 1798601938,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: geek_67676767 · Cincinnati Bengals",
+   "body": "geek_67676767 signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1798600909,
    "date": "Dec 29",
    "type": "Signing",
@@ -3242,13 +3251,6 @@
    "type": "Signing",
    "title": "Signing: Txulps · Atlanta Falcons",
    "body": "Txulps signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798496494,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: Pr0tected4life · Atlanta Falcons",
-   "body": "Pr0tected4life was released by the Atlanta Falcons."
   }
  ],
  "stream": {
@@ -3257,5 +3259,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T03:33:53+00:00"
+ "updated": "2026-12-30T03:39:53+00:00"
 }
