@@ -282,7 +282,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 5,
    "players": [
@@ -355,13 +355,6 @@
      "role": "",
      "display": "q_pYTBJCK603",
      "discord": "Jck603"
-    },
-    {
-     "name": "CryingPlxsma",
-     "user": "",
-     "role": "",
-     "display": "BimFitz",
-     "discord": "Freebim"
     }
    ]
   },
@@ -2140,6 +2133,11 @@
    "discord": "IDKFR_4KIsiah"
   },
   {
+   "name": "CryingPlxsma",
+   "display": "BimFitz",
+   "discord": "Freebim"
+  },
+  {
    "name": "cuzofzeik",
    "display": "Noble_Mrstewey1236",
    "discord": "Mrstewey1236"
@@ -2932,6 +2930,13 @@
  ],
  "news": [
   {
+   "ts": 1798670983,
+   "date": "Dec 30",
+   "type": "Demand",
+   "title": "Demand: CryingPlxsma · Detroit Lions",
+   "body": "CryingPlxsma demanded out of the Detroit Lions."
+  },
+  {
    "ts": 1798666784,
    "date": "Dec 30",
    "type": "Signing",
@@ -3343,16 +3348,9 @@
    "type": "Signing",
    "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
    "body": "Mr_noobtotw signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798603867,
-   "date": "Dec 29",
-   "type": "Franchise",
-   "title": "Kansas City Chiefs claimed",
-   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
   }
  ],
  "stream": null,
  "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T22:31:47+00:00"
+ "updated": "2026-12-30T22:49:47+00:00"
 }
