@@ -1748,7 +1748,7 @@
   {
    "id": 142,
    "week": 8,
-   "date": "Dec 29 · 9:00 AM CT",
+   "date": "Dec 29 · 9:00 PM CT",
    "away": "Buffalo Bills",
    "home": "New England Patriots",
    "as": "",
@@ -2820,11 +2820,11 @@
  ],
  "news": [
   {
-   "ts": 1798596473,
+   "ts": 1798596593,
    "date": "Dec 29",
    "type": "Gametime",
    "title": "Gametime: Buffalo Bills vs New England Patriots",
-   "body": "Week 8 kicks off Dec 29 · 9:00 AM CT."
+   "body": "Week 8 kicks off Dec 29 · 9:00 PM CT."
   },
   {
    "ts": 1798595773,
@@ -3242,5 +3242,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T02:07:53+00:00"
+ "updated": "2026-12-30T02:09:54+00:00"
 }
