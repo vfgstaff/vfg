@@ -954,7 +954,7 @@
    "color": "#4B92DB",
    "owner": "blntnn",
    "user": "",
-   "roster": 8,
+   "roster": 7,
    "w": 3,
    "l": 3,
    "players": [
@@ -964,13 +964,6 @@
      "role": "FO",
      "display": "blnt",
      "discord": "blnt"
-    },
-    {
-     "name": "BepdidntTan",
-     "user": "",
-     "role": "GM",
-     "display": "crud",
-     "discord": "Sore"
     },
     {
      "name": "lmjapenese",
@@ -3240,5 +3233,5 @@
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T02:23:54+00:00"
+ "updated": "2026-12-30T02:25:53+00:00"
 }
