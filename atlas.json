@@ -645,7 +645,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 3,
    "l": 5,
    "players": [
@@ -725,6 +725,13 @@
      "role": "",
      "display": "yammy",
      "discord": "yammy"
+    },
+    {
+     "name": "21dollarsfornobody",
+     "user": "",
+     "role": "",
+     "display": "khan",
+     "discord": "khan"
     }
    ]
   },
@@ -1903,11 +1910,6 @@
    "discord": "VYNツ"
   },
   {
-   "name": "21dollarsfornobody",
-   "display": "khan",
-   "discord": "khan"
-  },
-  {
    "name": "23konjure",
    "display": "konjure",
    "discord": "konjure"
@@ -2940,6 +2942,13 @@
  ],
  "news": [
   {
+   "ts": 1798671514,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: 21dollarsfornobody · Minnesota Vikings",
+   "body": "21dollarsfornobody signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798671392,
    "date": "Dec 30",
    "type": "Signing",
@@ -3351,16 +3360,9 @@
    "type": "Franchise",
    "title": "Houston Texans claimed",
    "body": "unescaping is the new Franchise Owner of the Houston Texans."
-  },
-  {
-   "ts": 1798604049,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: JWiLLthegamer · Buffalo Bills",
-   "body": "JWiLLthegamer was released by the Buffalo Bills."
   }
  ],
  "stream": null,
- "api": "https://unified-facility-visiting-excited.trycloudflare.com",
- "updated": "2026-12-30T22:57:47+00:00"
+ "api": "",
+ "updated": "2026-12-30T22:58:38+00:00"
 }
