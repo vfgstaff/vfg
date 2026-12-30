@@ -803,7 +803,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 6,
    "l": 2,
    "players": [
@@ -883,6 +883,13 @@
      "role": "",
      "display": "Neon",
      "discord": "IDKFR_4KIsiah"
+    },
+    {
+     "name": "Kanyeishimm6",
+     "user": "",
+     "role": "",
+     "display": "Kanye_jr",
+     "discord": "Youngkanyebalright"
     }
    ]
   },
@@ -2311,11 +2318,6 @@
    "discord": "net saved us"
   },
   {
-   "name": "Kanyeishimm6",
-   "display": "Kanye_jr",
-   "discord": "Youngkanyebalright"
-  },
-  {
    "name": "kaycenvicck",
    "display": "maskscat",
    "discord": "lulkaycenop99"
@@ -2838,6 +2840,13 @@
  ],
  "news": [
   {
+   "ts": 1798602841,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Kanyeishimm6 · Pittsburgh Steelers",
+   "body": "Kanyeishimm6 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798602646,
    "date": "Dec 29",
    "type": "Promotion",
@@ -3249,13 +3258,6 @@
    "type": "Signing",
    "title": "Signing: plujjnnz · Pittsburgh Steelers",
    "body": "plujjnnz signed with the Pittsburgh Steelers."
-  },
-  {
-   "ts": 1798498872,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: 6eekerr · Seattle Seahawks",
-   "body": "6eekerr signed with the Seattle Seahawks."
   }
  ],
  "stream": {
@@ -3264,5 +3266,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T03:51:53+00:00"
+ "updated": "2026-12-30T03:55:53+00:00"
 }
