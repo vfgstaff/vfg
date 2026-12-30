@@ -169,7 +169,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 8,
+   "roster": 9,
    "w": 6,
    "l": 2,
    "players": [
@@ -228,6 +228,13 @@
      "role": "",
      "display": "850",
      "discord": "Darnell"
+    },
+    {
+     "name": "PentUpSorrow",
+     "user": "",
+     "role": "",
+     "display": "pack",
+     "discord": "pack"
     }
    ]
   },
@@ -2438,11 +2445,6 @@
    "discord": "bobo"
   },
   {
-   "name": "PentUpSorrow",
-   "display": "pack",
-   "discord": "pack"
-  },
-  {
    "name": "Pledgia",
    "display": "Pledgia",
    "discord": "pledgia"
@@ -2789,6 +2791,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798607303,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: PentUpSorrow · Cincinnati Bengals",
+   "body": "PentUpSorrow signed with the Cincinnati Bengals."
+  },
   {
    "ts": 1798607266,
    "date": "Dec 29",
@@ -3201,13 +3210,6 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798577771,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3216,5 +3218,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T05:07:47+00:00"
+ "updated": "2026-12-30T05:09:53+00:00"
 }
