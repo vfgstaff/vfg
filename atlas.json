@@ -264,7 +264,7 @@
    "color": "#0085CA",
    "owner": "XxKexnBmx",
    "user": "",
-   "roster": 1,
+   "roster": 2,
    "w": 0,
    "l": 1,
    "players": [
@@ -274,6 +274,13 @@
      "role": "FO",
      "display": "kjx",
      "discord": "Shark_👽🌊"
+    },
+    {
+     "name": "trisfrezy482",
+     "user": "",
+     "role": "",
+     "display": "andy",
+     "discord": "mack"
     }
    ]
   },
@@ -2685,11 +2692,6 @@
    "discord": "Sensi core"
   },
   {
-   "name": "trisfrezy482",
-   "display": "andy",
-   "discord": "mack"
-  },
-  {
    "name": "TrueFxct",
    "display": "Facts",
    "discord": "Facts"
@@ -2806,6 +2808,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798608763,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: trisfrezy482 · Carolina Panthers",
+   "body": "trisfrezy482 signed with the Carolina Panthers."
+  },
   {
    "ts": 1798608576,
    "date": "Dec 29",
@@ -3218,13 +3227,6 @@
    "type": "Signing",
    "title": "Signing: wasoofs · New England Patriots",
    "body": "wasoofs signed with the New England Patriots."
-  },
-  {
-   "ts": 1798595738,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3233,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T05:31:36+00:00"
+ "updated": "2026-12-30T05:33:36+00:00"
 }
