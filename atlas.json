@@ -102,7 +102,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 7,
+   "roster": 8,
    "w": 2,
    "l": 7,
    "players": [
@@ -154,6 +154,13 @@
      "role": "",
      "display": "Oh_my",
      "discord": "Emmanuel’s big 4 eyes"
+    },
+    {
+     "name": "Jahstaywithit2",
+     "user": "",
+     "role": "",
+     "display": "LILTIMMYTHE4th",
+     "discord": "Jah💯❌🩸💯⭐"
     }
    ]
   },
@@ -2354,11 +2361,6 @@
    "discord": "QX"
   },
   {
-   "name": "Mike_342668",
-   "display": "Mike_342668",
-   "discord": "mike45362"
-  },
-  {
    "name": "MikeSenju7",
    "display": "ily proxy",
    "discord": "ily PRoxY"
@@ -2786,6 +2788,13 @@
  ],
  "news": [
   {
+   "ts": 1798606852,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Jahstaywithit2 · Buffalo Bills",
+   "body": "Jahstaywithit2 signed with the Buffalo Bills."
+  },
+  {
    "ts": 1798606730,
    "date": "Dec 29",
    "type": "Signing",
@@ -3197,13 +3206,6 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798577571,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3212,5 +3214,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:59:54+00:00"
+ "updated": "2026-12-30T05:01:53+00:00"
 }
