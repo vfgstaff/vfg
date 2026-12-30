@@ -1930,6 +1930,11 @@
    "discord": "grief"
   },
   {
+   "name": "3kFlyShrimp",
+   "display": "Tyzo",
+   "discord": "Tyzo"
+  },
+  {
    "name": "7ktrashio",
    "display": "7ktrashio",
    "discord": "7ktrashio"
@@ -3374,5 +3379,5 @@
  ],
  "stream": null,
  "api": "https://weblogs-usd-calendars-challenged.trycloudflare.com",
- "updated": "2026-12-30T23:43:22+00:00"
+ "updated": "2026-12-30T23:53:22+00:00"
 }
