@@ -761,7 +761,7 @@
    "color": "#FFB612",
    "owner": "master_workerback",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 2,
    "players": [
@@ -827,13 +827,6 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
-    },
-    {
-     "name": "coolcarterbald",
-     "user": "",
-     "role": "",
-     "display": "Neon",
-     "discord": "IDKFR_4KIsiah"
     },
     {
      "name": "kaix27xfox",
@@ -1979,6 +1972,11 @@
    "discord": "z"
   },
   {
+   "name": "coolcarterbald",
+   "display": "Neon",
+   "discord": "IDKFR_4KIsiah"
+  },
+  {
    "name": "CryingPlxsma",
    "display": "BimFitz",
    "discord": "Freebim"
@@ -2776,6 +2774,13 @@
  ],
  "news": [
   {
+   "ts": 1798605616,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: coolcarterbald · Pittsburgh Steelers",
+   "body": "coolcarterbald was released by the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798605466,
    "date": "Dec 29",
    "type": "Release",
@@ -3187,13 +3192,6 @@
    "type": "Release",
    "title": "Release: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798577315,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: joeycolkid27 · New England Patriots",
-   "body": "joeycolkid27 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3202,5 +3200,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:37:49+00:00"
+ "updated": "2026-12-30T04:41:54+00:00"
 }
