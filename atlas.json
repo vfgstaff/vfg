@@ -187,7 +187,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 9,
+   "roster": 10,
    "w": 6,
    "l": 2,
    "players": [
@@ -253,6 +253,13 @@
      "role": "",
      "display": "Benmose",
      "discord": "Benmose"
+    },
+    {
+     "name": "Diztancedd",
+     "user": "",
+     "role": "",
+     "display": "NOVA",
+     "discord": "ᴰᶻ"
     }
    ]
   },
@@ -2063,11 +2070,6 @@
    "discord": "Nova"
   },
   {
-   "name": "Diztancedd",
-   "display": "NOVA",
-   "discord": "ᴰᶻ"
-  },
-  {
    "name": "DPT_Z34",
    "display": "DPT_Z34",
    "discord": "jayMzee"
@@ -2800,6 +2802,13 @@
  ],
  "news": [
   {
+   "ts": 1798608466,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Diztancedd · Cincinnati Bengals",
+   "body": "Diztancedd signed with the Cincinnati Bengals."
+  },
+  {
    "ts": 1798608254,
    "date": "Dec 29",
    "type": "Franchise",
@@ -3211,13 +3220,6 @@
    "type": "Signing",
    "title": "Signing: Astro3goat · New York Giants",
    "body": "Astro3goat signed with the New York Giants."
-  },
-  {
-   "ts": 1798585122,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: envypurp · Tennessee Titans",
-   "body": "envypurp signed with the Tennessee Titans."
   }
  ],
  "stream": {
@@ -3225,6 +3227,6 @@
   "title": "Streamed by KODARETURNING2027",
   "at": 1798600174
  },
- "api": "https://decide-parameters-moves-attended.trycloudflare.com",
- "updated": "2026-12-30T05:26:09+00:00"
+ "api": "",
+ "updated": "2026-12-30T05:27:47+00:00"
 }
