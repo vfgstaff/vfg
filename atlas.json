@@ -504,7 +504,7 @@
    "color": "#4F2683",
    "owner": "Cipiful",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 3,
    "l": 6,
    "players": [
@@ -577,6 +577,13 @@
      "role": "",
      "display": "Slimereborn",
      "discord": "Slime"
+    },
+    {
+     "name": "JWiLLthegamer",
+     "user": "",
+     "role": "",
+     "display": "Gerald",
+     "discord": "Gerald"
     }
    ]
   },
@@ -2287,11 +2294,6 @@
    "discord": "net saved us"
   },
   {
-   "name": "JWiLLthegamer",
-   "display": "Gerald",
-   "discord": "Gerald"
-  },
-  {
    "name": "kaix27xfox",
    "display": "Kai",
    "discord": "kAi"
@@ -2829,6 +2831,13 @@
  ],
  "news": [
   {
+   "ts": 1798605176,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: JWiLLthegamer · Minnesota Vikings",
+   "body": "JWiLLthegamer signed with the Minnesota Vikings."
+  },
+  {
    "ts": 1798604513,
    "date": "Dec 29",
    "type": "Final",
@@ -3240,13 +3249,6 @@
    "type": "Release",
    "title": "Release: kennasalt26 · New England Patriots",
    "body": "kennasalt26 was released by the New England Patriots."
-  },
-  {
-   "ts": 1798530050,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 signed with the New England Patriots."
   }
  ],
  "stream": {
@@ -3255,5 +3257,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:21:55+00:00"
+ "updated": "2026-12-30T04:33:54+00:00"
 }
