@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 6,
    "l": 2,
    "players": [
@@ -154,13 +154,6 @@
      "role": "",
      "display": "FaKeZ",
      "discord": "fakez"
-    },
-    {
-     "name": "TheTrollageBoy",
-     "user": "",
-     "role": "",
-     "display": "Trollage",
-     "discord": "TheTrollage"
     },
     {
      "name": "benmosetablet",
@@ -925,7 +918,7 @@
      "user": "",
      "role": "GM",
      "display": "king2exclus1ve",
-     "discord": "6flagznotwinningqbott"
+     "discord": "6flagznotwinningqboty"
     },
     {
      "name": "HxavenlyAce",
@@ -1852,7 +1845,7 @@
   {
    "id": 160,
    "week": 10,
-   "date": "By Jan 3",
+   "date": "Dec 30 · 10:00 PM CT",
    "away": "New England Patriots",
    "home": "Atlanta Falcons",
    "as": "",
@@ -2805,6 +2798,11 @@
    "discord": "Chris✌️"
   },
   {
+   "name": "TheTrollageBoy",
+   "display": "Trollage",
+   "discord": "TheTrollage"
+  },
+  {
    "name": "Theyluv_Jeremiah6",
    "display": "Jeremiah",
    "discord": "Jjjhhjhhnnnnn"
@@ -2941,6 +2939,20 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798671756,
+   "date": "Dec 30",
+   "type": "Gametime",
+   "title": "Gametime: New England Patriots vs Atlanta Falcons",
+   "body": "Week 10 kicks off Dec 30 · 10:00 PM CT."
+  },
+  {
+   "ts": 1798671749,
+   "date": "Dec 30",
+   "type": "Demand",
+   "title": "Demand: TheTrollageBoy · Atlanta Falcons",
+   "body": "TheTrollageBoy demanded out of the Atlanta Falcons."
+  },
   {
    "ts": 1798671514,
    "date": "Dec 30",
@@ -3346,23 +3358,9 @@
    "type": "Signing",
    "title": "Signing: FaKeZ · Cincinnati Bengals",
    "body": "FaKeZ signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798604082,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: ToxicJuice576 · Cincinnati Bengals",
-   "body": "ToxicJuice576 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798604079,
-   "date": "Dec 29",
-   "type": "Franchise",
-   "title": "Houston Texans claimed",
-   "body": "unescaping is the new Franchise Owner of the Houston Texans."
   }
  ],
  "stream": null,
  "api": "https://roughly-earned-societies-biographies.trycloudflare.com",
- "updated": "2026-12-30T23:00:36+00:00"
+ "updated": "2026-12-30T23:02:36+00:00"
 }
