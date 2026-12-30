@@ -609,7 +609,7 @@
    "color": "#002244",
    "owner": "thugfcts",
    "user": "",
-   "roster": 11,
+   "roster": 12,
    "w": 7,
    "l": 0,
    "players": [
@@ -689,6 +689,13 @@
      "role": "",
      "display": "Zonexrevamp",
      "discord": "zonexGB💔"
+    },
+    {
+     "name": "wasoofs",
+     "user": "",
+     "role": "",
+     "display": "wasef",
+     "discord": "wasef"
     }
    ]
   },
@@ -2746,11 +2753,6 @@
    "discord": "Sorryforyourloss"
   },
   {
-   "name": "wasoofs",
-   "display": "wasef",
-   "discord": "wasef"
-  },
-  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2817,6 +2819,13 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798595773,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: wasoofs · New England Patriots",
+   "body": "wasoofs signed with the New England Patriots."
+  },
   {
    "ts": 1798595738,
    "date": "Dec 29",
@@ -3229,16 +3238,9 @@
    "type": "Demand",
    "title": "Demand: XenLorex · New England Patriots",
    "body": "XenLorex demanded out of the New England Patriots."
-  },
-  {
-   "ts": 1798495429,
-   "date": "Dec 28",
-   "type": "Franchise",
-   "title": "Carolina Panthers disbanded",
-   "body": "The Carolina Panthers franchise was disbanded."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T01:55:53+00:00"
+ "updated": "2026-12-30T01:57:53+00:00"
 }
