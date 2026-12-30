@@ -778,7 +778,7 @@
    "color": "#FFB612",
    "owner": "FaKeZ",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -851,6 +851,13 @@
      "role": "",
      "display": "Jmerle",
      "discord": "Jmerle"
+    },
+    {
+     "name": "hamsik226",
+     "user": "",
+     "role": "",
+     "display": "DirtyMonster2556",
+     "discord": "AnthonyTeblet"
     }
    ]
   },
@@ -2221,11 +2228,6 @@
    "discord": "durpioo"
   },
   {
-   "name": "hamsik226",
-   "display": "DirtyMonster2556",
-   "discord": "AnthonyTeblet"
-  },
-  {
    "name": "havinggame123",
    "display": "Bari",
    "discord": "vggggggggggggggg"
@@ -2818,6 +2820,13 @@
  ],
  "news": [
   {
+   "ts": 1798594505,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: hamsik226 · Pittsburgh Steelers",
+   "body": "hamsik226 signed with the Pittsburgh Steelers."
+  },
+  {
    "ts": 1798589033,
    "date": "Dec 29",
    "type": "Gametime",
@@ -3229,16 +3238,9 @@
    "type": "Signing",
    "title": "Signing: benmosetablet · Atlanta Falcons",
    "body": "benmosetablet signed with the Atlanta Falcons."
-  },
-  {
-   "ts": 1798495326,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: 850hitem · Atlanta Falcons",
-   "body": "850hitem signed with the Atlanta Falcons."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T01:25:53+00:00"
+ "updated": "2026-12-30T01:35:53+00:00"
 }
