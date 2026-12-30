@@ -521,6 +521,87 @@
    ]
   },
   {
+   "name": "Kansas City Chiefs",
+   "color": "#E31837",
+   "owner": "master_workerback",
+   "user": "",
+   "roster": 10,
+   "w": 6,
+   "l": 2,
+   "players": [
+    {
+     "name": "master_workerback",
+     "user": "",
+     "role": "FO",
+     "display": "master_workerback",
+     "discord": "sealio"
+    },
+    {
+     "name": "tinu",
+     "user": "",
+     "role": "HC",
+     "display": "tinu",
+     "discord": "Tinu"
+    },
+    {
+     "name": "snoceany",
+     "user": "",
+     "role": "",
+     "display": "snowceany",
+     "discord": "snowceany"
+    },
+    {
+     "name": "Zazbug59",
+     "user": "",
+     "role": "",
+     "display": "Void",
+     "discord": "Void"
+    },
+    {
+     "name": "armaanini",
+     "user": "",
+     "role": "",
+     "display": "armaanini",
+     "discord": "armaanini"
+    },
+    {
+     "name": "Tayyy0009",
+     "user": "",
+     "role": "",
+     "display": "Tay",
+     "discord": "Tay"
+    },
+    {
+     "name": "Deadgoofys9",
+     "user": "",
+     "role": "",
+     "display": "chucky",
+     "discord": "chucky"
+    },
+    {
+     "name": "Ybxkame",
+     "user": "",
+     "role": "",
+     "display": "Che",
+     "discord": "݁ᛪ༙"
+    },
+    {
+     "name": "plujjnnz",
+     "user": "",
+     "role": "",
+     "display": "Jmerle",
+     "discord": "Jmerle"
+    },
+    {
+     "name": "kaix27xfox",
+     "user": "",
+     "role": "",
+     "display": "Kai",
+     "discord": "kAi"
+    }
+   ]
+  },
+  {
    "name": "Minnesota Vikings",
    "color": "#4F2683",
    "owner": "Cipiful",
@@ -778,87 +859,6 @@
    ]
   },
   {
-   "name": "Pittsburgh Steelers",
-   "color": "#FFB612",
-   "owner": "master_workerback",
-   "user": "",
-   "roster": 10,
-   "w": 6,
-   "l": 2,
-   "players": [
-    {
-     "name": "master_workerback",
-     "user": "",
-     "role": "FO",
-     "display": "master_workerback",
-     "discord": "sealio"
-    },
-    {
-     "name": "tinu",
-     "user": "",
-     "role": "HC",
-     "display": "tinu",
-     "discord": "Tinu"
-    },
-    {
-     "name": "snoceany",
-     "user": "",
-     "role": "",
-     "display": "snowceany",
-     "discord": "snowceany"
-    },
-    {
-     "name": "Zazbug59",
-     "user": "",
-     "role": "",
-     "display": "Void",
-     "discord": "Void"
-    },
-    {
-     "name": "armaanini",
-     "user": "",
-     "role": "",
-     "display": "armaanini",
-     "discord": "armaanini"
-    },
-    {
-     "name": "Tayyy0009",
-     "user": "",
-     "role": "",
-     "display": "Tay",
-     "discord": "Tay"
-    },
-    {
-     "name": "Deadgoofys9",
-     "user": "",
-     "role": "",
-     "display": "chucky",
-     "discord": "chucky"
-    },
-    {
-     "name": "Ybxkame",
-     "user": "",
-     "role": "",
-     "display": "Che",
-     "discord": "݁ᛪ༙"
-    },
-    {
-     "name": "plujjnnz",
-     "user": "",
-     "role": "",
-     "display": "Jmerle",
-     "discord": "Jmerle"
-    },
-    {
-     "name": "kaix27xfox",
-     "user": "",
-     "role": "",
-     "display": "Kai",
-     "discord": "kAi"
-    }
-   ]
-  },
-  {
    "name": "Seattle Seahawks",
    "color": "#69BE28",
    "owner": "D4_D4NNY",
@@ -1005,7 +1005,7 @@
    "week": 1,
    "date": "By Dec 23",
    "away": "Tampa Bay Buccaneers",
-   "home": "Pittsburgh Steelers",
+   "home": "Kansas City Chiefs",
    "as": 21,
    "hs": 0
   },
@@ -1031,8 +1031,8 @@
    "id": 85,
    "week": 1,
    "date": "Dec 21 · 8:00 PM CT",
-   "away": "Kansas City Chiefs",
-   "home": "Pittsburgh Steelers",
+   "away": "Pittsburgh Steelers",
+   "home": "Kansas City Chiefs",
    "as": 21,
    "hs": 0
   },
@@ -1131,7 +1131,7 @@
    "week": 2,
    "date": "Dec 18 · 8:00 PM CT",
    "away": "Los Angeles Rams",
-   "home": "Pittsburgh Steelers",
+   "home": "Kansas City Chiefs",
    "as": 50,
    "hs": 15
   },
@@ -1140,7 +1140,7 @@
    "week": 2,
    "date": "Dec 19 · 7:00 PM CT",
    "away": "Arizona Cardinals",
-   "home": "Kansas City Chiefs",
+   "home": "Pittsburgh Steelers",
    "as": 35,
    "hs": 60
   },
@@ -1247,7 +1247,7 @@
    "id": 98,
    "week": 3,
    "date": "Dec 22 · 7:30 PM CT",
-   "away": "Kansas City Chiefs",
+   "away": "Pittsburgh Steelers",
    "home": "Chicago Bears",
    "as": "",
    "hs": ""
@@ -1356,7 +1356,7 @@
    "week": 4,
    "date": "By Dec 25",
    "away": "Buffalo Bills",
-   "home": "Kansas City Chiefs",
+   "home": "Pittsburgh Steelers",
    "as": 0,
    "hs": 1
   },
@@ -1509,7 +1509,7 @@
    "week": 6,
    "date": "Dec 24 · 8:00 PM CT",
    "away": "Arizona Cardinals",
-   "home": "Pittsburgh Steelers",
+   "home": "Kansas City Chiefs",
    "as": 62,
    "hs": 43
   },
@@ -1517,7 +1517,7 @@
    "id": 126,
    "week": 6,
    "date": "By Dec 27",
-   "away": "Kansas City Chiefs",
+   "away": "Pittsburgh Steelers",
    "home": "Baltimore Ravens",
    "as": 1,
    "hs": 0
@@ -1589,7 +1589,7 @@
    "id": 136,
    "week": 7,
    "date": "Dec 28 · 9:00 PM CT",
-   "away": "Pittsburgh Steelers",
+   "away": "Kansas City Chiefs",
    "home": "Detroit Lions",
    "as": 66,
    "hs": 48
@@ -1697,7 +1697,7 @@
    "id": 145,
    "week": 8,
    "date": "Dec 27 · 9:00 PM CT",
-   "away": "Pittsburgh Steelers",
+   "away": "Kansas City Chiefs",
    "home": "Minnesota Vikings",
    "as": 49,
    "hs": 26
@@ -2982,8 +2982,8 @@
    "ts": 1798603867,
    "date": "Dec 29",
    "type": "Franchise",
-   "title": "Pittsburgh Steelers claimed",
-   "body": "master_workerback is the new Franchise Owner of the Pittsburgh Steelers."
+   "title": "Kansas City Chiefs claimed",
+   "body": "master_workerback is the new Franchise Owner of the Kansas City Chiefs."
   },
   {
    "ts": 1798603840,
@@ -3216,5 +3216,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T05:03:53+00:00"
+ "updated": "2026-12-30T05:05:21+00:00"
 }
