@@ -102,7 +102,7 @@
    "color": "#A71930",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
@@ -182,13 +182,6 @@
      "role": "",
      "display": "SK Xen",
      "discord": "xen"
-    },
-    {
-     "name": "destrxyrxd",
-     "user": "",
-     "role": "",
-     "display": "Jay",
-     "discord": "desty"
     }
    ]
   },
@@ -490,7 +483,7 @@
    "color": "#006778",
    "owner": "Thizzboy9",
    "user": "",
-   "roster": 10,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -563,6 +556,13 @@
      "role": "",
      "display": "Tappz",
      "discord": "Tappz"
+    },
+    {
+     "name": "destrxyrxd",
+     "user": "",
+     "role": "",
+     "display": "Jay",
+     "discord": "desty"
     }
    ]
   },
@@ -2809,6 +2809,20 @@
  ],
  "news": [
   {
+   "ts": 1798614271,
+   "date": "Dec 30",
+   "type": "Signing",
+   "title": "Signing: destrxyrxd · Jacksonville Jaguars",
+   "body": "destrxyrxd signed with the Jacksonville Jaguars."
+  },
+  {
+   "ts": 1798614224,
+   "date": "Dec 30",
+   "type": "Release",
+   "title": "Release: destrxyrxd · Atlanta Falcons",
+   "body": "destrxyrxd was released by the Atlanta Falcons."
+  },
+  {
    "ts": 1798609555,
    "date": "Dec 29",
    "type": "Promotion",
@@ -3213,20 +3227,6 @@
    "type": "Promotion",
    "title": "Promotion: flooduh · Atlanta Falcons",
    "body": "flooduh was named General Manager of the Atlanta Falcons."
-  },
-  {
-   "ts": 1798601938,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: geek_67676767 · Cincinnati Bengals",
-   "body": "geek_67676767 signed with the Cincinnati Bengals."
-  },
-  {
-   "ts": 1798600909,
-   "date": "Dec 29",
-   "type": "Signing",
-   "title": "Signing: coolcarterbald · Pittsburgh Steelers",
-   "body": "coolcarterbald signed with the Pittsburgh Steelers."
   }
  ],
  "stream": {
@@ -3235,5 +3235,5 @@
   "at": 1798600174
  },
  "api": "https://keith-alto-coordinated-completed.trycloudflare.com",
- "updated": "2026-12-30T06:57:36+00:00"
+ "updated": "2026-12-30T07:05:36+00:00"
 }
