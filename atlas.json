@@ -836,11 +836,11 @@
      "discord": "IDKFR_4KIsiah"
     },
     {
-     "name": "Kanyeishimm6",
+     "name": "kaix27xfox",
      "user": "",
      "role": "",
-     "display": "Kanye_jr",
-     "discord": "Youngkanyebalright"
+     "display": "Kai",
+     "discord": "kAi"
     }
    ]
   },
@@ -858,7 +858,7 @@
      "user": "",
      "role": "FO",
      "display": "Johnson",
-     "discord": "6burgers"
+     "discord": "6flags"
     },
     {
      "name": "king2exclus1ve",
@@ -936,52 +936,6 @@
      "role": "",
      "display": "Gl0ck",
      "discord": "Golden"
-    }
-   ]
-  },
-  {
-   "name": "Tennessee Titans",
-   "color": "#4B92DB",
-   "owner": "blntnn",
-   "user": "",
-   "roster": 5,
-   "w": 3,
-   "l": 3,
-   "players": [
-    {
-     "name": "blntnn",
-     "user": "",
-     "role": "FO",
-     "display": "blnt",
-     "discord": "blnt"
-    },
-    {
-     "name": "ineed_comp5",
-     "user": "",
-     "role": "",
-     "display": "ryuk",
-     "discord": "r"
-    },
-    {
-     "name": "ROADTOGLOBALsystem",
-     "user": "",
-     "role": "",
-     "display": "gunjr",
-     "discord": "Then again im system"
-    },
-    {
-     "name": "Qpka61",
-     "user": "",
-     "role": "",
-     "display": "meonster",
-     "discord": "⃟"
-    },
-    {
-     "name": "envypurp",
-     "user": "",
-     "role": "",
-     "display": "ilovetootossggame123",
-     "discord": "cam"
     }
    ]
   }
@@ -2280,9 +2234,9 @@
    "discord": "net saved us"
   },
   {
-   "name": "kaix27xfox",
-   "display": "Kai",
-   "discord": "kAi"
+   "name": "Kanyeishimm6",
+   "display": "Kanye_jr",
+   "discord": "Youngkanyebalright"
   },
   {
    "name": "kaycenvicck",
@@ -2488,6 +2442,11 @@
    "name": "q3tic",
    "display": "Q3tic",
    "discord": "q3"
+  },
+  {
+   "name": "Qpka61",
+   "display": "meonster",
+   "discord": "⃟"
   },
   {
    "name": "R3L1VIN",
@@ -2816,6 +2775,34 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798605466,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Qpka61 · Tennessee Titans",
+   "body": "Qpka61 was released by the Tennessee Titans."
+  },
+  {
+   "ts": 1798605466,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Tennessee Titans disbanded",
+   "body": "The Tennessee Titans franchise was disbanded."
+  },
+  {
+   "ts": 1798605438,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: kaix27xfox · Pittsburgh Steelers",
+   "body": "kaix27xfox signed with the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798605419,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Kanyeishimm6 · Pittsburgh Steelers",
+   "body": "Kanyeishimm6 was released by the Pittsburgh Steelers."
+  },
   {
    "ts": 1798605176,
    "date": "Dec 29",
@@ -3207,34 +3194,6 @@
    "type": "Signing",
    "title": "Signing: joeycolkid27 · New England Patriots",
    "body": "joeycolkid27 signed with the New England Patriots."
-  },
-  {
-   "ts": 1798577194,
-   "date": "Dec 29",
-   "type": "Demand",
-   "title": "Demand: joeycolkid27 · Detroit Lions",
-   "body": "joeycolkid27 demanded out of the Detroit Lions."
-  },
-  {
-   "ts": 1798572866,
-   "date": "Dec 29",
-   "type": "Suspension",
-   "title": "Suspension: VFGSUPERBOWL",
-   "body": "VFGSUPERBOWL was suspended indefinitely."
-  },
-  {
-   "ts": 1798566674,
-   "date": "Dec 29",
-   "type": "Demand",
-   "title": "Demand: VFGSUPERBOWL · New York Giants",
-   "body": "VFGSUPERBOWL demanded out of the New York Giants."
-  },
-  {
-   "ts": 1798534069,
-   "date": "Dec 29",
-   "type": "Release",
-   "title": "Release: kennasalt26 · New England Patriots",
-   "body": "kennasalt26 was released by the New England Patriots."
   }
  ],
  "stream": {
@@ -3243,5 +3202,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:35:53+00:00"
+ "updated": "2026-12-30T04:37:49+00:00"
 }
