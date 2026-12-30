@@ -102,7 +102,7 @@
    "color": "#00338D",
    "owner": "Camward_isbunz",
    "user": "",
-   "roster": 9,
+   "roster": 8,
    "w": 2,
    "l": 6,
    "players": [
@@ -112,13 +112,6 @@
      "role": "FO",
      "display": "Camward_isbunz",
      "discord": "JoshAllen17"
-    },
-    {
-     "name": "jakethesavage_agent",
-     "user": "",
-     "role": "GM",
-     "display": "Slimereborn",
-     "discord": "Slime"
     },
     {
      "name": "JWiLLthegamer",
@@ -176,7 +169,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 4,
+   "roster": 3,
    "w": 0,
    "l": 0,
    "players": [
@@ -200,13 +193,6 @@
      "role": "",
      "display": "goop",
      "discord": "veryproandyes"
-    },
-    {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "Golden"
     }
    ]
   },
@@ -635,11 +621,11 @@
      "discord": "zonexGB💔"
     },
     {
-     "name": "wasoofs",
+     "name": "XenLorex",
      "user": "",
      "role": "",
-     "display": "wasef",
-     "discord": "wasef"
+     "display": "SK Xen",
+     "discord": "xen"
     }
    ]
   },
@@ -810,7 +796,7 @@
    "color": "#69BE28",
    "owner": "D4_D4NNY",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 4,
    "l": 3,
    "players": [
@@ -876,13 +862,6 @@
      "role": "",
      "display": "Blizzxrd",
      "discord": "Blizzxrd"
-    },
-    {
-     "name": "CryingPlxsma",
-     "user": "",
-     "role": "",
-     "display": "BimFitz",
-     "discord": "Freebim"
     },
     {
      "name": "Stealabrainrot57528",
@@ -2000,6 +1979,11 @@
    "discord": "z"
   },
   {
+   "name": "CryingPlxsma",
+   "display": "BimFitz",
+   "discord": "Freebim"
+  },
+  {
    "name": "cuzofzeik",
    "display": "Noble_Mrstewey1236",
    "discord": "Mrstewey1236"
@@ -2205,6 +2189,11 @@
    "discord": "Sarurn"
   },
   {
+   "name": "jakethesavage_agent",
+   "display": "Slimereborn",
+   "discord": "Slime"
+  },
+  {
    "name": "JAMElSWINSTON",
    "display": "skyler",
    "discord": "skyler"
@@ -2383,6 +2372,11 @@
    "name": "motty",
    "display": "motty",
    "discord": "kam"
+  },
+  {
+   "name": "Mr_noobtotw",
+   "display": "Gl0ck",
+   "discord": "Golden"
   },
   {
    "name": "Mravi22",
@@ -2725,6 +2719,11 @@
    "discord": "Sorryforyourloss"
   },
   {
+   "name": "wasoofs",
+   "display": "wasef",
+   "discord": "wasef"
+  },
+  {
    "name": "we_lovebaconzz",
    "display": "lazar",
    "discord": "lazar"
@@ -2743,11 +2742,6 @@
    "name": "XDSpaPark",
    "display": "puerker",
    "discord": "PUERKER"
-  },
-  {
-   "name": "XenLorex",
-   "display": "SK Xen",
-   "discord": "xen"
   },
   {
    "name": "XxKexnBmx",
@@ -2806,6 +2800,41 @@
   }
  ],
  "news": [
+  {
+   "ts": 1798604024,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: CryingPlxsma · Seattle Seahawks",
+   "body": "CryingPlxsma was released by the Seattle Seahawks."
+  },
+  {
+   "ts": 1798604011,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw was released by the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798603970,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: jakethesavage_agent · Buffalo Bills",
+   "body": "jakethesavage_agent was released by the Buffalo Bills."
+  },
+  {
+   "ts": 1798603938,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: XenLorex · New England Patriots",
+   "body": "XenLorex signed with the New England Patriots."
+  },
+  {
+   "ts": 1798603927,
+   "date": "Dec 29",
+   "type": "Release",
+   "title": "Release: wasoofs · New England Patriots",
+   "body": "wasoofs was released by the New England Patriots."
+  },
   {
    "ts": 1798603910,
    "date": "Dec 29",
@@ -3190,41 +3219,6 @@
    "type": "Final",
    "title": "Final: Arizona Cardinals 41-59 Jacksonville Jaguars",
    "body": "Week 7. The Jacksonville Jaguars win."
-  },
-  {
-   "ts": 1798520629,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: deadlywombat4 · New York Giants",
-   "body": "deadlywombat4 demanded out of the New York Giants."
-  },
-  {
-   "ts": 1798520470,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Tripgeekkee · Seattle Seahawks",
-   "body": "Tripgeekkee signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798518233,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: Buffalo Bills 24-66 Seattle Seahawks",
-   "body": "Week 7. The Seattle Seahawks win."
-  },
-  {
-   "ts": 1798518207,
-   "date": "Dec 28",
-   "type": "Release",
-   "title": "Release: 6eekerr · Seattle Seahawks",
-   "body": "6eekerr was released by the Seattle Seahawks."
-  },
-  {
-   "ts": 1798517633,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: Detroit Lions 0-45 Arizona Cardinals",
-   "body": "Week 8. The Arizona Cardinals win."
   }
  ],
  "stream": {
@@ -3233,5 +3227,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:11:54+00:00"
+ "updated": "2026-12-30T04:13:53+00:00"
 }
