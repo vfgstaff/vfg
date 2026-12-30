@@ -1748,7 +1748,7 @@
   {
    "id": 142,
    "week": 8,
-   "date": "By Dec 30",
+   "date": "Dec 29 · 9:00 AM CT",
    "away": "Buffalo Bills",
    "home": "New England Patriots",
    "as": "",
@@ -2820,6 +2820,13 @@
  ],
  "news": [
   {
+   "ts": 1798596473,
+   "date": "Dec 29",
+   "type": "Gametime",
+   "title": "Gametime: Buffalo Bills vs New England Patriots",
+   "body": "Week 8 kicks off Dec 29 · 9:00 AM CT."
+  },
+  {
    "ts": 1798595773,
    "date": "Dec 29",
    "type": "Signing",
@@ -3231,16 +3238,9 @@
    "type": "Release",
    "title": "Release: benmosetablet · Atlanta Falcons",
    "body": "benmosetablet was released by the Atlanta Falcons."
-  },
-  {
-   "ts": 1798496168,
-   "date": "Dec 28",
-   "type": "Demand",
-   "title": "Demand: XenLorex · New England Patriots",
-   "body": "XenLorex demanded out of the New England Patriots."
   }
  ],
  "stream": null,
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T01:57:53+00:00"
+ "updated": "2026-12-30T02:07:53+00:00"
 }
