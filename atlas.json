@@ -176,7 +176,7 @@
    "color": "#FB4F14",
    "owner": "VFGSUPERBOWL",
    "user": "",
-   "roster": 3,
+   "roster": 4,
    "w": 0,
    "l": 0,
    "players": [
@@ -200,6 +200,13 @@
      "role": "",
      "display": "goop",
      "discord": "veryproandyes"
+    },
+    {
+     "name": "Mr_noobtotw",
+     "user": "",
+     "role": "",
+     "display": "Gl0ck",
+     "discord": "Golden"
     }
    ]
   },
@@ -208,7 +215,7 @@
    "color": "#0076B6",
    "owner": "RiftMaxPanda2009",
    "user": "",
-   "roster": 11,
+   "roster": 10,
    "w": 3,
    "l": 6,
    "players": [
@@ -274,13 +281,6 @@
      "role": "",
      "display": "ATOMIC",
      "discord": "Dev"
-    },
-    {
-     "name": "Mr_noobtotw",
-     "user": "",
-     "role": "",
-     "display": "Gl0ck",
-     "discord": "Golden"
     },
     {
      "name": "Jck603",
@@ -720,23 +720,16 @@
   {
    "name": "Pittsburgh Steelers",
    "color": "#FFB612",
-   "owner": "FaKeZ",
+   "owner": "master_workerback",
    "user": "",
-   "roster": 12,
+   "roster": 11,
    "w": 6,
    "l": 2,
    "players": [
     {
-     "name": "FaKeZ",
-     "user": "",
-     "role": "FO",
-     "display": "FaKeZ",
-     "discord": "fakez"
-    },
-    {
      "name": "master_workerback",
      "user": "",
-     "role": "GM",
+     "role": "FO",
      "display": "master_workerback",
      "discord": "sealio"
     },
@@ -2122,6 +2115,11 @@
    "discord": "⃟"
   },
   {
+   "name": "FaKeZ",
+   "display": "FaKeZ",
+   "discord": "fakez"
+  },
+  {
    "name": "fakez_2x",
    "display": "fakez",
    "discord": "f"
@@ -2809,6 +2807,27 @@
  ],
  "news": [
   {
+   "ts": 1798603910,
+   "date": "Dec 29",
+   "type": "Signing",
+   "title": "Signing: Mr_noobtotw · Cincinnati Bengals",
+   "body": "Mr_noobtotw signed with the Cincinnati Bengals."
+  },
+  {
+   "ts": 1798603867,
+   "date": "Dec 29",
+   "type": "Franchise",
+   "title": "Pittsburgh Steelers claimed",
+   "body": "master_workerback is the new Franchise Owner of the Pittsburgh Steelers."
+  },
+  {
+   "ts": 1798603840,
+   "date": "Dec 29",
+   "type": "Demand",
+   "title": "Demand: Mr_noobtotw · Detroit Lions",
+   "body": "Mr_noobtotw demanded out of the Detroit Lions."
+  },
+  {
    "ts": 1798603708,
    "date": "Dec 29",
    "type": "Release",
@@ -3206,27 +3225,6 @@
    "type": "Final",
    "title": "Final: Detroit Lions 0-45 Arizona Cardinals",
    "body": "Week 8. The Arizona Cardinals win."
-  },
-  {
-   "ts": 1798517138,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: Stealabrainrot57528 · Seattle Seahawks",
-   "body": "Stealabrainrot57528 signed with the Seattle Seahawks."
-  },
-  {
-   "ts": 1798514873,
-   "date": "Dec 28",
-   "type": "Final",
-   "title": "Final: Pittsburgh Steelers 66-48 Detroit Lions",
-   "body": "Week 7. The Pittsburgh Steelers win."
-  },
-  {
-   "ts": 1798514435,
-   "date": "Dec 28",
-   "type": "Signing",
-   "title": "Signing: wasoofs · New York Giants",
-   "body": "wasoofs signed with the New York Giants."
   }
  ],
  "stream": {
@@ -3235,5 +3233,5 @@
   "at": 1798600174
  },
  "api": "https://fire-rush-labor-asus.trycloudflare.com",
- "updated": "2026-12-30T04:08:59+00:00"
+ "updated": "2026-12-30T04:11:54+00:00"
 }
