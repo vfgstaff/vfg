@@ -1688,6 +1688,9 @@ const EXTRA_GAMES=[
  /* League owner set fakez to 71 catches, 1,422 yds and 7 games played on Dec 30, and gave him 5 TD more (site had 49 for 966, 18 TD; games not given). Receiving already had 7, so GP is 0 there; defense had 8, so 1 is taken off.
     Always added: remove this entry if those stats are ever put into a game above. */
  {season:5, note:"fakez receiving and games played correction", inSheet:()=>false, WRs:[["fakez_2x",0,22,456,5,0]], DEFs:[["fakez_2x",-1,0,0,0,0,0]]},
+ /* League owner set twentyfournights to 71.27% completions on Dec 30 (site had 294/429, 68.5%). Adds 12 completions, attempts unchanged: 306/429 is 71.33%, the closest whole number. GP 0 so no extra game is counted.
+    Always added: remove this entry if those completions are ever put into a game above. */
+ {season:5, note:"twentyfournights completions correction", inSheet:()=>false, QBs:[["twentyfournights",0,12,0,0,0,0,0,0]]},
  /* League owner set Shinybacon07907 to 9 sacks on Dec 30 (site had 7). Adds the 2 missing, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 sacks are ever put on the stat sheet or into a game above. */
  {season:5, note:"Shinybacon07907 sacks correction", inSheet:()=>false, DEFs:[["Shinybacon07907",0,0,0,0,0,2]]},
