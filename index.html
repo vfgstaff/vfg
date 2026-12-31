@@ -1060,6 +1060,7 @@ const VFG = {
   results: [                // finals ATLAS can't record because the matchup changed. id = the scheduled game it replaces. Skipped if ATLAS ever has the same final.
     {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34, lossCounted:true},   // ATLAS added this loss to the Falcons itself on Dec 28; the Steelers' win is still only here
     {season:5, id:"W5", week:5, date:"Dec 26", away:"Seattle Seahawks", home:"Kansas City Chiefs", as:24, hs:35},   // not on the ATLAS schedule; week 5 is the Chiefs' only open week
+    {season:5, id:144, week:8, date:"Dec 30", away:"Jacksonville Jaguars", home:"New York Giants", as:1, hs:0, untilAtlas:true},   // Jaguars won, score not known (1-0 = win only). untilAtlas: ignored as soon as ATLAS has any score for this game, so nothing counts twice
   ],
   heirs: {"Kansas City Chiefs":"Pittsburgh Steelers"},   // a team that became another: hand-entered results count for the new team, old scores keep the old name
   renames: {                // a franchise that moved this season: "Old Name": "New Name". Its games and results count for the new team.
@@ -1098,6 +1099,7 @@ const VFG = {
     {src:"gfx-06.jpg", title:"Beach day", credit:"bkiiz"}
   ],
   news: [
+    {date:"Dec 30", ts:1798694701, title:"Jaguars beat the Giants", body:"Week 8. The Jacksonville Jaguars win."},
     {date:"Nov 30", title:"Series 1 schedule released", body:"Weeks 1 and 2 are set. All Series 1 games must be played by December 4 at 11:59 PM CST. Full matchups are on the schedule."},
     {date:"Nov 30", title:"Signing: chucky · Kansas City Chiefs", body:"chucky (ihatepeonss) accepted the offer to join the Kansas City Chiefs. Roster 10/12."},
     {date:"Nov 30", title:"Signing: Ryy · Las Vegas Raiders", body:"Ryy (xo_ryyy) accepted the offer to join the Las Vegas Raiders. Roster 4/12."},
@@ -1705,10 +1707,10 @@ const loadLive=async()=>{
         VFG.teams=A.teams.map(t=>({...t,abbr:t.abbr||ab[t.name]||NFL_AB[t.name]||t.name.split(" ").pop().slice(0,3).toUpperCase()}));changed=true}
       if(Array.isArray(A.games)){const g0=(VFG.firstGame||{})[A.season]||0;A.games=A.games.filter(g=>+g.id>=g0);const RN=VFG.renames||{},have=new Set(VFG.teams.map(t=>t.name));A.games.forEach(g=>["away","home"].forEach(sd=>{const o=g[sd];if(!RN[o]||have.has(o))return;g[sd]=RN[o];if(g.hs===""||g.hs==null||g.as===""||g.as==null)return;const t=VFG.teams.find(x=>x.name===RN[o]);if(!t)return;const me=sd==="away"?+g.as:+g.hs,op=sd==="away"?+g.hs:+g.as;if(me>op)t.w=(+t.w||0)+1;else t.l=(+t.l||0)+1;}));const live=new Set(VFG.teams.map(t=>t.name));
         /* results: finals entered by hand (see VFG.results) */
-        (VFG.results||[]).forEach(f=>{if(f.season!==A.season)return;const hr=n=>(VFG.heirs||{})[n]||n,sc=x=>x.hs!==""&&x.hs!=null&&x.as!==""&&x.as!=null;
+        (VFG.results||[]).forEach(f=>{if(f.season!==A.season)return;if(f.untilAtlas&&A.games.some(x=>+x.id===f.id&&x.hs!==""&&x.hs!=null))return;const hr=n=>(VFG.heirs||{})[n]||n,sc=x=>x.hs!==""&&x.hs!=null&&x.as!==""&&x.as!=null;
           if(A.games.some(x=>sc(x)&&((hr(x.away)===hr(f.away)&&hr(x.home)===hr(f.home)&&+x.as===f.as&&+x.hs===f.hs)||(hr(x.away)===hr(f.home)&&hr(x.home)===hr(f.away)&&+x.as===f.hs&&+x.hs===f.as))))return;
           const old=A.games.find(x=>+x.id===f.id),was=old&&sc(old)?(+old.as>+old.hs?old.away:old.home):null,win=f.as>f.hs?f.away:f.home,lose=win===f.away?f.home:f.away;
-          const {season,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
+          const {season,untilAtlas,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
           const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win)W.w=(+W.w||0)+1;if(L&&!f.lossCounted)L.l=(+L.l||0)+1;});
         /* forfeits: unplayed games a team wins because the opponent folded */
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
