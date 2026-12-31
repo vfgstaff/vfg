@@ -1685,6 +1685,9 @@ const EXTRA_GAMES=[
  /* League owner set twentyfournights to 10 games played on Dec 30 (site had 9 on passing and defense, tonight's Patriots game included). Adds 1 GP on both, no stats.
     Always added: remove this entry if the missing game is ever added above. */
  {season:5, note:"twentyfournights games played correction", inSheet:()=>false, QBs:[["twentyfournights",1,0,0,0,0,0,0,0]], DEFs:[["twentyfournights",1,0,0,0,0,0]]},
+ /* League owner gave fakez 12 catches, 324 yds, 5 TD more on Dec 30 (game not given, "12+" catches entered as 12) and set him to 7 games played. Receiving already had 7, so GP is 0 there; defense had 8, so 1 is taken off.
+    Always added: remove this entry if those stats are ever put into a game above. */
+ {season:5, note:"fakez receiving and games played correction", inSheet:()=>false, WRs:[["fakez_2x",0,12,324,5,0]], DEFs:[["fakez_2x",-1,0,0,0,0,0]]},
  /* League owner set Shinybacon07907 to 9 sacks on Dec 30 (site had 7). Adds the 2 missing, GP 0 so no extra game is counted.
     Always added: remove this entry if the 2 sacks are ever put on the stat sheet or into a game above. */
  {season:5, note:"Shinybacon07907 sacks correction", inSheet:()=>false, DEFs:[["Shinybacon07907",0,0,0,0,0,2]]},
