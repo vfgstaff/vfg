@@ -844,7 +844,7 @@ html:not(.dk) .tr{opacity:.7}html:not(.dk) .tr::before{background:linear-gradien
   <div class="wkin"><div><p class="sm" id="wkRange"></p><div class="days" id="wkDays"></div><p class="sm">Outlined: today &middot; Dot: VFG game day</p></div>
   <div><p class="lbl">Ongoing &amp; upcoming</p><div id="wkEv"></div></div></div></div>
  <div class="box"><div class="bh"><h3>around the league</h3><span class="sm" id="ssnTag">Season 5</span></div>
-  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 5 &middot; &#10052; HOLIDAY SEASON</small><b id="banT">Series 2 is underway</b><span id="banS">16 franchises, one title, a 100K Robux prize. Weeks 3 and 4 must be played by December 8.</span><em>See the schedule &rarr;</em></a>
+  <a class="ban" href="#schedule"><small>VFG &middot; SEASON 5 &middot; &#10052; HOLIDAY SEASON</small><b id="banT" data-hold>Season 5 Playoffs are on the way</b><span id="banS">One title and a 100K Robux prize on the line.</span><em>See the schedule &rarr;</em></a>
   <div class="tiles" id="tiles"></div></div>
  <a class="tw" href="https://www.twitch.tv/vfgstaff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg><div><small>WATCH LIVE</small><b>VFG on Twitch</b><span>Game nights, highlights and VFG Bowl streams at twitch.tv/vfgstaff.</span></div><em>WATCH ON TWITCH &rarr;</em></a>
  <div class="sec"><div class="sph"><h3 id="spTitle">player of the series</h3><small class="sm" id="spNote"></small><div class="filter sptab" id="spTab"><button data-v="series" aria-pressed="true">Player of the series</button><button data-v="season" aria-pressed="false">Season race</button></div></div><div class="spot" id="spot"></div><div id="spPast"></div></div>
@@ -1767,7 +1767,7 @@ const loadLive=async()=>{
       /* series, team count and the live stream, straight from ATLAS */
       {const m=String(A.series_note||"").match(/Series (\d+) \(Weeks (\d+) and (\d+)\) must be played by (\w+) (\d+)/);
        if(m){const [,sn,lo,hi,mo,dy]=m; VFG.series=VFG.series||{}; if(VFG.series.name!=="Series "+sn) VFG.series={...VFG.series,name:"Series "+sn,baseline:null};
-         const bT=$("#banT"),bS=$("#banS"); if(bT) bT.textContent=`Series ${sn} is underway`; if(bS) bS.textContent=`${VFG.teams.length} franchises, one title, a 100K Robux prize. Weeks ${lo} and ${hi} must be played by ${mo} ${dy}.`;
+         const bT=$("#banT"),bS=$("#banS"); /* data-hold on #banT keeps the hand-written banner; remove it to let ATLAS set the series text again */ if(bT&&!bT.hasAttribute("data-hold")){ bT.textContent=`Series ${sn} is underway`; if(bS) bS.textContent=`${VFG.teams.length} franchises, one title, a 100K Robux prize. Weeks ${lo} and ${hi} must be played by ${mo} ${dy}.`; }
          const mi=MON.indexOf(mo.slice(0,3).toLowerCase()), end=`${nowCT().getFullYear()}-${String(mi+1).padStart(2,"0")}-${String(dy).padStart(2,"0")}`, ev=VFG.events=VFG.events||[];
          if(mi>=0&&!ev.some(e=>String(e.name).startsWith(`Series ${sn} `))){const prev=ev.map(e=>e.end||e.start).sort().pop(); let st=String(VFG.start||"").slice(0,10)||ymdS(nowCT()); if(prev){const d=new Date(prev+"T12:00:00"); d.setDate(d.getDate()+1); st=d.toISOString().slice(0,10);} if(st>end) st=end; ev.push({name:`Series ${sn} · Weeks ${lo} and ${hi}`,start:st,end});}
          changed=true}}
