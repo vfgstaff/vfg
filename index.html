@@ -1717,6 +1717,9 @@ const EXTRA_GAMES=[
  /* League owner set twentyfournights to 71.27% completions on Dec 30 (site had 294/429, 68.5%). Adds 12 completions, attempts unchanged: 306/429 is 71.33%, the closest whole number. GP 0 so no extra game is counted.
     Always added: remove this entry if those completions are ever put into a game above. */
  {season:5, note:"twentyfournights completions correction", inSheet:()=>false, QBs:[["twentyfournights",0,12,0,0,0,0,0,0]]},
+ /* League owner set Diztancedd to 19 INT on Jan 1 (site had 18). Adds 1 INT, nothing else changed. Game not given, so GP is 0.
+    Always added: remove this entry if that INT is ever put on the stat sheet or into a game above. */
+ {season:5, note:"Diztancedd interceptions correction", inSheet:()=>false, DEFs:[["Diztancedd",0,0,1,0,0,0]]},
  /* League owner set 850hitem to 81 catches on Dec 31 (site had 73). Adds 8 catches, nothing else changed. Game not given, so GP is 0.
     Always added: remove this entry if those catches are ever put on the stat sheet or into a game above. */
  {season:5, note:"850hitem catches correction", inSheet:()=>false, WRs:[["850hitem",0,8,0,0,0]]},
