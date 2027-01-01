@@ -1058,14 +1058,15 @@ const VFG = {
   forfeits: [               // free wins this season: {id: game number, winner: "Team Name"}
   ],
   results: [                // finals ATLAS can't record because the matchup changed. id = the scheduled game it replaces. Skipped if ATLAS ever has the same final.
-    {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34, lossCounted:true},   // ATLAS added this loss to the Falcons itself on Dec 28; the Steelers' win is still only here
-    {season:5, id:"W5", week:5, date:"Dec 26", away:"Seattle Seahawks", home:"Kansas City Chiefs", as:24, hs:35},   // not on the ATLAS schedule; week 5 is the Chiefs' only open week
+    {season:5, id:98, week:3, date:"Dec 24", away:"Kansas City Chiefs", home:"Atlanta Falcons", as:55, hs:34, lossCounted:true, winCounted:true},   // ATLAS added this loss to the Falcons itself on Dec 28; the Steelers' win is still only here
+    {season:5, id:"W5", week:5, date:"Dec 26", away:"Seattle Seahawks", home:"Kansas City Chiefs", as:24, hs:35, winCounted:true},   // not on the ATLAS schedule; week 5 is the Chiefs' only open week
     {season:5, id:144, week:8, date:"Dec 30", away:"Jacksonville Jaguars", home:"New York Giants", as:1, hs:0, untilAtlas:true},   // Jaguars won, score not known (1-0 = win only). untilAtlas: ignored as soon as ATLAS has any score for this game, so nothing counts twice
     {season:5, id:159, week:10, date:"Dec 30", away:"Seattle Seahawks", home:"Minnesota Vikings", as:52, hs:48, untilAtlas:true},
     {season:5, id:160, week:10, date:"Dec 30", away:"New England Patriots", home:"Atlanta Falcons", as:26, hs:39, untilAtlas:true},
     {season:5, id:150, week:9, date:"Dec 31", away:"Arizona Cardinals", home:"Atlanta Falcons", as:12, hs:53, untilAtlas:true},
+    {season:5, id:157, week:10, date:"Dec 31", away:"Kansas City Chiefs", home:"Buffalo Bills", as:51, hs:10, untilAtlas:true},
   ],
-  heirs: {"Kansas City Chiefs":"Pittsburgh Steelers"},   // a team that became another: hand-entered results count for the new team, old scores keep the old name
+  heirs: {},   // a team that became another, "Old Name":"New Name": hand-entered results count for the new team. Empty since Dec 29: ATLAS changed the Steelers back to the Chiefs, 6-2 for weeks 1-8, so the two older Chiefs wins above are winCounted
   renames: {                // a franchise that moved this season: "Old Name": "New Name". Its games and results count for the new team.
   },
   playoffSpots: 0,
@@ -1102,6 +1103,7 @@ const VFG = {
     {src:"gfx-06.jpg", title:"Beach day", credit:"bkiiz"}
   ],
   news: [
+    {date:"Dec 31", ts:1798772600, title:"Chiefs 51, Bills 10", body:"Week 10. The Kansas City Chiefs win."},
     {date:"Dec 31", ts:1798771865, title:"Falcons 53, Cardinals 12", body:"Week 9. The Atlanta Falcons win."},
     {date:"Dec 30", ts:1798694765, title:"Falcons 39, Patriots 26", body:"Week 10. The Atlanta Falcons win."},
     {date:"Dec 30", ts:1798694764, title:"Seahawks 52, Vikings 48", body:"Week 10. The Seattle Seahawks win."},
@@ -1701,6 +1703,14 @@ const EXTRA_GAMES=[
   OLs:[["benmose9",1,0,28,28],["Mrcolor33",1,2,18,18]],
   DEFs:[["qlickked",1,5,0,0,0,0],["vBestwill",1,5,0,0,0,0],["31M1RI",1,4,0,0,0,0],["cyberlazi",1,4,0,0,0,0],["fakez_2x",1,4,0,0,0,0],["Ryryon98fps",1,3,0,0,0,0],["VFGSUPERBOWL",1,2,1,0,0,0],["Diztancedd",1,2,1,0,0,0],["Mrcolor33",1,2,0,0,0,0],["KodaDerp21",1,1,0,0,1,2],["benmose9",1,1,2,0,0,0],["armaanini",1,0,0,0,0,0],["xcaliusss",1,0,0,0,0,0]],
   Kickers:[["VFGSUPERBOWL",1,3,5,32],["fakez_2x",1,0,1,0]]},
+ /* OL armaanini (KC) as in every earlier Chiefs game, plays = the team's throws; Bills OL not known yet.
+    Players who left are missing: Chiefs 1 catch, 30 yds; Bills 1 catch, 34 yds, 1 TD and the 6th INT thrown (Nink0612 threw 5). snoceany left before the receiving and defense screenshots, so on defense he only gets the game played. */
+ {season:5, game:157, note:"Chiefs 51-10 Bills", inSheet:()=>false,
+  QBs:[["master_workerback",1,19,25,458,4,0,48,4],["Nink0612",1,7,19,133,1,5,40,2],["snoceany",1,1,2,40,1,0,40,0],["BibiYahu271thousand",1,1,3,15,1,0,15,0],["darigwishin",1,1,3,9,0,0,9,1],["Ybxkame",1,0,2,0,0,0,0,0],["Diztancedd",1,0,1,0,0,0,0,0],["Tayyy0009",1,0,1,0,0,0,0,0]],
+  WRs:[["Diztancedd",1,6,194,3,48],["BibiYahu271thousand",1,4,76,0,30],["Tayyy0009",1,4,78,1,34],["darigwishin",1,4,103,2,40],["Hcbb_nate2",1,3,36,0,16],["Kingsteph97",1,2,53,0,40],["master_workerback",1,2,13,0,9],["Ybxkame",1,1,28,0,28],["Kyriedagoat33",1,1,10,0,10]],
+  OLs:[["armaanini",1,5,37,37]],
+  DEFs:[["Kyriedagoat33",1,5,0,0,0,0],["Jahstaywithit2",1,4,0,0,0,1],["master_workerback",1,4,0,0,0,0],["Hcbb_nate2",1,4,0,0,0,0],["wild_child91",1,3,0,0,0,0],["Kingsteph97",1,3,0,0,0,0],["Nink0612",1,2,0,0,0,2],["Diztancedd",1,2,2,0,0,0],["Tayyy0009",1,2,2,0,0,0],["Ybxkame",1,1,0,0,0,1],["BibiYahu271thousand",1,1,1,0,0,0],["armaanini",1,1,0,0,0,1],["Shinybacon07907",1,0,0,0,1,2],["darigwishin",1,0,1,0,0,0],["snoceany",1,0,0,0,0,0]],
+  Kickers:[["Ybxkame",1,3,4,32],["Nink0612",1,0,1,0]]},
  /* League owner set fakez to 71 catches, 1,422 yds and 7 games played on Dec 30, and gave him 5 TD more (site had 49 for 966, 18 TD; games not given). Receiving already had 7, so GP is 0 there; defense had 8, so 1 is taken off.
     Always added: remove this entry if those stats are ever put into a game above. */
  {season:5, note:"fakez receiving and games played correction", inSheet:()=>false, WRs:[["fakez_2x",0,22,456,5,0]], DEFs:[["fakez_2x",-1,0,0,0,0,0]]},
@@ -1742,8 +1752,8 @@ const loadLive=async()=>{
         (VFG.results||[]).forEach(f=>{if(f.season!==A.season)return;if(f.untilAtlas&&A.games.some(x=>+x.id===f.id&&x.hs!==""&&x.hs!=null))return;const hr=n=>(VFG.heirs||{})[n]||n,sc=x=>x.hs!==""&&x.hs!=null&&x.as!==""&&x.as!=null;
           if(A.games.some(x=>sc(x)&&((hr(x.away)===hr(f.away)&&hr(x.home)===hr(f.home)&&+x.as===f.as&&+x.hs===f.hs)||(hr(x.away)===hr(f.home)&&hr(x.home)===hr(f.away)&&+x.as===f.hs&&+x.hs===f.as))))return;
           const old=A.games.find(x=>+x.id===f.id),was=old&&sc(old)?(+old.as>+old.hs?old.away:old.home):null,win=f.as>f.hs?f.away:f.home,lose=win===f.away?f.home:f.away;
-          const {season,untilAtlas,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
-          const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win)W.w=(+W.w||0)+1;if(L&&!f.lossCounted)L.l=(+L.l||0)+1;});
+          const {season,untilAtlas,winCounted,...row}=f;if(old)Object.assign(old,row);else A.games.push(row);
+          const W=VFG.teams.find(x=>x.name===hr(win)),L=VFG.teams.find(x=>x.name===hr(lose));if(W&&was!==win&&!f.winCounted)W.w=(+W.w||0)+1;if(L&&!f.lossCounted)L.l=(+L.l||0)+1;});
         /* forfeits: unplayed games a team wins because the opponent folded */
         (VFG.forfeits||[]).forEach(f=>{const g=A.games.find(x=>x.id===f.id);if(!g||(g.hs!==""&&g.hs!=null))return;g.ff=f.winner;g.date="Forfeit · "+f.winner.split(" ").pop()+" win";const t=VFG.teams.find(x=>x.name===f.winner);if(t)t.w=(+t.w||0)+1;});
         VFG.games=A.games.filter(g=>(live.has(g.away)&&live.has(g.home))||(g.hs!==""&&g.hs!=null)||g.ff);changed=true}
