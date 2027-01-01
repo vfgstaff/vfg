@@ -1690,12 +1690,13 @@ const EXTRA_GAMES=[
  /* League owner set twentyfournights to 10 games played on Dec 30 (site had 9 on passing and defense, tonight's Patriots game included). Adds 1 GP on both, no stats.
     Always added: remove this entry if the missing game is ever added above. */
  {season:5, note:"twentyfournights games played correction", inSheet:()=>false, QBs:[["twentyfournights",1,0,0,0,0,0,0,0]], DEFs:[["twentyfournights",1,0,0,0,0,0]]},
- /* TEs KodaDerp21 (ATL) and Ryryon98fps (ARI) as in earlier games. OLs benmose9 (ATL) and Mrcolor33 (ARI) per the league owner, plays = the team's throws. Falcons receiving adds up to the QB line exactly (20 catches, 527 yds, 8 TD).
+ /* TEs KodaDerp21 (ATL) and Ryryon98fps (ARI) as in earlier games. OLs benmose9 (ATL) and Mrcolor33 (ARI) per the league owner, plays = the team's throws. The screenshots show fakez_2x with 129 yds and VFGSUPERBOWL with 527. Per the league owner both had their stats reset mid-game and fakez_2x had 245, so 116 yds are added to both lines.
+    The catches, completions and attempts from before the reset are not known and not added. No TDs are missing: 8 TD, 3 kicks and the safety make 53.
     The Cardinals' QB was mxy (xcaliusss on the stat sheet), per the league owner. He left before the screenshots, so his line is worked out: receivers' 14 catches, 253 yds, 2 TD, long 57; the Falcons' 4 INT and 2 sacks.
     His attempts are not known: 18 is the minimum (14 catches + 4 INT). If the real number comes in, change it here and in Mrcolor33's OL plays. On defense he only gets the game played. The 1 INT VFGSUPERBOWL threw also belongs to someone who left. */
  {season:5, game:150, note:"Falcons 53-12 Cardinals", inSheet:()=>false,
-  QBs:[["VFGSUPERBOWL",1,20,28,527,8,1,73,0],["xcaliusss",1,14,18,253,2,4,57,2]],
-  WRs:[["fakez_2x",1,8,129,4,31],["Diztancedd",1,5,258,2,73],["qlickked",1,5,107,2,57],["31M1RI",1,4,104,0,54],["armaanini",1,3,20,0,11],["Mrcolor33",1,2,23,0,12],["vBestwill",1,2,99,2,71]],
+  QBs:[["VFGSUPERBOWL",1,20,28,643,8,1,73,0],["xcaliusss",1,14,18,253,2,4,57,2]],
+  WRs:[["fakez_2x",1,8,245,4,31],["Diztancedd",1,5,258,2,73],["qlickked",1,5,107,2,57],["31M1RI",1,4,104,0,54],["armaanini",1,3,20,0,11],["Mrcolor33",1,2,23,0,12],["vBestwill",1,2,99,2,71]],
   TEs:[["Ryryon98fps",1,3,19,0,10],["KodaDerp21",1,2,21,0,14]],
   OLs:[["benmose9",1,0,28,28],["Mrcolor33",1,2,18,18]],
   DEFs:[["qlickked",1,5,0,0,0,0],["vBestwill",1,5,0,0,0,0],["31M1RI",1,4,0,0,0,0],["cyberlazi",1,4,0,0,0,0],["fakez_2x",1,4,0,0,0,0],["Ryryon98fps",1,3,0,0,0,0],["VFGSUPERBOWL",1,2,1,0,0,0],["Diztancedd",1,2,1,0,0,0],["Mrcolor33",1,2,0,0,0,0],["KodaDerp21",1,1,0,0,1,2],["benmose9",1,1,2,0,0,0],["armaanini",1,0,0,0,0,0],["xcaliusss",1,0,0,0,0,0]],
